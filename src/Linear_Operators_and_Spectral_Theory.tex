@@ -206,7 +206,8 @@ that is,
 \[
 \iota(x + y) \= \iota x + \iota y \;\and\; \iota(\lambda x) = \lambda \iota x
 \]
-for $x,y \xeof \banX$ and $\lambda \xeof \F$.
+for $x,y \xeof \banX$ and $\lambda \xeof \F$
+(notation: $\banX \hookrightarrow \banY$):
 If $\iota$ is even surjective,
 then it is said to be a \textit{linear isomorphism}
 between the spaces $\banX$ and\,$\banY$.
@@ -2933,6 +2934,7 @@ $f\:X \xto \C$ forms a Hilbert space with inner product
 If $m \: X \xto \C$ is measurable,
 then the linear mapping $\linM_m$ defined by
 \[
+\linM_m:\;
 \begin{cases}[1.2]
 \quad \domain{\linM_m} & := \{f \xeof L^2(X) \: \; m \, f \in L^2(X)\}, \\
 \quad (\linM_m f)(x)   & := m(x) \cdot f(x)   \;
@@ -4535,7 +4537,7 @@ $f_x := \iota_2 \, x \xeof \vecV_a^*$ to any element $v \xeof \vecV$
 is represented by the inner product of $x$ and $v$ in $\hilH$,
 {\ie} $f_x(v) \eq \scalar{x}{\iota_1 \, v}$ holds for all $v \xeof \vecV$.
 
-\paragraph{} %- coercive forms and the Lax-Milgram theorem
+\paragraph{} %- coercive forms and the Lax-Milgram lemma
 Furthermore,
 a continuous sesquilinear form $\sql \: \vecV \xtimes \vecV \xto \C$
 is called \textit{coercive}
@@ -4544,7 +4546,7 @@ if there is $\theta {\,>\,} 0$ such that
 \re \, \sql(x,x) \, \geq \theta \norm{x}^2
 \qfa x \xeof \vecV.
 \]
-The celebrated \textit{Lax-Milgram theorem} claims,
+The celebrated \textit{Lax-Milgram lemma} claims,
 that if $\sql$ is coercive,
 then the \textit{variational equation}
 \[
@@ -5347,10 +5349,10 @@ Then by a \textit{realization} of $\A$ in some Banach spaces
 $\mathbb{E}(\G)$ and $\mathbb{F}(\G)$ of functions $u \: \G \xto \C$
 is meant any linear operator
 \[
-\linA: \domain{\linA} \subset \mathbb{E}(G) \xto \mathbb{F}(G)
+\linA: \domain{\linA} \subset \mathbb{E}(\G) \xto \mathbb{F}(\G)
 \]
 with domain of definition $\domain{\linA}$.
-The Banach space $\mathbb{E}(\G)$ should contain at least
+The domain space $\mathbb{E}(\G)$ should contain at least
 the space $\TF$ of test functions\footnote{
 \,The space $\TF$ consists of indefinitely differentiable functions
 having \textit{compact} support
@@ -5361,72 +5363,70 @@ usually denoted the \textit{space of test functions}.
 This space plays an out\-standing role in analysis,
 since it lies dense in a multiplicity of other functional spaces.}
 as a dense linear subspace.
-We also require for each $u \xeof \domain{\linA}$ that
-$\A \, u$ is well-defined by $\linA u \eq \A \, u$ and of course
+We also require that 
+$\A \, u$ is well-defined by $\linA u \eq \A \, u$
+for each $u \xeof \domain{\linA}$ 
+and of course
 $\A \, u \xeof \mathbb{F}(\G)$ holds.
 Clearly,
 our first condition means that the set $\domain{\linA}$
 contains only functions $u \: \G \xto \C$
 being sufficiently often differentiable in some sense.
-Since $\domain{\linA}$ includes the space $\TF$,
-the subspace $\domain{\linA}$ lies dense in $\mathbb{E}(\G)$
+Since $\domain{\linA}$ is assumed to include the space $\TF$,
+the linear subspace $\domain{\linA}$ lies dense in $\mathbb{E}(\G)$
 and $\linA$ appears as a densely defined operator
 with domain space $\mathbb{E}(\G)$ and range space $\mathbb{F}(\G)$.
 One often choses $\mathbb{F}(\G) \eq \mathbb{E}(\G)$,
 so $\linA$ is an operator purely acting in $\mathbb{E}(\G)$,
-hence concepts and results from spectral theory can be applied.
+and concepts and results from spectral theory can be applied in this case.
 
 \paragraph{} %- content of the section
-In the second part of this section we want to present some results
-in applied functional analysis {\wrt} linear differential operators.
-To be precise, we want to point out that
+In the second part of this section we want to present a couple of applications
+of the presented abstract theory to linear partial differential operators
+and related problems.
+More precisely, we want to point out that
 
 \begin{itemize}[leftmargin=2mm,itemsep=4pt]
 \item[-] 
-for a linear partial differential expression $\A$
+for a linear differential expression $\A$
 with differentiable coefficients up to a certain order
 in a domain $\G \xsubset \Rd$
 there are realizations
 in the {\HOELDER} spaces $C^{k,\gamma}(\G)$
-($k \xeof \N_0$, $0 < \gamma \leq 1$)
-and in the Lebesgue spaces $\Lp$ ($1 \leq p < \infty$),
+($k \xeof \N_0$, $0 < \gamma \leq 1$) and
+in the Lebesgue spaces $\Lp$ ($1 \leq p < \infty$),
 which are densely defined, pre-closed or even closed;
 
 \item[-] 
 using \textit{elliptic estimates},
-the realization of a strongly elliptic linear differentiable operator
-acting in Sobolev spaces
-and restricted by homogeneous Dirichlet boundary conditions
-is graph-closed;
+realizations of strongly elliptic operators acting in Sobolev spaces are closed,
+if the domains of definitions are restricted
+by homogeneous Dirichlet boundary conditions;
 
 \item[-] 
 the study on realizations $\linA$ of a differential operator $\A$
-can be supported by that of their adjoints $\linA^*$,
-which are determined by so-called \textit{adjointness theorems};
+is supported by that of their adjoints $\linA^*$,
+which can be determined by so-called \textit{adjointness theorems};
 
 \item[-] 
 by starting with quasi-coercive sesquilinear forms
 induced by strongly elliptic differential expressions,
-we can obtain densely defined and closed realizations in Hilbert space $\Lh$;
+we obtain densely defined and closed realizations in Hilbert space $\Lh$;
 
 \item[-] 
-\textit{weak solutions} of elliptic boundary value problems exist
-and are unique,
-supposed the sesquilinear form of the corresponding variational equation
-is the Dirichlet form of a strongly elliptic linear differential operator;
+so-called \textit{weak solutions} of boundary value problems governed by
+strongly elliptic differential expressions exist and are unique;
 
-\begin{comment}
 \item[-] 
-realizations of a regularly elliptic expression $\A$
-in Hilbert space $\Lh$ fulfilling homogeneous Dirichlet conditions are Fredholm,
+the realization of a strongly elliptic expression $\A$
+in Hilbert space $\Lh$ fulfilling homogeneous Dirichlet conditions is Fredholm,
 so the alternative theorem \eqref{FREDHOLM_ALTERNATIVE_THEOREM}
-can be applied to the related boundary value problem $\A \, u \eq f$;
-\end{comment}
+can be applied to Dirichlet's boundary value problem $\A \, u \eq f$;
 
 \item[-] 
 strongly elliptic expressions give rise to m-accretive
 and sectorial realizations in Hilbert space $\Lh$,
-so the related parabolic and hyperbolic initial value problem are well-posed;
+thus the related parabolic and hyperbolic initial value problem are well-posed;
 
 \item[-] 
 formally self-adjoint and half-bounded differential expressions
@@ -5437,26 +5437,24 @@ give rise to self-adjoint realizations in Hilbert space $\Lh$;
 This enumeration is of course only a small selection of results,
 but may serve as a good impression
 how functional analysis tools can help to verify these quotations.
-Let us now turn to the details of the mentioned assertions:
+Let us now go into the details:
 
 \def\TITLEA{Realizations in the spaces $C^{\gamma}(\G)$ and $\Lp$.}
 \def\TITLEB{The closeness of strongly elliptic Dirichlet operators.}
 \def\TITLEC{Formally adjoint expressions and adjointness theorems.}
 \def\TITLED{{\GARDING}'s inequality and quasi-coercive Dirichlet forms.}
 \def\TITLEE{Weak solutions of elliptic boundary value problems.}
-\def\TITLEF{The Fredholm property of properly elliptic operators.}
-\def\TITLEG{Spectral theory and sectorialness of strongly elliptic operators.}
+\def\TITLEF{The Fredholm property of strongly elliptic operators.}
+\def\TITLEG{Sectorialness of strongly elliptic operators.}
 \def\TITLEH{Self-adjoint extensions of half-bounded operators.}
 
-%-- realizations of differential equations in C^{k,\gamma}(G) and L^2(G)
+%-- realizations in the spaces C^{k,\gamma}(\G) and L^2(\G)
 %------------------------------------------------------------------------------%
 \subsubsection{I. \TITLEA}
-We basically want to distinguish between two fundamental classes
-of functional spaces,
-in which realizations of a linear differential operator $\A$
-are usually studied:
+Let us consider two fundamental classes of functional spaces,
+in which realizations of linear differential operators are usually studied:
 
-\begin{itemize}[leftmargin=4mm]
+\begin{itemize}[leftmargin=4mm,itemsep=4pt]
 \item[1.] %- realizations in Hölder spaces
 The notation of classical derivative $\PA u$,
 applied to a function $u \: \G \xto \C$,
@@ -5497,7 +5495,7 @@ The spaces $C^{k,\gamma}(\clG)$ prove to be complete {\wrt} this norm,
 but they are not reflexive.
 
 \subparagraph{}
-A realization of a differential operator $\A$ of order $2m$
+A \textit{realization} of a differential operator $\A$ of order $2m$
 acting in {\HOELDER} space $C^{\gamma}(\G)$ is nothing but a mapping
 \[ 
 \linA \: \domain{\linA} \subset C^{\gamma}(\G) \to C^{\gamma}(\G),
@@ -5523,7 +5521,7 @@ the modern theory of partial differential equations
 is based on the concept of \textit{weak derivative},
 since this approach leads to larger spaces of differentiable functions
 than the already mentioned {\HOELDER} spaces,
-usually denoted as \textit{Lebesgue-Sobolev spaces}.
+usually denoted as \textit{Sobolev spaces}.
 
 \subparagraph{} %- Hilbert space L^2
 First recall that
@@ -5538,9 +5536,9 @@ where the inner product in $\Lh$ is defined by
 \scalar{f}{g} \eqdef \int_{\,\G} \, f {\cdot} \overline{g} \, dx
 \quad \for f,g \in \Lh.
 \]
-This space is a specific member in the scale of the so-called
-\textit{Lebesgue spaces} $\Lp$ ($1 \leq p < \infty$),
-whose norms are defined by
+This space is an entry in the scale of the \textit{Lebesgue spaces}
+$\Lp$ ($1 \leq p < \infty$),
+whose members are determined by the condition
 \[
 \abs{f} _p \eqdef ( \int_{\,\G} \, \abs{f} ^p \, dx)^{\frac{1}{p}} \,<\,\infty
 \]
@@ -5549,8 +5547,7 @@ for equivalence classes of measurable functions $f \xeof \Lp$.
 \subparagraph{}
 The space $L^{\infty}(\G)$,
 however,
-consists of those equivalence classes of 
-measurable functions $f \: \G \xto \C$,
+consists of equivalence classes of measurable functions $f \: \G \xto \C$,
 for which 
 \[
 \norm{f}_{\infty} \eqdef \inf
@@ -5561,11 +5558,11 @@ for which
 \paragraph{} %- weak derivatives
 We next turn to the notation of \textit{weak derivative}.
 Preliminary,
-any \textit{locally integrable function}\footnote{
-\,A function $u\:\G \xto \C$ is said to be \textit{locally integrable}
+a \textit{locally integrable function}\footnote{
+\,A function $u \: \G \xto \C$ is said to be \textit{locally integrable}
 and to belong to the space $\Lc$,
 if $u$ is Lebesgue-integrable on each compact subset of $\G$.}
-$u:\G \xto \C$ is said to be \textit{weakly differentiable} 
+$u \: \G \xto \C$ is called \textit{weakly differentiable} 
 {\wrt} a given multi-index $\alpha$,
 if there is a further locally integrable function $v$ such that
 \[
@@ -5593,9 +5590,9 @@ with classical derivative $\PA u$,
 then $u$ is also weakly differentiable,
 and its weak derivative is equal to $\PA u$.
 
-\subparagraph{} %- Lebesgue-Sobolev spaces
+\subparagraph{} %- Sobolev spaces
 The space $W^{k,p}(\G)$ ($1 \leq p < \infty)$
-is the \textit{Lebesgue-Sobolev space}
+is the \textit{Sobolev space}
 \[
 W^{k,p}(\G) \eqdef
 \{\,f \in \Lp \: \PA f \xeof \Lp, \; \abs{\alpha} \leq k \, \}.
@@ -5637,7 +5634,7 @@ as defined in the larger space $H^k(\G)$,
 so it is a Hilbert space as well.
 
 \subparagraph{}
-To the end,
+In conclusion,
 a realization of a linear differential operator $\A$ of order $k$
 in Lebesgue space $\Lp$ is a linear mapping
 \[
@@ -5653,9 +5650,13 @@ fulfilling homogeneous Dirichlet conditions.
 \subsubsection{II. \TITLEB}
 One often has to deal with the realization $\linA_D$
 of a strongly elliptic differential operator $\A$ in $\Lp$
-having order $2m$ and domain of definition
+having order $2m$ and defined by
 \[
-\domain{\linA_D} \eqdef \{ u \xeof \WN{m,p}{\G} \: \A\,u \xeof \Lp \},
+\linA_D:\;
+\begin{cases}[1.2]
+\quad \domain{\linA_D} \eqdef \{ u \xeof \WN{m,p}{\G} \: \A\,u \xeof \Lp \},\\
+\quad \linA u \eqdef \A\,u \for u \in \domain{\linA_D},\\
+\end{cases}
 \]
 so the functions in $\domain{\linA_D}$ satisfy all the $m$ boundary conditions
 of the homogeneous Dirichlet system \eqref{HOMOGENEOUS_DIRICHLET_SYSTEM}.
@@ -5663,7 +5664,7 @@ By this reason it is reasonable to denote the realization $\linA_D$
 a \textit{Dirichlet operator}.
 
 \paragraph{} %- closeness of strongly elliptic differential operators
-We turn to the question of closeness of the realization $\linA_D$.
+We turn to the question of closeness of the operator $\linA_D$.
 Let the domain $\G$ and the expression $\A$ fulfill the following conditions:
 
 \begin{itemize}[leftmargin=9mm]
@@ -5697,9 +5698,8 @@ Then,
 by showing the validity of the \textit{elliptic estimate}
 \[
 \abs{u} _{2m} \, \leq \, c \cdot \{ \,\abs{u} _p + \abs{\linA_D u} _p \, \}
+\quad \for u \in \domain{\linA_D},
 \]
-for $u \xeof \domain{\linA_D}$,
-where $\abs{u} _p$ is the norm of $u$ in $\Lp$,
 theorem \ref{BROWDER_THEOREM} implies that the operator $\linA_D$ is closed.
 
 %-- formally adjoint expressions and adjointness theorems
@@ -5851,12 +5851,14 @@ ${\linA_p}^* \eq {{\linA}^{\dag}}_q$,
 where $q \eq p/(p-1)$ respectively $\frac{1}{p} + \frac{1}{q} \eq 1$
 and both operators
 \[
+\linA_p:\;
 \begin{cases}[1.2]
 \quad \domain{\linA_p} \eqdef W^{2m,p}(\G) \cap \WN{m,p}{\G},\\
 \quad \linA_p u \eqdef \A\,u \for u \in \domain{\linA_p},\\
 \end{cases}
 \]
 \[
+{\linA^{\dag}}_q:\;
 \begin{cases}[1.2]
 \quad \domain{{\linA^{\dag}}_q} \eqdef W^{2m,q}(\G) \cap \WN{m,q}{\G},\\
 \quad {\linA^{\dag}}_q u \eqdef \A^{\dag} u
@@ -5869,7 +5871,7 @@ are densely defined and closed.
 %------------------------------------------------------------------------------%
 \subsubsection{IV. \TITLED}
 We next want to illustrate the usage of abstract sesquilinear
-forms for the analysis of linear equations of the form $\A \, u \eq f$,
+forms for the analysis of equations of the form $\A \, u \eq f$,
 where $\A$ is a linear partial differential operator of order $2m$
 and $u,f$ are real or complex-valued mappings
 defined on a domain $\G \xsubset \Rd$.
@@ -5879,33 +5881,35 @@ Preliminary,
 a linear differential expression $\A$ of order $2m$
 is said to be in \textit{divergence form},
 if there are functions $a_{\alpha \beta} \xeof C^{\abs{\alpha} }(\G)$
-for $\abs{\alpha} , \abs{\beta} \leq m$
-such that $\A$ can be written as
+with multi-indices $\alpha, \beta$
+such that
+$\abs{\alpha} , \abs{\beta} \leq m$ and $\A$ can be written according to
 \begin{equation}\label{LPDO_DIV}
 \A \eqdef
 \sum_{\abs{\alpha} \leq m, \abs{\beta} \leq m} (-1)^{\abs{\alpha} } \,
 \PA(\,a_{\alpha \beta}(x) \, D^{\beta}).
 \end{equation}
 
-In opposite to this definition let us call an arbitary differential expression
-given by \eqref{ANY_ORDER_LPDO} to be \textit{in non-divergence form}.
+In opposite to this concept,
+we denote an arbitary differential expression
+\eqref{ANY_ORDER_LPDO} to be \textit{in non-divergence form}.
 
 \subparagraph{} %- relationship between divergence and non-divergence forms
 It is a matter of fact
 that every expression $\A$ in divergence form
 can be transformed into an expression $\A'$ in \textit{non-divergence form}.
 Reversely,
-a non-divergence form expression $\A'$ given by \eqref{ANY_ORDER_LPDO}
-can be transformed into an expression $\A$ in divergence form \eqref{LPDO_DIV},
-if $c_{\alpha} \xeof C^{2m - \abs{\alpha} }(\G)$ for $\abs{\alpha} \leq 2m$,
+a non-divergence form expression $\A'$ % given by \eqref{ANY_ORDER_LPDO}
+can be transformed into an expression $\A$ in divergence form %\eqref{LPDO_DIV},
+if $c_{\alpha} \xeof C^{2m - \abs{\alpha} }(\G)$ for all $\abs{\alpha} \leq 2m$,
 that is,
-if the coefficients are sufficiently many differentiable in $\G$.
-Comparing the expressions \eqref{ANY_ORDER_LPDO} and \eqref{LPDO_DIV},
-it turns out that
-$\A'$ is strongly elliptic in $\G$ \iff $\A$ is so.
+if the coefficients of $\A'$ are sufficiently many differentiable.
+Comparing both expressions,
+it turns out that $\A'$ is strongly elliptic in $\G$ \iff $\A$ is so.
 
 \subparagraph{}
-To show the purpose of a linear differential operator being in divergence form,
+To illustrate the purpose of a linear differential operator
+being in divergence form,
 let the space $\TF$ of {test functions} be furnished with the inner product
 \[
 \scalar{\phi}{\psi} \eqdef
@@ -5922,14 +5926,14 @@ finally performing $m$-times partial integration leads to
 a_{\alpha \beta} \; \PA \phi \; D^{\beta} \overline{\psi}
 \, dx,
 \]
-since all the boundary terms vanish.
+since all boundary terms are vanishing.
 The mapping
 \[
 \DF_{\A} \eqdef \TF \xtimes \TF \xto \C
 \]
-is a sesquilinear form,
-called the \textit{Dirichlet form} of $\A$ in $\G$.
-If the coefficent functions $a_{\alpha \beta}$ of $\A$
+constitutes a sesquilinear form,
+called the \textit{Dirichlet form} of $\A$.
+If in addition the coefficent functions $a_{\alpha \beta}$ of $\A$
 are measurable and essentially bounded,
 then the mapping $\DF_{\A}$ is continuous
 and thus can continuously be extended to the product space
@@ -5940,7 +5944,8 @@ We are mainly interested in a $2m$-order linear differential operator $\A$
 given in divergence form,
 which together with the underlying domain $\G$ fulfills the already 
 mentioned conditions (I), (I'), (II), (III) and (III').
-\textsc{{\GARDING}}\textit{'s inequality} can be seen as a bridge
+Then \textsc{{\GARDING}}\textit{'s inequality} as presented
+in the following theorem can be seen as a bridge
 from the theory of linear-elliptic differential operators
 to abstract functional analysis:
 
@@ -5952,16 +5957,11 @@ Then there is $\lambda_0 \xeof \R$ and $a_0 {\,>\,} 0$ such that
 for all $u \xeof \HN{m}{\G}$
 \begin{equation}\label{GARDING_INEQUALITY}
 \DF_{\A}(u,u) + \lambda_0 \norm{u}^2 =
-\scalar{\,(\A+\lambda_0)\,u}{u} \geq a_0 \, {\abs{u} _m}^2.
+\scalar{\,(\A+\lambda_0)\,u}{u} \geq a_0 \, \abs{u} _m^2.
 \end{equation}
 \end{theorem}
 
-\subparagraph{}
-In other words,
-theorem \ref{GARDING_INEQUALITY_THEOREM} quotes that
-the Dirichlet form associated with the operator $\A + \lambda_0$ is coercive,
-hence the {Lax-Milgram} theorem may be applied.
-It should be clear that this assertion also holds
+It should be clear that the inequality also holds
 for all $\lambda {\,>\,} \lambda_0$.
 
 \paragraph{} %- Garding's inequality for second order operators
@@ -5970,21 +5970,20 @@ in divergence form {\wrt} applications is that of \textit{second order},
 that is,
 our operator $\A$ is of the form
 \begin{equation}\label{GENERAL_SECOND_ORDER_DIFFERENTIAL_OPERATOR}
-\A(x,\cdot) = 
+\A(x,\cdot) \= 
 -\sum_{i=1}^d \,
 \partial_i \, (\sum_{j=1}^d a_{ij}(x)) 
-+
+\+
 \sum_{j=1}^d \, (b_j(x) \, \partial_j)
-+
+\+
 c(x),
 \end{equation}
-which is nothing but \eqref{LPDO_DIV} for $m \eq 1$.
-The Dirichlet form $\DF_{\A}$ belonging to $\A$ is the sesquilinear form
+which is nothing but \eqref{LPDO_DIV} for $m \eq 1$,
+and the Dirichlet form $\DF_{\A}$ belonging to $\A$ is the sesquilinear form
 \[
 \DF_{\A}(u,v) \= \int_{\,\G} 
 (\sum_{i,j=1}^d a_{ij} \, \partial_i u \, \partial_j \overline{v} \+ 
- \sum_{j=1}^d b_j \, \partial_j u \, \overline{v} \+
- c \,u \, \overline{v}
+ \sum_{j=1}^d b_j      \, \partial_j u \, \overline{v} \+ c \,u \, \overline{v}
 )
 \, dx.
 \]
@@ -5997,8 +5996,8 @@ then $\DF_{\A}$ is coercive.
 More precisely,
 $\DF_{\A}$ proves to be coercive if
 \begin{equation}\label{COERCIVITY_CONDITION}
-c(x) \, \geq \, \frac{1}{2} \,
-\sum_{k=1}^d \, \frac{\partial b_k}{\partial x_k}(x)
+c(x) \, \geq \,
+\frac{1}{2} \, \sum_{k=1}^d \, \frac{\partial b_k}{\partial x_k}(x)
 \end{equation}
 holds in all points $x \xeof \G$.
 
@@ -6008,17 +6007,19 @@ if the matrix $A(x) \eq (a_{ij}(x))_{i,j=1}^d$ of second-order coefficients
 in \eqref{GENERAL_SECOND_ORDER_DIFFERENTIAL_OPERATOR}
 fails to be positive definite for all $x \xeof \G'$,
 where $\G' \xsubset \G$ has positive measure,
-then $\DF_{\A}$ cannot be coercive on $\HN{1}{\G}$.
-Also,
+then $\DF_{\A}$ cannot be coercive in the space $\HN{1}{\G}$.
+Furthermore,
 if $A(x)$ is positive definite in all $x \xeof \G$
 and condition \eqref{COERCIVITY_CONDITION} does not hold.
-then the functions $b_j$ disturb the coercivity of $\DF_{\A}$.
+then the functions $b_j$ disturb the coercivity of the form $\DF_{\A}$.
 But after all,
-the form $\DF_{\A}$ proves at least to be quasi-coercive,
-which is nothing but the assertion of \textsc{\GARDING}'s inequality.
+the form $\DF_{\A}$ proves at least to be quasi-coercive in this case,
+which is nothing but the assertion of \textsc{\GARDING}'s inequality
+for this specific class of operators.
 
 \subparagraph{} %- Garding's inequality for expressions of second order
-\textsc{\GARDING}'s inequality remains even true
+The following theorem shows 
+that \textsc{\GARDING}'s inequality remains even true
 for the Dirichlet forms of second-order differential operators,
 if the basic conditions (I)' and (III') are dropped:
 
@@ -6028,28 +6029,40 @@ the differential operator $\A$ of second order and given in divergence form
 fulfill (II) and (III).
 Then there is $\lambda_0 \xeof \R$ and $a_0 {\,>\,} 0$ such that
 \[
-\DF_{\A}(u,u) \+ \lambda_0 \norm{u}^2
+\DF_{\A}(u,u) + \lambda \norm{u}^2
 \=
-\scalar{\,(\A {+} \lambda_0)\,u}{u}
-\, \geq \,
-a_0 \, {\abs{u} _1}^2
+\scalar{\,(\A {+} \lambda)\,u}{u}
+\, \geq \, a_0 \, {\abs{u} _1}^2
 \]
-for all $u \xeof \HN{1}{\G}$,
-where $a_0$ is the uniform lower bound of the eigenvalues
-of the matrices $A(x)$ with $x \xeof \G$.
+for all $u \xeof \HN{1}{\G}$ and $\lambda \geq \lambda_0$,
+where $a_0$ is the uniform lower bound for the eigenvalues of the matrices
+$A(x)$ with $x \xeof \G$.
 \end{theorem}
 
 %-- weak solutions of elliptic boundary boundary value problems
 %------------------------------------------------------------------------------%
 \subsubsection{V. \TITLEE}
-The variational approach to stationary (and also evolutional)
-boundary value problems provides the concept of weak solution.
-In this part of the section we want to apply the abstract theory
-to boundary value problems governed by strictly elliptic differential operators
-by quoting the related existence and uniqueness assertions.
+Our theorem \ref{GARDING_INEQUALITY_THEOREM} quotes that
+if $\A$ is a strongly elliptic differential operator of order $2m$,
+then the Dirichlet form $\DF_{\A + \zeta}$ of the perturbed operator
+$\A + \zeta$ is coercive for all $\re \zeta \geq \lambda_0$.
+Remember that this form can be seen as a mapping
+\[
+\DF_{\A + \zeta} \: \HN{m}{\G} \to \HN{m}{\G}^* =: H^{-m}(\G).
+\]
+Now the Lax-Milgram lemma can be applied to the variational equation
+$\DF_{\A + \zeta} u \eq f$
+of the Dirichlet problem $\A u + \zeta \,u \eq f$,
+that is,
+that $\DF_{\A + \zeta}$ provides a linear homeomorphism
+between the spaces $\HN{m}{\G}$ and $H^{-m}(\G)$.
+This means to say that $\DF_{\A + \zeta}$ is a bijective mapping
+with bounded inverse,
+so the related variation equation is well-posed.
 
 \subparagraph{} %- the variational Dirichlet problem
-We basically assume that
+We want to bring this result to a well-formulated theorem and
+basically assume that
 
 \begin{itemize}[leftmargin=15mm]
 \item[(DP-1)]
@@ -6062,56 +6075,84 @@ the coefficients $a_{\alpha \beta}$ belong to $L^{\infty}(\G)$
 and the top-order coefficients are uniformly continuous in $\clG$.
 \end{itemize}
 
-\paragraph{} %- weak solution of the homogeneous Dirichlet problem
-It is our aim to solve the \textit{homogeneous Dirichlet problem}
+Then Dirichlet's problem associated with the operator $\A + \zeta$
+for $\zeta \xeof \C$ is given by
 \[
+\;
 \begin{cases}[1.2]
-\; (\A\,u)(x)\= f(x)& (x \xeof \G),\\
+\; (\A\,u)(x) + \zeta u(x) = f(x)& (x \xeof \G),\\
 \; u(x) =
-\partial u/ \partial \nu (x) =
-\ldots = \partial u^{m{-}1} / \partial \nu^{m{-}1}(x) = 0 & (x \xeof \bndG).\\
+\partial u/ \partial \nu (x) \eq
+\ldots \eq \partial u^{m{-}1} / \partial \nu^{m{-}1}(x) \eq 0 &
+(x \xeof \bndG),\\
 \end{cases}
 \]
-Let $\vecV \eq \HN{m}{\G}$ and $\hilH \eq \Lh$,
-hence the pair $(\vecV,\hilH)$ is a Hilbert triple.
-By \textsc{{\GARDING}}'s inequality,
-the Dirichlet form
-\[
-\DF_{\A}(u,v) \eqdef \scalar{\A \, u}{v} \quad \quad (u,v \in \vecV)
-\]
-is quasi-coercive with $\lambda_0 \xeof \R$ chosen large enough.
-Then,
-by means of the {Lax-Milgram} theorem,
-we obtain the following \textit{well-posedness theorem}:
+and the related existence and uniqueness theorem sounds as follows:
 
-\begin{theorem}\label{DIRICHLET_EXISTENCE_UNIQUENESS_THEOREM}
-For $\lambda \geq \lambda_0$, the variational equation
+\begin{theorem}
+For $\re \zeta \geq \lambda_0$, the variational equation
 \[
-\DF_{\A}(u,v) \+ \lambda \scalar{u}{v}
-\= f(v) \quad (v \xeof \HN{m}{\G})
+\DF_{\A}(u,v) \+ \zeta \scalar{u}{v} \= f(v)
+\quad (v \xeof \HN{m}{\G})
 \]
-owns for $f \xeof H^{-m}(\G) := \HN{m}{\G}^*$
+owns for each $f \xeof H^{-m}(\G) := \HN{m}{\G}^*$
 a unique solution $u \xeof \HN{m}{\G}$,
-which continuously depends on $f$ and is called
-the \textit{weak solution} of the homogeneous Dirichlet problem.
+which depends continuously on $f$.
+It is called the \textit{weak solution} of the Dirichlet problem.
 \end{theorem}
 
-\begin{comment}
-%-- the Fredholm property of properly elliptic operators
+\paragraph{}
+We can also consider the Hilbert space variant of this theorem.
+Let us consider the triple
+$
+\HN{m}{G} \hookrightarrow \Lh \hookrightarrow H^{-m}(\G)
+$
+and let
+\[
+\linA \: \{ u \in \HN{m}{\G} \: \A u \in \Lh \} \subset \Lh \to \Lh
+\]
+be the linear operator associated with the form Dirichlet $\DF_{\A}$
+and acting in the pivot space $\Lh$ of this triple:
+
+\begin{theorem}
+For $\re \zeta \geq \lambda_0$,
+the equation $\linA u + \zeta \,u \eq f$ owns for each $f \xeof \Lh$
+a unique solution $u$ in $\{ v \xeof \HN{m}{\G} \: \A u \xeof \Lh \}$
+(the domain of definition of $\linA$),
+which depends continuously on $f$.
+\end{theorem}
+
+Hence the perturbed operator $\linA + \zeta$ is bijective
+with bounded inverse $R(\linA,\zeta)$ for $\re \zeta \geq \lambda_0$,
+that is,
+$\zeta \xeof \rho(\linA)$ and consequently $\rho(\linA) \neq 0$.
+
+\subparagraph{} %- strong solutions of the Dirichlet problem
+Solutions $u$ of the Dirichlet problem 
+belonging to the Sobolev space $H^{2m}(\G)$ are called \textit{strong}.
+It should be clear that 
+each strong solution is also a weak solution.
+But in order to show that such solutions $u$ are even classical,
+that is,
+$u \xeof C^{2m}(\G) \, \cap \, C^m(\clG)$,
+methods of \textit{regularity theory} for elliptic problems have to be applied.
+
+%-- the Fredholm property of elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VI. \TITLEF}
-This statement is only correct,
-if such operators acting in the space $\Lh$ fulfills certain boundary conditions.
-since it only proves to be true for properly elliptic differential operators
-defined in a \textit{bounded} domain $\G \xsubset \Rd$
-and endowed with certain boundary conditions,
-for example those given by a homogeneous Dirichlet system.
+This statement is properly wrong in the general case,
+but surely true 
+if the underlying domain of strongly elliptic operators acting
+in the space $\Lh$ is \textit{bounded}
+and the operators themselves are in divergence form and 
+fulfill certain boundary conditions
+(for example those given by a homogeneous Dirichlet system).
 
 \subparagraph{} %- Rellich's embedding theorem
 We first want to present \textsc{Rellich}\textit{'s embedding theorem},
 which holds for Sobolev spaces whose underlying domain is \textit{bounded}.
 It can be seen as a key theorem in the analysis
-of linear-elliptic boundary problems on such domains:
+of linear-elliptic boundary problems on bounded domains:
 
 \begin{theorem}\label{RELLICH_EMBEDDING_THEOREM}
 If $\G \xsubset \Rd$ is bounded and its boundary $\bndG$ is smooth,
@@ -6119,121 +6160,76 @@ then the continuous embeddings
 $\iota_k \: \HN{k}{\G} \hookrightarrow \Lh$ are compact for all $k \xeof \N$.
 \end{theorem}
 
-%\subparagraph{}
-%A proof of this theorem can be found for example in \ldots.
-
-\subparagraph{} %- elliptic operators as continuous mappings
-The basic approach to investigate the Fredholm property
-of a properly elliptic operator $\A$ in divergence form
-and of order $2m$
-consists of two small changes for the Dirichlet realization $\linA_D$
-having domain of definition $\domain{\linA_D} \eq H^{2m}(\G) \cap \HN{m}{\G}$:
-let us consider the linear operator $\linA_D$ as
-
-\begin{itemize}[leftmargin=9mm]
-\item[(F-1)]
-a mapping $\linA_D \: \HN{m}{\G} \xto \Lh$,
-which is continuous due to the essential boundedness
-of the coefficients $a_{\alpha,\beta}$ in \eqref{LPDO_DIV};
-
-\item[(F-2)]
-the sum $\linA_D \eq \linA_1 + \linA_2$ of two further linear operators,
-where we shall assume that
-$\linA_1 \: \HN{m}{\G} \xto \Lh$ is the main part of $\linA_D$
-having weak derivatives of order $2m$ only,
-whereas $\linA_2 \: \HN{m}{\G} \xto \Lh$ is the remaining part of $\linA_D$
-and consists of weak derivatives with order less than $2m$.
-The operator $\linA_2$ is compact,
-since the image is a subset of the space $\HN{1}{\G}$ and the embedding
-of $\HN{1}{\G}$ into $\Lh$ is compact.
-\end{itemize}
-
 \subparagraph{}
-Let $\lambda_0$ be the smallest parameter
-such that the Dirichlet form $\DF_{\linA+\lambda_0}$ remains coercive.
-Let
-\[
-\linA_D \= (\linA_1 + \lambda_0) \+ (\linA_2 - \lambda_0),
-\]
-then $\linA_2- \lambda_0$ may be seen as a compact perturbation
-of $\linA_1+\lambda_0$.
-The operator $\linA_1 + \lambda_0$ maps the space $\HN{m}{\G}$
-one-to-one onto $\Lh$ and consequently is Fredholm with vanishing index,
-which implies
-that the operator $\linA_D$ is Fredholm again with index $\chi(\linA_D) \eq 0$.
-\end{comment}
+This theorem implies that the operator $\linA$ acting in $\Lh$ and associated
+with the Dirichlet form of the strongly elliptic operator $\A$ has compact
+resolvents.
+Due to theorem \ref{FREDHOLM_ALTERNATIVE_THEOREM_II},
+the solutions of the equation $\linA u \eq f$ are equivalent to the solutions
+of an equation of type $\fredA \eq g$,
+where $\fredA$ is Fredholm with index $\chi(\fredA) \eq 0$.
+
+\subparagraph{} %- compact perturbations of elliptic operators
+Another approach to investigate the Fredholm property of the $\Lh$-realization
+of a strongly elliptic operator $\A$ of order $2m$ and given in divergence form
+can be obtained as follows:
+since $\linA \eq (\linA + \zeta) - \zeta$,
+the operator $\linA$ is regarded as a perturbation of $\linA + \zeta$,
+and since the latter one is bijective,
+it is Fredholm with $\chi(\linA + \zeta) \eq 0$.
+Because the perturbation $u \mapsto -\zeta u$ has values in $H^{2m}(\G)$
+for $u \xeof H^{2m}(\G)$
+and the embedding $H^{2m}(\G)$ into $\Lh$ is compact,
+the perturbation itself appears as a compact operator acting in $\Lh$.
+Hence $\linA$ proves to be Fredholm as well with index $\chi(\linA) \eq 0$.
+A similar argumentation can be done {\wrt} all lower order terms
+of the expression $\A$.
 
 %-- spectral theory and sectorialness of strongly elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VII. \TITLEG}
 Let us consider again a strongly elliptic differential operator $\A$
-given in divergence form and its Dirichlet realization $\linA_D$
+of order $2m$ and given in divergence form
 in a bounded domain $\G \xsubset \Rd$.
-By {\GARDING}'s inequality,
-the Dirichlet form $\DF_{\A}$ is quasi-coercive
-{\wrt} the parameter $\lambda_0$,
-hence $\linA_D + \lambda$ proves to be bijective
-for all $\re \lambda {\,>\,} \lambda_0$.
-Furthermore,
-the homogeneous Dirichlet problem in $\Lh$
-\begin{equation}\label{HOMOGENEOUS_DIRICHLET_PROBLEM}
-\linA_D \, u  \+ \lambda u \= f \quad \quad (f \in \Lh)
-\end{equation}
-is well-posed,
-which is a direct consequence of
-theorem \ref{DIRICHLET_EXISTENCE_UNIQUENESS_THEOREM}.
+The value $\lambda_0$ is the constant in {\GARDING}'s inequality
+for the Dirichlet form $\DF_{\A}$ of $\A$.
 
-\subparagraph{}
-In the special case,
-where $f \xeof \Lh$,
-the solutions $u$ of \eqref{HOMOGENEOUS_DIRICHLET_PROBLEM}
-belong to the Hilbert-Sobolev space $H^{2m}(\G)$ and are called \textit{strong}.
-It should be clear that 
-each strong solution of \eqref{HOMOGENEOUS_DIRICHLET_PROBLEM}
-is also a weak solution.
-But in order to show that these solutions $u$ are even classical,
-that is,
-$u \xeof C^{2m}(\G) \cap C^m(\clG)$,
-methods of \textit{regularity theory} for elliptic problems have to be applied.
-
-\paragraph{} %- spectrum of the Dirichlet operator
-Let us turn to the spectrum of $\linA_D$.
-Since $-\Delta_D + \lambda$ forms a bijective and closed operator
-between the spaces $H^{2m}(\G) \cap \HN{m}{\G}$ and $\Lh$
-for each $\lambda \xeof C$ with $\re \lambda \geq \lambda_0$,
+\subparagraph{} %- spectrum of the Dirichlet operator
+Let us first turn to the spectrum of the Dirichlet operator $\linA_D$.
+Since the perturbed operator $\linA_D + \zeta$
+is a bijective mapping between the spaces $\domain{\linA_D}$ and $\Lh$
+for $\zeta \xeof \{z \xeof \C \: \re z \geq \lambda_0\}$,
 we surely have
-\[
-\{ \zeta \in \C: \re \zeta \geq \lambda_0\} \xsubset \rho(\linA_D)
-\and
-\sigma(\linA_D) \xsubset \{ \zeta \in \C: \re \zeta < \lambda_0\}.
-\]
-Furthermore,
-if $\G$ is bounded,
-then $\linA_D$ is an operator with pure point spectrum.
+$\{ \zeta \xeof \C: \re \zeta \geq \lambda_0\} \xsubset \rho(\linA_D)$
+rsp.
+$\sigma(\linA_D) \xsubset \{ \zeta \xeof \C: \re \zeta < \lambda_0\}$.
+Since $\G$ is bounded,
+the operator $\linA_D$ has pure point spectrum.
 
 \paragraph{} %- sectorialness of the Dirichlet operator
-We can also make assertions on the accretivity and sectorialness
+We can also make assertions on accretivity and sectorialness
 of the operator $\linA_D$.
 As theorem \eqref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS}
 (d),\,(e) shows,
-$\linA_D + \lambda_0$ is the generator
-of a semigroup of bounded linear operators
-that is strongly continuous and analytic at the same time.
+the operator $\linA_D + \lambda_0$
+generates a semigroup of bounded linear operators,
+which is strongly continuous and analytic at the same time.
 Hence the initial value problems for the heat and wave equation
 governed by the operator $\linA_D + \lambda_0$ is well-posed.
 By perturbation theory of semigroups,
-this is also true for both problems governed by the operator $\linA_D$ itself.
+this is also true for the mentioned problems
+governed by the operator $\linA_D$ itself.
 
 \paragraph{} %- Gauss-Weierstrass semigroup
 Let us finally consider the heat equation
-for the negative Laplacian $-\Delta_D$ in the entire space $\Rd$,
+governed by the negative Laplacian $-\Delta_D$ in the entire space $\Rd$,
 which of course is a free space problem.
 Theorem \ref{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC} ensures
 that the realization $-\Delta_D$ in Hilbert space $L^2(\Rd)$
 with domain of definition
-\[
-\domain{-\Delta_D} \= H^2(\Rd)
-\]
+$
+\domain{-\Delta_D} \eq H^2(\Rd)
+$
 is the infinitesimal generator
 of a sectorially contractive analytic semigroup $\{W(t)\}_{t \geq 0}$,
 denoted the \textit{Gauss-Weierstrass} \textit{semigroup}.
@@ -6262,23 +6258,177 @@ for all $t > 0$ and $x \xeof \Rd$
 %-- self-adjoint extensions of half-bounded operators
 %------------------------------------------------------------------------------%
 \subsubsection{VIII. \TITLEH}
-Given the linear differential expression $\A$,
-remember the definition of the formally adjoint expression $\A^{\dag}$.
-We then denote $\A$ \textit{formally self-adjoint}
-in case of $\A^{\dag} \eq \A$.
-If $\A$ has constant coefficients,
-then $\A$ proves to be formally self-adjoint
+Remember again the definition of the formally adjoint expression $\A^{\dag}$
+for a linear differential expression $\A$,
+where we have denoted $\A$ to be {formally self-adjoint},
+if $\A^{\dag} \eq \A$.
+An expression $\A$ with constant coefficients $c_{\alpha}$
+is formally self-adjoint
 iff
 $c_{\alpha} \xeof \R$ for $\abs{\alpha} $ even
 and $c_{\alpha} \xeof i \, \R$ for $\abs{\alpha} $ odd.
 
-\paragraph{} %- examples of formally self-adjoint differential expressions
-In the following we collect a couple of formally self-adjoint linear
-differential expressions and describe some self-adjoint $L^2$-realizations:
+\subparagraph{} %- examples of formally self-adjoint differential expressions
+In the following we collect a couple of
+formally self-adjoint linear differential expressions
+and describe some self-adjoint $L^2$-realizations:
 
-\begin{itemize}[leftmargin=17pt]
-\item[(a)] \textit{Sturm-Liouville operators.}
-Our first example of a formally self-adjoint linear differential operator
+\begin{itemize}[leftmargin=17pt,itemsep=3pt]
+\item[(a)] \textit{Momentum operator on various intervals.}
+For an arbitrary interval $\J \xsubset \R$
+we consider the first order differential operator
+\[
+\linA_1 \eqdef i \frac{d}{dx},
+\]
+known from theoretical physics as the \textit{momentum operator}.
+Its classical domain of definition is the space $C^1(\J)$
+consisting of continuously differentiable complex-valued functions.
+The momentum operator is the simplest differential operator one can imagine,
+so it is natural to study this operator first.
+In advance,
+the momentum operator defined on domains with homogeneous boundary conditions
+proves to be symmetric but no half-bounded,
+so we cannot apply the \textsc{Friedrichs} extension theory to obtain
+self-adjoint extensions of $\linA_1$.
+
+\subparagraph{}
+Basically,
+for each $\lambda \xeof \C$ the function $f_{\lambda}(x) := e^{-i \lambda x}$
+is a solution of the equation $\linA_1 f \eq \lambda f$,
+hence $f_{\lambda}$ is an eigenvector of $\linA_1$
+{\wrt} the eigenvalue $\lambda$.
+Thus
+the momentum operator has eigenvectors for any complex number,
+but they do not necessarily belong to the Hilbert space $L^2(\J)$.
+
+\paragraph{} %- self-adjointness of the momentum operator in the real line
+We want to determine the spectrum and
+the possible self-adjointness of the momentum operator
+on various intervals in the real line and will start
+with the case $\J \eq (-\infty,\infty)$.
+If the domain of definition $\domain{\linA_1}$ is the space $C_c^{\infty}(\R)$
+of test functions,
+then $\linA_1$ is a densely defined operator in Hilbert space $L^2(\R)$. 
+For $f,g \xeof \domain{\linA_1}$ we compute
+\[
+\scalar{\linA_1 f}{g} \eq
+i \int_{\R} f(t) \overline{g(t)}
+\, dt \eq 
+i f \overline{g} \mid_{-\infty}^{+\infty} 
+-i \int_{\R} f'(t) \overline{g(t)}\, dt
+\eq 
+\scalar{f}{\linA_1 g},
+\]
+hence $\linA_1$ is symmetric on $\domain{\linA_1}$.
+Recall that the Sobolev space $H^1(\R)$ is the closure of $C_c^{\infty}(\R)$
+{\wrt} the norm $\abs{\,\cdot\,} _1$,
+which is also the graph norm of the momentum operator.
+Hence the domain of definition of the operator $\overline{\linA_1}$
+is the space $H^1(\R)$.
+
+\subparagraph{}
+Now,
+for $f \xeof H^1(\R)$
+the Fourier transform of the function $\linA_1 f$ is given by
+\[
+\widehat{\linA_1 f}(\zeta) 
+\=
+\int_{\R} e^{-it \zeta} \, (i \frac{d}{dt}f(t)) \, dt
+\=
+\zeta \, \hat{f}(\zeta),
+\]
+so the momentum operator is unitarily equivalent to the multiplication
+operator $M_{\1}$ generated by the identity mapping on $\R$.
+As we have seen,
+the operator $M_{\1}$ is self-adjoint on $L^2(\R)$ and has pure continuous
+spectrum $\sigma(M_{\1}) \eq \R$.
+Due to the unitary equivalence of $M_{\1}$ and $\linA_1$,
+both assertions must also be true for the momentum operator $\linA_1$
+with domain of definition $H^1(\R)$.
+Clearly,
+each operator defined on the space $C_c^{\infty}(\R)$ is a core of its closure,
+thus the momentum operator with domain of definition $C_c^{\infty}(\R)$
+is essentially self-adjoint on the Hilbert space $L^2(\R)$. 
+
+\paragraph{} %- the momentum operator in proper subintervals of the real line
+Unfortunately,
+the results for a bounded or half-bounded interval are not as satisfying as
+in the case described above.
+In the following,
+we shall compute the deficiency spaces and deficiency indices $n_{\pm}$
+of the closure of $\linA_1$ for the intervals $(0,\infty)$ and $(0,1)$.
+Remember
+that a symmetric linear operator can only have self-adjoint extensions
+iff $n_+ \eq n_-$.
+
+\begin{itemize}[leftmargin=4mm]
+\item[(i)]
+The interval $\J := (0,\infty)$.
+The operator $\linA_1$ is symmetric
+on the dense domain of definition $C_c^{\infty}(0,\infty)$.
+The domain of definition of its closure $\overline{\linA_1}$ is
+the Sobolev space $H_0^1(0,\infty)$,
+and the domain of definition of the operator $\overline{\linA_1}^*$
+is the Sobolev space $H^1(0,\infty)$.
+We have $u \xeof D_+ := \kernel{\overline{\linA_0}^*-i}$, iff
+$u$ is the solution of the differential equation $iu' \eq iu$,
+whose solution $u(t) \eq e^{t}$ is not a $L^2$-function,
+so we have $D_+ \eq \{\0\}$ and $n_+ \eq 0$, respectively.
+
+\subparagraph{}
+Similarly,
+$v \xeof D_- := \kernel{\overline{\linA_0}^{\,*} +i}$ iff
+$v$ is the solution of the differential equation $iv' \eq -iv$.
+But since its solution $v(t) \eq e^{-t}$ is $L^2$-integrable,
+if follows that
+$D_-$ is a non-trivial subspace of $L^2(0,\infty)$ and $n_- \eq 1$.
+In summary,
+the deficiency indices of $\overline{\linA_1}$ are $(0,1)$,
+thus there is no self-adjoint extension of this operator.
+
+\item[(ii)]
+The interval $\J := (0,1)$.
+The operator $\linA_1$ is symmetric on the dense domain of definition
+$C_c^{\infty}(0,1)$ and closed if $\domain{\linA_1}$
+is the Sobolev space $H_0^1(0,1)$.
+Moreover,
+the domain of definition of the adjoint operator $\overline{\linA_1}^*$
+is the Sobolev space $H^1(0,1)$.
+
+\subparagraph{}
+Let us compute the deficiency spaces $D_{\pm}$ of $\overline{\linA_1}^*$.
+We have $u \xeof D_{\pm}$
+if and only if
+$u$ satisfies the differential equation
+\[
+i \, \frac{du}{dt} \= \pm \, i \, u,
+\]
+which has the solutions $u_{\pm} \eq e^{\pm t}$.
+Hence the deficiency indices are $n_+ \eq n_- \eq 1$,
+so $\overline{\linA_1}$ owns self-adjoint extensions.
+
+\subparagraph{}
+Indeed,
+there is a one-parameter family $S_{\alpha}$ ($\alpha \xeof [0,2\pi)$)
+of self-adjoint extensions for this operator, 
+and the domain of definition of each extension is described by the set
+\[
+\domain{S_{\alpha}} \eqdef \set{f \xeof AC[0,1]}{f(1) \eq e^{i \alpha} f(0)}.
+\]
+Remember
+that the set $AC[0,1]$ consists of almost everywhere differentiable functions, 
+so we have $S_{\alpha}f := i f'$ for $f \xeof \domain{S_{\alpha}}$.
+
+\subparagraph{}
+Clearly,
+since there is no unique self-adjoint extension,
+the operator $\linA_1$ with domain of definition
+$\domain{\linA_1} \eq C_c^{\infty}(0,1)$
+cannot be essentially self-adjoint in Hilbert space $L^2(0,1)$.
+\end{itemize}
+
+\item[(b)] \textit{Sturm-Liouville operators.}
+Our second example of a formally self-adjoint linear differential operator
 (given in divergence form) is the \textit{Sturm-Liouville} \textit{operator}
 \[
 \A_{sl}(u,x) \eqdef -(p(x)\, u'(x))' \+ q(x)\, u(x),
@@ -6327,7 +6477,7 @@ Finally,
 the sequence of the eigen\-functions $u_n$
 constitutes after suitable renormations an ortho\-normal base in $L^2(a,b)$.
 
-\item[(b)] \textit{(Negative) Laplacian in various domains $\G \xsubset \Rd$.}
+\item[(c)] \textit{(Negative) Laplacian in various domains $\G \xsubset \Rd$.}
 In order to apply the theory of self-adjoint operators
 to the investigation of the negative Laplacian,
 we start with the realization $\linA_{-\Delta,0}$ of the expression $-\Delta$
@@ -6443,6 +6593,7 @@ Due to theorem \ref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS},
 the operator $\linA_D$ associated with the form $\DF_{-\Delta}$
 and defined by
 \[
+\linA_D:\;
 \begin{cases}[1.2]
 \quad \domain{\linA_D} \eqdef
 \{u \xeof \HN{1}{\G} \: \Delta u \xeof L^2(\G)\} \\
@@ -6478,6 +6629,7 @@ Let $\G \xsubset \Rd$ be a bounded domain with $C^1$-boundary $\partial \G$
 and let the realization $\linA_N$ of the negative Laplacian in $\Lh$
 be defined by
 \[
+\linA_N:\;
 \begin{cases}[1.2]
 \quad \domain{\linA_N} \eqdef
 \{ u \xeof H^2(\G) \: u_v(x)= 0, \; x \xeof \partial \G \} \\
@@ -6492,7 +6644,7 @@ and all constant functions in $\domain{\linA_N}$ are eigen\-functions
 of $\lambda \eq 0$.
 \end{itemize}
 
-\item[(c)] \textit{{\SCHROEDINGER} operators.}
+\item[(d)] \textit{{\SCHROEDINGER} operators.}
 These are linear differential expressions of type
 \[
 \HAM_q(u,x) \eqdef (-\Delta u)(x) \+ q(x),
@@ -6507,6 +6659,7 @@ The so-called \textit{potential function} $q \: \Rd \xto \R$
 gives rise to a multiplication operator $M_q$ acting in $L^2(\Rd)$,
 that is,
 \[
+M_q:\;
 \begin{cases}[1.2]
 \quad \domain{M_q} \eqdef \{u \in L^2(\Rd) \: q {\cdot} u \in L^2(\Rd)\},\\
 \quad M_q u        \eqdef q {\cdot} u \; \for u \in \domain{M_q}   ,\\
@@ -6802,6 +6955,10 @@ Springer, 1980.
     formally adjoint expressions and adjointness theorems
     Gardings's inequality and quasi-coercive Dirichlet forms
     weak solutions of elliptic boundary value problems
-    the Fredholm property of properly elliptic operators
-    spectral theory and sectorialness of strongly elliptic operators
-    Self-adjoint extensions of half-bounded operators
+    the Fredholm property of strongly elliptic operators
+    sectorialness of strongly elliptic operators
+    self-adjoint extensions of half-bounded operators
+      - the momentum operator on various intervals
+      - Sturm-Liouville operators
+      - the negative Laplacian on various domains
+      - Schrödinger operator
