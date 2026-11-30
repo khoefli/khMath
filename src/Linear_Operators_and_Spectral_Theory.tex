@@ -23,13 +23,15 @@
 {\normalfont \filcenter}
 {}{0mm}{}
 
-\titleformat{\subsubsection}[runin]
-{\itshape \filcenter}
+\titleformat{\subsubsection}
+{\normalfont \itshape \filcenter}
 {}{0mm}{}
 
 \titlespacing*{\section}      {5pt}{12pt}{ 4pt}
 \titlespacing*{\subsection}   {0pt}{ 6pt}{12pt}
-\titlespacing*{\subsubsection}{0pt}{ 6pt}{ 3pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{ 1pt}
+\titlespacing*{\paragraph}    {0pt}{ 6pt}{12pt}
+\titlespacing*{\subparagraph} {0pt}{ 0pt}{12pt}
 
 %------------------------------------------------------------------------------%
 %                                BEGIN OF DOCUMENT                             %
@@ -133,15 +135,17 @@ called the \textit{norm topology} on $\banX$.
 This can be defined either as the smallest topology
 $\topT := \topT_{\norm{\cdot}}$ on $\banX$
 such that the norm mapping remains continuous,
-or as the \textit{metric topology} $\topT := \topT_d$.
-In the latter case $\banX$ is considered as a metric space
-endowed with metric function $d(x,y) := \norm{x-y} \fa x,y \xeof \banX$.
-In fact,
-both definitions lead to the same collection of so-called
+or as the \textit{metric topology} $\topT {:=} \topT_d$,
+where $\banX$ is seen as a metric space with metric function
+$d(x,y) := \norm{x-y}$ for all $x,y \xeof \banX$.
+But both definitions lead to the same collection of so-called
 "open" subsets in $\banX$,
 so we have $\topT := \topT_{\norm{\cdot}} \eq \topT_d$,
 which justifies to speak of \textit{the} topology of a normed linear space.
-This enables the usage of a variety of topological concepts,
+
+\subparagraph{}
+The presence of the norm topology 
+enables the usage of a variety of topological concepts,
 such as the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
 the \textit{convergence} of a series and many others,
@@ -183,6 +187,7 @@ for every absolutely convergent series
 $\sum_{n=1}^{\infty} \norm{x_n} < \infty$
 there is $x \xeof \banX$ such that $\norm{x{-}x_n} \xto 0$ for $n \xto \infty$.
 A complete normed linear space is called a \textit{Banach space}.
+Every linear subspace of a Banach space is complete iff it is closed.
 
 \subparagraph{}
 It should be mentioned that each incomplete normed linear space can be regarded
@@ -190,7 +195,8 @@ as a dense linear subspace of a given Banach space.
 The general procedure readily follows the way
 how the real numbers are constructed out of the rational numbers.
 
-\paragraph{} %-- embeddings
+\subsection{} %-- embeddings
+%------------------------------------------------------------------------------%
 We proceed with the notion of \textit{embedding},
 which is a special type of mapping between normed linear spaces
 and leads to the concept of {norm-isomorphism}.
@@ -204,23 +210,23 @@ into a further normed linear space $\banY$,
 which is \textit{linear},
 that is,
 \[
-\iota(x + y) \= \iota x + \iota y \;\and\; \iota(\lambda x) = \lambda \iota x
+\iota(x + y) = \iota x + \iota y \;\and\; \iota(\lambda x) = \lambda \iota x
 \]
 for $x,y \xeof \banX$ and $\lambda \xeof \F$
-(notation: $\banX \hookrightarrow \banY$):
-If $\iota$ is even surjective,
+(notation: $\banX {\hookrightarrow} \banY$).
+If an embedding $\iota$ is even surjective,
 then it is said to be a \textit{linear isomorphism}
-between the spaces $\banX$ and\,$\banY$.
-Then \textsc{Banach}\textit{'s isomorphism theorem} claims that
+between $\banX$ and\,$\banY$.
+Now \textsc{Banach}\textit{'s isomorphism theorem} claims that
 the inverse mapping $\iota^{-1}$ is also an embedding,
-so $\iota$ and $\iota^{-1}$ both constitute linear homeomorphisms
+so $\iota$ and $\iota^{-1}$ both constitute linear homeo\-morphisms
 between these spaces.
 
 \subparagraph{} %- norm-isomorphisms
 Finally,
 an embedding $\iota$ is denoted a \textit{norm-isomorphism},
 if it is surjective and $\norm{\iota x} \eq \norm{x}$ holds
-for all $x \xeof \banX$ (notation:\,$\banX \cong \banY$).
+for all $x \xeof \banX$ (notation:\,$\banX {\cong} \banY$).
 It should be clear that
 in this case the inverse mapping $\iota^{-1}$ is a norm-isomorphism,
 too.
@@ -677,8 +683,8 @@ to the following main theorem on continuous linear operators,
 where $\banX$ and\,$\banY$ are assumed to be normed linear spaces:
 
 \begin{theorem}\label{CONTINUITY_THEOREM}
-For $\linA \: \banX \xto \banY$ being a linear operator,
-the subsequent assertions are equivalent to each other:
+If $\linA \: \banX \xto \banY$ is linear,
+the subsequent assertions are pairwise equivalent to each another:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $\linA$ is continuous;
@@ -708,7 +714,7 @@ the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
 iff $\banX$ is finite-dimensional.
 
 \paragraph{} %- properties of compact operators
-Compact operator own a couple of useful properties:
+Compact operators own a couple of useful properties:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
@@ -729,7 +735,7 @@ hence it is complete and forms a Banach algebra in its own right;
 finite linear combinations of compact linear operators are compact, too;
 
 \item[(e)]
-the limit of a norm convergent sequence of compact operators is compact.
+the limit of a norm convergent sequence of compact linear operators is compact.
 \end{itemize}
 
 \paragraph{} %- finite-rank operators
@@ -780,10 +786,10 @@ The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$
 is topologically and algebraically closed in $\BO{\hilH}$
 {\wrt} the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
 hence $\HS{\hilH}$ endowed with norm
-$\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
-Each {Hilbert-Schmidt} operator is compact,
-so $\HS{\hilH}$ forms a two-sided ideal within the space $\CO{\hilH}$
-of compact linear operators in $\hilH$.
+$\norm{\,\cdot\,}_{HS}$ is a Banach space in its own right.
+Since {Hilbert-Schmidt} operators are compact,
+the set $\HS{\hilH}$ forms a two-sided ideal within the space $\CO{\hilH}$
+of compact linear operators acting in $\hilH$.
 
 \item[3.] %-- graph-closed operators
 %------------------------------------------------------------------------------%
@@ -797,7 +803,7 @@ denoted the \textit{graph} of $\linA$,
 is closed in the space $\banX \xtimes \banY$
 {\wrt} the product topology $\topT_{\,\banX \xtimes \banY}$.
 This property especially implies that
-the kernel $\kernel{\linA}$ of $\linA$ forms a closed set in $\banX$.
+the kernel $\kernel{\linA}$ of $\linA$ is a closed subset in $\banX$.
 
 \subparagraph{} %- sequentially closed operators
 It is a matter of fact
@@ -1844,7 +1850,7 @@ the singleton $\{\zeta\}$ and the spectrum $\sigma(\linA)$.
 Notice that inequality \eqref{RESOLVENT_ESTIMATE_2} is a consequence
 of the spectral mapping theorem.
 
-\paragraph{} %-  Riesz-Dunford calculus
+\paragraph{} %- Riesz-Dunford calculus
 A further main subject in this section
 is the exposition of the \textit{holomorphic functional calculus},
 sometimes also called the \textsc{Riesz-Dunford} \textit{calculus}
@@ -1957,7 +1963,8 @@ defined by \eqref{RIESZ-DUNFORD_FORMULA}
 is called the \textsc{Riesz-Dunford} \textit{operator}
 associated with $\linA$ and $f \xeof H^{\infty}(\G)$.
 
-\paragraph{} %-- spectral mapping theorems
+\subsection{} %-- spectral mapping theorems
+%------------------------------------------------------------------------------%
 It should be mentioned 
 that for this kind of functional calculus the
 \textit{spectral mapping theorem} is also valid,
@@ -2518,7 +2525,8 @@ $\sigma_{ap}(\linA) \xsubset \overline{\Theta(\linA)}$
 and even $\sigma(\linA) \xsubset \Theta(\linA)$ for $\linA \xeof \BO{\hilH}$,
 (for example, see \cite{Ha}, theorem A.23 on p.\,266).
 
-\paragraph{} %-- external field of regularity
+\subsection{} %-- external field of regularity
+%------------------------------------------------------------------------------%
 Let $\Delta(\linA) := \C \setminus \overline{\Theta(\linA)}$
 be the \textit{external field of regularity} of $\linA$.
 If $\Delta(\linA) \neq \emptyset$,
@@ -2617,7 +2625,7 @@ and the both values
 $d_{\pm} := \beta(\linA {\pm} i) \xeof \N_0 \cup \{\infty\}$
 are called the \textit{defect indices} of $\linA$.
 
-\paragraph{} %-- spectrum of symmetric operators
+\subsection{} %-- spectrum of symmetric operators
 %------------------------------------------------------------------------------%
 Now the decisional question is
 whether the operators $\linA {\pm} i$ are surjective and
@@ -3053,7 +3061,7 @@ The mapping $\linA$ is said to be the \textit{spectral operator}
 associated with the resolution $\{\linP_{\lambda}\}_{\lambda \xeof \R}$
 and proves to be linear and even self-adjoint.
 
-\paragraph{} %-- the spectral theorem
+\paragraph{} %- the spectral theorem
 The \textit{spectral theorem} for self-adjoint operators claims
 that the inverse statement also holds:
 
@@ -3080,7 +3088,7 @@ In summary,
 self-adjoint linear operators are in a one-to-one relationship
 to spectral operators defined by formula \eqref{SPECTRAL_INTEGRAL}.
 
-\paragraph*{} %- relationship between the spectral resolution and the spectrum
+\paragraph{} %- relationship between the spectral resolution and the spectrum
 We next want to point out the relationship between
 the shape of the spectrum $\sigma(\linA)$ and the spectral resolution of $\linA$.
 The following theorem shows
@@ -3545,7 +3553,8 @@ A simple example of a non-diagonalizable matrix is
 which has the eigenvalue $0$ with algebraic multiplicity $2$
 but geometric multiplicity $1$.
 
-\subsection{} %- Riesz-Schauder spectral theorem
+\subsection{} %-- Riesz-Schauder spectral theorem
+%------------------------------------------------------------------------------%
 A linear operator $\compA$ acting from a normed linear space $\banX$
 into a normed linear space $\banY$ is called \textit{compact},
 if it maps the unit ball $B_1(\0) \xsubset \banX$
@@ -3893,7 +3902,7 @@ It is easy to show that
 the infinitesimal generator of a strongly continuous semigroup is linear,
 so it forms a linear operator in $\banX$.
 
-\paragraph{} % infinitesimal generators are densely defined and closed
+\paragraph{} %- infinitesimal generators are densely defined and closed
 Our first theorem in this section describes two basic properties
 of infinitesimal generators:
 
@@ -4051,7 +4060,7 @@ of a C$_0$-semigroup can be expressed
 \textit{(ii)} by a collection of estimates for the resolvents $R(\linA,\zeta)$
               in a subset of $\rho(\linA)$.
 
-\subparagraph{}
+\subparagraph{} %- Laplace tramsform
 Let the semigroup {\SG} be strongly continuous.
 Then for fixed $x \xeof \banX$ and $\zeta \xeof \C$,
 the value $L_n(\zeta,x)$ defined by
@@ -4946,7 +4955,7 @@ $\norm{\linS(\zeta)} \leq 1$ holds for all $\zeta \xeof \Sigma_{\,\theta}$,
 and the semigroup is called \textit{sectorially contractive analytic}
 of angle $\theta$,
 
-\paragraph{}
+\paragraph{} %- generation theorem for sectorially contractive analytic semigroups
 The generation theorem for the class of sectorially contractive 
 analytic semigroups reads as follows:
 
@@ -5279,8 +5288,8 @@ if there is $\theta {\,>\,} 0$ such that
 The most well-known linear partial differential operator of second order
 is the \textit{Laplacian}
 \[
-\Delta = \partial^2 / \partial {x_1}^2 + \ldots
-       + \partial^2 / \partial {x_d}^2,
+\Delta \= \partial^2 / \partial x_1^2 + \, \ldots \,
+        + \partial^2 / \partial x_d^2,
 \]
 whose negative version $-\Delta$ constitutes the prototype
 of what is meant by an {uniformly strongly elliptic} differential operator.
@@ -5335,67 +5344,62 @@ in case of $\G \eq \Rd$,
 we obtain free space problems or pure initial value problems
 for the differential operators under consideration.
 
-\paragraph{} %-- realizations of differential operators
+\subsection{} %-- realizations of differential operators
+%------------------------------------------------------------------------------%
 It is the aim of this section to apply
 all the presented functional analytic tools to the just enumerated problems.
 Let $\A$ be a linear partial differential operator of order $k \xeof \N$
-(not necessarily even) and given by
+and given by
 \begin{equation}\label{ANY_ORDER_LPDO}
 \A(x,u) \eqdef
-\sum_{\abs{\alpha} \leq k} c_{\alpha}(x) \, \PA u.
+\sum_{\abs{\alpha} \leq k} c_{\alpha}(x) \, \PA u
 \end{equation}
 in a domain $\G \xsubset \Rd$.
-Then by a \textit{realization} of $\A$ in some Banach spaces
+Then by a \textit{realization} of $\A$ in Banach spaces
 $\mathbb{E}(\G)$ and $\mathbb{F}(\G)$ of functions $u \: \G \xto \C$
 is meant any linear operator
 \[
 \linA: \domain{\linA} \subset \mathbb{E}(\G) \xto \mathbb{F}(\G)
 \]
-with domain of definition $\domain{\linA}$.
-The domain space $\mathbb{E}(\G)$ should contain at least
-the space $\TF$ of test functions\footnote{
+with domain of definition $\domain{\linA}$,
+where we require that 
+for $u \xeof \domain{\linA}$ 
+the expression $\linA u := \A \, u$ is well-defined
+and $\linA \, u$ belongs to the range space $\mathbb{F}(\G)$.
+The first condition means that
+$\domain{\linA}$ contains functions $u \: \G \xto \C$
+being sufficiently often differentiable in some sense.
+Sspecially the members of the space $\TF$ of test functions\footnote{
 \,The space $\TF$ consists of indefinitely differentiable functions
-having \textit{compact} support
+$\phi \: \G \xto \C$ having \textit{compact} support
 \[
 \supp{\,\phi} \eqdef \overline{\set{x \in \G}{\phi(x) \neq 0}}\,,
 \]
 usually denoted the \textit{space of test functions}.
-This space plays an out\-standing role in analysis,
+This space plays an outstanding role in analysis,
 since it lies dense in a multiplicity of other functional spaces.}
-as a dense linear subspace.
-We also require that 
-$\A \, u$ is well-defined by $\linA u \eq \A \, u$
-for each $u \xeof \domain{\linA}$ 
-and of course
-$\A \, u \xeof \mathbb{F}(\G)$ holds.
-Clearly,
-our first condition means that the set $\domain{\linA}$
-contains only functions $u \: \G \xto \C$
-being sufficiently often differentiable in some sense.
-Since $\domain{\linA}$ is assumed to include the space $\TF$,
-the linear subspace $\domain{\linA}$ lies dense in $\mathbb{E}(\G)$
-and $\linA$ appears as a densely defined operator
-with domain space $\mathbb{E}(\G)$ and range space $\mathbb{F}(\G)$.
-One often choses $\mathbb{F}(\G) \eq \mathbb{E}(\G)$,
-so $\linA$ is an operator purely acting in $\mathbb{E}(\G)$,
-and concepts and results from spectral theory can be applied in this case.
+should be densely contained in $\domain{\linA}$.
+But $\TF$ should also be dense in the entire domain space $\mathbb{E}(\G)$
+to make $\linA$ into a densely defined operator.
+One often choses $\mathbb{F}(\G) \eq \mathbb{E}(\G)$
+to let $\linA$ purely acting in $\mathbb{E}(\G)$,
+so spectral theoretical methods can be applied.
 
 \paragraph{} %- content of the section
-In the second part of this section we want to present a couple of applications
-of the presented abstract theory to linear partial differential operators
+In the second part of this section we want to present various applications
+of the presented abstract theory to linear differential operators
 and related problems.
-More precisely, we want to point out that
+More precisely, we point out that
 
 \begin{itemize}[leftmargin=2mm,itemsep=4pt]
 \item[-] 
 for a linear differential expression $\A$
 with differentiable coefficients up to a certain order
 in a domain $\G \xsubset \Rd$
-there are realizations
+there are densely defined realizations
 in the {\HOELDER} spaces $C^{k,\gamma}(\G)$
 ($k \xeof \N_0$, $0 < \gamma \leq 1$) and
-in the Lebesgue spaces $\Lp$ ($1 \leq p < \infty$),
-which are densely defined, pre-closed or even closed;
+in the Lebesgue spaces $\Lp$ ($1 \leq p < \infty$);
 
 \item[-] 
 using \textit{elliptic estimates},
@@ -5404,14 +5408,14 @@ if the domains of definitions are restricted
 by homogeneous Dirichlet boundary conditions;
 
 \item[-] 
-the study on realizations $\linA$ of a differential operator $\A$
-is supported by that of their adjoints $\linA^*$,
-which can be determined by so-called \textit{adjointness theorems};
+the study of realizations for a linear differential operator $\linA$
+is supported by that of their adjoints,
+and the latter ones can be determined by so-called \textit{adjointness theorems};
 
 \item[-] 
 by starting with quasi-coercive sesquilinear forms
 induced by strongly elliptic differential expressions,
-we obtain densely defined and closed realizations in Hilbert space $\Lh$;
+we obtain densely defined and closed realizations in Hilbert spaces;
 
 \item[-] 
 so-called \textit{weak solutions} of boundary value problems governed by
@@ -5426,7 +5430,7 @@ can be applied to Dirichlet's boundary value problem $\A \, u \eq f$;
 \item[-] 
 strongly elliptic expressions give rise to m-accretive
 and sectorial realizations in Hilbert space $\Lh$,
-thus the related parabolic and hyperbolic initial value problem are well-posed;
+thus the related parabolic and hyperbolic initial value problems are well-posed;
 
 \item[-] 
 formally self-adjoint and half-bounded differential expressions
@@ -5501,7 +5505,7 @@ acting in {\HOELDER} space $C^{\gamma}(\G)$ is nothing but a mapping
 \linA \: \domain{\linA} \subset C^{\gamma}(\G) \to C^{\gamma}(\G),
 \]
 where $\domain{\linA}$ forms a linear subspace of $C^{2m,\gamma}(\G)$
-restricted by boundary conditions,
+restricted by certain boundary conditions,
 for example by a Dirichlet system.
 
 \subparagraph{}
@@ -5614,7 +5618,7 @@ which are at least $k$-times {weakly differentiable}
 and all these weak derivatives belong to $\Lh$ again.
 
 \subparagraph{} %- Hilbert-Sobolev spaces with Dirichlet boundary conditions
-We also want to consider the linear subspace $\WN{k,p}{\G}$ of $W^{k,p}(\G)$,
+We also consider the linear subspace $\WN{k,p}{\G}$ of $W^{k,p}(\G)$,
 whose members fulfill homogeneous Dirichlet boundary conditions.
 This space consists of those functions $u \xeof W^{k,p}(\G)$,
 which are approximated by a sequence $\{\phi_n\}_{n \xeof \N}$
@@ -5634,15 +5638,15 @@ as defined in the larger space $H^k(\G)$,
 so it is a Hilbert space as well.
 
 \subparagraph{}
-In conclusion,
-a realization of a linear differential operator $\A$ of order $k$
-in Lebesgue space $\Lp$ is a linear mapping
+Finally,
+by a realization of a linear partial differential operator $\A$ of order $k$
+in Lebesgue space $\Lp$ is meant a linear mapping
 \[
 \linA \: \domain{\linA} \subset \Lp \to \Lp,
 \]
-for which $\domain{\linA}$ forms a linear subspace of $W^{k,p}(\G)$,
-for example by restriction to functions
-fulfilling homogeneous Dirichlet conditions.
+for which $\domain{\linA}$ forms a linear subspace of the Sobolev $W^{k,p}(\G)$
+by restriction to functions fulfilling certain boundary conditions
+(for example homogeneous Dirichlet conditions).
 \end{itemize}
 
 %-- the closeness of strongly elliptic Dirichlet operators
@@ -5650,7 +5654,7 @@ fulfilling homogeneous Dirichlet conditions.
 \subsubsection{II. \TITLEB}
 One often has to deal with the realization $\linA_D$
 of a strongly elliptic differential operator $\A$ in $\Lp$
-having order $2m$ and defined by
+of order $2m$ and defined by
 \[
 \linA_D:\;
 \begin{cases}[1.2]
@@ -5658,18 +5662,18 @@ having order $2m$ and defined by
 \quad \linA u \eqdef \A\,u \for u \in \domain{\linA_D},\\
 \end{cases}
 \]
-so the functions in $\domain{\linA_D}$ satisfy all the $m$ boundary conditions
+so the functions in $\domain{\linA_D}$ satisfy the $m$ boundary conditions
 of the homogeneous Dirichlet system \eqref{HOMOGENEOUS_DIRICHLET_SYSTEM}.
-By this reason it is reasonable to denote the realization $\linA_D$
+By this reason it is nearby to denote this realization $\linA_D$
 a \textit{Dirichlet operator}.
 
 \paragraph{} %- closeness of strongly elliptic differential operators
 We turn to the question of closeness of the operator $\linA_D$.
 Let the domain $\G$ and the expression $\A$ fulfill the following conditions:
 
-\begin{itemize}[leftmargin=9mm]
+\begin{itemize}[leftmargin=9mm,itemsep=2pt]
 \item[(I)\;\;]
-$\G$ is bounded in $\Rd$,
+$\G$ is bounded in $\Rd$;
 
 \item[(I')\;\,]
 $\G$ satisfies the $m$-th \textit{extension property},
@@ -5821,7 +5825,7 @@ This problem is examined in \cite{Br2} (section\,3: Adjoints)
 even in the context of $L^p$-spaces.
 \textsc{Browder}'s result for Hilbert spaces $\Lh$
 and the Dirichlet realization $\linA_D$
-of a regularly elliptic differential expression $\A$ sounds as follows
+of a strongly elliptic differential expression $\A$ sounds as follows
 (corresponding to theorem 5, see p.\,57):
 
 \begin{theorem}
@@ -6101,7 +6105,7 @@ which depends continuously on $f$.
 It is called the \textit{weak solution} of the Dirichlet problem.
 \end{theorem}
 
-\paragraph{}
+\subparagraph{}
 We can also consider the Hilbert space variant of this theorem.
 Let us consider the triple
 $
@@ -6137,7 +6141,7 @@ that is,
 $u \xeof C^{2m}(\G) \, \cap \, C^m(\clG)$,
 methods of \textit{regularity theory} for elliptic problems have to be applied.
 
-%-- the Fredholm property of elliptic operators
+%-- the Fredholm property of strongly elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VI. \TITLEF}
 This statement is properly wrong in the general case,
@@ -6146,13 +6150,13 @@ if the underlying domain of strongly elliptic operators acting
 in the space $\Lh$ is \textit{bounded}
 and the operators themselves are in divergence form and 
 fulfill certain boundary conditions
-(for example those given by a homogeneous Dirichlet system).
+(for example those given by the homogeneous Dirichlet system).
 
 \subparagraph{} %- Rellich's embedding theorem
-We first want to present \textsc{Rellich}\textit{'s embedding theorem},
-which holds for Sobolev spaces whose underlying domain is \textit{bounded}.
-It can be seen as a key theorem in the analysis
-of linear-elliptic boundary problems on bounded domains:
+We first present \textsc{Rellich}\textit{'s embedding theorem}
+in the setting of Sobolev spaces with underlying \textit{bounded} domain.
+It is one of the key theorems
+in the analysis of elliptic boundary problems:
 
 \begin{theorem}\label{RELLICH_EMBEDDING_THEOREM}
 If $\G \xsubset \Rd$ is bounded and its boundary $\bndG$ is smooth,
@@ -6161,9 +6165,9 @@ $\iota_k \: \HN{k}{\G} \hookrightarrow \Lh$ are compact for all $k \xeof \N$.
 \end{theorem}
 
 \subparagraph{}
-This theorem implies that the operator $\linA$ acting in $\Lh$ and associated
-with the Dirichlet form of the strongly elliptic operator $\A$ has compact
-resolvents.
+This theorem implies that the operator $\linA$ acting in $\Lh$
+and associated with the Dirichlet form of the strongly elliptic operator $\A$
+has compact resolvents.
 Due to theorem \ref{FREDHOLM_ALTERNATIVE_THEOREM_II},
 the solutions of the equation $\linA u \eq f$ are equivalent to the solutions
 of an equation of type $\fredA \eq g$,
@@ -6185,14 +6189,222 @@ Hence $\linA$ proves to be Fredholm as well with index $\chi(\linA) \eq 0$.
 A similar argumentation can be done {\wrt} all lower order terms
 of the expression $\A$.
 
+\paragraph{} %-- trace operators
+But when dealing with inhomogeneous elliptic boundary value problems,
+it is necessary to define values and normal derivatives
+in the boundary points $x \xeof \bndG$ of a bounded domain $\G \subset \Rd$
+not only for continuously differentiable functions
+in {\HOELDER} spaces $C^{k,\alpha}(\bndG)$,
+but also for functions belonging to the spaces $\SobW$.
+In fact,
+in the setting of Sobolev spaces
+these values are well-defined by means of so-called \textit{trace operators}.
+
+\subparagraph{}
+We first consider the case $k \eq 0$,
+that is, the function values in the boundary points.
+For a function $u \xeof C(\clG)$
+there is of course no difficulty to define functions values $u(x)$
+in $x \xeof \bndG$,
+usually denoted the \textit{trace values} of $u$ in $\bndG$.
+If $u \xeof \Lp$ is a Lebesgue function,
+however,
+its functions values can be modified on any subset of measure zero in $\clG$
+without changing the function $u$ as a whole.
+Hence,
+we have to define so-called \textit{trace operators},
+which map a function $u \: \G \xto \C$
+to a function $\overline{u} \: \bndG \xto \C$.
+It is then customary to say
+that $u$ forms a \textit{lift} of $\overline{u}$. 
+
+\subparagraph{} %- the trace operator gamma_0
+Let us first discuss the definition of the trace operator
+for the Sobolev space $W^{1,p}(\G)$, ($1<p<\infty$).
+Preliminary,
+let the bounded domain $\G$ own the \textit{$1$-th extension property},
+that is, 
+the space $R_0(\G)$ consisting of those functions $u \xeof W^{1,p}(\G)$,
+which are restrictions of functions $\phi \xeof C_c^{\infty}(\Rd)$ to $\G$,
+is dense in $W^{1,p}(\G)$.
+Then $u \xeof R_0(\G)$ has a well-defined trace function
+$\overline{u} \: \bndG \xto \C$.
+
+\subparagraph{}
+Moreover,
+the assignment $u \mapsto \overline{u}$
+constitutes a continuous linear mapping $T \: R_0(\G) \xto B(\bndG)$,
+where $B(\bndG)$ is a space of functions,
+called the \textit{boundary space} of $T$,
+whereas $T$ itself is denoted a \textit{boundary operator}.
+By the B.\,L.\,T. theorem (see section 2),
+and since $R_0(\G)$ is asssumed to be dense in $W^{1,p}(\G)$,
+the mapping $T$ can be extended to a mapping
+$\gamma_0$ defined on the whole of $W^{1,p}(\G)$,
+so to the end we obtain a linear and continuous mapping
+\[
+\quad
+\gamma_0: \;
+\begin{cases}[1.2]
+\quad \gamma_0 \: W^{1,p}(\G) \to B_{\gamma_0}(\bndG), \\
+\quad \gamma_0 u \eqdef u|_{\bndG} \fa u \xeof C^1(\overline{\G}),\\
+\end{cases}
+\]
+called the \textit{trace operator} for $W^{1,p}(\G)$.
+We shall denote $B_{\gamma_0}(\bndG)$ a \textit{boundary space} as well,
+and it is a technically challenging task to show that
+$B_{\gamma_0}(\bndG)$ is nothing but the Sobolev space $W^{1-1/p,p}(\bndG)$.
+
+\subparagraph{} %- trace operators of higher order
+In the same way we introduce trace values
+for the higher weak derivatives of functions $u \xeof \SobW$,
+supposed the domain $\G$ fulfills the $k+1$-th extension property,
+which is defined similar to the case $k \eq 0$.
+Then we obtain $k$ trace operators $\gamma_0,\ldots,\gamma_{k-1}$
+acting in $\SobW$,
+that is,
+the trace values
+\[
+u(x),\,
+\partial u/ \partial \nu (x),
+\,\ldots,\,
+\partial u^{k-1} / \partial \nu^{k-1}(x)
+\quad (x \in \bndG)
+\]
+are well-defined for $u \xeof \SobW$.
+Of course,
+for $u \xeof C^k(\clG)$
+the trace values of $u$ in $x \xeof \bndG$ coincide with the values
+rsp. derivatives of $u$ in $x$ in the classical sense.
+In summary, there is defined a continuous linear operator
+\[
+\gamma_k:\;
+\begin{cases}[1.2]
+\gamma_k \: W^{k,p}(\G) \xto L^{q}(\bndG), \\
+\gamma_k v \eqdef \frac{\partial^{k} v}{\partial \nu^{k}}|_{\bndG}
+\fa v \xeof C^k(\overline{\G}),\\
+\end{cases}
+\]
+whose image $\gamma_k(\SobW)$ is a proper linear subspace
+of the Sobolev space $L^p(\bndG)$.
+
+\subparagraph{}
+Now,
+when putting together the $k$ trace operators to one single mapping
+$\gamma := (\gamma_{k-1},\ldots,\gamma_0)$,
+there is a linear and continuous trace operator
+\[
+\gamma \: \SobW \to L^p(\bndG) \times \ldots \times L^p(\bndG).
+\]
+The image of the Sobolev space $\SobW$
+under each single trace operator $\gamma_j$ is the fractional Sobolev space
+$W^{k-j-1/p,p}(\bndG)$,
+so the mapping $\gamma$ reads as
+\[
+\gamma \: \SobW \xto
+W^{k-1/p,p}(\bndG) \times \ldots \times W^{1-1/p,p}(\bndG).
+\]
+In case of $p \eq 2$,
+the trace operator $\gamma$ appears as a mapping of the form
+\[
+\gamma \: H^k(\G) \to H^{k-1/2}(\bndG) \times \ldots \times H^{1/2}(\bndG).
+\]
+
+\paragraph{} %- covering condition
+Remember again the definition of proper ellipticity for the expression $\A$.
+In order to obtain the Fredholm property for the realization in the space $\Lh$
+of a properly elliptic differential operator $\A$
+with \textit{inhomogeneous} boundary conditions,
+let us announce in advance
+that $\A$ must fulfill a compatibility condition
+with the set of boundary operators $B_0,\ldots,B_{m-1}$,
+usually denoted the \textit{covering condition} or
+the \textit{Shapiro-Lopatinskij} \textit{condition}.
+
+\subparagraph{}
+Let us go into the details of thise covering condition.
+Supposed
+there are given $m$ \textit{boundary operators} $B_0,\ldots,B_{m-1}$,
+each of order $m_k \leq 2m-1$ and of the form
+\[
+B_k(x) \= \sum_{\abs{\alpha} \leq m_k} b_{k,\alpha}(x) \, \partial^{\alpha},
+\]
+where the coefficients $b_{k,\alpha}$ are smooth functions
+and defined in a neighbourhood of the boundary $\bndG$ of $\G$.
+
+\subparagraph{}
+The set $(B_k)_{k=0}^{m-1}$ of boundary operators is said
+to \textit{cover} the differential operator $\A$ on the boundary $\bndG$,
+if for all $x \xeof \bndG$,
+all $0 \neq \zeta \xeof \Rd$ being tangential to $\bndG$ in $x$
+and all $0 \neq \eta \xeof \Rd$ being normal to $\bndG$ in $x$
+the complex polynomials depending on $\tau$
+\[
+\sum_{\abs{\alpha} \leq m_k} b_{k,\alpha} (\zeta + \tau \eta)^{\alpha},
+\quad k=0,\ldots,m-1
+\]
+are linearly independent modulo the polynomial
+\[
+\prod_{k=1}^m \; (\tau - \tau_k^+(x,\zeta,\eta)),
+\]
+where the numbers $\tau_k^+(x,\zeta,\eta)$ are the roots
+of the polynomial $P_{\A}(x,\zeta+\tau \eta)$ with positive imaginary part.
+
+\paragraph{} %- regular boundary value problems
+To define the notation of \textit{regularity}
+of an elliptic boundary value problem,
+recall what is meant by a normal set $\{B_0,\ldots,B_{m-1}\}$
+of boundary conditions.
+Then a boundary value problem
+\begin{equation}\label{REGULAR_BVP}
+\begin{cases}[1.2]
+\quad \A(x,u) \= f(x)  \quad (x \in \G), \\
+\quad B_k(x,u) \= g_k(x),
+\quad k=0,\ldots,m-1,
+\quad (x \in \bndG)\\
+\end{cases}
+\end{equation}
+is called \textit{regular},
+if the differential operator $\A$ of order $2m$ is elliptic,
+{properly elliptic}
+and covered by a normal set of boundary operators $B_0,\ldots,B_{m-1}$.
+
+\subparagraph{}
+We associate with the operators $\A, B_0, \ldots,B_{m-1}$ the operator
+\[
+\begin{cases}[1.2]
+\; \cal{P} \: H^{2m}(\G) \xto \Lh \times
+\prod_{k=0}^{\,m-1} H^{2m-m_k-1/2}(\bndG) =: \Lh \times X_0,\\
+\; \cal{P} u \eqdef (\A \, u, B_0 \, u, \ldots, B_{m-1}u),\\
+\end{cases}
+\]
+where $B_k u \xeof H^{2m-m_k-1/2}(\bndG)$ is defined as a trace.
+A function $u \xeof H^{2m}(\G)$ is called a \textit{strong solution}
+of \eqref{REGULAR_BVP},
+if $\cal{P} u \eq (f,g)$ holds for given data
+\[
+(f,g) \= (f,g_0,\ldots,g_{m-1}) \in \Lh \times X_0.
+\]
+
+\paragraph{} %- main theorem on regular elliptic boundary value problems
+The \textit{main theorem on elliptic boundary value problems}
+combines the Fredholm property of realizations of the differential
+operator $\A$ with the regularity of the associated boundary value problem:
+
+\begin{theorem}\label{MAIN_THEOREM_ON_REGULAR_ELLIPTIC_BVP}
+The operator $\cal{P}$ is Fredholm iff
+the elliptic boundary value problem \eqref{REGULAR_BVP} is regular.
+\end{theorem}
+
 %-- spectral theory and sectorialness of strongly elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VII. \TITLEG}
 Let us consider again a strongly elliptic differential operator $\A$
 of order $2m$ and given in divergence form
 in a bounded domain $\G \xsubset \Rd$.
-The value $\lambda_0$ is the constant in {\GARDING}'s inequality
-for the Dirichlet form $\DF_{\A}$ of $\A$.
+In what follows,
+the value $\lambda_0$ means the constant in {\GARDING}'s inequality
+for the Dirichlet form $\DF_{\A}$ associated with $\A$.
 
 \subparagraph{} %- spectrum of the Dirichlet operator
 Let us first turn to the spectrum of the Dirichlet operator $\linA_D$.
@@ -6268,13 +6480,13 @@ iff
 $c_{\alpha} \xeof \R$ for $\abs{\alpha} $ even
 and $c_{\alpha} \xeof i \, \R$ for $\abs{\alpha} $ odd.
 
-\subparagraph{} %- examples of formally self-adjoint differential expressions
+\paragraph{} %- examples of formally self-adjoint differential expressions
 In the following we collect a couple of
 formally self-adjoint linear differential expressions
 and describe some self-adjoint $L^2$-realizations:
 
 \begin{itemize}[leftmargin=17pt,itemsep=3pt]
-\item[(a)] \textit{Momentum operator on various intervals.}
+\item[(a)] \textit{The momentum operator on various intervals.}
 For an arbitrary interval $\J \xsubset \R$
 we consider the first order differential operator
 \[
@@ -6313,9 +6525,9 @@ For $f,g \xeof \domain{\linA_1}$ we compute
 \[
 \scalar{\linA_1 f}{g} \eq
 i \int_{\R} f(t) \overline{g(t)}
-\, dt \eq 
+dt \eq 
 i f \overline{g} \mid_{-\infty}^{+\infty} 
--i \int_{\R} f'(t) \overline{g(t)}\, dt
+-i \int_{\R} f'(t) \overline{g(t)} dt
 \eq 
 \scalar{f}{\linA_1 g},
 \]
@@ -6518,7 +6730,7 @@ Thus we may quote
 that the operator $\linA_{-\Delta,0}$ owns at least one self-adjoint extension,
 and this assertion is true actually for arbitrary domains $\G \xsubset \Rd$.
 
-\paragraph{} % realizations of the Laplacian
+\paragraph{} %- realizations of the Laplacian
 In the following enumeration we consider various self-adjoint realizations
 of the negative Laplacian in a domain $\G$,
 all of them being extensions of the operator $\linA_{-\Delta,0}$:
@@ -6811,6 +7023,10 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 132, 1966.
 \textit{Linear Equations in Banach Spaces}.
 Birk\-h\"{a}user, 1982.
 
+\bibitem{LM1} J.-L.\,Lions, E.\,Magenes:
+\textit{Non-Homogeneous Boundary Value Problems and Applications I},
+Springer Verlag, Grundlehren der mathematischen Wissenschaften, Band 181, 1972.
+
 \bibitem{Lu}  A.\,Lunardi:
 \textit{Analytic Semigroups and Optimal Regularity in Parabolic Problems}.
 Birk\-h\"{a}user, 1995.
@@ -6949,16 +7165,18 @@ Springer, 1980.
     ---------------------------------------------
     linear partial differential operators
     free space and boundary value problems
-    operators of elliptic, parabolic and hyperbolic type
-    realizations in the spaces C^{k,\gamma}(G) and L^p(G)
-    the closeness of strongly elliptic Dirichlet operators
-    formally adjoint expressions and adjointness theorems
-    Gardings's inequality and quasi-coercive Dirichlet forms
-    weak solutions of elliptic boundary value problems
-    the Fredholm property of strongly elliptic operators
-    sectorialness of strongly elliptic operators
-    self-adjoint extensions of half-bounded operators
-      - the momentum operator on various intervals
-      - Sturm-Liouville operators
-      - the negative Laplacian on various domains
-      - Schrödinger operator
+    differential operators of elliptic, parabolic and hyperbolic type
+
+    applications of operator theory and spectral theory
+       I. realizations in the spaces C^{k,\gamma}(G) and L^p(G)
+      II. the closeness of strongly elliptic Dirichlet operators
+     III. formally adjoint expressions and adjointness theorems
+      IV. Gardings's inequality and quasi-coercive Dirichlet forms
+       V. weak solutions of elliptic boundary value problems
+      VI. the Fredholm property of strongly elliptic operators
+     VII. sectorialness of strongly elliptic operators
+    VIII. self-adjoint extensions of half-bounded operators
+          - the momentum operator on various intervals
+          - Sturm-Liouville operators
+          - negative Laplacian on various domains
+          - Schrödinger operator
