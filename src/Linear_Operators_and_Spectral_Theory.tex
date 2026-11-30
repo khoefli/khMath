@@ -336,8 +336,7 @@ Any subset $\orthO \xsubset \hilH$ is said to be \textit{orthogonal}
 or an \textit{orthogonal system},
 if all elements in $\orthO$ are orthogonal to each other.
 Finally,
-the \textit{orthogonal space} $\setA^{\bot}$
-of a subset $\setA \xsubset \hilH$
+the \textit{orthogonal space} $\setA^{\bot}$ of a subset $\setA \xsubset \hilH$
 contains exactly the elements $y \xeof \hilH$,
 which are orthogonal to all $x \xeof \setA$,
 and forms a closed linear subspace of $\hilH$.
@@ -5373,7 +5372,7 @@ Sspecially the members of the space $\TF$ of test functions\footnote{
 \,The space $\TF$ consists of indefinitely differentiable functions
 $\phi \: \G \xto \C$ having \textit{compact} support
 \[
-\supp{\,\phi} \eqdef \overline{\set{x \in \G}{\phi(x) \neq 0}}\,,
+\supp{\,\phi} \eqdef \overline{ \{x \xeof \G \: \phi(x) \neq 0\} },
 \]
 usually denoted the \textit{space of test functions}.
 This space plays an outstanding role in analysis,
@@ -6374,7 +6373,7 @@ We associate with the operators $\A, B_0, \ldots,B_{m-1}$ the operator
 \[
 \begin{cases}[1.2]
 \; \cal{P} \: H^{2m}(\G) \xto \Lh \times
-\prod_{k=0}^{\,m-1} H^{2m-m_k-1/2}(\bndG) =: \Lh \times X_0,\\
+\prod_{k=0}^{m-1} H^{2m-m_k-1/2}(\bndG) =: \Lh \times X_0,\\
 \; \cal{P} u \eqdef (\A \, u, B_0 \, u, \ldots, B_{m-1}u),\\
 \end{cases}
 \]
@@ -6480,164 +6479,201 @@ iff
 $c_{\alpha} \xeof \R$ for $\abs{\alpha} $ even
 and $c_{\alpha} \xeof i \, \R$ for $\abs{\alpha} $ odd.
 
+\subparagraph{} %- Fourier-Plancherel transformation
+Preliminary,
+we introduce the \textit{Fourier-Plancherel transformation}
+in the space $C_c^{\infty}(\Rd)$ of test functions by 
+\[
+\hat{\phi}(\xi) \eqdef
+\frac{1}{(2 \pi)^{d/2}}
+\int_{\,\Rd} \, e^{-2 \pi i \scalar{\xi}{x}} \, \phi(x) \, dx
+\]
+for all $\phi \xeof C_c^{\infty}(\Rd)$,
+which forms a partial isometry
+\[
+\FT \: \phi \xeof C_c^{\infty}(\Rd) \mapsto \hat{\phi} \xeof L^2(\Rd).
+\]
+Since the mapping $\FT$ is linear and continuous on $C_c^{\infty}(\Rd)$,
+which is a dense subspace of $L^2(\Rd)$,
+it can uniquely be extended by the B.\,L.\,T. theorem to the \textit{unitary},
+that is,
+bijective and isometric linear operator $\FT_P \: L^2(\Rd) \xto L^2(\Rd)$,
+called the \textit{Fourier-Plancherel operator}
+or the \textit{$L^2$-Fourier transformation} in $L^2(\Rd)$.
+The inner product between the functions $u,v \xeof L^2(\Rd)$ 
+and the inner product of their Fourier-Plancherel transforms
+$\hat{u}$ and $\hat{v}$ are related
+by the \textit{Plancherel formula}
+$\scalar{u}{v} \eq \scalar{ \hat{u} }{\hat{v} }$.
+
 \paragraph{} %- examples of formally self-adjoint differential expressions
 In the following we collect a couple of
 formally self-adjoint linear differential expressions
-and describe some self-adjoint $L^2$-realizations:
+and determine self-adjoint extensions of them:
 
 \begin{itemize}[leftmargin=17pt,itemsep=3pt]
 \item[(a)] \textit{The momentum operator on various intervals.}
 For an arbitrary interval $\J \xsubset \R$
 we consider the first order differential operator
 \[
-\linA_1 \eqdef i \frac{d}{dx},
+\A_1 \eqdef i \frac{d}{dx},
 \]
 known from theoretical physics as the \textit{momentum operator}.
 Its classical domain of definition is the space $C^1(\J)$
 consisting of continuously differentiable complex-valued functions.
+
+\subparagraph{}
 The momentum operator is the simplest differential operator one can imagine,
 so it is natural to study this operator first.
+Notice that this operator is indeed elliptic,
+but neither properly elliptic nor strongly elliptic.
 In advance,
 the momentum operator defined on domains with homogeneous boundary conditions
-proves to be symmetric but no half-bounded,
-so we cannot apply the \textsc{Friedrichs} extension theory to obtain
-self-adjoint extensions of $\linA_1$.
+proves to be formally self-adjoint,
+but no half-bounded,
+so we cannot apply \textsc{Friedrichs}'s extension theory
+to obtain self-adjoint extensions.
 
 \subparagraph{}
 Basically,
-for each $\lambda \xeof \C$ the function $f_{\lambda}(x) := e^{-i \lambda x}$
-is a solution of the equation $\linA_1 f \eq \lambda f$,
-hence $f_{\lambda}$ is an eigenvector of $\linA_1$
-{\wrt} the eigenvalue $\lambda$.
+for each $\lambda \xeof \C$ the function $u_{\lambda}(x) {:=} e^{-i \lambda x}$
+forms a solution of the differential equation $\A_1 u \eq \lambda u$,
+hence $u_{\lambda}$ is an eigenfunction of $\A_1$
+{\wrt} the eigenfunction $\lambda$.
 Thus
-the momentum operator has eigenvectors for any complex number,
-but they do not necessarily belong to the Hilbert space $L^2(\J)$.
+the momentum operator has eigenfunction for any complex number,
+but they are not necessarily elements of the Hilbert space $L^2(\J)$.
 
 \paragraph{} %- self-adjointness of the momentum operator in the real line
-We want to determine the spectrum and
-the possible self-adjointness of the momentum operator
-on various intervals in the real line and will start
-with the case $\J \eq (-\infty,\infty)$.
-If the domain of definition $\domain{\linA_1}$ is the space $C_c^{\infty}(\R)$
-of test functions,
-then $\linA_1$ is a densely defined operator in Hilbert space $L^2(\R)$. 
-For $f,g \xeof \domain{\linA_1}$ we compute
+We want to determine the possible self-adjoint extensions
+of the momentum operator and their spectra on various
+intervals $\J \xsubset \R$
+and will start with the simplest case $\J \eq \R$.
+
+\subparagraph{}
+If $\linA$ is a realization of $\A_1$ in Hilbert space $L^2(\R)$
+with domain of definition $\domain{\linA} \eq C_c^{\infty}(\R)$,
+then $\linA$ is of course densely defined. 
+For $\phi,\psi \xeof \domain{\linA}$ we compute
 \[
-\scalar{\linA_1 f}{g} \eq
-i \int_{\R} f(t) \overline{g(t)}
+\scalar{\linA \phi}{\psi} \eq
+i \int_{\R} \phi(t) \overline{\psi(t)}
 dt \eq 
 i f \overline{g} \mid_{-\infty}^{+\infty} 
--i \int_{\R} f'(t) \overline{g(t)} dt
+-i \int_{\R} \phi'(t) \overline{\psi(t)} dt
 \eq 
-\scalar{f}{\linA_1 g},
+\scalar{\phi}{\linA \psi},
 \]
-hence $\linA_1$ is symmetric on $\domain{\linA_1}$.
+hence $\linA$ is symmetric and thus closable.
 Recall that the Sobolev space $H^1(\R)$ is the closure of $C_c^{\infty}(\R)$
 {\wrt} the norm $\abs{\,\cdot\,} _1$,
-which is also the graph norm of the momentum operator.
-Hence the domain of definition of the operator $\overline{\linA_1}$
-is the space $H^1(\R)$.
+which is also the graph norm of the operator $\linA$.
+Hence $H^1(\R)$ is the domain of definition
+of the closure $\overline{\linA}$.
 
 \subparagraph{}
 Now,
-for $f \xeof H^1(\R)$
-the Fourier transform of the function $\linA_1 f$ is given by
+for $u \xeof H^1(\R)$
+the Fourier transform of the function $\linA u \xeof L^2(\R)$ is given by
 \[
-\widehat{\linA_1 f}(\zeta) 
+\widehat{\linA u}(\zeta) 
 \=
-\int_{\R} e^{-it \zeta} \, (i \frac{d}{dt}f(t)) \, dt
+\int_{\R} e^{-it \zeta} \, (i \frac{d}{dt} u(t)) \, dt
 \=
-\zeta \, \hat{f}(\zeta),
+\zeta \, \hat{u}(\zeta),
 \]
-so the momentum operator is unitarily equivalent to the multiplication
-operator $M_{\1}$ generated by the identity mapping on $\R$.
+so $\overline{\linA}$ is unitarily equivalent
+to the multiplication operator $M_{\1}$,
+where $\1$ is the identity in $\R$.
 As we have seen,
-the operator $M_{\1}$ is self-adjoint on $L^2(\R)$ and has pure continuous
-spectrum $\sigma(M_{\1}) \eq \R$.
-Due to the unitary equivalence of $M_{\1}$ and $\linA_1$,
-both assertions must also be true for the momentum operator $\linA_1$
-with domain of definition $H^1(\R)$.
+the operator $M_{\1}$ is self-adjoint
+and has pure continuous spectrum $\sigma(M_{\1}) \eq \R$.
+Due to the unitary equivalence of $M_{\1}$ and $\overline{\linA}$,
+both assertions must also be true for $\overline{\linA}$.
 Clearly,
 each operator defined on the space $C_c^{\infty}(\R)$ is a core of its closure,
-thus the momentum operator with domain of definition $C_c^{\infty}(\R)$
-is essentially self-adjoint on the Hilbert space $L^2(\R)$. 
+thus $\linA$ is essentially self-adjoint in $L^2(\R)$. 
 
 \paragraph{} %- the momentum operator in proper subintervals of the real line
 Unfortunately,
-the results for a bounded or half-bounded interval are not as satisfying as
-in the case described above.
-In the following,
-we shall compute the deficiency spaces and deficiency indices $n_{\pm}$
-of the closure of $\linA_1$ for the intervals $(0,\infty)$ and $(0,1)$.
-Remember
+the results for bounded and half-bounded intervals are not as satisfying as
+for the real line.
+Having in mind
 that a symmetric linear operator can only have self-adjoint extensions
-iff $n_+ \eq n_-$.
+iff $n_+ \eq n_-$,
+it is our task to compute the deficiency indices $n_{\pm}$
+of the closure $\overline{\linA}$ prototypically
+for the intervals $(0,\infty)$ and $(0,1)$.
+In both cases the domains of definition of the three operators $\linA$,
+$\overline{\linA}$ and $\overline{\linA}^{\,*}$ have to be determined.
 
-\begin{itemize}[leftmargin=4mm]
+\begin{itemize}[leftmargin=15pt,itemsep=2pt]
 \item[(i)]
-The interval $\J := (0,\infty)$.
-The operator $\linA_1$ is symmetric
-on the dense domain of definition $C_c^{\infty}(0,\infty)$.
-The domain of definition of its closure $\overline{\linA_1}$ is
-the Sobolev space $H_0^1(0,\infty)$,
-and the domain of definition of the operator $\overline{\linA_1}^*$
-is the Sobolev space $H^1(0,\infty)$.
-We have $u \xeof D_+ := \kernel{\overline{\linA_0}^*-i}$, iff
-$u$ is the solution of the differential equation $iu' \eq iu$,
-whose solution $u(t) \eq e^{t}$ is not a $L^2$-function,
-so we have $D_+ \eq \{\0\}$ and $n_+ \eq 0$, respectively.
+The interval $\J := (0,\infty)$.\\
+The operator $\linA$ with $\domain{\linA} \eq C_c^{\infty}(\J)$
+is densely defined and symmetric,
+the domain of definition of its closure $\overline{\linA}$
+is the Sobolev space $H_0^1(\J)$,
+and the domain of definition of the adjoint operator $\overline{\linA}^{\,*}$
+is the Sobolev space $H^1(\J)$.
+We have $u \xeof D_+ := \kernel{\overline{\linA}^{\,*}{-}i}$
+iff
+$u$ is the solution of the differential equation $iu' \eq iu$.
+But the solution $u(x) \eq e^{x}$ is not a $L^2$-function,
+which implies $D_+ \eq \{\0\}$ rsp. $n_+ \eq 0$.
 
 \subparagraph{}
 Similarly,
-$v \xeof D_- := \kernel{\overline{\linA_0}^{\,*} +i}$ iff
+$v \xeof D_- := \kernel{\overline{\linA}^{\,*} {+} i}$
+iff
 $v$ is the solution of the differential equation $iv' \eq -iv$.
 But since its solution $v(t) \eq e^{-t}$ is $L^2$-integrable,
 if follows that
-$D_-$ is a non-trivial subspace of $L^2(0,\infty)$ and $n_- \eq 1$.
+$D_-$ is a non-trivial subspace of $L^2(\J)$ and $n_- \eq 1$.
 In summary,
-the deficiency indices of $\overline{\linA_1}$ are $(0,1)$,
-thus there is no self-adjoint extension of this operator.
+the deficiency indices of the operator $\overline{\linA}$ are $(0,1)$,
+thus there is no self-adjoint extension of $\overline{\linA}$.
 
 \item[(ii)]
-The interval $\J := (0,1)$.
-The operator $\linA_1$ is symmetric on the dense domain of definition
-$C_c^{\infty}(0,1)$ and closed if $\domain{\linA_1}$
-is the Sobolev space $H_0^1(0,1)$.
+The interval $\J := (0,1)$.\\
+The operator $\linA$ with $\domain{\linA} \eq C_c^{\infty}(\J)$
+is densely defined and symmetric with $\domain{\overline{\linA}} \eq H_0^1(\J)$.
 Moreover,
-the domain of definition of the adjoint operator $\overline{\linA_1}^*$
-is the Sobolev space $H^1(0,1)$.
+the domain of definition of the adjoint operator $\overline{\linA}^{\,*}$
+is the Sobolev space $H^1(\J)$.
 
 \subparagraph{}
-Let us compute the deficiency spaces $D_{\pm}$ of $\overline{\linA_1}^*$.
-We have $u \xeof D_{\pm}$
-if and only if
-$u$ satisfies the differential equation
-\[
-i \, \frac{du}{dt} \= \pm \, i \, u,
-\]
-which has the solutions $u_{\pm} \eq e^{\pm t}$.
+We have to compute the deficiency spaces $D_{\pm}$
+of $\overline{\linA}^{\,*}$.
+In fact,
+$u \xeof D_{\pm}$ holds
+\iff $u$ solves the differential equation $i u' \eq \pm  i \, u$,
+which has the solutions $u_{\pm}(x) \eq e^{\pm x}$.
 Hence the deficiency indices are $n_+ \eq n_- \eq 1$,
-so $\overline{\linA_1}$ owns self-adjoint extensions.
+which implies that $\overline{\linA}$ owns self-adjoint extensions.
 
 \subparagraph{}
-Indeed,
-there is a one-parameter family $S_{\alpha}$ ($\alpha \xeof [0,2\pi)$)
-of self-adjoint extensions for this operator, 
-and the domain of definition of each extension is described by the set
+There is a one-parameter family $S_{\alpha}$ ($\alpha \xeof [0,2\pi)$)
+of self-adjoint extensions of $\overline{\linA}$,
+and the domain of definition of each such extension $S_{\alpha}$ is given by
 \[
-\domain{S_{\alpha}} \eqdef \set{f \xeof AC[0,1]}{f(1) \eq e^{i \alpha} f(0)}.
+\domain{S_{\alpha}} \eqdef \{u \xeof AC[0,1] \: u(1) \eq e^{i \alpha} f(0) \}.
 \]
-Remember
-that the set $AC[0,1]$ consists of almost everywhere differentiable functions, 
-so we have $S_{\alpha}f := i f'$ for $f \xeof \domain{S_{\alpha}}$.
+The set $AC[0,1]$ consists of functions being almost everywhere differentiable, 
+thus $S_{\alpha}f := i u'$ holds for $u \xeof \domain{S_{\alpha}}$.
 
 \subparagraph{}
-Clearly,
-since there is no unique self-adjoint extension,
-the operator $\linA_1$ with domain of definition
-$\domain{\linA_1} \eq C_c^{\infty}(0,1)$
-cannot be essentially self-adjoint in Hilbert space $L^2(0,1)$.
+Since there is no unique self-adjoint extension of $\overline{\linA}$,
+the operator $\linA$ cannot be essentially self-adjoint in $L^2(\J)$.
 \end{itemize}
+
+\subparagraph{} %- reference to the textbook of Riesz & Nagy
+The analysis on self-adjoint extensions of the momentum operator can be found
+for example in the monograph \cite{RN}
+by \textsc{F.\,Riesz} and \textsc{B.\,Nagy},
+one of the earliest textbooks on functional analysis with many basic results
+on symmetric and self-adjoint operators and their realizations
+in a Hilbert space of type $\Lh$.
 
 \item[(b)] \textit{Sturm-Liouville operators.}
 Our second example of a formally self-adjoint linear differential operator
@@ -6689,7 +6725,7 @@ Finally,
 the sequence of the eigen\-functions $u_n$
 constitutes after suitable renormations an ortho\-normal base in $L^2(a,b)$.
 
-\item[(c)] \textit{(Negative) Laplacian in various domains $\G \xsubset \Rd$.}
+\item[(c)] \textit{The negative Laplacian in various domains $\G \xsubset \Rd$.}
 In order to apply the theory of self-adjoint operators
 to the investigation of the negative Laplacian,
 we start with the realization $\linA_{-\Delta,0}$ of the expression $-\Delta$
@@ -6748,32 +6784,7 @@ m \: (x_1,\ldots,x_n) \mapsto (x_1^2 + \ldots + x_n^2) \= \abs{x} ^2
 \]
 In fact,
 the operator $\linA_m$ is real-valued and self-adjoint,
-which is a consequence of
-the \textit{Fourier-Plancherel transformation}\footnote{
-\,We introduce the \textit{Fourier-Plancherel transformation} in $L^2(\Rd)$
-by 
-\[
-\hat{u}(\xi) \eqdef
-\frac{1}{(2 \pi)^{d/2}}
-\int_{\,\Rd} \, e^{-2 \pi i \scalar{\xi}{x}} \, u(x) \, dx
-\]
-for all $u \xeof C_c^{\infty}(\Rd)$,
-which forms a partial isometry $\FT \: u \mapsto \hat{u} $
-from the space $C_c^{\infty}(\Rd)$ to the space $L^2(\Rd)$.
-Then for functions $u,v \xeof L^2(\Rd)$ 
-the inner product between $u$ and $v$
-and the inner product of their Fourier-Plancherel transforms
-$\hat{u}$ and $\hat{v}$ are related by \textsc{Plancherel}\textit{'s formula}
-$\scalar{u}{v} \eq \scalar{ \hat{u} }{\hat{v} }$.
-Since the mapping $\FT$ is linear and continuous on $C_c^{\infty}(\Rd)$,
-which is a dense subspace of $L^2(\Rd)$,
-it can be extended to the \textit{unitary},
-that is,
-a bijective and isometric linear operator
-$\FT_P \: L^2(\Rd) \xto L^2(\Rd)$,
-called the \textit{Fourier-Plancherel} \textit{operator}
-or the \textit{$L^2$-Fourier transformation} in $L^2(\Rd)$.}
-.
+which is a consequence of the \textit{Fourier-Plancherel transformation}.
 This implies
 that the operator $\linA_{sa}$ with domain of definition
 $\domain{\linA_{sa}} := H^2(\Rd)$ must be self-adjoint,
@@ -7044,14 +7055,18 @@ Texts in Applied Mathematics 13, Springer, 2004.
 \textit{Modern Methods of Mathematical Physics I: Functional Analysis}.
 Academic Press Inc., 1980.
 
+\bibitem{RN}  F.\,Riesz, B.\,Sz.-Nagy:
+\textit{{Functional Analysis}}.
+Frederick Ungar Publishing, 1956.
+
 \bibitem{Sc}  M.\,Schechter:
 \textit{Fredholm Operators and the Essential Spectrum}.
 New York University, Courant Institute of Mathematical Sciences,
 January 1965.
 
-% \bibitem{Sh}  R.\,Showalter:
-% \textit{Hilbert Space Methods in Partial Differential Equations}.
-% Dover Publications, 2010.
+\bibitem{Sh}  R.\,Showalter:
+\textit{Hilbert Space Methods in Partial Differential Equations}.
+Dover Publications, 2010.
 
 \bibitem{Wl}  J.\,Wloka:
 \textit{Partial Differential Equations}.
@@ -7176,7 +7191,8 @@ Springer, 1980.
       VI. the Fredholm property of strongly elliptic operators
      VII. sectorialness of strongly elliptic operators
     VIII. self-adjoint extensions of half-bounded operators
+          Fourier-Plancherel transformation
           - the momentum operator on various intervals
           - Sturm-Liouville operators
-          - negative Laplacian on various domains
+          - the negative Laplacian on various domains
           - Schrödinger operator
