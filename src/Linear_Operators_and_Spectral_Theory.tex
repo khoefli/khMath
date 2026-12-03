@@ -15,6 +15,13 @@
 \input{Definitions}
 \input{Titles}
 
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={Linear Operators and Spectral Theory},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
 \titleformat{\section}
 {\normalfont \bfseries \filcenter}
 {\thesection.\;}{0mm}{}
@@ -195,7 +202,7 @@ as a dense linear subspace of a given Banach space.
 The general procedure readily follows the way
 how the real numbers are constructed out of the rational numbers.
 
-\subsection{} %-- embeddings
+\subsection{} %-- embeddings and norm-isomorphisms
 %------------------------------------------------------------------------------%
 We proceed with the notion of \textit{embedding},
 which is a special type of mapping between normed linear spaces
@@ -231,7 +238,7 @@ It should be clear that
 in this case the inverse mapping $\iota^{-1}$ is a norm-isomorphism,
 too.
 
-\subsection{} %-- inner products and Hilbert spaces
+\subsection{} %-- inner products
 %------------------------------------------------------------------------------%
 A complex (real) \textit{Hilbert space} differs
 from an arbitrary Banach space by the presence of an \textit{inner product},
@@ -268,7 +275,7 @@ $\scalar{x}{x} \geq 0$ for all $x \neq 0$,
 $\scalar{x}{x} \eq 0$ implies $x \eq 0$.
 \end{itemize}
 
-\subparagraph{}
+\subparagraph{} %- norm, Cauchy-Schwarz inequality and parallelogram equation
 Property (I-3) is known as the \textit{Hermitean symmetry}
 of $\scalar{\,\cdot\,}{\,\cdot\,}$,
 while (I-4) and (I-5) together imply \textit{positive definiteness}.
@@ -322,7 +329,7 @@ the polarization formula simplifies to
 \frac{1}{4} \, (\, \norm{x + y}^2 - \norm{x-y}^2 \,).
 \]
 
-\subsection{} %-- the inner geometry of a Hilbert space
+\subsection{} %-- the geometry of Hilbert spaces
 %------------------------------------------------------------------------------%
 In the following we want to point out
 that Hilbert spaces differ from general Banach spaces
@@ -999,31 +1006,14 @@ Hence continuous linear operators of the form $\linA \: \banX \xto \banY$
 fit in a natural way
 into the class of densely defined and closed linear operators.
 
-\subparagraph{} %-- the closed graph theorem
+\subparagraph{} %- the closed graph theorem
 Reversely,
 the \textit{closed graph theorem} claims that if $\domain{\linA}$ is closed,
 then closeness implies continuity,
 so both concepts are equivalent to each other
 under this restrictive condition.
 
-\paragraph{} %- bounded inverse theorem
-The following application of the closed graph theorem
-proves to be of outstanding meaning:
-if a linear operator $\linA$ is closed and bijective,
-then its inverse $\linA^{-1}$ is also linear and closed,
-and since the domain of definition $\domain{\linA^{-1}}$
-is the entire space $\banY$,
-the closed graph theorem implies that $\linA^{-1} \: \banY \xto \banX$
-is continuous and bounded,
-respectively.
-This fact is known as the \textit{bounded inverse theorem}
-for closed linear operators.
-But notice that the quotation is also valid for continuous linear operators
-$\linA \: \banX \xto \banY$,
-which is an immediate consequence
-of \textsc{Banach}'s \textit{open mapping theorem}.
-
-\paragraph{} %- summary on continuous and closed linear operators
+\subparagraph{} %- summary on continuous and closed linear operators
 In conclusion,
 if the domain of definition $\domain{\linA}$ of a linear operator $\linA$
 is a \textit{closed} subspace of the domain space $\banX$,
@@ -1035,6 +1025,23 @@ then the following chain of implications is valid:
 \linA \mbox{ closed}. %  \Longrightarrow
 %\linA \mbox{ closable}.
 \]
+
+\paragraph{} %-- the bounded inverse theorem
+The following application of the closed graph theorem
+proves to be of outstanding meaning:
+if a linear operator $\linA$ is closed and bijective,
+then its inverse $\linA^{-1}$ is also linear and closed,
+and since the domain of definition $\domain{\linA^{-1}}$
+is the entire space $\banY$,
+the closed graph theorem implies that $\linA^{-1} \: \banY \xto \banX$
+is continuous and bounded,
+respectively.
+This fact is known as the \textit{bounded inverse theorem}
+for closed linear operators.
+It is also valid for continuous linear operators
+$\linA \: \banX \xto \banY$,
+which is an immediate consequence
+of \textsc{Banach}'s \textit{open mapping theorem}.
 
 %------------------------------------------------------------------------------%
 \section{Adjoint Spaces and Operators}                                         %
@@ -2524,7 +2531,7 @@ $\sigma_{ap}(\linA) \xsubset \overline{\Theta(\linA)}$
 and even $\sigma(\linA) \xsubset \Theta(\linA)$ for $\linA \xeof \BO{\hilH}$,
 (for example, see \cite{Ha}, theorem A.23 on p.\,266).
 
-\subsection{} %-- external field of regularity
+\paragraph{} %- external field of regularity
 %------------------------------------------------------------------------------%
 Let $\Delta(\linA) := \C \setminus \overline{\Theta(\linA)}$
 be the \textit{external field of regularity} of $\linA$.
@@ -2607,7 +2614,8 @@ eigenvectors for different eigenvalues of $\linA$
 are \textit{orthogonal} to each other.
 \end{itemize}
 
-\subparagraph{} %- A+i and A-i are bounded below
+\subsection{} %-- analysis of the spectrum of symmetric operators
+%------------------------------------------------------------------------------%
 A useful property of symmetric closed operators is given by the fact
 that the operators $\linA {+} \zeta$ are bounded below
 for all complex values $\zeta$ with $\im \zeta \neq 0$,
@@ -2624,8 +2632,7 @@ and the both values
 $d_{\pm} := \beta(\linA {\pm} i) \xeof \N_0 \cup \{\infty\}$
 are called the \textit{defect indices} of $\linA$.
 
-\subsection{} %-- the spectrum of symmetric operators
-%------------------------------------------------------------------------------%
+\subparagraph{} %- four possible cases for the spectrum of a symmetric operator
 Now the decisional question is
 whether the operators $\linA {\pm} i$ are surjective and
 the defect indices $d_{\pm}$ of $\linA$ are zero,
@@ -4764,15 +4771,16 @@ if it is the operator associated with a quasi-coercive sesquilinear form.
 %-- 
 %-- 11. SECTORIAL OPERATORS AND ANALYTIC SEMIGROUPS
 %--     -------------------------------------------
-The concept of sectorialness is helpful to study semigroups,
-which are \textit{analytic} in some sense and form the solution of so-called
-\textit{parabolic} evolution equations,
-whose solutions are infinitely differentiable in every $t > 0$.
+The notation of sectorialness is helpful to study semigroups,
+which are \textit{analytic} in some sense
+and provide the infinitely differentiable solutions
+of so-called \textit{parabolic} evolution equations.
 
-\subparagraph{} %-- definition of sectorial operator
+\subsection{} %-- definition of sectorial operator
+Let us start with the definition of the main concept.
 A linear operator $\linA$ acting in a complex Banach space $\banX$
-is called \textit{sectorial},
-if there is $\psi \xeof [0,\pi)$ and $\omega \xeof \R$ such that
+is called \textit{sectorial} of angle $\psi \xeof [0,\pi)$
+if there is $\omega \xeof \R$ such that
 
 \begin{itemize}[leftmargin=9mm]
 \item[(S-1)]
@@ -4795,6 +4803,7 @@ given the angle $\phi < \pi$,
 for every $\psi {\,<\,} \phi$
 the following resolvent estimation holds:
 \begin{equation}\label{RESOLVENT_ESTIMATE_II}
+M \eqdef
 \sup \;
 \{\, \norm{\,\zeta R(\linA,\zeta)\,} \:
   \zeta \xeof \Lambda_{\,\pi-\psi,\omega}
@@ -4804,15 +4813,14 @@ the following resolvent estimation holds:
 \end{itemize}
 
 \subparagraph{}
-Moreover,
-the operator $\linA$ is called \textit{sectorial},
+The operator $\linA$ is called \textit{sectorial},
 if (S-1) and (S-2) hold for some pair $(\psi,\omega) \xeof [0,\pi) \xtimes \R$.
 Notice that
-if $\linA$ is sectorial {\wrt} the angle $\psi$,
+if $\linA$ is sectorial of the angle $\psi$,
 then there is $0 {\,<\,} \epsilon {\,<\,} \psi$
-such that $\linA$ is also sectorial {\wrt} the smaller angle $\psi - \epsilon$.
+such that $\linA$ is also sectorial of the smaller angle $\psi - \epsilon$.
 The infimum $\psi_0$ of all these angles is called
-the \textit{angle of sectoriality} of $\linA$.
+the \textit{angle of sectorialness} of $\linA$.
 
 \subparagraph{}
 It should be clear that each sectorial operator is quasi-m-accretive
@@ -4822,10 +4830,11 @@ if the resolvent estimate \eqref{RESOLVENT_ESTIMATE_II} holds with $M \leq 1$.
 The following theorem is useful to ensure sectorialness:
 
 \begin{theorem}\label{CRITERION_FOR_SECTORIALNESS}
-Let $\linA$ be a regular linear operator in $\banX$ with domain of definition
-$\domain{\linA} \xsubset \banX$ having the following properties:
+Let $\linA$ be a regular linear operator in $\banX$
+with domain of definition $\domain{\linA} \xsubset \banX$,
+which fulfills the following properties:
 
-\begin{itemize}[leftmargin=9mm]
+\begin{itemize}[leftmargin=30pt,itemsep=2pt]
 \item[(a)]
 $\rho(\linA)$ contains
 $\C_{\omega} := \{\zeta \xeof \C \: \re \zeta \leq \omega\}$
@@ -4835,6 +4844,7 @@ for some $\omega \xeof \R$;
 there is $M {\,>\,} 0$ such that
 $\norm{\zeta \, R(\linA,\zeta)} \, \leq \, M$ for all $\zeta \xeof \C_{\omega}$.
 \end{itemize}
+
 Then $\linA$ is sectorial with vertex $\omega$.
 \end{theorem}
 
@@ -4845,15 +4855,15 @@ The proof of this theorem can be found in \cite{Lu}, p.\,43.
 We next quote two properties of a sectorial linear operator $\linA$,
 when acting in a Hilbert space $\hilH$:
 
-\begin{itemize}[leftmargin=7mm,itemsep=3pt]
+\begin{itemize}[leftmargin=30pt,itemsep=2pt]
 \item[1.]
 $\linA$ is densely defined and closed.
 \item[2.]
 $\hilH \eq \kernel{\linA} \oplus \overline{\range{\linA}}$.
 \end{itemize}
 
-The second property also holds
-if $\linA$ is acting in a reflexive Banach space.
+The second property also holds in the case,
+where $\linA$ is acting in a reflexive Banach space.
 
 \subsection{} %-- the functional calculus for sectorial operators
 %------------------------------------------------------------------------------%
@@ -5051,7 +5061,7 @@ Let us start with the concept of \textit{linear partial differential operator}
 and continue with the consideration of specific problems
 associated with this kind of mapping.
 
-\subparagraph{} %-- linear partial differential operators
+\subsection{} %-- linear partial differential operators
 %------------------------------------------------------------------------------%
 Remember first the notation of \textit{multi-index},
 which is nothing but a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
@@ -6192,7 +6202,7 @@ Hence $\linA$ proves to be Fredholm as well with index $\chi(\linA) \eq 0$.
 A similar argumentation can be done {\wrt} all lower order terms
 of the expression $\A$.
 
-\paragraph{} %-- trace operators
+\paragraph{} %- trace operators
 But when dealing with inhomogeneous elliptic boundary value problems,
 it is necessary to define values and normal derivatives
 in the boundary points $x \xeof \bndG$ of a bounded domain $\G \subset \Rd$
@@ -7095,8 +7105,9 @@ Springer, 1980.
     -------------------------
     normed linear spaces
     sequentially complete normed spaces, Banach spaces
-    inner products and Hilbert spaces
-    the inner geometry of a Hilbert space
+    embeddings and norm-isomorphisms
+    inner products
+    the geometry of Hilbert spaces
 
  2. BASIC THEORY OF LINEAR OPERATORS
     --------------------------------
@@ -7106,7 +7117,7 @@ Springer, 1980.
       - compact operators
       - closed operators
     comparison of continuous and closed linear operators
-    closed graph theorem
+    the bounded inverse theorem
 
  3. ADJOINT SPACES AND OPERATORS
     ----------------------------
@@ -7136,7 +7147,7 @@ Springer, 1980.
     -----------------------------
     numerical range and external field of regularity
     symmetric linear operators
-    the spectrum of symmetric operators
+    analysis of the spectrum of symmetric operators
     self-adjoint operators
     von Neumann's extension theory
     perturbation theory of self-adjoint operators
