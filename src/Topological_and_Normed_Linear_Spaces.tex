@@ -31,6 +31,17 @@
 \titlespacing*{\subsection}   {0pt}{ 6pt}{12pt}
 \titlespacing*{\subsubsection}{0pt}{ 6pt}{ 3pt}
 
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={Topological and Normed Linear Spaces},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={topological linear spaces, normed linear spaces, spaces of functions and measures},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
 %------------------------------------------------------------------------------%
 %                                BEGIN OF DOCUMENT                             %
 %------------------------------------------------------------------------------%
@@ -48,6 +59,7 @@
 \vspace{10pt}
 
 \input{footnote}
+\myfootnote{MSC-2020 keywords: 46-XX\,Functional analysis, especially 46[A-E]xx}
 
 \fancyhead[C] {\small{\textsc{\Title}}}
 \fancyhead[OL]{\small{\thepage}}

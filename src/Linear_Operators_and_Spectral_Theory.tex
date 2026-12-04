@@ -18,6 +18,11 @@
 \hypersetup{bookmarksdepth=section,
             bookmarksnumbered=true,
             pdftitle={Linear Operators and Spectral Theory},
+            pdfsubject={The present paper is a review of the theory of linear operators acting
+in complex Banach or Hilbert spaces and of their spectral properties.},
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={functional analysis, linear operators, self-adjointness, spectral theory, linear differential operators},
             pdfauthor={Klaus Höflinger}}
 \makeatletter
     \renewcommand\Hy@numberline[1]{#1. }
@@ -57,6 +62,7 @@
 \vspace{10pt}
 
 \input{footnote}
+\myfootnote{MSC-2020 keywords: 46-XX\,Functional analysis, 47-XX\,Operator Theory}
 
 \fancyhead[C] {\small{\textsc{\Title}}}
 \fancyhead[OL]{\small{\thepage}}
@@ -111,17 +117,18 @@ which fulfills for all $x,y \xeof \banX$ and $\lambda \xeof \F$
 
 \begin{itemize}[leftmargin=40pt,topsep=2pt,itemsep=2pt]
 \item[(N-1)]
-\,$\norm{x} \, \geq \, 0$,
+\,$\norm{x} \geq 0$ and $\norm{x} \eq 0$ iff $x \eq \0$.
 
 \item[(N-2)]
-\,$\norm{\lambda \, x} \= \abs{\lambda} \cdot \norm{x}$,
+\,$\norm{\lambda \, x} = \abs{\lambda} {\cdot} \norm{x}$
+\; \textit{(homogenity)},
 
 \item[(N-3)]
-\,$\norm{x+y} \, \leq \, \norm{x} + \norm{y}$
+\,$\norm{x+y} \leq \norm{x} + \norm{y}$
 \; \textit{(triangle inequality)},
 
-\item[(N-4)]
-\,$\norm{x} \= 0$ \iff $x \eq \0$.
+%\item[(N-4)]
+%\,$\norm{x} = 0$ iff $x = \0$.
 \end{itemize}
 
 \paragraph{} %- norm topology
@@ -3452,7 +3459,7 @@ Recall from section 5 that we have introduced various notations of essential
 spectrum and especially the Browder spectrum $\sigma_{ess,6}(\linA)$.
 On the other hand,
 the \textit{discrete spectrum} $\sigma_d(\linA)$ of a linear operator $\linA$
-acting in a complex Banach space is defined to be
+acting in a complex Banach space is by definition
 the relative complement of $\sigma_{ess,6}(\linA)$ {\wrt} $\sigma(\linA)$.
 Hence the set $\sigma_d(\linA)$ contains
 those points $\lambda \xeof \sigma(\linA)$,
@@ -3466,10 +3473,10 @@ according to
 where $P_{\lambda}$ is defined by the \textit{Dunford integral}
 \begin{equation}\label{DUNFORD_FORMULA}
 P_{\lambda}(x) \eqdef
-\frac{1}{2 \pi i} \, \int_{\,\gamma_{\lambda}} \, R(\linA,\zeta) x \, d\zeta
+\frac{1}{2 \pi i} \, \int_{\,\gamma} \, R(\linA,\zeta) x \, d\zeta
 \quad (x \xeof \banX)
 \end{equation}
-and $\gamma_{\lambda}$ is a closed continuous path enclosing $\lambda$
+and $\gamma$ is a closed continuous path enclosing $\lambda$
 but no other values in $\sigma(\linA)$.
 One may also introduce the set $\sigma_d(\linA)$ as the collection
 of isolated points $\lambda \xeof \sigma(\linA)$
@@ -3479,7 +3486,7 @@ having finite algebraical multiplicity
 E_{gen}(\linA,\lambda) \eqdef \bigcup_{n \in \N} \, E(\linA^n,\lambda)
 \]
 of \textit{generalized} eigenvalues of $\linA$).
-Elements of the set $\sigma_d(\linA)$ are called \textit{normal eigenvalues}.
+The elements of the set $\sigma_d(\linA)$ are called \textit{normal eigenvalues}.
 It is meaningful to say
 that $\linA$ has \textit{pure point spectrum}
 if $\sigma(\linA) \eq \sigma_d(\linA)$ and 
@@ -3758,9 +3765,9 @@ on the solution of the equation $\linA x \eq y$.
 Let us finalize the elaborations on linear equations
 with a complete collection of concepts
 regarding the solvability of $\linA \, x \eq y$,
-where $\linA$ is assumed to be closed
-and acting between some Banach spaces $\banX$ and\,$\banY$.
-The equation $\linA \, x \eq y$ is called
+where the operator $\linA$ is closed
+and acting between Banach spaces $\banX$ and\,$\banY$.
+Then the equation $\linA \, x \eq y$ is called
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
@@ -3931,7 +3938,7 @@ Functional analysis provides a rich theory
 on \textit{homogeneous} linear evolution equations of the form
 \begin{equation}\label{HOMOGENEOUS_CAUCHY_PROBLEM_IB}
 \begin{cases}[1.2]
-\quad \dot{x}(t) \+ \linA \, x(t) \= 0,\\ 
+\quad \dot{x}(t) \+ \linA \, x(t) \= \0,\\ 
 \quad x(0) \= x_0 \xeof \banX,\\
 \end{cases}
 \end{equation}
@@ -4225,15 +4232,16 @@ the generator of the semigroup \eqref{YOSIDA_SEMIGROUP}.
 %-- 10. ACCRETIVE OPERATORS
 %--     -------------------
 %-- concepts of accretivity
-The shapes and locations 
-of the spectrum and the numerical range of
-a densely defined and closed linear operator
-acting in a complex Hilbert space
+The shape and location 
+of the spectrum $\sigma(\linA)$ and the numerical range $\Theta(\linA)$
+of a densely defined and closed linear operator $\linA$
+acting in a Hilbert space $\hilH$
 give rise to introduce a couple of subclasses of such operators,
 and one of them is the class of \textit{accretive operators}.
 
 \subparagraph{} %- accretive operators
-A linear operator $\linA$ acting in $\hilH$ is called \textit{accretive},
+More precisely,
+a linear operator $\linA$ acting in $\hilH$ is called \textit{accretive},
 if the numerical range $\Theta(\linA)$ fulfills
 \[
 \Theta(\linA) \subset \C^+ := \{\zeta \xeof \C \: \re \zeta \geq 0\},
@@ -4258,9 +4266,9 @@ But this means that the operators $\linA {-} \zeta$ are bounded from below,
 that is, 
 they are injective and own closed ranges in case of $\linA$ being closed.
 
-\paragraph{} %- m-accretive operators
-Finally,
-the operator $\linA$ is said to be \textit{m-accretive},
+\subparagraph{} %- m-accretive operators
+In addition,
+the operator $\linA$ is called \textit{m-accretive},
 if it is accretive and does not have any proper accretive extension.
 Equivalently,
 an accretive operator $\linA$ is m-accretive,
@@ -4272,10 +4280,10 @@ Hence we have the estimate
 \[
 \norm{\, \zeta_0 \, R(\linA,\zeta_0)\,} \, \leq \, 1,
 \]  
-where $R(\linA,\zeta_0)$ again denotes the resolvent
+where as usual $R(\linA,\zeta_0)$ denotes the resolvent of $\linA$
 for $\zeta_0 \xeof \rho(\linA)$.
 
-\subparagraph{} %- range condition for m-dissipative operators
+\paragraph{} %- range condition for m-dissipative operators
 Like for self-adjoint operators,
 the necessarity of the existence of a number $\zeta_0 \xeof \C$
 such that $\linA {-} \zeta$ be surjective,
@@ -4412,7 +4420,6 @@ which fulfills the group property
 \]
 
 \subparagraph{} %- Stone's theorem
-Reversely,
 \textsc{Stone}'s theorem claims
 that the infinitesimal generator of a unitary group is skew-adjoint:
 
@@ -4466,7 +4473,7 @@ of the underlying physical system.
 \subparagraph{} %- transformation to a first order system
 To apply results from semigroup theory to the second order Cauchy problem,
 let $U := (x,\dot{x})$.
-Then the differential equation
+Then the second-order differential equation
 $\ddot{x}(t) + \linB \,\dot{x}(t) + \linA \, x(t) \eq \0$
 in \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_2}
 can be written as first order problem
@@ -4489,7 +4496,7 @@ defined on a suitable chosen domain $\domain{\cal{C}}$,
 is the infinitesimal generator of a semigroup of contractions.
 For this it is often supposed that
 $\linA$ is a \textit{positive} and
-\textit{self-adjoint} linear operator in a Hilbert space $\hilH$.
+\textit{self-adjoint} linear operator in Hilbert space $\hilH$.
 
 \begin{comment}
 Its domain of definition $\domain{\cal{C}}$ is given by
@@ -4571,9 +4578,9 @@ then the \textit{variational equation}
 \[
 \sql(x,y) = f(y) \quad \quad (y \in \vecV)
 \]
-owns for each $f \xeof \vecV_a^*$ exactly one solution $x \xeof \vecV$.
+owns exactly one solution $x \xeof \vecV$ for each $f \xeof \vecV_a^*$.
 In other words,
-the representation operator $\A_{\sql} \: \vecV \xto \vecV_a^*$,
+the representation operator $\A_{\sql} \: \vecV \xto \vecV_a^*$
 defined by 
 \[
 (\A_{\sql}x)(y) \eqdef \sql(x,y) \quad \quad (x,y \in \vecV)
@@ -4582,7 +4589,7 @@ is bijective.
 Moreover,
 the mapping $\A_{\sql}$ has a bounded inverse
 with norm $\norm{\A_{\sql}^{-1}} \leq \theta^{-1}$,
-hence the equation $\linA_{\sql} x = f$ is well-posed.
+hence the equation $\linA_{\sql} x \eq f$ is well-posed.
 
 \subparagraph{} %- quasi-coercive forms
 In applications it is often the case

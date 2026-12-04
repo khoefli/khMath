@@ -31,13 +31,24 @@
 \pagenumbering{roman}
 \renewcommand*{\thepage}{(\roman{page})}
 
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={Self-Adjoint Operators},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={linear operators, self-adjointness, spectral theory, linear differential operators},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
 %------------------------------------------------------------------------------%
 %                                BEGIN OF DOCUMENT                             %
 %------------------------------------------------------------------------------%
 \begin{document}
 \thispagestyle{empty}
 
-\def\Title{Self-Adjoint Linear Operators}
+\def\Title{Self-Adjoint Operators}
 
 %\centerline{{\textit{Topics in Functional Analysis}}}
 %\vspace{22pt}
@@ -48,6 +59,7 @@
 \vspace{10pt}
 
 \input{footnote}
+\myfootnote{MSC-2020 keywords: 47-XX\,Operator Theory}
 
 \fancyhead[C]{\small{\textsc{\Title}}}
 \fancyhead[R]{\small{\thepage}}
@@ -106,9 +118,8 @@ governed by a half-bounded self-adjoint operator.
 Troughout we will work with the sets $\R$ and $\C$ as the underlying fields
 of the normed linear spaces under consideration.
 Furthermore,
-the Hilbert spaces mentioned in the sequel are always supposed to be
-\textit{complex} if nothing else is said.
-This is profitable,
+the Hilbert spaces in the sequel are supposed
+to be \textit{complex} if nothing else is said,
 since spectral theoretical methods can only be applied
 to operators acting in complex Banach and Hilbert spaces.
 
