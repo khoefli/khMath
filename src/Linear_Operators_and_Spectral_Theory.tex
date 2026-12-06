@@ -85,12 +85,12 @@ in mathematical physics and engineering science.
 This leads us to so-called \textit{eigenvalue problems},
 that is,
 equations of the form $\A \, u \eq \lambda\,u$
-where $\A$ is a linear-elliptic partial differential operator
-and the question arises,
+where $\A$ is a linear-elliptic differential operator.
+Here the question arises,
 for which complex parameters $\lambda \xeof \C$ this equation
 has non-trivial solutions.
 But spectral theory also forms the foundation for \textit{semigroup theory},
-which is a useful tool for solving evolution equations
+which is a very useful tool for solving evolution equations
 of the form $\dot{u} + \A \, u \eq f$ and $\ddot{u} + \A \, u \eq f$,
 respectively.
 
@@ -362,8 +362,8 @@ such that
 \[
 \norm{ x - x_0 } \= \inf \, \{ \, \norm {x-y} \: y \in \setA \,\}.
 \]
-The element $x_0$ is called the \textit{projection} of $x$ onto $\setA$
-and minimizes the distance between $\setA$ and $x$.
+The element $x_0$ minimizes the distance between $\setA$ and $x$
+and is called the \textit{projection} of $x$ onto $\setA$.
 The associated linear mapping
 $\pi_{\setA} \: x \xeof \hilH \mapsto x_0 \xeof \setA$
 is also denoted the \textit{projection} of $\hilH$ onto $\setA$.
@@ -1047,7 +1047,7 @@ This fact is known as the \textit{bounded inverse theorem}
 for closed linear operators.
 It is also valid for continuous linear operators
 $\linA \: \banX \xto \banY$,
-which is an immediate consequence
+and this variant of the bounded inverse theorem is an immediate consequence
 of \textsc{Banach}'s \textit{open mapping theorem}.
 
 %------------------------------------------------------------------------------%
@@ -2621,7 +2621,7 @@ eigenvectors for different eigenvalues of $\linA$
 are \textit{orthogonal} to each other.
 \end{itemize}
 
-\subsection{} %-- analysis of the spectrum of symmetric operators
+\subsection{} %-- analysis of the spectra of symmetric operators
 %------------------------------------------------------------------------------%
 A useful property of symmetric closed operators is given by the fact
 that the operators $\linA {+} \zeta$ are bounded below
@@ -2806,9 +2806,8 @@ self-adjoint
 iff
 the adjoint $\linA^*$ is symmetric, too.
 
-\subsection{} %-- multiplication operators
-%------------------------------------------------------------------------------%
-We want to mention an important class of self-adjoint linear operators.
+\paragraph{} %- multiplication operators
+We want to mention an important class of self-adjoint operators.
 Recall from \textsc{Lebesgue}'s integration theory
 that for a given measure space $(X,\salgB,\mu)$
 the linear space $L^2(X)$ of measurable and square-integrable functions
@@ -2893,7 +2892,7 @@ it suffices to provide a isometric and linear mapping
 Once $\linU$ is available,
 we define $\linA_s \, x := \linA x$ for $x \xeof \domain{\linA}$ and
 \[
-\linA_s x \eqdef ix - i \, \linU x \for x \in \kernel{\linA^* + i},
+\linA_s \, x \eqdef ix - i \, \linU x \for x \in \kernel{\linA^* + i},
 \]
 which implies that
 $\linA_s$ is symmetric and hence forms a symmetric extension of $\linA$.
@@ -3057,11 +3056,10 @@ We finally define the extension $\linA_F$ of $\linA$ according to
 \]
 
 \subparagraph{} %- Friedrichs extension
-The operator $\linA_F$
-associated with the form $\sql_{\linA,\lambda}$
+The operator $\linA_F$ associated with the form $\sql_{\linA,\lambda}$
 surely forms an extension of $\linA$ and is even self-adjoint
 It is called the \textit{Friedrichs extension} of $\linA$.
-This extension owns a remarkable property:
+This extension owns the following property:
 if one adds to the half-bounded operator $\linA$
 the dilatation $\lambda$ ($\lambda \xeof \R$),
 then the Friedrichs extensions of $\linA$ and $\linA + \lambda$
@@ -3069,7 +3067,7 @@ are related to each other by $(\linA + \lambda)_F \eq \linA_F + \lambda$.
 
 \subsection{} %-- perturbation theory of self-adjoint operators
 %------------------------------------------------------------------------------%
-Let us now deal with operators of the form $\linA {+}\linB$,
+Let us finally deal with operators of the form $\linA {+}\linB$,
 where $\linA$ is self-adjoint and $\linB$ is symmetric
 with domain of definition $\domain{\linB} \supset \domain{\linA}$,
 so $\linA {+} \linB$ is well-defined
@@ -3102,14 +3100,14 @@ In addition,
 the validity of the estimate
 \[
 \norm{\linB \,x}^2 \, \leq \,
-\theta^2 \norm{\linA \,x}^2 \, + \, c^2 \norm{x}^2
+\theta^2 \norm{\linA \,x}^2 + c^2 \norm{x}^2
 \qfa x \xeof \domain{\linA}.
 \]
 is a sufficient condition for \eqref{A_BOUNDEDNESS} to be true.
 
 \paragraph{} %- Kato-Rellich theorem
-The \textsc{Kato-Rellich} \textit{theorem}
-provides a criterion on self-adjoint\-ness of the operator $\linA {+} \linB$:
+The \textsc{Kato-Rellich} \textit{theorem} provides a very useful criterion
+on self-adjointness of the operator $\linA {+} \linB$:
 
 \begin{theorem}\label{KATO-RELLICH_THEOREM_1}
 Let the linear operator $\linA$ be self-adjoint and 
@@ -3121,9 +3119,8 @@ $\domain{\linA {+} \linB} \eq \domain{\linA}$ is self-adjoint.
 
 \subparagraph{} %- Kato-Rellich theorem for essentially self-adjoint operators
 A similar result is obtained for the case,
-where \textit{essentially self-adjointness} of a linear operator $\linA$
-should be preserved by adding
-a symmetric and $\linA$-bounded perturbation $\linB$:
+where the operator $\linA$ is \textit{essentially self-adjointness}
+instead of being self-adjoint:
 
 \begin{theorem}\label{KATO-RELLICH_THEOREM_2}
 Let $\linA$ be essentially self-adjoint and assume that
@@ -3345,7 +3342,8 @@ We are especially interested in the case,
 where the self-adjoint operator $\linA$ is positive and
 $f(\lambda) := 0$ for $t<0$ and $e^{-\lambda t}$ for $t \geq 0$,
 in which the family $\{e^{-t\linA}\}_{t \geq 0}$ of bounded linear operators
-is shown to constitute an analytic semigroup, see section 11).
+is shown to constitute an analytic semigroup
+(see section 11).
 But also other operators $f(\linA)$ are meaningful in applications,
 which for example are given by the functions
 $x \mapsto \sqrt{x}$,
@@ -3619,12 +3617,13 @@ spectrum and especially the Browder spectrum $\sigma_{ess,6}(\linA)$.
 On the other hand,
 the \textit{discrete spectrum} $\sigma_d(\linA)$ of a linear operator $\linA$
 acting in a complex Banach space is by definition
-the relative complement of $\sigma_{ess,6}(\linA)$ {\wrt} $\sigma(\linA)$.
+the relative complement of $\sigma_{ess,6}(\linA)$
+{\wrt} the entire spectrum $\sigma(\linA)$.
 Hence the set $\sigma_d(\linA)$ contains
 those points $\lambda \xeof \sigma(\linA)$,
 which are isolated in $\sigma(\linA)$
 and for which the rank of the \textit{Riesz projection} $P_{\lambda}$ is finite.
-In this case we have a disjoint decomposition of $\sigma(\linA)$
+In this case there is a disjoint decomposition of $\sigma(\linA)$
 according to
 \[
 \sigma(\linA) \eq \sigma_d(\linA) \, \sqcup \, \sigma_{ess,6}(\linA).
@@ -3983,7 +3982,8 @@ fulfilling two fundamental features.
 The theory of semigroups proves to be one of the most suitable tools
 in the study of linear evolution equations.
 
-\subparagraph{} %-- strongly continuous semigroups of bounded linear operators
+\subsection{} %-- strongly continuous semigroups of bounded linear operators
+%------------------------------------------------------------------------------%
 Given a complex Banach space $\banX$,
 a \textit{strongly continuous semigroup of bounded linear operators}
 (simply denoted a \textit{C$_0$-semigroup}) is an operator-valued mapping
@@ -4039,7 +4039,7 @@ If $\omega \eq 0$,
 however,
 the semigroup is called \textit{uniformly bounded}.
 
-\subsection{} %-- infinitesimal generators
+\subsection{} %-- orbit maps and infinitesimal generators
 %------------------------------------------------------------------------------%
 By the \textit{orbit map} or \textit{trajectory} $\eta_x$
 of a C$_0$-semigroup {\SG}
@@ -4390,7 +4390,7 @@ the generator of the semigroup \eqref{YOSIDA_SEMIGROUP}.
 %-- 
 %-- 10. ACCRETIVE OPERATORS
 %--     -------------------
-%-- concepts of accretivity
+%-- various concepts of accretivity
 The shape and location 
 of the spectrum $\sigma(\linA)$ and the numerical range $\Theta(\linA)$
 of a densely defined and closed linear operator $\linA$
@@ -5097,11 +5097,12 @@ for $s,t \xeof \Sigma_{\,\theta}$.
 \subparagraph{} %- properties of analytic semigroups
 The advantage of working with this class of semigroups
 instead of the strongly continuous one is given by the following features
-of an analytic semigroup.
+of analytic semigroups and their generators.
 
 \begin{itemize}[leftmargin=4mm]
 \item[1.]
-$\linA x \xeof \domain{\linA}$ for each $x \xeof \domain{\linA}$.
+If $\linA$ generates an analytic semigroup,
+then $\linA x \xeof \domain{\linA}$ for each $x \xeof \domain{\linA}$.
 
 \item[2.]
 The orbits $\eta_x$ $(x \xeof \banX)$ of an analytic semigroup
@@ -5110,10 +5111,10 @@ are indefinitely differentiable.
 
 \subparagraph{} %- properties of analytic semigroups
 Hence,
-if $\linA$ is the generator of an analytic semigroup,
-then the solutions $x$ of the the differential equation
+if $\linA$ is the infinitesimal generator of an analytic semigroup,
+the solutions $x$ of the differential equation
 $\dot{x} + \linA x \eq y$ are smooth in all intervals $(0,\T)$,
-and by this reason the differential equation is called \textit{parabolic}.
+therefore the differential equation is called \textit{parabolic}.
 
 \subsection{} %-- generator theorems for analytic semigroups
 %------------------------------------------------------------------------------%
@@ -5629,7 +5630,7 @@ Let us now go into the details:
 \def\TITLEC{Formally adjoint expressions and adjointness theorems.}
 \def\TITLED{{\GARDING}'s inequality and quasi-coercive Dirichlet forms.}
 \def\TITLEE{Weak solutions of elliptic boundary value problems.}
-\def\TITLEF{The Fredholm property of strongly elliptic operators.}
+\def\TITLEF{Fredholm property of strongly and properly elliptic operators.}
 \def\TITLEG{Sectorialness of strongly elliptic operators.}
 \def\TITLEH{Self-adjoint extensions of half-bounded operators.}
 
@@ -6325,7 +6326,7 @@ methods of \textit{regularity theory} for elliptic problems have to be applied.
 %-- the Fredholm property of strongly elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VI. \TITLEF}
-This statement is properly wrong in the general case,
+This statement is wrong in the general case,
 but surely true 
 if the underlying domain of strongly elliptic operators acting
 in the space $\Lh$ is \textit{bounded}
@@ -6340,7 +6341,7 @@ It is one of the key theorems
 in the analysis of elliptic boundary problems:
 
 \begin{theorem}\label{RELLICH_EMBEDDING_THEOREM}
-If $\G \xsubset \Rd$ is bounded and its boundary $\bndG$ is smooth,
+If $\G \xsubset \Rd$ is bounded and has smooth boundary $\bndG$,
 then the continuous embeddings
 $\iota_k \: \HN{k}{\G} \hookrightarrow \Lh$ are compact for all $k \xeof \N$.
 \end{theorem}
@@ -7217,7 +7218,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 132, 1966.
 Birk\-h\"{a}user, 1982.
 
 \bibitem{LM1} J.-L.\,Lions, E.\,Magenes:
-\textit{Non-Homogeneous Boundary Value Problems and Applications I},
+\textit{Non-Homogeneous Boundary Value Problems and Applications I}.
 Springer Verlag, Grundlehren der mathematischen Wissenschaften, Band 181, 1972.
 
 \bibitem{Lu}  A.\,Lunardi:
@@ -7238,7 +7239,7 @@ Texts in Applied Mathematics 13, Springer, 2004.
 Academic Press Inc., 1980.
 
 \bibitem{RN}  F.\,Riesz, B.\,Sz.-Nagy:
-\textit{{Functional Analysis}}.
+\textit{Functional Analysis}.
 Frederick Ungar Publishing, 1956.
 
 \bibitem{Sc}  M.\,Schechter:
@@ -7250,13 +7251,17 @@ January 1965.
 \textit{Hilbert Space Methods in Partial Differential Equations}.
 Dover Publications, 2010.
 
+\bibitem{Tr}  H.\,Triebel:
+\textit{Higher Analysis}.
+Johann Ambrosius Barth Verlag, 1992.
+
 \bibitem{Wl}  J.\,Wloka:
 \textit{Partial Differential Equations}.
 Cambridge University Press, 1987.
 
 \bibitem{Yo}  K.\,Yosida:
 \textit{Functional Analysis}.
-Springer, 1980.
+Springer Verlag, Grundlehren der mathematischen Wissenschaften, Band 123, 1965.
 \end{small}
 \end{thebibliography}
 
@@ -7315,9 +7320,8 @@ Springer, 1980.
     -----------------------------
     numerical range and external field of regularity
     general theory of symmetric linear operators
-    analysis of the spectrum of symmetric operators
+    analysis of the spectra of symmetric operators
     self-adjoint operators
-    multiplication operators
     von Neumann's extension theory
     the Friedrichs extension for half-bounded operators
     perturbation theory of self-adjoint operators
@@ -7342,20 +7346,20 @@ Springer, 1980.
  9. INFINITESIMAL GENERATORS OF C0-SEMIGROUPS
     -----------------------------------------
     strongly continuous semigroups of bounded linear operators
-    infinitesimal generators
+    orbit maps and infinitesimal generators
     well-posedness of first-order Cauchy problems
     generator theorems for strongly continuous semigroups
 
 10. ACCRETIVE OPERATORS
     -------------------
-    concepts of accretivity
+    various concepts of accretivity
     Lumer-Phillips theorem
     well-posedness of second-order Cauchy problems
     regularly accretive operators
 
 11. SECTORIAL OPERATORS AND ANALYTIC SEMIGROUPS
     -------------------------------------------
-    definition of sectorial operators
+    definition of sectorial operator
     the functional calculus for sectorial operators
     analytic semigroups
     the generator theorem for analytic semigroups
@@ -7366,14 +7370,13 @@ Springer, 1980.
     linear partial differential operators
     free space and boundary value problems
     differential operators of elliptic, parabolic and hyperbolic type
-
     applications of operator theory and spectral theory
        I. realizations in the spaces C^{k,\gamma}(G) and L^p(G)
       II. the closeness of strongly elliptic Dirichlet operators
      III. formally adjoint expressions and adjointness theorems
       IV. Gardings's inequality and quasi-coercive Dirichlet forms
        V. weak solutions of elliptic boundary value problems
-      VI. the Fredholm property of strongly elliptic operators
+      VI. Fredholm property of strongly and properly elliptic operators
      VII. sectorialness of strongly elliptic operators
     VIII. self-adjoint extensions of half-bounded operators
           Fourier-Plancherel transformation
