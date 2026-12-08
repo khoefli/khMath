@@ -24,7 +24,7 @@
 
 \titleformat{\section}%[runin]
 {\normalfont \bfseries \filcenter}
-{\S \thesection.\;}{0mm}{}
+{\thesection.\;}{0mm}{}
 
 \titlespacing*{\section}{0pt}{16pt}{ 4pt}
 
@@ -188,24 +188,23 @@ and some $d \xeof \N$.
 \vspace{4mm}
 \centerline{\small{Part II}}
 \vspace{1mm}
-\centerline{\textbf{Theory of Self-Adjoint Linear Operators}}
+\centerline{\textbf{Self-Adjoint Linear Operators}}
 \vspace{2mm}
 
 \centerline
 {
 \begin{tabular}{R{5mm}L{97mm}R{4mm}}
 %------------------------------------------------------------------------------%
- 1. & General Theory of Symmetric Linear Operators                   \Df & 33 \\
- 2. & The Concept of Self-Adjointness                                \Df & 37 \\
- 3. & von\,Neumann's Extension Theory                                \Df & 39 \\
- 4. & The Friedrichs Extension of Half-Bounded Operators             \Df & 40 \\
- 5. & Perturbation Theory                                            \Df & 42 \\
- 6. & Spectra of Symmetric and Self-Adjoint Operators                \Df & 44 \\
- 7. & Projection-Valued Measures and Spectral Integrals              \Df & 46 \\
- 8. & The Spectral Theorem                                           \Df & 50 \\
- 9. & Self-Adjoint Operators with Pure Point Spectrum                \Df & 52 \\
-10. & Evolution Equations Governed by Self-Adjoint Operators         \Df & 55 \\
-11. & Positive Self-Adjoint Operators and C$_0$-Semigroups           \Df & 57 \\
+11. & General Theory of Symmetric Linear Operators                   \Df & 33 \\
+12. & The Concept of Self-Adjointness                                \Df & 37 \\
+13. & von\,Neumann's Extension Theory                                \Df & 39 \\
+14. & The Friedrichs Extension of Half-Bounded Operators             \Df & 40 \\
+15. & Perturbation Theory                                            \Df & 42 \\
+16. & Spectra of Symmetric and Self-Adjoint Operators                \Df & 44 \\
+17. & Projection-Valued Measures and Spectral Integrals              \Df & 46 \\
+18. & The Spectral Theorem                                           \Df & 50 \\
+19. & Self-Adjoint Operators with Pure Point Spectrum                \Df & 52 \\
+20. & Evolution Equations and Self-Adjoint Operators                 \Df & 55 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -213,22 +212,22 @@ and some $d \xeof \N$.
 \vspace{4mm}
 \centerline{\small{Part III}}
 \vspace{1mm}
-\centerline{\textbf{Self-Adjoint Realizations}}
+\centerline{\textbf{Formally Self-Adjoint Differential Operators}}
 \vspace{2mm}
 
 \centerline
 {
 \begin{tabular}{R{5mm}L{97mm}R{4mm}}
 %------------------------------------------------------------------------------%
- 1. & Fourier-Plancherel Transformation                              \Df & 61 \\
- 2. & Hilbert-Sobolev Spaces                                         \Df & 63 \\
- 3. & Realizations of Linear Partial Differential Operators          \Df & 66 \\
- 4. & Formally Self-Adjoint Differential Expressions                 \Df & 67 \\
- 5. & The Momentum Operator on Various Intervals                     \Df & 69 \\
- 6. & Sturm-Liouville Operators                                      \Df & 71 \\
- 7. & The Laplacian in Bounded and Unbounded Domains                 \Df & 72 \\
- 8. & {\SCHROEDINGER} Operators                                      \Df & 75 \\
- 9. & Strongly Elliptic Linear Differential Operators                \Df & 77 \\
+21. & Fourier-Plancherel Transformation                              \Df & 60 \\
+22. & Hilbert-Sobolev Spaces                                         \Df & 62 \\
+23. & Realizations of Linear Partial Differential Operators          \Df & 65 \\
+24. & Formally Self-Adjoint Expressions                              \Df & 67 \\
+25. & The Momentum Operator on Various Intervals                     \Df & 69 \\
+26. & Sturm-Liouville Operators                                      \Df & 70 \\
+27. & The Laplacian in Bounded and Unbounded Domains                 \Df & 71 \\
+28. & {\SCHROEDINGER} Operators                                      \Df & 74 \\
+29. & Strongly Elliptic Linear Differential Operators                \Df & 76 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -701,7 +700,7 @@ of square summarizable sequences $f\:\N \xto \C$.
 Remember that the \textit{conjugate space} $\banX^*$
 of a normed $\F$-linear space $\banX$
 consists of all \textit{continuous} (anti)linear functionals $f\:\banX \xto \F$,
-depending whether $\F=\C$ or $\F=\R$.
+depending whether $\F \eq \C$ or $\F \eq \R$.
 In the complex case we have $f(\lambda x) \eq \overline{\lambda} f(x)$
 for $\lambda \xeof \C$,
 whereas in the real case $f(\lambda x) \eq \lambda f(x)$ holds
@@ -968,7 +967,7 @@ A similar criterion as for closeness is available for closability:
 the linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banY$ is closable
 \iff
 each sequence $(x_n)$ in $\domain{\linA}$ with $x_n \xto \0$
-and $\linA x_n \xto y \xeof \banX$ implies $y=\0$,
+and $\linA x_n \xto y \xeof \banX$ implies $y \eq \0$,
 shortly written
 \[
 \begin{rcases}%[1.2]
@@ -1367,11 +1366,13 @@ If $\Delta(\linA) \neq \emptyset$,
 then $\Delta(\linA)$ consists of one or two connected components.
 To be precise,
 if this set has two components,
-then the numerical range $\Theta(\linA)$ must be a vertical or horizontal strip.
+then the numerical range $\Theta(\linA)$ must be
+a vertical or horizontal strip.
 
 \subparagraph{}
-For $\zeta \xeof \Delta(\linA)$ we of course have $\scalar{\linA x}{x} \neq \zeta$
-for $x \xeof \domain{\linA}$ and $\norm{x}=1$.
+For $\zeta \xeof \Delta(\linA)$ we of course have
+$\scalar{\linA x}{x} \neq \zeta$
+for $x \xeof \domain{\linA}$ and $\norm{x} \eq 1$.
 Then 
 \[
 0 \, < \, \delta(\zeta,\linA) \, \leq \,
@@ -1689,11 +1690,11 @@ be closed and densely defined.
 Then the following identities hold:
 
 \begin{itemize}[leftmargin=12pt]
-\item[1.] $\rho(\linA^*) =
+\item[1.] $\rho(\linA^*) \eq
           \{\, \overline{\zeta} \xeof \C: \zeta \xeof \rho(\linA) \,\}$.
-\item[2.] $\sigma(\linA^*) =
+\item[2.] $\sigma(\linA^*) \eq
           \{\, \overline{\lambda} \xeof \C: \lambda \xeof \sigma(\linA) \,\}$.
-\item[3.] $\sigma_c(\linA^*) =
+\item[3.] $\sigma_c(\linA^*) \eq
           \{\, \overline{\lambda} \xeof \C: \lambda \xeof \sigma_c(\linA) \,\}$.
 \item[4.] If $\lambda \xeof \sigma_p(\linA) \setminus \sigma_c(\linA)$,
           then $\overline{\lambda} \xeof (\sigma_p(\linA^*) \setminus
@@ -2001,8 +2002,8 @@ We summarize this statement to the following theorem:
 Let $\linA \: \domain{\linA} \xsubset \banX \xto \banX$ be an operator,
 for which there is $\zeta \xeof \C$ such that $\linA -\zeta$ is invertible.
 Then the equation $\linA x \eq y$ is equivalent to a equation
-of the form $(\1+\compA)x=y$,
-and \textsc{Fredholm}'s alternative theorem for $\linA x=y$ is valid.
+of the form $(\1+\compA)x \eq y$,
+and \textsc{Fredholm}'s alternative theorem for $\linA x \eq y$ is valid.
 \end{theorem}
 
 \paragraph{} %- Fredholm property of closed linear operators
@@ -2259,7 +2260,7 @@ then $\sql$ is called
 \textit{quasi-coercive},
 \textit{$\hilH$-elliptic}
 or simply a \textit{\GARDING} \textit{form}.
-It should be clear that
+Clearly,
 if $\sql_{\lambda_0}$ is coercive for some $\lambda_0 \xeof \R$,
 then $\sql_{\lambda}$ is so for $\lambda > \lambda_0$.
 
@@ -2303,8 +2304,8 @@ the \textit{variational operator} derived from $\sql$.
 Another phrase is to say that
 the operator $\linA_{\sql}$ is the \textit{part of $\repA$ in $\hilH$}.
 
-\subparagraph{} %- main theorem on quasi-coercive forms
-The following theorem collects a couple of nice properties 
+\paragraph{} %- main theorem on quasi-coercive forms
+The following theorem collects some nice properties 
 of the operator $\linA_{\sql}$ associated with a quasi-coercive form $\sql$,
 which besides the \textsc{Lax-Milgram} lemma
 is our second important theorem in this section:
@@ -2337,7 +2338,7 @@ let $(x_n)$ be a sequence in $\domain{\linA_{\sql}}$
 with limit element $x \xeof \hilH$
 and $(\linA_{\sql} x_n$ be the sequence mapped by $\linA_{\sql}$
 with limit element $y \xeof \hilH$.
-It is to show that $x \xeof \domain{\linA_{\sql}}$ and $\linA_{\sql} x=y$.
+It is to show that $x \xeof \domain{\linA_{\sql}}$ and $\linA_{\sql} x \eq y$.
 Let $\abs{x} $ and $\norm{x}$ be the norms in $\vecV$ and $\hilH$,
 respectively.
 Clearly,
@@ -2370,7 +2371,7 @@ belongs to $\domain{\linA_{\sql}}$ with $\linA_{\sql} x \eq y$.
 To prove that $\domain{\linA_{\sql}}$ is dense in $\hilH$,
 suppose that $y \xeof \hilH$ fulfills $\scalar{x}{y} \eq 0$
 for all $x \xeof \domain{\linA_{\sql}}$.
-It is to show that $y=\0$ in this case.
+It is to show that $y \eq \0$ in this case.
 Since $\linA_{\sql}+\lambda$ is surjective,
 there must exist $x_0 \xeof \domain{\linA_{\sql}}$ such that
 $(\linA_{\sql}+\lambda) x_0 \eq y$.
@@ -2388,7 +2389,7 @@ Especially for $x \eq x_0$ the last equation leads to
 \]
 for some $\theta > 0$,
 due to to quasi-coercivity of $\sql$,
-hence $x_0 \eq \0$ and finally $y=\0$.
+hence $x_0 \eq \0$ and finally $y \eq \0$.
 
 \subparagraph{}
 Finally,
@@ -2443,8 +2444,8 @@ is to find a solution for every $t \xeof [0,\T]$
 of the initial-value problem
 \begin{equation}\label{HOMOGENEOUS_CAUCHY_PROBLEM}
 \begin{cases}[1.2]
-\quad u'(t) \= \linA \, u(t) \\
-\quad u(0)=u_0 \xeof \banX. \\
+\quad u'(t) \= \linA \, u(t),   \\
+\quad u(0)  \= u_0 \xeof \banX. \\
 \end{cases}
 \end{equation}
 
@@ -2463,7 +2464,7 @@ of \eqref{HOMOGENEOUS_CAUCHY_PROBLEM} if
 \]
 holds for all $0 < t \leq \T$.
 One is led to the notion of mild solution in a natural way
-by integrating both sides of the equation $u'=\linA \, u$,
+by integrating both sides of the equation $u' \eq \linA \, u$,
 which then becomes into
 \[
 \int_{\,0}^t u' ds \=
@@ -2559,7 +2560,7 @@ that $\linS(0)$ is the identity mapping in $\banX$.
 Notice also
 that the conditions (G-1) and (G-2) together
 imply continuity from the right of the semigroup even in every $t > 0$.
-In case of $\banX=\R$,
+In case of $\banX \eq \R$,
 semigroups share both properties
 with the family $\{\cal{E}(t)\}_{\, t \geq 0}$ of exponential functions
 $\cal{E}(t) \: \lambda \mapsto e^{\lambda t}$, ($\lambda \xeof \R$),
@@ -2662,7 +2663,7 @@ the original theorem
 for generators of \textit{contraction semigroups}
 due to \textsc{Hille} and \textsc{Yosida} in 1948 quotes
 that in this case only the first inequality
-($n=1$, with $\omega \eq 0$ and $M \eq 1$)
+($n \eq 1$, with $\omega \eq 0$ and $M \eq 1$)
 of \eqref{HILLE-YOSIDA_CONDITION} has to be verified:
 
 \begin{theorem}\label{HILLE-YOSIDA_THEOREM}
@@ -2729,7 +2730,7 @@ for operators also in normed linear spaces,
 in which no inner product is defined.
 
 \subparagraph{}
-The inequality \eqref{ACCRETIVE_PROPERTY} says that
+Inequality \eqref{ACCRETIVE_PROPERTY} says that
 for $\lambda > 0$
 the operator $\linA + \lambda$ is bounded below and thus injective.
 In addition,
@@ -2740,7 +2741,7 @@ and by the closed graph theorem the inverse operator
 $(\linA + \lambda)^{-1}: \range{\linA + \lambda} \xto \domain{\linA}$
 is bounded with norm
 $\norm{(\linA + \lambda)^{-1}} \leq  \lambda^{-1}$,
-so it is a contraction for $\lambda \geq 1$.
+so it is contractive for $\lambda \geq 1$.
 
 \paragraph{} %- m-accretive operators
 In the following
@@ -2766,7 +2767,7 @@ The following list contains some properties of such an operator $\linA$:
 \item[4.] $\linA + \lambda$ is surjective for all $\lambda > 0$.
 \end{itemize}
 
-\subparagraph{} %- characterization of m-accretive operators
+\paragraph{} %- characterization of m-accretive operators
 Our next theorem characterizes the class of m-accretive operators:
 
 \begin{theorem}
@@ -2813,13 +2814,13 @@ which in addition are densely defined and closed.
 \newpage
 \thispagestyle{empty}
 \fancyhead[EC]{\small{\textsc{II. Theory of Self-Adjoint Linear Operators}}}
-\setcounter{section}{11}
 %------------------------------------------------------------------------------%
 %                                   PART II                                    %
 %------------------------------------------------------------------------------%
 
-\part{Theory of Self-Adjoint Linear Operators}
+\part{Self-Adjoint Linear Operators}
 %------------------------------------------------------------------------------%
+\setcounter{section}{10}
 In this second part we introduce and discuss some classes
 of linear operators in Hilbert space,
 which rely on the presence of the inner product and cannot be defined 
@@ -2860,7 +2861,7 @@ The class of normal and bounded operators in Hilbert space
 includes a couple of important subclasses.
 In summary,
 an \textit{unitary} linear operator distinguishes 
-by the property $\linA \circ \linA^* =1$,
+by the property $\linA \circ \linA^* \eq 1$,
 a \textit{symmetric operator} owns the property $\linA \prec \linA^*$,
 and a \textit{self-adjoint operator} is defined by $\linA \eq \linA^*$.
 Especially the concept of self-adjoint operator have led
@@ -2887,7 +2888,7 @@ we have
 \[
 - \norm{\linA} \, \leq \, \scalar{\linA x}{x} \, \leq \, \norm{\linA},
 \]
-for $x \xeof \hilH$ with $\norm{x}=1$,
+for $x \xeof \hilH$ with $\norm{x} \eq 1$,
 or equivalently,
 \[
 \Theta(\linA) :=
@@ -2920,10 +2921,10 @@ then for each convergent sequence $(x_n)$ tending to $0$
 and with $(\linA x_n)$ tending to $x \xeof \hilH$ 
 we have
 \[ 
-                    \scalar{x}        {x}       \= 
+                     \scalar{x}        {x}       \= 
 \lim_{n \xto \infty} \scalar{\linA x_n}{x}       \=
 \lim_{n \xto \infty} \scalar{x_n}      {\linA x} \= 
-                    \scalar{0}        {\linA x} \= 0,
+                     \scalar{0}        {\linA x} \= 0,
 \]
 which implies $x \eq 0$, so $\linA$ is closed 
 and even continuous by theorem \ref{CLOSED_GRAPH_THEOREM}.
@@ -3198,9 +3199,9 @@ which is even true if $\linA$ and $\linS$ are non-symmetric.
 Furthermore,
 let $\linS_1,\ldots,\linS_k$ be a finite sequence
 of symmetric extensions of $\linA$,
-where $\linS_{i+1}$ extends $\linS_i$ for $i=1,\ldots,k-1$.
+where $\linS_{i+1}$ extends $\linS_i$ for $i \eq 1,\ldots,k-1$.
 Since $\linS_k \prec \linS_k^*$ and
-$\linS_{i+1}^* \prec \linS_i^*$ for $i=1,\ldots,k-1$,
+$\linS_{i+1}^* \prec \linS_i^*$ for $i \eq 1,\ldots,k-1$,
 we finally obtain by concatenating all these extensions the chain
 \[
 \linA \, \prec \, \linS_1
@@ -3861,8 +3862,7 @@ which of course is the set
 \{ \lambda \xeof \C:
 \range{\linA - \lambda} \, \neq \, \overline{\range{\linA - \lambda} } \}.
 \]
-In opposite to the former given definition of $\sigma_c(\linA)$
-(see the paragraph on spectral theory),
+In opposite to the former given definition of $\sigma_c(\linA)$ (see section 6),
 this set may again contain elements $\lambda$,
 for which $\linA-\lambda$ is not injective.
 
@@ -3937,7 +3937,7 @@ $\pi$ is linear on $\hilH$.
 $\pi$ is bounded with $\norm{\pi} \leq 1$,
 hence $\pi \xeof \BO{\hilH}$.\\
 If $\setA_{\pi} := \pi(\hilH) \eq \{\0\}$, then $\norm{\pi} \eq 0$,
-else $\norm{\pi}=1$.
+else $\norm{\pi} \eq 1$.
 The only possible eigenvalues of $\pi$ are the real numbers $0$ and $1$.
 
 \item[4.]
@@ -4057,7 +4057,8 @@ let the complex measure $\mu_{x,y}$ be defined by
 \]
 Due to the symmetry of $\linP(\Omega)$,
 the derived measure
-$\mu_x(\Omega) := \mu_{x,x}(\Omega)$ for $\Omega \xeof \Borel{\R}$ is real-valued.
+$\mu_x(\Omega) := \mu_{x,x}(\Omega)$
+for $\Omega \xeof \Borel{\R}$ is real-valued.
 
 \item[2.]
 We next make sense of the expression $\int_{\R} f \, dP$
@@ -4077,7 +4078,8 @@ I_{0,\linP}:f \xto \int_{\R} f \, d\linP
 \]
 is a continuous linear mapping from the normed space
 $S(\R)$ consisting of simple functions
-to the Banach space $\BO{\hilH}$ with operator norm $\norm{I_{0,\linP}}=1$.
+to the Banach space $\BO{\hilH}$ with operator norm
+$\norm{I_{0,\linP}} \eq 1$.
 
 \item[3.]
 We shall continue with the integration
@@ -4163,6 +4165,7 @@ $f\:X \xto \C$ forms a Hilbert space with inner product
 If $m:X \xto \C$ is a measurable function,
 then the linear mapping $\linM_m$ defined by
 \[
+\linM_m:\;
 \begin{cases}[1.2]
 \quad \domain{\linM_m} & := \,
 \{\, f \xeof L^2(X): m \cdot f \xeof L^2(X)\,\}, \\
@@ -4542,8 +4545,8 @@ This theorem is of fundamental meaning in the investigation of eigenvalue
 problems on bounded domains {\wrt} formally self-adjoint 
 linear differential operators.
 
-\section{Evolution Equations Governed by Self-Adjoint Operators}
-%---------------------------------------------------------------
+\section{Evolution Equations and Self-Adjoint Operators}
+%-------------------------------------------------------
 The functional calculus for self-adjoint operators permits us to construct
 solutions for the homogeneous Cauchy problem of first and second order.
 For this we first have to generalize the concept of classical derivative
@@ -4734,141 +4737,64 @@ of the Cauchy problem for \eqref{ABSTRACT_SCHROEDINGER_EQUATION},
 where each operator $\linL_t$ for $t > 0$ is unitary.
 \end{theorem}
 
-%\input{PROOF_EXISTENCE_THEOREM_FOR_ABSTRACT_SCHROEDINGER_EQUATION}
-
-\section{Positive Self-Adjoint Operators and C$_0$-Semigroups}
-%-------------------------------------------------------------
+\paragraph{}
 There are strong relationships between the functional calculus
 for half-bounded self-adjoint operators
 and the generation of strongly continuous semigroups
-by maximal accretive operators-
+by maximal accretive operators.
 It is the aim of this section to elaborate the similarities
 between these approaches.
 
-\paragraph{}
-Given a Banach space $\banX$,
-a \textit{C$_0$-semigroup} or
-a \textit{strongly continuous semigroup of bounded linear operators}
-is an operator-valued mapping $\linS \: [0,\infty) \xto \BO{\banX}$,
-shortly denoted $\{\linS(t)\}_{t \geq 0}$
-and distinguished by the properties
-
-\begin{itemize}[leftmargin=30pt]
-\item[(G-1)]
-$\linS(t+s) \eq \linS(t) \circ \linS(s)$ for all $t,s \geq 0$
-(the \textit{semigroup property});
-
-\item[(G-2)]
-$\lim_{\,t \downarrow 0} \, \linS(t)\,x \eq x$ for all $x \xeof X$.
-\end{itemize}
-
-\subparagraph{}
-It follows from property (G-2),
-which is nothing but strong continuity from the right-hand side in $t \eq 0$,
-that $\linS(0)$ is the identity mapping in $\banX$.
-Notice also
-that the conditions (G-1) and (G-2) together
-imply continuity from the right of the semigroup even in every $t > 0$.
-In case of $\banX=\R$,
-semigroups share both properties
-with the family $\{\cal{E}(t)\}_{\, t \geq 0}$ of exponential functions
-\[
-\cal{E}(t) \: \lambda \mapsto e^{\lambda t} \quad \quad (\lambda \xeof \R),
-\]
-thus $\{\cal{E}(t)\}_{\, t \geq 0}$ serves as an elementary example
-of a strongly continuous semigroup.
-
-\paragraph{} % orbit maps
-By the \textit{orbit map} or \textit{trajectory} $\eta_x$ of a semigroup
-associated with a start element $x \xeof \banX$
-we mean the vector-valued mapping $\eta_x:[\,0,\infty) \xto \banX$
-given by $\eta_x(t) := S(t) \, x$.
-Due to condition (G-1),
-strong continuity of $\{\linS(t)\}_{t \geq 0}$
-implies continuity of the functions $\eta_x$.
-But $\eta_x$ is even differentiable under a very mild assumption:
-
-\begin{theorem}\label{RIGHT_DIFFERENTIABLE}
-Let $\{\linS(t)\}_{t \geq 0}$ be a C$_0$-semigroup.
-Then for each $x \xeof \banX$
-the mapping $\eta_x$ is differentiable in $(0,\infty)$
-\iff
-$\eta_x$ is right differentiable in $t \eq 0$.
-\end{theorem}
-
-\paragraph{} % infinitesimal generators
-Given a C$_0$-semigroup $\{\linS(t)\}_{t \geq 0}$,
-we define the \textit{infinitesimal generator}
-(briefly denoted the \textit{generator} of the semigroup)
-as a mapping $\linA \: \domain{\linA} \xsubset \banX \xto \banX$
-by means of its graph
-\[
-\Gamma_{\linA}
-\eqdef
-\{\,(x,y) \xeof X \xtimes X: \;
-y \= \lim_{\,h \downarrow 0} \, \frac{1}{h}(\linS(h)x-x) \exists \}.
-\]
-Hence the domain of definition $\domain{\linA}$ of $\linA$
-consists of those elements $x \xeof \banX$,
-for which the orbit map $\eta_x$ is differentiable from the right in $t \eq 0$.
-By theorem \ref{RIGHT_DIFFERENTIABLE},
-this is equivalent to
-$\domain{\linA} \eq \{\,x \xeof \banX: \eta_x \mbox{ is differentiable}\,\}$.
-It is easy to show that
-$\linA$ is linear,
-hence it is a linear operator acting in $\banX$.
-
 \paragraph{} % Stone's theorem for unitary groups
 In the following we indicate the relationship between self-adjoint operators
-and strongly continuous semigroups.
+and initary groups.
 
 \subparagraph{}
-Let $\{S(t)\}_{t \geq 0}$ be a strongly continuous semigroup.
-If one defines $\linU(t) := \linS(t)$ for $t \geq 0$ and $\linU(t) := \linS(-t)$ for $t < 0$,
-then a \textit{group} $\{U(t)\}_{t \xeof \R}$ of \textit{unitary} operators is defined,
+Let $\{S(t)\}_{t \geq 0}$ be a semigroup of unitary operators.
+If one defines $\linU(t) := \linS(t)$
+for $t \geq 0$ and $\linU(t) := \linS(-t)$ for $t < 0$,
+then $\{U(t)\}_{t \xeof \R}$ is an \textit{unitary} group of operators,
 which fulfills
-the property $\linU(s+t) \eq \linU(s) \circ \linU(t)$ for all $s,t \xeof \R$.
+$\linU(s+t) \eq \linU(s) \circ \linU(t)$ for all $s,t \xeof \R$.
 
-\subparagraph{}
+\paragraph{} %- Stone's theorem
 Reversely, 
 \textsc{Stone}\textit{'s theorem} claims
 that the infinitesimal generator of a unitary group is skew-adjoint:
 
 \begin{theorem}\label{STONE_THEOREM_FOR_UNITARY_GROUPS}
-Each unitary group $\{\linU_t\}_{t \xeof \R}$ in a Hilbert space
-is infinitesimally generated by a linear operator of type $i \linA$,
+Each unitary group $\{\linU(t)\}_{t \xeof \R}$ is infinitesimally generated
+by a linear operator of type $i \linA$,
 where $\linA$ is self-adjoint.
 \end{theorem}
 
-\paragraph{} % Positive Self-Adjoint Operators as Generators of Contraction Semigroups
+\paragraph{} % positive self-adjoint operators are generators
 We finally want to show that a positive self-adjoint operator is the generator
 of a contraction group.
-
-\subparagraph{}
 It should be clear that if $\linA$ is positive and self-adjoint,
 then it is m-accretive at the same time.
-Hence $\linA$ being positive and self-adjoint is the infinitesimal generator
-of a semigroup of contractions.
-Of course, the family $\{L_t\}_{t \geq 0}$ of spectral operators
+Hence $\linA$ is the infinitesimal generator of a semigroup of contractions.
+Of course,
+the family $\{L(t)\}_{t \geq 0}$ of spectral operators
 given by \eqref{SPECTRAL_OPERATOR_I} coincides with the semigroup
 $\{\linS(t)\}_{t \geq 0}$ generated by $\linA$.
-Thus the solution of the homogeneous Cauchy problem can be obtained either
-by the functional calculus for self-adjoint operators or by the generator
-theorem \ref{LUMER-PHILLIPS_THEOREM}.
+Thus the solution of the homogeneous Cauchy problem can be obtained
+either by the functional calculus for self-adjoint operators
+or by the Lumer-Phillips theorem.
 
 \newpage
 \thispagestyle{empty}
-\fancyhead[EC]{\small{\textsc{III. Self-Adjoint Realizations}}}
-\setcounter{section}{22}
+\fancyhead[EC]{\small{\textsc{III. Formally Self-Adjoint Differential Operators}}}
 %------------------------------------------------------------------------------%
 %                                   PART III                                   %
 %------------------------------------------------------------------------------%
 
-\part{Self-Adjoint Realizations of Differential Expressions}
+\part{Formally Self-Adjoint Differential Operators}
 %------------------------------------------------------------------------------%
-This final section contains applications of the theory
+\setcounter{section}{20}
+This final section contains applications of the abstract theory
 of self-adjoint operators to linear partial differential operators
-and the boundary and initial-value problems associated with them.
+defined in a domain $\G$ of an Euclidean space $\Rd$.
 
 \paragraph{} % examples of Hilbert spaces
 We first introduce the fundamental spaces of functions,
@@ -5446,8 +5372,8 @@ the definition of the Sobolev spaces $H^k(\G)$ shows
 that if $\DO_c$ is of order $k$,
 then $(\DO_c)_{min}$ has domain of definition $\HN{k}{\G}$.
 
-\section{Formally Self-Adjoint Differential Expressions}
-%-------------------------------------------------------
+\section{Formally Self-Adjoint Expressions}
+%------------------------------------------
 It is often useful to combine the study of a linear differential operator
 with that of the so-called \textit{formally adjoint} operator.
 Let $C^m(\G)$ be the linear space
@@ -5711,7 +5637,7 @@ This operator models a vibrating string
 being fixed at the endpoints of a finite interval $[a,b]$.
 
 \subparagraph{}
-The corresponding Dirichlet form reads as
+The corresponding \textit{Dirichlet form} reads as
 \[
 \DF_{\DO_{SL}}(u,v) \=
 \int_a^b \,
@@ -5833,59 +5759,6 @@ in various domains:
 
 \begin{itemize}[leftmargin=5mm,itemsep=3pt]
 \item[1.]
-\textit{Laplacian in $\Rd$}.
-Let $\G$ be the entire Euclidean space $\Rd$.
-The analysis of the Laplacian will be as easy as for the momentum operator
-in this case.
-Since the operator $-\Delta$ is unitarily equivalent to
-the multiplication operator $M_{-\Delta}$ generated by the function
-\[
-m_2:(x_1,\ldots,x_n) \mapsto (x_1^2 + \ldots + x_n^2), \quad x \xeof \Rd
-\]
-and the operator $M_{m_2}$ is real-valued and self-adjoint,
-it follows
-that the operator $-\Delta$ with domain of definition $H^2(\Rd)$
-must be self-adjoint,
-too.
-The spectrum of $-\Delta$ is that of the operator $M_{m_2}$,
-that is,
-it is purely continuous with $\sigma_c(-\Delta) \eq [0,\infty)$.
-Moreover,
-since $-\Delta$ with domain of definition $H^2(\Rd)$
-is the closure of $-\Delta$ with domain of definition $C_c^{\infty}(\Rd)$, 
-the operator $-\Delta$ with domain of definition $C_c^{\infty}(\Rd)$ is
-essentially self-adjoint on the Hilbert space $L^2(\Rd)$.
-
-\subparagraph{}
-The energetic norm of the Laplacian for a function
-$\phi \xeof \domain{-\Delta_F}$ is given by the formula
-\[
-\norm{\phi}_{-\Delta} \eqdef
-\int_{\Rd} \abs{\phi} ^2 dx 
-\, + \,
-\sum_{i=1}^n \, \int_{\Rd} \frac{\partial \phi}{\partial x_i} \, dx.
-\] 
-Since it is the well-known Sobolev norm $\abs{\phi} _1$,
-the domain of definition $\domain{-\Delta_F}$ is the Sobolev space $H_0^1(\Rd)$,
-which in case of $\G \eq \Rd$ is identical to the space $H^1(\Rd)$.
-
-\subparagraph{}
-The domain of definition of the adjoint operator $-\Delta^*$ is the subspace
-\[
-\domain{-\Delta^*} \= \set{f \xeof L^2(\Rd)}{-\Delta f \xeof L^2(\Rd)},
-\]
-which is equal to the space $H^2(\Rd)$ itself.
-Recall
-that a half-bounded operator $\linA$ is self-adjoint on the domain
-$\domain{\linA^*} \cap \domain{T_F}$,
-so we conclude
-that the Laplacian must be self-adjoint on the domain
-\[
-\domain{-\Delta_F} \= H^2(\Rd) \cap H_0^1(\Rd) \= H^2(\Rd)
-\]
-in compliance with the statement above.
-
-\item[2.]
 \textit{Dirichlet-Laplacian}.
 Let $\G \xsubset \Rd$ be a \textit{bounded} domain.
 Consider the Laplacian $-\Delta$ with domain
@@ -5947,7 +5820,7 @@ that $0$ does not belong to the spectrum,
 so $\linA_D$ is invertible,
 and the inverse operator $\linA_D^{-1}$ is bounded.
 
-\item[3.]
+\item[2.]
 \textit{The Neumann-Laplacian}.
 Let $\G \xsubset \Rd$ be a domain with $C^1$-boundary $\partial \G$,
 let $\hilH$ be the Hilbert space $\Lh$ and let the operator $\linA_N$
@@ -5967,6 +5840,60 @@ In distinction to the Dirichlet-Laplacian,
 the Neumann-Laplacian has $0$ as an eigenvalue,
 and all constant functions in $\domain{\linA_N}$
 are corresponding eigenfunctions.
+
+\item[3.]
+\textit{Laplacian in $\Rd$}.
+Let $\G$ be the entire Euclidean space $\Rd$.
+The analysis of the Laplacian will be as easy as for the momentum operator
+in this case.
+Since the operator $-\Delta$ is unitarily equivalent to
+the multiplication operator $M_{-\Delta}$ generated by the function
+\[
+m_2:(x_1,\ldots,x_n) \mapsto (x_1^2 + \ldots + x_n^2), \quad x \xeof \Rd
+\]
+and the operator $M_{m_2}$ is real-valued and self-adjoint,
+it follows
+that the operator $-\Delta$ with domain of definition $H^2(\Rd)$
+must be self-adjoint,
+too.
+The spectrum of $-\Delta$ is that of the operator $M_{m_2}$,
+that is,
+it is purely continuous with $\sigma_c(-\Delta) \eq [0,\infty)$.
+
+\subparagraph{}
+Moreover,
+since $-\Delta$ with domain of definition $H^2(\Rd)$
+is the closure of $-\Delta$ with domain of definition $C_c^{\infty}(\Rd)$, 
+the operator $-\Delta$ with domain of definition $C_c^{\infty}(\Rd)$ is
+essentially self-adjoint in $L^2(\Rd)$.
+
+\subparagraph{}
+The energetic norm of the Laplacian for a function
+$u \xeof \domain{-\Delta_F}$ is given by the formula
+\[
+\norm{u}_{-\Delta} \eqdef
+\int_{\,\Rd} \abs{u} ^2 dx 
+\+
+\sum_{i=1}^n \, \int_{\,\Rd} \frac{\partial u}{\partial x_i} \, dx.
+\] 
+Since it is the well-known Sobolev norm $\abs{u} _1$,
+the domain of definition $\domain{-\Delta_F}$ is the Sobolev space $H_0^1(\Rd)$,
+which in case of $\G \eq \Rd$ is identical to the space $H^1(\Rd)$.
+
+\subparagraph{}
+The domain of definition of the adjoint operator $-\Delta^*$ is the subspace
+\[
+\domain{-\Delta^*} \= \{u \xeof L^2(\Rd) \: -\Delta u \xeof L^2(\Rd)\},
+\]
+which is equal to the space $H^2(\Rd)$ itself.
+Since an abstract half-bounded operator $\linA$ is self-adjoint
+on the domain of definition $\domain{\linA^*} \cap \domain{T_F}$,
+we conclude
+that the Laplacian with
+\[
+\domain{-\Delta_F} \= H^2(\Rd) \cap H_0^1(\Rd) \= H^2(\Rd)
+\]
+is self-adjoint in compliance with the statement above.
 \end{itemize}
 
 \section{{\SCHROEDINGER} Operators}
@@ -6120,7 +6047,7 @@ c \sum_{\abs{\alpha} =m} \zeta^{2 \alpha}.
 \paragraph{}
 Elliptic operators are usually considered under the following assumptions:
 
-\begin{itemize}[leftmargin=4mm]
+\begin{itemize}[leftmargin=28pt,itemsep=2pt]
 \item[(E-1)]
 The functions $a_{\alpha}$ are real-valued for $\abs{\alpha} \eq 2m$,
 and either $a(x,\zeta)< 0$ or $a(x,\zeta) > 0$ holds for all $x \xeof \G$
@@ -6146,7 +6073,7 @@ coefficient functions can be written in divergence form.
 \end{itemize}
 
 \subparagraph{}
-As for the differential operators mentioned in the previous sections,
+As already mentioned for differential operators,
 a formally self-adjoint and uniformly strongly elliptic differential operator
 $\DO$ causes a symmetric and quasi-coercive sesquilinear form
 defined on the space $\HN{m}{\G} \xtimes \HN{m}{\G}$,
