@@ -1521,9 +1521,19 @@ the densely defined linear operator
 $\linA \: \domain{\linA} \xsubset \hilH \xto \hilH$
 is called \textit{normal},
 if $\linA \, \linA^* \eq \linA^* \, \linA$ in the sense of section 2.
+With respect to this concept,
+the subsequent statements are equivalent:
+
+\begin{itemize}[leftmargin=9mm]
+\item[1.] $\linA$ is normal;
+\item[2.] $\linA^*$ is normal;
+\item[3.] $\domain{\linA} \eq \domain{\linA^*}$ and
+          $\norm{\linA \,x} \eq \norm{\linA^* x}$
+          for each $x \xeof \domain{\linA}$.
+\end{itemize}
 
 \subparagraph{} %- examples of normal operators
-Let us consider some special cases of operators in Hilbert space,
+Let us consider some special cases of normal operators in Hilbert space,
 wich are defined by means of the adjoint.
 A densely defined linear operator $\linA$ acting in $\hilH$ is called
 
@@ -1541,10 +1551,9 @@ and $\linA^{-1} \eq \linA^*$.
 \end{itemize}
 
 \subparagraph{}
-It should be clear
-that every self-adjoint or skew-adjoint or unitary operator is normal.
+Every self-adjoint or skew-adjoint or unitary operator is normal.
 Symmetric and self-adjoint operators and their spectral theory
-will be discussed more in detail in sections 7 and 8.
+will be discussed more in detail in the sections 6 and 7.
 
 %------------------------------------------------------------------------------%
 \section{Resolvent and Spectrum}                                               %
