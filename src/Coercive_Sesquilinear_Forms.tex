@@ -3,7 +3,7 @@
 %------------------------------------------------------------------------------%
 % File  : Coercive_Sesquilinear_Forms.tex                                      %
 % Author: Klaus Hoeflinger, Beethovenstrasse 11, D-73117 Wangen                %
-% Email : khoeflinger@t-online.de                                              %
+% Email  khoeflinger@t-online.de                                              %
 %------------------------------------------------------------------------------%
 
 %------------------------------------------------------------------------------%
@@ -71,7 +71,8 @@
 %------------------------------------------------------------------------------%
 Our aim in this text
 is to present the general theory of coercive sesquilinear forms
-and its applications to stationary and evolutional linear equations.
+and its applications to linear partial differential operators
+and the stationary and evolutional equations associated with them.
 Sesquilinear forms are mostly efficient
 when studying abstract problems in the Hilbert space setting.
 
@@ -79,14 +80,14 @@ when studying abstract problems in the Hilbert space setting.
 \section{Generalities}                                                         %
 %------------------------------------------------------------------------------%
 By a \textit{sesquilinear form} defined in complex linear space $\vecV$
-is meant a mapping $\sql\:\vecV \xtimes \vecV \xto \C$,
+is meant a mapping $\sql \: \vecV \xtimes \vecV \xto \C$,
 which is linear in the first and conjugate linear in the second argument,
 that is,
 for all $x,y,z \xeof \vecV$ and $\lambda,\mu \xeof \C$ the computation rules
 \[
 \begin{cases}[1.2]
-\quad \sql(x+y,z) \= \sql(x,z) \, + \, \sql(y,z) \\
-\quad \sql(x,y+z) \= \sql(x,y) \, + \, \sql(x,z) \\
+\quad \sql(x+y,z) \= \sql(x,z) \+ \sql(y,z) \\
+\quad \sql(x,y+z) \= \sql(x,y) \+ \sql(x,z) \\
 \quad \sql(\lambda x,\mu y) \= \lambda \overline{\mu} \, \sql(x,y) \\
 \end{cases}
 \]
@@ -96,38 +97,38 @@ however,
 then $\sql$ is assumed to be linear also in the second argument,
 so it becomes into a \textit{bilinear form} in this case.
 
-\subparagraph*{} %- quadratic form
+\subparagraph{} %- quadratic form
 The mapping $x \xeof \vecV \mapsto \sql[x] := \sql(x,x) \xeof \C$ is called
 the \textit{quadratic form} of $\sql$.
 Notice that all values $\sql(x,y)$ can be recovered
 from the values $\sql[x]$ and $\sql[y]$ by certain polarization formulas.
 
-\paragraph*{} %- representation operators
+\paragraph{} %- representation operators
 A sesquilinear form $\sql$ may also be regarded
-as a linear mapping $\repA\:\vecV \xto \vecV_a^{\#}$,
+as a linear mapping $\repA \: \vecV \xto \vecV_a^{\#}$,
 where $\vecV_a^{\#}$ is the (algebraic) conjugate space of $\vecV$,
 that is,
-the linear space of conjugate linear functionals $\phi\:\vecV \xto \C$.
+the linear space of conjugate linear functionals $f \: \vecV \xto \C$.
 More precisely,
 given a sesquilinear form $\sql$,
 each element $x \xeof \vecV$ gives rise to a conjugate linear functional
-$\phi_x\:\vecV \xto \C$,
-defined by $\phi_x(y) := \sql(x,y)$ for $y \xeof \vecV$.
+$f_x \: \vecV \xto \C$,
+defined by $f_x(y) := \sql(x,y)$ for $y \xeof \vecV$.
 Then the mapping
 \[
 \repA: \;
 \begin{cases}[1.2]
-\quad \repA\:V \xto V^{\#},\\
-\quad \repA \, x := \phi_x \quad (x \xeof \vecV)
+\quad \repA \: \vecV \xto \vecV^{\#},\\
+\quad \repA \, x := f_x \quad (x \xeof \vecV)
 \end{cases}
 \]
 proves to be linear and is said to be the \textit{form operator}
 or the \textit{representation operator} associated with $\sql$.
 
-\subparagraph*{}
+\subparagraph{}
 Reversely,
-for any linear operator $\cal{A}\:\vecV \xto \vecV_a^{\#}$,
-there is a sesqui\-linear form $\sql\:\vecV \xtimes \vecV \xto \F$
+for any linear operator $\cal{A} \: \vecV \xto \vecV_a^{\#}$,
+there is a sesqui\-linear form $\sql \: \vecV \xtimes \vecV \xto \F$
 such that $\sql(x,y) \eq (\cal{A} \, x) y$ for $x,y \xeof \vecV$.
 Hence sesquilinear forms acting on a complex linear space $\vecV$
 appear in a one-to-one correspondence to linear mappings
@@ -139,11 +140,11 @@ and $\cal{A}$ is the associated mapping
 from $\vecV$ to the adjoint space $\vecV^{\#}$.
 
 %------------------------------------------------------------------------------%
-\section{Continuous and Coercive Forms}                                        %
+\section{Coercive Sesquilinear Forms}                                          %
 %------------------------------------------------------------------------------%
 From now on we assume that $\vecV$ is a \textit{normed} linear space
 with underlying field $\C$.
-Then any sesquilinear form $\sql\:\vecV \xtimes \vecV \xto \C$
+Then any sesquilinear form $\sql \: \vecV \xtimes \vecV \xto \C$
 is called \textit{bounded},
 if there is $\Theta > 0$ such that
 \[
@@ -154,40 +155,143 @@ Due to the \textit{uniform boundedness principle},
 this property is equivalent to say
 that $\sql$ is continuous on the space $\vecV \xtimes \vecV$.
 
-\subparagraph*{} %- representation of continuous forms
+\subparagraph{} %- representation of continuous forms
 The prototypical example of a continuous form is
-the inner product in a complex Hilbert space $\hilH$,
+the inner product in a complex Hilbert space $\vecV$,
 where boundedness is ensured by the \textsc{Cauchy-Schwarz} inequality
 $\abs{ \scalar{x}{y} } \leq \norm{x} \cdot \norm{y}$.
 
-\subparagraph*{}
+\paragraph{} %- conjugate spaces
+Remember that the \textit{conjugate space} $\banX^*$
+of a normed $\F$-linear space $\banX$
+consists of all \textit{continuous} (anti)linear functionals
+$f \: \banX \xto \F$,
+depending whether $\F \eq \C$ or $\F \eq \R$.
+In the complex case we have $f(\lambda x) \eq \overline{\lambda} f(x)$
+for $\lambda \xeof \C$,
+whereas in the real case $f(\lambda x) \eq \lambda f(x)$ holds
+for $\lambda \xeof \R$.
+It is well-known that $\banX^*$ is a Banach space with operator norm
+\begin{equation}\label{NORM_OF_FUNCTIONAL}
+\norm{f} \eqdef
+\sup_{x \xeof \banX, \, \norm{x}=1} \, \abs{f(x)}
+\quad \quad (f \xeof \banX^*).
+\end{equation}
+
+\subparagraph{}
+Let $\vecV$ be a real or complex Hilbert space.
+Due to the properties of an inner product,
+each $x \xeof \vecV$ gives rise to a continuous (anti)linear functional
+$f_x \xeof \vecV_a^*$ according to
+\[
+f_x(y) := \scalar{x}{y} \quad (y \xeof \vecV).
+\]
+The mapping $\Phi \: \vecV \xto \vecV^*$ defined by $x \mapsto f_x$
+is called the \textit{Riesz map} of $\vecV$.
+It is linear on $\vecV$,
+and since the inner product is positive definite,
+it is even injective.
+
+\subparagraph{} %- Riesz's representation theorem
+\textsc{Riesz}\textit{'s representation theorem} claims
+that this map is actually surjective,
+so there is a canonical correspondence
+between the elements of $\vecV$ and those of the conjugate space $\vecV_a^*$:
+
+\begin{theorem}\label{RIESZ_REPRESENTATION_THEOREM}
+The mapping $\Phi \: \vecV \xto \vecV_a^*$ is bijective and norm-preserving,
+that is,
+$\norm{\Phi(x)} \eq \norm{x}$ for all $x \xeof \vecV$.
+\end{theorem}
+
+\subparagraph{}
+This theorem implies that
+to each $f \xeof \vecV_a^*$ there is exactly one $x_f \xeof \vecV$
+such that the equation
+\begin{equation}\label{RIESZ_EQUATION}
+\scalar{x_f}{y} = f(y)
+\end{equation}
+is valid for all $y \xeof \vecV$.
+
+\Proof of theorem \ref{RIESZ_REPRESENTATION_THEOREM}:
+To prove the uniqueness of $x_f$,
+let $x'_f$ be a further element fulfilling \eqref{RIESZ_EQUATION}.
+Then $\scalar{x_f - x'_f}{y} \eq 0$ for all $y \in \vecV$
+and especially for $y \eq x_f - x'_f$,
+which implies $\lVert x_f - x'_f \rVert \eq 0$ and consequently $x'_f \eq x_f$.
+
+To show the existence of an element $x_f$,
+first notice that if $f \eq 0$ then $x_f \eq 0$ can be chosen.
+If $f \neq 0$, however,
+the kernel $\kernel{f} := \{\, x \in \vecV: f(x) \eq 0 \,\}$ forms
+a closed subspace of $\vecV$.
+Let $U := \kernel{f} ^{\bot}$ be its orthogonal complement,
+which must be different form the null space: $U \neq \{ 0 \}$.
+If $w_0 \in U$ is an element with $\norm{w_0} \eq 1$,
+then $f(w_0) \neq 0$ and $f(\lambda w_0) \eq \lambda f(w_0)$
+for every $\lambda \in \C$.
+Since $f\:[w_0] \xto \C$ is surjective,
+the mapping $f$ forms a vector space isomorphism between $[w_0]$ and $\C$.
+But the homomorphism theorem implies
+that $f$ is also an isomorphism between the space $\C$
+and the quotient space $\vecV \, / \, \kernel{f}$,
+which implies that $U$ is one-dimensional.
+
+Define $x_f := f(w_0) \cdot w_0$.
+Then for arbitrary $z \eq \mu w_0 \in U$ we compute
+\[
+\scalar{x_f}{z} =
+\scalar{f(w_0) \cdot w_0}{\mu w_0} =
+f(w_0) \mu \scalar{w_0}{w_0} =
+f(\mu w_0) = f(z).
+\]
+On the other hand,
+if $z \in \kernel{f}$,
+then $\scalar{x_f}{z} \eq 0 \eq f(z)$
+and \eqref{RIESZ_EQUATION} is also valid.
+We finally have shown that \eqref{RIESZ_EQUATION} holds for $z \in U$
+and $z \in U^{\bot} \eq \kernel{f}$,
+so \eqref{RIESZ_EQUATION} is valid
+for any vector $z \in \vecV \eq U \oplus U^{\bot}$.
+\qed
+
+\subparagraph{}
+The Riesz map also gives rise to introduce an inner product
+on the conjugate space $\vecV_a^*$ by means of
+\[
+\scalar{f}{g} \eqdef \scalar{\Phi^{-1}(f)}{\Phi^{-1}(g)\,}
+\quad \quad (f,g \xeof \vecV_a^*),
+\]
+hence it is not only norm-preserving, but also \textit{isometric}.
+
+\paragraph{} %- representation theorem for continuous sesquilinear forms
 Moreover,
-for each continuous sesquilinear form $\sql$ on $\hilH$
-there is a bounded linear operator $\linB_{\sql}\:\hilH \xto \hilH$
+for each continuous sesquilinear form $\sql$ on $\vecV$
+there is a bounded linear operator $\linB_{\sql} \: \vecV \xto \vecV$
 such that
 \begin{equation}\label{FORM_REPRESENTATION}
-\sql(x,y) \= \scalar{\linB_{\sql} x}{y} \qfa x,y \xeof \hilH,
+\sql(x,y) \= \scalar{\linB_{\sql} x}{y} \qfa x,y \xeof \vecV,
 \end{equation}
 which is a representation for the form $\sql$.
 In fact,
-if $x \xeof \hilH$ is fixed,
-then the mapping $\sql(x,\cdot)\:\hilH \xto \C$
-causes a continuous antilinear functional $\phi_x \xeof \hilH_a^*$,
+if $x \xeof \vecV$ is fixed,
+then the mapping $\sql(x,\cdot) \: \vecV \xto \C$
+causes a continuous antilinear functional $f_x \xeof \vecV_a^*$,
 and by \textsc{Riesz}'s representation theorem
-there is $\tilde{x} \xeof \hilH$ such that
-$\phi_x(y) \eq \scalar{\tilde{x}}{y}$ for all $y \xeof \hilH$.
-This suggests to define $\linB_{\sql} x := \tilde{x}$ for every $x \xeof \hilH$.
-If \eqref{FORM_REPRESENTATION} holds for some operator $\linB \xeof \BO{\hilH}$,
+there is $\tilde{x} \xeof \vecV$ such that
+$f_x(y) \eq \scalar{\tilde{x}}{y}$ for all $y \xeof \vecV$.
+This suggests to define $\linB_{\sql} x := \tilde{x}$ for every $x \xeof \vecV$.
+If \eqref{FORM_REPRESENTATION} holds for some operator $\linB \xeof \BO{\vecV}$,
 then the form $\sql$ is said to be represented by $\linB$.
 
-\subparagraph*{} %- coercive sesquilinear forms
+\subparagraph{} %- coercive sesquilinear forms
 Finally,
-any continuous sesquilinear form $\sql\:\hilH \xtimes \hilH \xto \C$
+any continuous sesquilinear form $\sql \: \vecV \xtimes \vecV \xto \C$
 is called \textit{coercive}
 if there is $\theta > 0$ such that
 \begin{equation}\label{COERCIVITY_PROPERTY}
 \re \, \sql(x,x) \, \geq \theta \norm{x}^2
-\qfa x \xeof \hilH.
+\qfa x \xeof \vecV.
 \end{equation}
 The estimate \eqref{COERCIVITY_PROPERTY} especially implies the validness of
 \[
@@ -197,54 +301,56 @@ The estimate \eqref{COERCIVITY_PROPERTY} especially implies the validness of
 \re \sql(x,x)                    \, \geq \,
 \theta \norm{x}^2
 \]
-for all $x \xeof \hilH$.
+for all $x \xeof \vecV$.
 Hence the representation operator $\linB_{\sql}$ is bounded below
 with lower bound $\theta$,
 and we may conclude by the fundamental \textit{bounded-below theorem}
 that it is injective and the range $\range{\linB_{\sql}}$
-forms a closed linear subspace in $\hilH$.
+forms a closed linear subspace in $\vecV$.
 
-%------------------------------------------------------------------------------%
-\section{The Variational Approach}                                             %
-%------------------------------------------------------------------------------%
+\paragraph{} %- coercive forms
 Coercivity of a sesquilinear form $\sql$ is of great interest {\wrt}
 the solvability of the so-called \textit{variational problem},
 which may be formulated as follows:
-given a continuous and conjugate linear functional $\phi \xeof \vecV_a^*$,
+given a continuous and conjugate linear functional $f \xeof \vecV_a^*$,
 it is to find $x \xeof \vecV$ such that
 \begin{equation}\label{VARIATIONAL_EQUATION}
-\sql(x,y) \= \phi(y) \qfa y \xeof \vecV.
+\sql(x,y) \= f(y) \qfa y \xeof \vecV.
 \end{equation}
 
-\subparagraph*{} %- Lax-Milgram theorem
+\subparagraph{} %- Lax-Milgram theorem
 The \textsc{Lax-Milgram} \textit{theorem} is of outstanding meaning
 in applied functional analysis
 and ensures well-posedness of the variational problem
-for any right-hand side $\phi \xeof \vecV_a^*$:
+for any right-hand side $f \xeof \vecV_a^*$:
 
 \begin{theorem}\label{LAX-MILGRAM_THEOREM}
-If $\sql\:\vecV \xtimes \vecV \xto \C$ is bounded and coercive,
-then for each $\phi \xeof \vecV_a^*$
+If $\sql \: \vecV \xtimes \vecV \xto \C$ is bounded and coercive,
+then for each $f \xeof \vecV_a^*$
 the equation \eqref{VARIATIONAL_EQUATION} owns exactly
-one solution $x_{\phi} \xeof \vecV$.
+one solution $x_f \xeof \vecV$.
 In addition,
-$\norm{\,x_{\phi}\,} \leq \theta^{-1} \norm{\phi}$ holds.
+$\norm{x_f} \leq \theta^{-1} \norm{f}$ holds.
 \end{theorem}
 
-\subparagraph*{}
+\subparagraph{}
 In other words,
 if $\sql$ is bounded and coercive,
-then the form operator $\repA\: \vecV \xto \vecV_a^*$ is bjective.
+then the form operator $\repA \: \vecV \xto \vecV_a^*$ is bjective.
 The bounded inverse theorem implies
 that the inverse operator $\repA^{-1}$ is bounded,
 too,
-so the solution $x_{\phi}$ of \eqref{VARIATIONAL_EQUATION}
-depends continuously on $\phi$.
+so the solution $x_f$ of \eqref{VARIATIONAL_EQUATION}
+depends continuously on $f$.
 
-\begin{comment}
-\subparagraph*{}
+\subparagraph{}
 The proof of theorem \ref{LAX-MILGRAM_THEOREM} is based on the fact
-that the representation operator $\linB_{\sql}$ of $\sql$ is bounded below.
+that the representation operator $\linB_{\sql}$ of $\sql$ is bounded below,
+that is,
+there is $\Theta > 0$ such that
+\[
+\norm{x} \leq  \Theta \norm{\linB_{\sql} x} \fa x \xeof \vecV.
+\]
 
 \Proof:
 Since $\linB_{\sql}$ is bounded below,
@@ -254,25 +360,22 @@ If $z \xeof \range{\linB_{\sql}}^{\bot}$,
 then for $\linB_{\sql} z \xeof \range{\linB_{\sql}} $ we have
 \[
 0 \=
-\scalar{\linB_{\sql} z}{z}
-\=
-\sql(z,z)
-\, \geq \,
-\theta \norm{z}^2
-\, \geq \, 0,
+\scalar{\linB_{\sql} z}{z} \=
+\sql(z,z) \, \geq \,
+\theta \norm{z}^2 \, \geq \, 0,
 \]
-which implies $z \eq 0$ and therefore $\overline{\range{\linB_{\sql}} } \eq \vecV$.
+which implies $z \eq 0$ and
+therefore $\overline{\range{\linB_{\sql}} } \eq \vecV$.
 But $\range{\linB_{\sql}}$ is closed,
 so $\range{\linB_{\sql}} \eq \vecV$.
 Finally,
 the inequality $\norm{x_f} \leq \theta^{-1} \norm{f}$
 follows from the fact that $\norm{\linB_{\sql}^{-1}} \leq \theta^{-1}$.
 \qed
-\end{comment}
 
-\paragraph*{} %- operator version of the \textsc{Lax-Milgram} theorem
+\paragraph{} %- operator version of the \textsc{Lax-Milgram} theorem
 There is also an \textit{operator version} of theorem \ref{LAX-MILGRAM_THEOREM}.
-Let $\linA\:\vecV \xto \vecV$ be linear and bounded.
+Let $\linA \: \vecV \xto \vecV$ be linear and bounded.
 We shall denote $\linA$ \textit{coercive} if
 \[
 \re \scalar{\linA x}{x} \, > \, \theta \norm{x}^2
@@ -297,8 +400,8 @@ we assume that
 
 \begin{itemize}[leftmargin=9mm]
 \item[(T-1)]
-there is a linear mapping $\iota_1\:\vecV \xto \hilH$
-such that $\overline{\range{\iota_1} }  \eq \hilH$;
+there is a linear mapping $\iota_1 \: \vecV \xto \hilH$
+such that $\overline{\range{\iota_1} } \eq \hilH$;
 
 \item[(T-2)]
 there is $c>0$ such that
@@ -308,13 +411,13 @@ $\norm{\iota_1 v}_{\hilH} \leq c \norm{v}_{\vecV}$ for all $v \xeof \vecV$.
 By means of the embedding $\iota_1$,
 one can also think of $\vecV$ as a dense linear subspace in the space $\hilH$.
 
-\subparagraph*{} %- Gelfand triples
-Each Hilbert pair $(\vecV,\hilH)$ with embedding $\iota\:\vecV \xto \hilH$
+\subparagraph{} %- Gelfand triples
+Each Hilbert pair $(\vecV,\hilH)$ with embedding $\iota \: \vecV \xto \hilH$
 gives rise to introduce the \textit{transposed pair} $(\hilH_a^*,\vecV_a^*)$,
 where the conjugate space $\hilH_a^*$
 can be seen as continuously and densely embedded
 into the conjugate space $\vecV_a^*$
-by a further embedding $\iota_2\:\hilH_a^* \xto \vecV_a^*$.
+by a further embedding $\iota_2 \: \hilH_a^* \xto \vecV_a^*$.
 Then,
 by identifying the spaces $\hilH$ and $\hilH_a^*$ via the \textsc{Riesz} map,
 combining both Hilbert pairs leads to the triple
@@ -327,7 +430,7 @@ an \textit{evolution triple} or a \textit{rigged Hilbert space}.
 The center space $\hilH$ is often denoted
 the \textit{pivot space} of \eqref{GELFAND_TRIPLE}.
 
-\subparagraph*{}
+\subparagraph{}
 Gelfand triples own a remarkable property.
 Let $(\,\cdot\,,\,\cdot\,)$ and $\scalar{\,\cdot\,}{\,\cdot\,}$
 be the inner products in $\vecV$ and $\hilH$,
@@ -338,7 +441,7 @@ $f_x := \iota_2 \, x \xeof \vecV_a^*$ to any element $v \xeof \vecV$
 is represented by the inner product of $x$ and $v$ in $\hilH$,
 {\ie} $f_x(v) \eq \scalar{x}{\iota_1 \, v}$ holds for all $v \xeof \vecV$.
 
-\subsubsection*{} %- form operators
+\subsubsection{} %- form operators
 %----------------------------------
 The presented theory of coercive sesquilinear forms in a Hilbert space $\vecV$
 is often not sufficent for applications.
@@ -352,20 +455,20 @@ we try to make a form $\sql$ coercive
 by adding an additional term,
 which is just a multiplicity of the inner product in $\hilH$.
 
-\subparagraph*{}
+\subparagraph{}
 Indeed,
-if $\sql\:\vecV \xtimes \vecV \xto \C$ is continuous
+if $\sql \: \vecV \xtimes \vecV \xto \C$ is continuous
 and the slightly modified form
 \[
 \sql_{\lambda}(u,v) \eqdef
-\sql(u,v) \, + \, \lambda \scalar{\iota_1 u}{\iota_1 v}\, \quad
+\sql(u,v) \+ \lambda \scalar{\iota_1 u}{\iota_1 v}\, \quad
 (u,v \xeof \vecV)
 \]
 is coercive for some $\lambda \xeof \R$,
 that is,
 there is $\theta > 0$ such that
 \begin{equation}\label{QUASI_COERCIVE}
-\re \sql(u,u)  \, + \,
+\re \sql(u,u)  \+
 \lambda \norm{\iota_1u}_{\hilH}^2 \, \geq \, \theta \norm{u}_{\vecV}^2
 \quad (u \xeof \vecV),
 \end{equation}
@@ -377,21 +480,21 @@ It should be clear that
 if $\sql_{\lambda_0}$ is coercive for some $\lambda_0 \xeof \R$,
 then $\sql_{\lambda}$ is so for $\lambda > \lambda_0$.
 
-\paragraph*{} %- the operator associated with a quasi-coercive form
+\paragraph{} %- the operator associated with a quasi-coercive form
 Quasi-coercive sesquilinear forms are often used
 to define densely defined and closed linear operators
 acting in the pivot space $\hilH$ of a given Gelfand triple.
 
-\subparagraph*{}
+\subparagraph{}
 Let $\sql$ be a sesquilinear form defined on a Hilbert space $\vecV$,
 which is the left hand side of a Gelfand triple $(\vecV,\hilH,\vecV_a^*)$
 with continuous embeddings
-$\iota_1\:\vecV \xto \hilH$ and
-$\iota_2\:\hilH \xto \vecV_a^*$.
+$\iota_1 \: \vecV \xto \hilH$ and
+$\iota_2 \: \hilH \xto \vecV_a^*$.
 It is our aim to introduce a linear operator $\linA_{\sql}$
 with domain space $\hilH$ and range space $\hilH$.
 This will be done by restricting the form operator
-$\repA\:\vecV \xto \vecV_a^*$ associated with $\sql$
+$\repA \: \vecV \xto \vecV_a^*$ associated with $\sql$
 to those elements $u \xeof \vecV$,
 for which $\repA \, u \xeof \hilH$.
 Indeed,
@@ -400,10 +503,10 @@ of those elements $u \xeof \vecV$,
 for which $\repA \, u \xeof \iota_2(\hilH) \subset \vecV_a^*$ holds,
 briefly denoted
 \[
-\domain{\linA_{\sql}} \eqdef \{ \, u \xeof \vecV: \repA \, u \xeof \hilH \, \}.
+\domain{\linA_{\sql}} \eqdef \{u \xeof \vecV \: \repA \, u \xeof \hilH \}.
 \]
 
-\subparagraph*{}
+\subparagraph{}
 Clearly,
 the set $\domain{\linA_{\sql}}$ can be regarded as a linear subspace
 of $\hilH$ by means of the embedding $\iota_1$.
@@ -418,7 +521,7 @@ the \textit{variational operator} derived from $\sql$.
 Another phrase is to say that
 the operator $\linA_{\sql}$ is the \textit{part of $\repA$ in $\hilH$}.
 
-\paragraph*{} %- main theorem on quasi-coercive forms
+\paragraph{} %- main theorem on quasi-coercive forms
 The following theorem collects a couple of nice properties 
 of the operator $\linA_{\sql}$
 associated with a continuous and quasi-coercive form $\sql$.
@@ -451,14 +554,13 @@ The operator $\linA_{\sql} + \lambda$ is sectorial.
 \end{itemize}
 \end{theorem}
 
-\begin{comment}
-\subparagraph*{}
+\subparagraph{}
 To prove that $\linA_{\sql}$ is closed,
 let $\{x_n\}_{n \xeof \N}$ be a sequence in $\domain{\linA_{\sql}}$
 with limit element $x \xeof \hilH$
 and $(\linA_{\sql} x_n$ be the sequence mapped by $\linA_{\sql}$
 with limit element $y \xeof \hilH$.
-It is to show that $x \xeof \domain{\linA_{\sql}}$ and $\linA_{\sql} x=y$.
+It is to show that $x \xeof \domain{\linA_{\sql}}$ and $\linA_{\sql} x \eq y$.
 Let $\abs{x} $ and $\norm{x}$ be the norms in $\vecV$ and $\hilH$,
 respectively.
 Clearly,
@@ -487,31 +589,31 @@ Since $x$ belongs to $\hilH$ and $\domain{\linA_{\sql}}$ is closed,
 the element $(\linA_{\sql}+\lambda)^{-1} x$
 belongs to $\domain{\linA_{\sql}}$ with $\linA_{\sql} x \eq y$.
 
-\subparagraph*{}
+\subparagraph{}
 To prove that $\domain{\linA_{\sql}}$ is dense in $\hilH$,
 suppose that $y \xeof \hilH$ fulfills $\scalar{x}{y} \eq 0$
 for all $x \xeof \domain{\linA_{\sql}}$.
-It is to show that $y=0$ in this case.
+It is to show that $y \eq 0$ in this case.
 Since $\linA_{\sql}+\lambda$ is surjective,
 there must exist $x_0 \xeof \domain{\linA_{\sql}}$ such that
 $(\linA_{\sql}+\lambda) x_0 \eq y$.
 Then
 \[
 0 \=
-\scalar{\linA_{\sql} x_0}{x} \, + \, \scalar{\lambda x_0}{x} \=
-\sql(x_0,x) \, + \, \lambda \scalar{x_0}{x}.
+\scalar{\linA_{\sql} x_0}{x} \+ \scalar{\lambda x_0}{x} \=
+\sql(x_0,x) \+ \lambda \scalar{x_0}{x}.
 \]
 Especially for $x \eq x_0$ the last equation leads to
 \[
 0 \=
-\scalar{\linA_{\sql} x_0}{x_0} \, + \, \scalar{\lambda x_0}{x_0} \,\geq\,
+\scalar{\linA_{\sql} x_0}{x_0} \+ \scalar{\lambda x_0}{x_0} \,\geq\,
 \theta \norm{x_0}^2
 \]
 for some $\theta > 0$,
 due to to quasi-coercivity of $\sql$,
-hence $x_0 \eq 0$ and finally $y=0$.
+hence $x_0 \eq 0$ and finally $y \eq 0$.
 
-\subparagraph*{}
+\subparagraph{}
 Finally,
 if $\iota_1 \: \vecV \xto \hilH$ is compact,
 then $\iota_1 \circ (\linA_{\sql}+ \lambda)^{-1} \: \hilH \xto \hilH$
@@ -519,10 +621,9 @@ is compact,
 too,
 since the composition of a compact linear operator
 and a continuous linear operator proves to be compact.
-\qed.
-\end{comment}
+\qed
 
-\paragraph*{} %- operators associated with adjoint and symmetric forms
+\paragraph{} %- operators associated with adjoint and symmetric forms
 It is often helpful to consider the \textit{adjoint form} $\sql^*$
 of a given sesquilinear form $\sql$ defined by
 \[
@@ -539,19 +640,19 @@ $\scalar{\,\cdot\,}{\,\cdot\,}_{\hilH}$ in a Hilbert space $\hilH$,
 which differs from arbitrary symmetric sesquilinear forms
 only by positive definiteness.}.
 
-\subparagraph*{} %- symmetric forms imply self-adjoint variational operators
+\subparagraph{} %- symmetric forms imply self-adjoint variational operators
 With respect to the variational operators $\linA_{\sql}$ and $\linA_{\sql^*}$,
 the following theorem is valid:
 
 \begin{theorem}\label{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS_II}
 If $\sql^*$ is the adjoint form of $\sql$,
-then ${\linA_{\sql}}^* \eq \linA_{\sql^*}$.
+then ${\linA_{\sql}}^* \eq \linA_{\sql^*}$ holds.
 Furthermore,
 if $\sql$ is symmetric,
 then $\linA_{\sql}$ is self-adjoint.
 \end{theorem}
 
-\paragraph*{} %- generating operators
+\paragraph{} %- generating operators
 Given a Hilbert pair $(\vecV,\hilH)$,
 the theorem \ref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS_II}
 is very helpful to construct self-adjoint linear operators in $\hilH$
@@ -564,7 +665,7 @@ called the \textit{generating operator} of $(\vecV,\hilH)$,
 is coercive and even self-adjoint in $\hilH$
 by theorem \ref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS_II}.
 
-\paragraph*{} %- construction of generating operators
+\paragraph{} %- construction of generating operators
 In the following we derive the generating operator
 of a pair $(\vecV,\hilH)$ of Hilbert spaces in a straightforward way.
 First of all,
@@ -581,7 +682,7 @@ there is $v_y \xeof \vecV$ such that
 \[
 \scalar{v}{v_y} \= f_y(v) \qfa v \xeof \vecV.
 \]
-We therefore obtain a mapping $\linB\:\hilH \xto \vecV$,
+We therefore obtain a mapping $\linB \: \hilH \xto \vecV$,
 by $\linB y := v_y$ for $y \xeof \hilH$,
 which proves to be linear and continuous,
 and the inner product in $\hilH$ is obtained from that in $\vecV$ by
@@ -592,12 +693,12 @@ and the inner product in $\hilH$ is obtained from that in $\vecV$ by
 But the operator $\linB$ is also symmetric and strictly positive.
 These properties imply the existence of the inverse operator
 \[
-\linB^{-1}\:\domain{\linB^{-1} } = \range{\linB} \subset \vecV \xto \hilH,
+\linB^{-1} \: \domain{\linB^{-1} } = \range{\linB} \xsubset \vecV \xto \hilH,
 \]
 which indeed is not necessarily bounded,
 but uniquely defined by the pair $(\vecV,\hilH)$.
 
-\subparagraph*{}
+\subparagraph{}
 The operator $\linB^{-1}$ is symmetric and strictly positive,
 too,
 hence there exists the square root operator $\linB^{-1/2}$
@@ -608,7 +709,7 @@ having the property
 \end{equation}
 It turns out that $\domain{\linB^{-1/2}} \eq \vecV$,
 which can be shown by contradiction.
-Especially for $y=x$ in \eqref{GENERATING_OPERATOR} we obtain the equality
+Especially for $y \eq x$ in \eqref{GENERATING_OPERATOR} we obtain the equality
 \[
 \snorm{\linB^{-1/2}x}_{\hilH} \= \norm{x}_{\,\vecV}
 \quad \quad (x \xeof \vecV).
@@ -622,15 +723,16 @@ the notations of \textit{closed sectorial form} and
 \textit{m-sectorial operator}
 and show the relationships between them.
 
-\subparagraph*{} %- sectorial forms
+\subparagraph{} %- sectorial forms
 Let $\hilH$ be a complex Hilbert space
-and $\sql\:\domain{\sql} \xtimes \domain{\sql} \xto \C$ be a sesquilinear form,
+and $\sql \: \domain{\sql} \xtimes \domain{\sql} \xto \C$
+be a sesquilinear form,
 but defined on a linear subspace $\domain{\sql}$ of $\hilH$.
 Like for linear operators,
 the \textit{numerical range} of $\sql$ is defined by
 \[
 \Theta(\sql) \eqdef
-\{\, \sql(x,x): x \xeof \domain{\sql}, \, \norm{x}=1 \,\}.
+\{\sql(x,x) \: x \xeof \domain{\sql}, \, \norm{x}=1 \}.
 \]
 We then denote the form $\sql$ to be \textit{sectorial},
 if $\Theta(\sql)$ is contained in a sector $\Sigma_{\,\psi,\omega}$,
@@ -638,7 +740,7 @@ that is,
 \begin{equation}\label{SECTOR_CONDITION}
 \Theta(\sql) \, \subset \,
 \Sigma_{\,\psi,\omega} \eqdef
-\{\zeta \xeof \C: \zeta \neq \omega, arg(\zeta-\omega) < \psi \},
+\{\zeta \xeof \C \: \zeta \neq \omega, arg(\zeta-\omega) < \psi \},
 \end{equation}
 where $\omega \xeof \R$ is the vertex
 and $0 \leq \psi < \pi/2$ the semi-angle of the sector.
@@ -648,7 +750,7 @@ and for $\psi \eq \pi/2$ we have $\Sigma_{\,\pi/2,0} \eq \C_+$.
 We also say that $\linA$ is $(\psi,\omega)$-sectorial,
 if \eqref{SECTOR_CONDITION} holds.
 
-\subparagraph*{} %- half-bounded forms
+\subparagraph{} %- half-bounded forms
 Now,
 if $\sql$ is symmetric and $\sql \eq \sql^*$,
 respectively,
@@ -668,7 +770,7 @@ then the estimates
 \]
 hold for all $x \xeof \domain{\sql}$.
 
-\paragraph*{} %- closeness of sectorial forms
+\paragraph{} %- closeness of sectorial forms
 Let $\re \sql := (\sql + \sql^*)/2$ be the \textit{real part} of $\sql$.
 Then for every $\alpha > 0$ the slightly modified form
 $[\cdot,\cdot]_{\alpha} := \re \sql - \omega + \alpha$
@@ -677,7 +779,7 @@ It turns out
 that the norms $\abs{\cdot} _{\alpha}$
 derived from these inner products $[\cdot,\cdot]_{\alpha}$
 are equivalent to each other.
-We especially take $\alpha=1$,
+We especially take $\alpha \eq 1$,
 pay attention to the inner product
 \[
 [x,y]_1 \= \re \sql(x,y) - \omega \scalar{x}{y} + \scalar{x}{y},
@@ -691,7 +793,7 @@ and distinguish between the two cases {\wrt} completeness of the norm
 In both cases it is our goal to obtain a Hilbert space $\hilH_{\sql}$
 with inner product $[x,y]_1$ and norm $\abs{x} _1$
 for $x,y \xeof \hilH_{\sql}$,
-together with a linear embedding $\iota\:\hilH_{\sql} \xto \hilH$,
+together with a linear embedding $\iota \: \hilH_{\sql} \xto \hilH$,
 which should be continuous if possible,
 so $(\hilH_{\sql},\hilH)$ hopefully becomes into a pair of Hilbert spaces.
 
@@ -705,7 +807,7 @@ hence we may define $\hilH_{\sql} := \domain{\sql}$ in this case.
 Notice that the norm $\abs{\,\cdot\,} _1$ on $\hilH_{\sql}$
 is stronger than the norm $\norm{\,\cdot\,}$ in $\hilH$
 restricted to $\hilH_{\sql}$,
-so the natural inclusion mapping $\iota\: \hilH_{\sql} \xto \hilH$
+so the natural inclusion mapping $\iota \: \hilH_{\sql} \xto \hilH$
 proves to be continuous.
 
 \item[2.]
@@ -717,9 +819,9 @@ Moreover,
 Cauchy sequences in $\hilH_{\sql}$ are also Cauchy sequences in $\hilH$,
 hence for every $x \xeof \hilH_{\sql}$
 there is $x' \xeof \hilH$ such that $x' \eq \iota x$
-for a linear map $\iota\:\hilH_{\sql} \xto \hilH$.
+for a linear map $\iota \: \hilH_{\sql} \xto \hilH$.
 
-\subparagraph*{}
+\subparagraph{}
 We want to extend the form $\sql$ from $\domain{\sql}$ to $\hilH_{\sql}$
 as well,
 and this will be done by defining
@@ -735,14 +837,14 @@ the sequences $\{x_n\}_{n \xeof \N}$ and $\{y_n\}_{n \xeof \N}$,
 so this value is in fact well-defined for $x,y \xeof \hilH_{\sql}$.
 \end{itemize}
 
-\paragraph*{} %- closable sectorial forms
+\paragraph{} %- closable sectorial forms
 In summary,
 we obtain in both cases a Hilbert space $\hilH_{\sql}$ with inner product
 $[\cdot,\cdot]_1$ and norm $\abs{\,\cdot\,} _1$ together with a linear embedding
-$\iota\: \hilH_{\sql} \xto \hilH$,
+$\iota \: \hilH_{\sql} \xto \hilH$,
 but which in the second case is not necessarily continuous.
 
-\subparagraph*{} 
+\subparagraph{} 
 Regarding the second case,
 the form $\sql$ is said to be \textit{closable},
 if the mapping $\iota$ is continuous.
@@ -753,7 +855,7 @@ that there exists a closed form,
 namely $\sql$ itself in the first and $\overline{\sql}$ in the second case,
 together with a continuous embedding of $\hilH_{\sql}$ into $\hilH$.
 
-\paragraph*{} %- sectorialness
+\paragraph{} %- sectorialness
 Let us continue with the concept of \textit{sectorialness}
 of a closed linear operator in a complex Banach or Hilbert space.
 This class of operators has been introduced and first studied
@@ -782,7 +884,7 @@ if it is at once sectorial and m-quasi-accretive,
 that is,
 $\linA + \omega$ is m-accretive for some $\omega \xeof \R$.
 
-\paragraph*{} %- correspondence between closable sectorial forms and operators
+\paragraph{} %- correspondence between closable sectorial forms and operators
 We finally want to elaborate the correspondence
 between closed sectorial forms and m-sectorial operators.
 It should be clear
@@ -799,7 +901,7 @@ then the sesquilinear form
 \]
 is sectorial and closed.
 
-\subparagraph*{}
+\subparagraph{}
 Reversely,
 let $\sql_0$ be a closable sectorial form in $\hilH$
 with domain $\domain{\sql}$.
@@ -810,7 +912,7 @@ or equivalently,
 the set $D$ is a core of $\sql$,
 if $\sql$ is the closure of the restriction of $\sql$ to $D$.
 
-\subparagraph*{}
+\subparagraph{}
 \textsc{Kato}\textit{'s first representation theorem} claims that
 a densely defined and closed sectorial form gives rise
 to a m-sectorial linear operator:
@@ -827,7 +929,7 @@ $\sql(x_0,z) \eq \scalar{y}{\iota z}$ holds
 for some $y \xeof \hilH$ and all $z \xeof \hilH_{\sql}$,
 which suggests to define $\linA_{\sql} \, x := y$.
 
-\paragraph*{}
+\paragraph{}
 The operator $\linA_{\sql}$ owns a couple of properties:
 
 \begin{itemize}[leftmargin=5mm]
@@ -854,13 +956,11 @@ is the $m$-sectorial operator associated with the adjoint form $\sql^*$.
 \end{itemize}
 \end{theorem}
 
-\subparagraph*{}
+\subparagraph{}
 Thus m-sectorial linear operators are in one-to-one correspondence
 with closed sectorial forms.
 
-%------------------------------------------------------------------------------%
-\section{Self-Adjoint Extensions of Half-Bounded Operators}                    %
-%------------------------------------------------------------------------------%
+\paragraph{} %- self-adjoint extensions of half-bounded operators
 We want to apply the results of the last section
 to the following class of operators:
 a \textit{symmetric} linear operator $\linA$ is called \textit{half-bounded},
@@ -883,12 +983,12 @@ then the range $\range{\linA}$ is closed in $\hilH$,
 which follows from the bounded-below theorem,
 but $\range{\linA}$ may be a proper subspace of $\hilH$.
 
-\paragraph*{}
+\paragraph{}
 The main result in this section is given by the fact
 that each densely defined and half-bounded linear operator $\linA$
 acting in a Hilbert space owns at least one \textit{self-adjoint extension}.
 
-\subparagraph*{}
+\subparagraph{}
 First notice that if $\linA$ is half-bounded with $\theta \xeof \R$,
 then it is $(0,\theta)$-sectorial,
 and the sesquilinear form $\sql(x,y) := \scalar{\linA x}{y}$
@@ -902,7 +1002,7 @@ there is a m-sectorial and even self-adjoint linear operator $\linA_{\sql}$,
 that forms an extension of the half-bounded operator $\linA$,
 called the \textit{Friedrichs extension} of $\linA$.
 
-\subparagraph*{}
+\subparagraph{}
 The domain of definition $\domain{\linA_{\sql}}$ of the operator $\linA_{\sql}$
 coincides with the linear subspace $\hilH_{\sql} \, \cap \, \domain{\linA^*}$.
 Moreover,
@@ -924,7 +1024,7 @@ in the midth of the last century.
 It can be seen as the straightforward extension of
 the \textsc{Lax-Milgram} theory from stationary equations to evolutional ones.
 
-\subparagraph*{}
+\subparagraph{}
 Let $\T > 0$ and denote $\lambda$ the Lebesgue-Borel measure on $[0,\T)$.
 By an \textit{abstract variational problem of parabolic type}
 in a real Hilbert space triple $(\vecV,\hilH,\vecV^*)$
@@ -932,26 +1032,26 @@ we mean a $\lambda$-nearly everywhere in $(0,\T)$ valid
 linear operator-differential equation
 \begin{equation}\label{ABSTRACT_PARABOLIC_VARIATIONAL_PROBLEM}
 \begin{cases}[1.2]
-\quad u'(t) \, + \, \repA(t) \, u(t) \= f(t), \\
+\quad u'(t) \+ \repA(t) \, u(t) \= f(t), \\
 \quad u(0) = u_0, \\
 \end{cases}
 \end{equation}
 where $u_0 \xeof \hilH$,
-$f\:[0,\T) \xto \vecV^*$
+$f \: [0,\T) \xto \vecV^*$
 and $\repA_{t \xeof [0,\T)}$ is a family
-of linear operators $\repA\:\vecV \xto \vecV^*$.
+of linear operators $\repA \: \vecV \xto \vecV^*$.
 
-\subparagraph*{} %- definition of weak solution I
+\subparagraph{} %- definition of weak solution I
 Let $\sql(t)$ be the bilinear form associated with the operator $\repA(t)$.
 Then we call $u \xeof H^1(0,\T;\vecV,\vecV^*)$
 a \textit{weak solution} of \eqref{ABSTRACT_PARABOLIC_VARIATIONAL_PROBLEM},
 if $u(0) \eq u_0$ and
 \[
-\scalar{u'(t)\,}{v(t)} \, + \, \sql(t,u(t),v(t)) \= f(t)(v)
+\scalar{u'(t)\,}{v(t)} \+ \sql(t,u(t),v(t)) \= f(t)(v)
 \]
 for all $v \xeof \vecV$ and $\lambda$-nearly everywhere $t \xeof [0,\T)$.
 
-\subparagraph*{} %- Lions theorem for parabolic problems
+\subparagraph{} %- Lions theorem for parabolic problems
 Regarding the existence and uniqueness of a \textit{weak solution}
 for the initial value problem \eqref{ABSTRACT_PARABOLIC_VARIATIONAL_PROBLEM},
 the following theorem is of fundamental meaning:
@@ -982,7 +1082,7 @@ of \eqref{ABSTRACT_PARABOLIC_VARIATIONAL_PROBLEM},
 which continuously depends on the data $u_0$ and $f$.
 \end{theorem}
 
-\subparagraph*{}
+\subparagraph{}
 The proof of this theorem has been published in \cite{Li2}
 as \textit{Th\'{e}or\`{e}me 1.1}, page 46.
 Both terms $u'$ and $\repA(t) u$
@@ -991,15 +1091,15 @@ belong to the same space $L^2(0,\T;\vecV^*)$ as $f$,
 which gives rise to say
 that the problem has \textit{maximal regularity} in $\vecV^*$.
 
-\paragraph*{} %- second order equations
+\paragraph{} %- second order equations
 The concept of weak solution makes also sense
 for linear evolution equations of second order.
 
-\subparagraph*{}
+\subparagraph{}
 An \textit{abstract hyperbolic variational problem}
 {\wrt} the Hilbert space triple $(\vecV,\hilH,\vecV^*)$ 
 and a family of bilinear forms
-$\sql(t)\:[0,\T] \xtimes \vecV \xtimes \vecV \xto \R$ is given by
+$\sql(t) \: [0,\T] \xtimes \vecV \xtimes \vecV \xto \R$ is given by
 \begin{equation}\label{ABSTRACT_HYPERBOLIC_VARIATIONAL_PROBLEM}
 \begin{cases}[1.2]
 \quad \scalar{u''(t)\,}{v(t)} + \sql(t,u(t),v(t)) = \scalar{f(t)}{v} 
@@ -1010,7 +1110,7 @@ $\sql(t)\:[0,\T] \xtimes \vecV \xtimes \vecV \xto \R$ is given by
 \end{equation}
 where $\scalar{\cdot}{\cdot}$ is the inner product in $\hilH$.
 
-\paragraph*{}
+\paragraph{}
 The next theorem shows that
 problem \ref{ABSTRACT_HYPERBOLIC_VARIATIONAL_PROBLEM}
 is \textit{weakly solvable} under a couple of conditions
@@ -1051,20 +1151,20 @@ for all $u_0 \xeof \vecV$,
         $f   \xeof L^2(0,\T;\hilH)$.
 \end{theorem}
 
-\subparagraph*{}
+\subparagraph{}
 The symmetry condition (c) in \ref{LIONS_THEOREM_II} is essential
 to prove this theorem.
 Moreover,
 the solution map
 \[
-R\:L^2(0,\T;\hilH) \xtimes \vecV \xtimes \hilH \xto L^2(0,\T;\hilH)
+R \: L^2(0,\T;\hilH) \xtimes \vecV \xtimes \hilH \xto L^2(0,\T;\hilH)
 \]
 given by $(f,u_0,u_1) \mapsto u$ is linear in each argument and continuous,
 thus problem \eqref{ABSTRACT_HYPERBOLIC_VARIATIONAL_PROBLEM} proves
 to be well-posed.
 
 %------------------------------------------------------------------------------%
-\section{Applications}                                                         %
+\section{Applications to Linear Differential Operators}                        %
 %------------------------------------------------------------------------------%
 In this final section we want to illustrate the usage of abstract sesquilinear
 forms in Hilbert space for the analysis of linear equations of the form
@@ -1073,7 +1173,7 @@ where $\A$ is a linear partial differential operator and $u,f$ are real
 or complex-valued mappings defined on an open set $\G$
 within an Euclidean space $\Rd$.
 
-\paragraph*{} %- differential expressions in divergence form
+\paragraph{} %- differential expressions in divergence form
 A differential expression $\A$ of order $2m$
 is said to be in \textit{divergence form},
 if there are functions $a_{\alpha \beta} \xeof C^{\abs{\alpha} }(\G)$
@@ -1085,7 +1185,7 @@ such that $\A$ can be written as
 \PA(\,a_{\alpha \beta}(x) \, D^{\beta}).
 \end{equation}
 
-\subparagraph*{}
+\subparagraph{}
 In opposite to this definition we call an arbitary differential expression
 of order $2m$ given by
 \begin{equation}\label{VIII_LPDO}
@@ -1094,7 +1194,7 @@ of order $2m$ given by
 \end{equation}
 to be \textit{in non-divergence form}.
 
-\subparagraph*{}
+\subparagraph{}
 It is a matter of fact
 that every linear differential expression $\A$ in divergence form
 can be transformed into an expression $\A'$ in \textit{non-divergence form}.
@@ -1108,8 +1208,8 @@ By comparing the expressions \eqref{VIII_LPDO} and \eqref{VIII_LPDO_DIV},
 it turns out that
 $\A'$ is strongly elliptic in $\G$ \iff $\A$ is so.
 
-\subparagraph*{}
-Next we elaborate the purpose of a differential operator
+\subparagraph{}
+Next we elaborate the purpose of a linear differential operator
 being in divergence form.
 Let $\TF$ be the space of \textit{test functions}
 and furnished with the inner product
@@ -1144,7 +1244,7 @@ where $\HN{m}{\G}$ is the Sobolev space with null boundary conditions,
 that is,
 the completion of $\TF$ {\wrt} the Sobolev norm $\abs{\,\cdot\,} _m$.
 
-\paragraph*{}
+\paragraph{}
 We are mainly interested in a $2m$-order linear differential operator $\A$
 given in divergence form,
 that together with the underlying domain $\G$ fulfills the following conditions:
@@ -1178,7 +1278,7 @@ the coefficient functions $a_{\alpha \beta}$ of highest order
 $\abs{\alpha} + \abs{\beta} \eq 2m$ are uniformly continuous in $\clG$.
 \end{itemize}
 
-\subparagraph*{}
+\subparagraph{}
 \textsc{{\GARDING}}\textit{'s inequality} is the main assertion in this section
 and can be seen as a bridge
 from the theory of linear-elliptic differential operators
@@ -1191,7 +1291,7 @@ fulfill the conditions (II),\,\,(III),\,(III').
 Then there is $\lambda_0 \xeof \R$ and $a_0 > 0$ such that
 for all $u \xeof \HN{m}{\G}$
 \begin{equation}\label{GARDING_INEQUALITY}
-\DF_{\A}(u,u) \, + \, \lambda_0 \norm{u}^2
+\DF_{\A}(u,u) \+ \lambda_0 \norm{u}^2
 \, = \,
 \scalar{\,(\A+\lambda_0)\,u}{u}
 \, \geq \,
@@ -1199,14 +1299,14 @@ a_0 \, {\abs{u} _m}^2.
 \end{equation}
 \end{theorem}
 
-\subparagraph*{}
+\subparagraph{}
 In other words,
 \textsc{{\GARDING}}'s inequality quotes that
 under the mentioned conditions the Dirichlet form associated with
 the operator $\A + \lambda_0$ is coercive,
 hence the \textsc{Lax-Milgram} theorem may be applied.
 
-\subparagraph*{} %- Garding's inequality for second order operators
+\subparagraph{} %- Garding's inequality for second order operators
 % We do not want to prove theorem \ref{GARDING_INEQUALITY_THEOREM}
 % and refer to \cite{VIII_RR},\,p.\,292,
 % but instead will prove the version for differential operators
@@ -1219,21 +1319,21 @@ our operator $\A$ is of the form
 \A(x,\cdot) \= 
 -\sum_{i=1}^d \,
 \partial_i \, (\sum_{j=1}^d a_{ij}(x)) 
-\, + \,
+\+
 \sum_{j=1}^d \, (b_j(x) \, \partial_j)
-\, + \,
+\+
 c(x),
 \end{equation}
 which is nothing but \eqref{VIII_LPDO_DIV} for $m=1$.
 
-\subparagraph*{} %- Dirichlet form
+\subparagraph{} %- Dirichlet form
 The Dirichlet form $\DF_{\A}$ belonging to $\A$ 
 given by \eqref{GENERAL_SECOND_ORDER_DIFFERENTIAL_OPERATOR}
 is the sesquilinear form defined by
 \begin{equation}\label{GENERAL_SECOND_ORDER_DIRICHLET_FORM}
 \DF_{\A}(u,v) \= \int_{\G} \,
-(\sum_{i,j=1}^d a_{ij} \, \partial_i u \, \partial_j \overline{v} \, + \,
- \sum_{j=1}^d b_j \, \partial_j u \, \overline{v} \, + \,
+(\sum_{i,j=1}^d a_{ij} \, \partial_i u \, \partial_j \overline{v} \+
+ \sum_{j=1}^d b_j \, \partial_j u \, \overline{v} \+
  c \,u \, \overline{v}
 )
 \, dx.
@@ -1248,7 +1348,7 @@ the differential operator $\A$ of second order and given in divergence form
 fulfill (II) and (III).
 Then there is $\lambda_0 \xeof \R$ and $a_0 > 0$ such that
 \[
-\DF_{\A}(u,u) \, + \, \lambda_0 \norm{u}^2
+\DF_{\A}(u,u) \+ \lambda_0 \norm{u}^2
 \=
 \scalar{\,(\A+\lambda_0)\,u}{u}
 \, \geq \,
@@ -1259,7 +1359,7 @@ where $a_0$ is the uniform lower bound of the eigenvalues of all the matrices
 $A(x)$ with $x \xeof \G$.
 \end{theorem}
 
-\subparagraph*{} %- proof of Garding's inequality for second order operators
+\subparagraph{} %- proof of Garding's inequality for second order operators
 To prove \textsc{\GARDING}'s inequality in the special case of second order operators,
 first recall \textsc{Young}\textit{'s inequality}
 $ab \leq \epsilon a^2 + 4b^2/ \epsilon$
@@ -1271,8 +1371,8 @@ we have
 \[
 \DF_{\A}(u,u) \= \int_{\,\G} \,
 (
- \sum_{i,j=1}^d a_{ij} \, \partial_i u \, \partial_j \overline{u} \, + \,
- \sum_{j=1}^d   b_j \, \partial_j u \, \overline{u} \, + \,
+ \sum_{i,j=1}^d a_{ij} \, \partial_i u \, \partial_j \overline{u} \+
+ \sum_{j=1}^d   b_j \, \partial_j u \, \overline{u} \+
  c \, u \, \overline{u}
 ) \, dx
 \]
@@ -1316,7 +1416,7 @@ hence with $a_0 := \theta/2$  and
 $\lambda_0 := b_0 / 4 \epsilon + c_0 + \theta/2$
 we obtain \eqref{GARDING_INEQUALITY}.
 
-\paragraph*{} %- coerciveness of second-order differential operators
+\paragraph{} %- coerciveness of second-order differential operators
 Recall again
 that a sesquilinear form $\sql$ acting in a complex Hilbert space $\vecV$
 is coercive,
@@ -1337,7 +1437,7 @@ c(x) \, \geq \, \frac{1}{2} \,
 \quad \quad (x \xeof \G).
 \end{equation}
 
-\subparagraph*{}
+\subparagraph{}
 On the other hand,
 if the matrix $A(x) \eq (a_{ij}(x))_{i,j=1}^d$ consistent of the second-order
 coefficients of $\A$ fails to be positive definite for all $x \xeof \G'$,
@@ -1351,7 +1451,7 @@ But after all,
 the form $\DF_{\A}$ is at least quasi-coercive,
 which is nothing but the assertion of \textsc{\GARDING}'s inequality.
 
-\paragraph*{} %- Gardings inequality for the Laplacian
+\paragraph{} %- Gardings inequality for the Laplacian
 Let us especially consider the Dirichlet form $B_{-\Delta}$
 associated with the negative Laplacian $-\Delta$,
 which adopts the simple form
@@ -1361,17 +1461,17 @@ which adopts the simple form
 for $u,v \xeof \HN{1}{\G}$.
 \textsc{{\GARDING}}'s inequality for this form reads as 
 \[
-\DF_{-\Delta}(u,u) \, + \, \norm{u}^2 \=
+\DF_{-\Delta}(u,u) \+ \norm{u}^2 \=
 \int_{\,\G} (\abs{\nabla u} ^2 + \abs{u} ^2) \, dx \= {\abs{u} _1}^2,
 \]
 so $a_0 \eq \lambda_0 \eq 1$ can be chosen in this case.
 
-\subparagraph*{} %- Poincare's inequality
+\subparagraph{} %- Poincare's inequality
 The assertion that $\DF_{-\Delta}$ is coercive in bounded domains,
 is of course a consequence of \textsc{{\GARDING}}'s inequality,
 but may also proved directly by \textsc{{\POINCARE}}\textit{'s inequality}
 even for non-bounded domains.
-Let the mapping $\abs{\,\cdot\,} _e \:\HN{1}{\G} \xto [0,\infty)$ be defined by
+Let the mapping $\abs{\,\cdot\,} _e \: \HN{1}{\G} \xto [0,\infty)$ be defined by
 \[
 \abs{u} _e \eqdef
 \left(
@@ -1382,7 +1482,7 @@ which fulfills all the properties of a norm.
 It is denoted the \textit{energetic norm} in $\HN{1}{\G}$.
 Suppose that $\G$ has at least a bound in one direction,
 say $\abs{x_1} \leq \delta$
-for all $x=(x_1,\ldots,x_d) \xeof \G$ and some $\delta > 0$.
+for all $x \eq (x_1,\ldots,x_d) \xeof \G$ and some $\delta > 0$.
 Then there is a constant $C(\G) > 0$
 such that
 \begin{equation}\label{POINCARE_INEQUALITY}
@@ -1395,7 +1495,7 @@ that in $\HN{1}{\G}$
 the energetic norm $\abs{\,\cdot\,} _e$
 and the Sobolev norm $\abs{\,\cdot\,} _1$
 are equivalent to each other.
-\begin{comment}
+
 For the proof of \eqref{POINCARE_INEQUALITY},,
 we perform integration by parts and obtain
 \[
@@ -1407,16 +1507,15 @@ we perform integration by parts and obtain
 \, \leq \,
 2 \delta \norm{u}_2 \norm{\partial_1 u}.
 \]
-\end{comment}
 
-\subparagraph*{}
+\subparagraph{}
 \textsc{{\POINCARE}}'s \textit{inequality} also implies that
 the form $\DF_{-\Delta}$ as defined in \eqref{LAPLACE_DIRICHLET_FORM}
 is coercive.
 The linear operator $\linA_{\sql}$ associated with $\sql \eq \DF_{-\Delta}$
 has domain of definition
 \[
-\domain{\linA_{\sql}} \= \{\,u \xeof \HN{1}{\G}: \linA_{\sql} u \xeof \Lh\,\}
+\domain{\linA_{\sql}} \= \{\,u \xeof \HN{1}{\G} \: \linA_{\sql} u \xeof \Lh\,\}
 \]
 with values $\linA_{\sql} u := -\Delta u$ in the sense of weak derivatives.
 This operator is in fact the realization of the negative Laplacian
@@ -1425,10 +1524,10 @@ under homogeneous Dirichlet conditions.
 By theorem \ref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS},
 $\linA_{\sql}$ is a densely defined and closed operator.
 
-\paragraph*{} %- the variational Dirichlet problem
+\paragraph{} %- the variational Dirichlet problem
 Let us now turn back to higher order differential operators and
 formulate the existence and uniqueness assertion
-for stationary equations of the form $\A\,u=f$,
+for stationary equations of the form $\A\,u \eq f$,
 where
 
 \begin{itemize}[leftmargin=15mm]
@@ -1448,7 +1547,7 @@ the coefficients fulfill $a_{\alpha \beta} \xeof L^{\infty}(\G)$ and
 the top-order coefficients are uniformly continuous in $\clG$.
 \end{itemize}
 
-\paragraph*{} %- homogeneous Dirichlet problem
+\paragraph{} %- homogeneous Dirichlet problem
 Our aim is to solve the \textit{homogeneous Dirichlet problem}
 \[
 \begin{cases}[1.2]
@@ -1459,7 +1558,7 @@ Our aim is to solve the \textit{homogeneous Dirichlet problem}
 \end{cases}
 \]
 
-\subparagraph*{}
+\subparagraph{}
 Let $\vecV \eq \HN{m}{\G}$ and $\hilH \eq \Lh$,
 so the pair $(\vecV,\hilH)$ forms a Hilbert triple.
 By \textsc{{\GARDING}}'s inequality \eqref{GARDING_INEQUALITY},
@@ -1472,18 +1571,18 @@ for the homogeneous Dirichlet problem:
 \begin{theorem}\label{DIRICHLET_EXISTENCE_THEOREM}
 For $\lambda \geq \lambda_0$, the variational equation
 \begin{equation}\label{VARIATIONAL_EQUATION_II}
-\DF_{\A}(u,v) \, + \, \lambda \scalar{u}{v}
+\DF_{\A}(u,v) \+ \lambda \scalar{u}{v}
 \, = \, f(v) \quad (v \xeof \HN{m}{\G})
 \end{equation}
 owns for each $f \xeof H^{-m}(\G)$
 a unique solution $u \xeof \HN{m}{\G}$.
 \end{theorem}
 
-\subparagraph*{} %- weak solution of the Dirichlet problem
+\subparagraph{} %- weak solution of the Dirichlet problem
 The function $u$ is called the \textit{weak solution}
 of the homogeneous Dirichlet problem.
 
-\paragraph*{} %- notes on elliptic regularity
+\paragraph{} %- notes on elliptic regularity
 Having theorem \ref{DIRICHLET_EXISTENCE_THEOREM} available,
 it is the task of \textit{elliptic regularity theory} to show,
 that if $\G$ is bounded,
@@ -1493,11 +1592,11 @@ then the solution $u$ of \eqref{VARIATIONAL_EQUATION_II}
 actually belongs to the space
 $H^{k+2m}(\G) \, \cap \, \HN{m}{\G}$.
 
-\subparagraph*{}
+\subparagraph{}
 Moreover,
 let us assume
 that the existence of a weak solution
-for equation $\A\,u=f$
+for equation $\A\,u \eq f$
 under homogeneous Dirichlet boundary conditions is ensured.
 Then the question arises,
 under which conditions the weak solution $u \xeof \HN{m}{\G}$
@@ -1505,7 +1604,7 @@ is classical,
 that is,
 $u$ is contained in the space $C^{2m}(\G) \, \cap \, C^m(\clG)$.
 
-\paragraph*{}
+\paragraph{}
 In the following
 we present only few results on regularity theory
 and restrict ourselves to the second order differential operator
@@ -1521,7 +1620,7 @@ Basically,
 we distinguish between
 \textit{inner regularity} and \textit{regularity up to the boundary}.
 
-\paragraph*{} %- inner regularity
+\paragraph{} %- inner regularity
 Starting with \textit{inner regularity},
 let $\A_2$ be strongly elliptic and of second order,
 whose coefficients fulfill
@@ -1554,13 +1653,13 @@ and the coefficients of the operator $\A_2$.
 Notice that
 there are no assumptions on smoothness of the boundary $\bndG$ required.
 
-\paragraph*{} %- higher inner regularity
+\paragraph{} %- higher inner regularity
 A similar result is obtained,
 called \textit{higher inner regularity},
 if one requires higher smoothness properties for the function $f$ and
 the coefficients of $\A_2$.
 Let $a_{ij}, b_i, c \xeof C^{m+1}(\G)$, $f \xeof H^m(\G)$ for some $m \xeof \N$.
-If $u \xeof H^1(\G)$ is a weak solution of the equation $\A_2 u =f$,
+If $u \xeof H^1(\G)$ is a weak solution of the equation $\A_2 u \eq f$,
 then we have $u \xeof H_{loc}^{m+2}(\G)$ and
 \[
 \norm{u}_{H^{m+2}(\G')} \, \leq \,
@@ -1573,7 +1672,7 @@ if $u \xeof H^1(\G)$ is the weak solution of $\A_2 \, u \eq f$
 and $a_{ij}, b_i, c, f \xeof \SF$,
 then we even have $u \xeof \SF$.
 
-\paragraph*{} %- regularity up to the boundary
+\paragraph{} %- regularity up to the boundary
 We now turn to \textit{regularity up to the boundary}.
 This notation corresponds to assertions about the membership
 of the weak solution to one of the Sobolev spaces $H^m(\G)$.
@@ -1583,7 +1682,7 @@ one has to postulate sharper requirements
 on the coefficients of the differential operator
 and certain smoothness properties of the boundary of $\G$.
 
-\subparagraph*{}
+\subparagraph{}
 This kind of regularity means
 that if $k \xeof \N_0$,
 $a_{ij}, b_j, c \xeof C^k(\clG)$,
@@ -1597,7 +1696,7 @@ and the following Schauder estimate is valid:
 C \cdot [\, \norm{f}_{H^k(\G)} + \norm{u}_{\Lh} \,].
 \]
 
-\subparagraph*{}
+\subparagraph{}
 There are statements about higher regularity of $u$ as well:
 let $a_{ij}, b_i, c \xeof C^{\infty}(\clG)$,
 $f \xeof \SF \, \cap \, \Lh$ and $\bndG$ be of class $C^{\infty}$,
@@ -1612,7 +1711,7 @@ for elliptic differential operators of second order
 and especially for the negative Laplacian,
 which in the following we shall sketch in the setting of Hilbert-Sobolev spaces.
 
-\subparagraph*{} %- Neumann problem for the negative Laplacian
+\subparagraph{} %- Neumann problem for the negative Laplacian
 Let $\G \subset \Rd$ be a bounded domain with $C^1$-boundary,
 so the outer normal vector $n(x)$ is defined in every point $x \xeof \bndG$.
 Then the \textit{homogeneous} Neumann problem reads as follows:
@@ -1628,7 +1727,7 @@ Notice that with each solution $u$ of this problem
 the function $u_c := u+c$ ($c \xeof \R$) is a solution,
 too.
 
-\subparagraph*{} %- divergence theorem
+\subparagraph{} %- divergence theorem
 The \textit{divergence theorem} quotes that
 \[
 \int_{\G} \Delta u \, dx \= \int_{\bndG} \nabla u \cdot n \, d\sigma
@@ -1645,7 +1744,7 @@ Conversely,
 if this compatiblity condition does not hold,
 there cannot exist a solution of problem \eqref{NEUMANN_PROBLEM}.
 
-\paragraph*{} %- principles of the variational approach
+\paragraph{} %- principles of the variational approach
 The variational approach to the Neumann problem consists of 
 multiplying each side of $-\Delta u \eq f$ with functions $v \xeof H^1(\G)$ and
 performing partial integration on the left hand side,
@@ -1656,10 +1755,10 @@ which leads to the variational equation
 % \, - \, \int_{\bndG} g \, v \, d\sigma.
 \]
 
-\subparagraph*{}
+\subparagraph{}
 Let $\gamma_0$ be the \textit{trace operator} on the Sobolev space $H^1(\G)$
 into the space $L^2(\bndG)$. 
-Then $u \xeof T_g(\G) := \{\, \phi \xeof H^1(\G): \gamma_0 \phi \eq 0 \,\}$,
+Then $u \xeof T_g(\G) := \{\, \phi \xeof H^1(\G) \: \gamma_0 \phi \eq 0 \,\}$,
 the \textit{trial space} for the Neumann problem,
 is called a \textit{weak solution} of \eqref{NEUMANN_PROBLEM},
 if for all $v \xeof H^1(\G)$
@@ -1669,7 +1768,7 @@ if for all $v \xeof H^1(\G)$
 %\, - \, \int_{\bndG} g \, \gamma_0 v \, d\sigma.
 \]
 
-\paragraph*{}
+\paragraph{}
 If a linear differential operator $\A$ is given in divergence form
 and its Dirichlet form is coercive,
 then the variational approach to the heat equation associated with $\A$
@@ -1678,7 +1777,7 @@ Consider for $f \xeof L^2([0,\T), H^{-1}(\G))$ and $u_0 \xeof \Lh$
 the \textit{parabolic} initial-value problem
 \[
 \begin{cases}[1.2]
-\quad \scalar{u_t}{v} \, + \, \DF_{\A}[u,v] \= \scalar{f}{v} 
+\quad \scalar{u_t}{v} \+ \DF_{\A}[u,v] \= \scalar{f}{v} 
 \qfa v \xeof \HN{1}{\G},\\
 \quad u(t,\cdot) \xeof \HN{1}{\G}, \\
 \quad u(0) = u_0.\\
@@ -1687,16 +1786,16 @@ the \textit{parabolic} initial-value problem
 This problem owns a uniquely defined weak solution
 in the space $H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 which fulfills the variational equation $\lambda$-nearly everywhere in $[0,\T)$.
-Notice that this assertion is especially true if $\A = -\Delta$.
+Notice that this assertion is especially true if $\A \eq -\Delta$.
 
-\subparagraph*{} %- variational approach to the hyperbolic problem
+\subparagraph{} %- variational approach to the hyperbolic problem
 Again,
 if $\A$ is given in divergence form,
 the \textit{hyperbolic} initial-value problem in variational form
 is given by
 \[
 \begin{cases}[1.2]
-\quad \scalar{u_{tt}}{v} \, + \, \DF_{\A}[u,v] \= \scalar{f}{v} 
+\quad \scalar{u_{tt}}{v} \+ \DF_{\A}[u,v] \= \scalar{f}{v} 
 \qfa v \xeof \HN{1}{\G}, \\
 \quad u(t,\cdot) \xeof \HN{1}{\G},\\
 \quad u(0)=u_0, \\
@@ -1710,17 +1809,17 @@ a_{ij}(x) \=
 \overline{a_{ji}(x)} \quad 1 \leq i,j \leq d, \;\; x \xeof \G.
 \]
 
-\subparagraph*{}
+\subparagraph{}
 If $f$ belongs to $L^2([0,\T), \Lh)$,
 $u_0 \xeof \HN{1}{\G}$ and $u_1 \xeof \Lh$,
 then this problem has exactly one weak solution $u \xeof L^2(0,\T; \HN{1}{\G})$
-such that $u(0) = u_0$, $u_t(0)=u_1$
+such that $u(0) \eq u_0$, $u_t(0) \eq u_1$
 and $u(t) \xeof \HN{1}{\G}$ for $t \xeof [0,\T)$ $\lambda$-nearly everywhere.
 
-\subparagraph*{}
+\subparagraph{}
 Since the Dirichlet form of $-\Delta$ is symmetric,
 the variational initial-value problem for the classical wave equation
-$u'' - \Delta u = f$
+$u'' - \Delta u \eq f$
 owns a uniquely defined weak solution
 $u \xeof H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 if the functions $f, u_0, u_1$ fulfills the mentioned prerequisites.
