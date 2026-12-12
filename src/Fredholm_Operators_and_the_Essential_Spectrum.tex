@@ -68,7 +68,7 @@ but we have been able to substantially simplify proofs in several instances.
 The deepest theorem we make use of is the closed graph theorem.
 We are able to avoid completely the concept of the opening between two subspaces.
 
-\subparagraph*{}
+\subparagraph{}
 Next we give a proof of a classical theorem of Weyl [13]
 on the invariance of the essential spectrum under compact perturbations
 and give two definitions for general closed operators in a Banach space,
@@ -76,7 +76,7 @@ one of them due to Wolf [14].
 We then consider more general types of perturbations.
 Further results may be found in [10].
 
-\subparagraph*{}
+\subparagraph{}
 Remarks on specific results and methods are given at the end.
 
 %------------------------------------------------------------------------------%
@@ -94,7 +94,7 @@ will be called a Fredholm operator if
 \item[5.] $\beta(A)$, the codimension of $\range{A}$ in $Y$, is finite.
 \end{itemize}
 
-\paragraph*{}
+\paragraph{}
 The index of a Fredholm operator $A$ is defined as
 \[
 i(A) = \alpha(A) - \beta(A).
@@ -102,7 +102,7 @@ i(A) = \alpha(A) - \beta(A).
 We now make several observations.
 The set of Fredholm operators from $X$ to $Y$ will be denoted by $\Psi(X,Y)$.
 
-\paragraph*{}
+\paragraph{}
 \begin{itemize}[leftmargin=12mm]
 \item[(O-1)]
 If we decompose $X$ into
@@ -140,7 +140,7 @@ AA' = I \mbox{ on } \range{A},
 while $A'$ vanishes on any prescribed complement of $\range{A}$ in $Y$.
 (Here $I$ denotes the identity operator.)
 
-\paragraph*{}
+\paragraph{}
 \Proof.
 Obvious.
 
@@ -194,7 +194,7 @@ This shows that (2) holds.
 Thus $\range{A}$ is closed by (O-2).
 \end{itemize}
 
-\paragraph*{}
+\paragraph{}
 We shall also need the following important lemma.
 
 \begin{lemma} % lemma 1
@@ -361,7 +361,7 @@ Since
 we see that $\dim \kernel{A +T} \leq \dim \kernel{A}$
 and the proof is complete.
 
-\paragraph*{}
+\paragraph{}
 In the sequel we shall make continual use of the following lemma:
 
 \begin{lemma} % lemma 2
@@ -378,7 +378,7 @@ One checks easily that $E \in \Psi(X,\tilde{X})$.
 Thus $AE \in \Psi(X,Y)$ by lemma 1.
 But $A = AE$ and the conclusion follows.
 
-\paragraph*{}
+\paragraph{}
 An operator $B$ from $X$ to $Y$ is called $A$-compact
 if
 $\domain{B} \supset \domain{A}$ and
@@ -419,7 +419,7 @@ and $\alpha(A + B) \leq \alpha(A)$.
 Proof.
 Similar to that of theorem 3.
 
-\paragraph*{}
+\paragraph{}
 For an arbitrary operator $A$ acting in a Banach space $X$
 the Fredholm set of $A$,
 denoted by $\Phi_A$,
@@ -437,7 +437,7 @@ If $K$ is a compact operator in $X$,
 then $i(A+K-\lambda) = i(A-\lambda)$ there.
 \end{theorem1}
 
-\paragraph*{}
+\paragraph{}
 In addition one also has
 
 \begin{theorem1} % theorem 7
@@ -448,7 +448,7 @@ are constant except possibly on a discrete set of points
 where they take on larger values.
 \end{theorem1}
 
-\paragraph*{}
+\paragraph{}
 The proof of theorem 7 can be made to rest upon lemma 3.
 
 \begin{lemma} % lemma 3
@@ -525,7 +525,7 @@ The number of independent solutions of (13) is constant on this set
 and hence the same is true for $\alpha(A-AB)$.
 Thus the lemma is proved for $i(A) = 0$.
 
-\subparagraph*{}
+\subparagraph{}
 Next consider the case $i(A) > 0$.
 Let $Z$ be a normed $i(A)$-dimensional space and let $Y_1 =Y + Z$ with norm
 $\abs{y + z} = \abs{y} \oplus \abs{z} $ when $y \in Y$, $z \in Z$.
@@ -534,7 +534,7 @@ For these spaces $i(A) = 0$ and the previous case applies.
 But $\alpha(A- \lambda B)$ is not changed when we replace $Y$ by $Y_1$.
 Thus the lemma is proved in this case.
 
-\subparagraph*{}
+\subparagraph{}
 If $i(A) < 0$, let $Z$ be an $i(A)$-dimensional space
 and set $X_1 = X \oplus Z$.
 Let $\hat{A}$ and $\hat{B}$ be extensions of $A$ and $B$ to $X$,
@@ -544,7 +544,7 @@ We then merely observe that
 $\alpha(\hat{A} - \lambda \hat{B}) = \alpha(A-\lambda B) + i(A)$
 and the proof is complete.
 
-\paragraph*{}
+\paragraph{}
 Proof of theorem 7.
 Let $\Omega$ be a component of $\Phi_A$.
 Let $\lambda_0$ be any point in $\Omega$
@@ -565,7 +565,7 @@ they all have the same constant value for $\alpha(A-\lambda)$,
 namely the minimum value.
 Q.E.D.
 
-\paragraph*{}
+\paragraph{}
 In later applications we shall need
 
 \begin{lemma} % lemma 4
@@ -584,7 +584,7 @@ where $F$ is bounded and of finite rank (O-4).
 Hence $AF$ is a compact operator.
 We now apply theorem 1 to conclude that $A \in \Psi(X,Y)$.
 
-\subparagraph*{}
+\subparagraph{}
 \begin{lemma} % lemma 5
 If $A \in \Psi(X,Y)$, $B$ is an operator from $Z$ to $X$
 with $\domain{B}$ dense in $Z$, and $AB \in \Psi(Z,Y)$,
@@ -675,7 +675,7 @@ Thus $T+K-\lambda$ is a Fredholm operator.
 Since $\alpha(T+K-\lambda) = \beta(T+K-\lambda) = 0$,
 $\lambda \in \rho(T+K)$.
 
-\paragraph*{}
+\paragraph{}
 We see from Weyl's theorem that the points of $\sigma(T)$
 which remain invariant under any symmetric, completely continuous
 perturbations are precisely those points which are not isolated
@@ -689,7 +689,7 @@ If $T$ is self-adjoint and $K$ is symmetric and completely continuous,
 then $\sigma_e(T + K) = \sigma_e(T)$.
 \end{theorem1}
 
-\subparagraph*{}
+\subparagraph{}
 From the proofs of theorems 8 and 9 we also have
 
 \begin{corollary} % corollary 1
@@ -711,7 +711,7 @@ For any closed operator $A$ in a Banach space
 $\sigma_{ew}(A) = \C \setminus \Phi_A$.
 \end{definition}
 
-\subparagraph*{}
+\subparagraph{}
 We have immediately by theorem 6:
 
 \begin{theorem1} % theorem 11
@@ -745,7 +745,7 @@ and hence $\lambda \in \sigma(A + K)$.
 If $\lambda \notin \Phi_A$,
 then $\lambda \notin \Phi_{A+K}$ and again $\lambda \in \sigma(A+K)$.
 
-\paragraph*{}
+\paragraph{}
 We shall now give some theorems on the invariance of
 $\sigma_{ew}(A)$ and $\sigma_{em}(A)$ under different types of perturbations,
 Throughout we shall assume that $A$ is a closed operator
@@ -898,7 +898,7 @@ i(A-\mu) = i(A+B-\mu).
 \]
 Thus $\sigma_{em}(A + B) \eq \sigma_{em}(A)$ and the proof is complete.
 
-\paragraph*{}
+\paragraph{}
 We see from the proof of theorem 15 that the assumption
 that $B$ is $A$-compact can be considerably weakened.
 
