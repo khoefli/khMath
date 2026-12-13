@@ -71,8 +71,8 @@ in complex Banach or Hilbert spaces and of their spectral properties.},
 %------------------------------------------------------------------------------%
 %                                INTRODUCTION                                  %
 %------------------------------------------------------------------------------%
-The present paper is a review of the theory of linear operators
-acting in complex Banach or Hilbert spaces and of their spectral properties.
+Our objective in this text is to review linear operators
+acting in complex Banach or Hilbert spaces and their spectral properties.
 This subject belongs to the mathematical field of \textit{functional analysis}
 and has many useful applications,
 particularly in the context of linear partial differential operators
@@ -163,11 +163,10 @@ enables the usage of a variety of topological concepts,
 such as the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
 the \textit{convergence} of a series and many others,
-which are all meaningful in the context of normed linear spaces.
-Note
-that equivalent norms on $\banX$ give rise to one and the same topology.
+which are all meaningful in the context of normed spaces.
+Equivalent norms on $\banX$ give rise to one and the same topology.
 For example,
-if $\banX$ is a finite-dimensional linear space,
+if $\banX$ is finite-dimensional,
 then all norms are equivalent
 and consequently there is exactly one topology induced by these norms.
 
@@ -204,10 +203,11 @@ A complete normed linear space is called a \textit{Banach space}.
 Every linear subspace of a Banach space is complete iff it is closed.
 
 \subparagraph{}
-It should be mentioned that each incomplete normed linear space can be regarded
-as a dense linear subspace of a given Banach space.
-The general procedure readily follows the way
-how the real numbers are constructed out of the rational numbers.
+It should be mentioned that an incomplete normed space $\banX$
+can be regarded as a dense linear subspace of a further Banach space,
+called the \textit{completion} of $\banX$.
+The general procedure to construct this completion readily follows the way
+how real numbers are introduced by means of rational numbers.
 
 \subsection{} %-- embeddings and norm-isomorphisms
 %------------------------------------------------------------------------------%
@@ -541,7 +541,7 @@ if their domains of definition are given by
 \domain{\linA_1 + \linA_2} \eqdef
 \domain{\linA_1} \, \cap \, \domain{\linA_2},\\
 \quad
-\domain{\linA_1 \circ \linA_2} \eqdef
+\domain{\linA_1 \circ \linA_2} \, \eqdef
 \{\, x \in \domain{\linA_2} \: \linA_2 \, x \in \domain{\linA_1}\,\}.\\
 \end{cases}
 \]
@@ -668,16 +668,16 @@ and the operator $\linA$ finally appears as a mapping
 $\linA \: \banX \xto \banY$.
 
 \subparagraph{} %- the linear space B(X,Y)
-Let $\BO{\banX,\banY}$ be the set
+Let $\BO{\banX{,}\banY}$ be the set
 of \textit{bounded} linear operators $\linA \: \banX \xto \banY$.
 Endowed with addition $\linA{+}\linB$
 and scalar multiplication $\lambda \linA$,
-the set $\BO{\banX,\banY}$ forms a linear space,
+the set $\BO{\banX{,}\banY}$ forms a linear space,
 and furnished with the norm given by \eqref{OPERATOR_NORM}
 it is even a normed linear space.
 This space is complete,
 if $\banY$ is so,
-and in this case $\BO{\banX,\banY}$ forms a Banach space in its own right.
+and in this case $\BO{\banX{,}\banY}$ forms a Banach space in its own right.
 
 \subparagraph{} %- the operator algebra B(X)
 If $\banY \eq \banX$,
@@ -759,13 +759,12 @@ It is obvious that $\linFR$ is compact.
 
 \subparagraph{}
 Suppose that $(\linFR_n)$ is a sequence of finite-rank operators
-converging to the operator $\linA$ {\wrt} the norm of $\BO{\banX,\banY}$.
+that converges to the operator $\linA$ {\wrt} the norm of $\BO{\banX{,}\banY}$.
 Then $\linA$ is compact
-and the set $\CO{\banX,\banY}$ of compact linear operators
-proves to be a subset of the closure of the set $\FR{\banX,\banY}$
-of finite-rank operators,
+and the set $\CO{\banX{,}\banY}$ of compact operators forms a subset
+of the closure of the set $\FR{\banX{,}\banY}$ of finite-rank operators,
 {\ie}
-$\CO{\banX,\banY} \xsubset \overline{\FR{\banX,\banY}}$.
+$\CO{\banX{,}\banY} \xsubset \overline{\FR{\banX{,}\banY}}$.
 
 \subparagraph{}
 Reversely,
@@ -1237,8 +1236,7 @@ $\linA^* \phi := \overline{\phi \circ \linA}$,
 the unique extension of the continuous linear functional
 $\phi \circ \linA$ to the whole of $\banX$,
 which implies $\linA^* \phi \xeof \banX^*$.
-Thus the linear operator $\linA^*$
-has domain space $\banY^*$ and range space $\banX^*$,
+Thus the mapping $\linA^*$ has domain space $\banY^*$ and range space $\banX^*$,
 and the domain of definition $\domain{\linA^*}$
 forms a linear subspace of $\banY^*$,
 on which $\linA^*$ is linear.
@@ -1248,7 +1246,7 @@ We emphasize that
 $\linA$ is supposed to be densely defined in order to introduce its adjoint.
 But the adjoint $\linA^*$ is not necessarily densely defined.
 Indeed,
-it can even happen that $\domain{\linA^*} = \{0\}$.
+it can even happen that $\domain{\linA^*} \eq \{ \0 \}$.
 The question however,
 whether $\domain{\linA^*}$ is dense in $\banX^*$,
 depends essentially on the closability of the operator $\linA$,
@@ -1286,7 +1284,7 @@ hence we do not want to elaborate this in detail.
 Adjoint operators probably enjoy a couple of properties:
 
 \begin{theorem}\label{MAIN_THEOREM_ON_ADJOINT_OPERATORS}
-Let $\banX,\banY$ be Banach spaces and
+Let $\banX{,}\banY$ be Banach spaces and
 $\linA,\linB$ be densely defined linear operators with domain space
 $\banX$ and range space\,$\banY$.
 
@@ -1310,12 +1308,12 @@ which means that there is $y^* \xeof \hilH$ such that
 \quad \fa x \xeof \domain{\linB},
 \]
 from which we conclude
-that $y \xeof \domain{\linA^*}$ and $\linA^* y = \linB^* y$.
+that $y \xeof \domain{\linA^*}$ and $\linA^* y \eq \linB^* y$.
 
 To prove assertion (b),
 let $(y_n)$ be a sequence in $\domain{\linA^*}$
-such that $y_n \xto y \xeof \banY^*$ and $\linA^* y_n = z \xeof \banX^*$.
-It is to show that $y \xeof \domain{\linA^*}$ and $\linA^* y = z$.
+such that $y_n \xto y \xeof \banY^*$ and $\linA^* y_n \eq z \xeof \banX^*$.
+It is to show that $y \xeof \domain{\linA^*}$ and $\linA^* y \eq z$.
 In fact,
 the pairing with $\linA x$ for any element $x \xeof \domain{\linA}$ yields
 \[
@@ -1354,7 +1352,7 @@ But then the set $ \Psi \, (\Gamma_{\linA^*}^{\bot})$
 contains $(0,z)$ and cannot be the graph of an operator.
 If $\linA$ is closable,
 we necessarily would have
-$\Gamma_{\overline{\linA}} = \Psi \, (\Gamma_{\linA^*})^{\bot}$
+$\Gamma_{\overline{\linA}} \eq \Psi \, (\Gamma_{\linA^*})^{\bot}$
 in opposite to the conclusion above.
 Hence $\linA^*$ must be densely defined.
 \qed
@@ -1509,7 +1507,7 @@ Then the identity
 $\Psi \,(\Gamma_{\linA})^{\bot} \eq \Gamma_{\linA^*}$
 together with \eqref{GRAPH} implies
 $\Gamma_{\overline{A}} \eq \overline{\Gamma_A} \eq \Gamma_{\linA^{**}}$,
-which implies $\overline{\linA} = \linA^{**}$.
+which implies $\overline{\linA} \eq \linA^{**}$.
 \qed
 \end{comment}
 
@@ -1659,7 +1657,7 @@ x = \lim_{n \xto \infty} x_n =
 Thus $x \xeof \range{(\linA {-} \zeta)^{-1}} \eq \domain{\linA}$.
 Applying $(\linA {-} \zeta)^{-1}$ from left to \eqref{XXX_TOOL},
 we obtain $\linA x - \zeta x \eq y -\zeta x$,
-hence $\linA x = y$,
+hence $\linA x \eq y$,
 which is nothing but closeness of $\linA$.
 \qed
 \end{comment}
@@ -2301,7 +2299,7 @@ with $\chi(\linA {+} \linB) \eq \chi(\linA)$.
 \subparagraph{} %- punctured neighbourhood theorem
 In other words,
 this theorem asserts
-that the set of semi-Fredholm operators is open in the set $\BO{\banX,\banY}$.
+that the set of semi-Fredholm operators is open in the set $\BO{\banX{,}\banY}$.
 Especially linear operators of the form $\linA {+}\lambda$ for $\abs{\lambda} $ 
 small enough are semi-Fredholm again.
 But more can be said on the values $\alpha(\linA+\lambda)$,
@@ -4009,7 +4007,7 @@ which distinguishes by the conditions
 
 \begin{itemize}[leftmargin=15mm]
 \item[(G-0)]
-\;$\linS(0) = \1_{\banX}$;
+\;$\linS(0) \eq \1_{\banX}$;
 
 \item[(G-1)]
 \;$\linS(t+s) \eq \linS(t) \circ \linS(s)$ for $t,s \geq 0$
