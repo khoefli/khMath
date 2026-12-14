@@ -138,6 +138,7 @@
           <ul>
             <li onclick="displayArticle('functional_analysis')"><i>Summary of all Subtopics</i></li>
             <li onclick="displayArticle('topological_linear_spaces')">Topological Linear Spaces</li>
+            <li onclick="displayArticle('calculus_of_vector_valued_functions')">Calculus of Vector-Valued Functions</li>
             <li onclick="displayArticle('spectral_theory')">Linear Operators and Spectral Theory</li>
             <li onclick="displayArticle('fredholm_theory')">Normally Solvable Operators</li>
             <li onclick="displayArticle('self-adjoint_operators')">Self-Adjoint Operators</li>
@@ -189,7 +190,7 @@
           <ul>
             <li><mark onclick="displayArticle('topological_linear_spaces')">basic theory on topological and normed linear spaces</mark></li>
             <li>duality theory (adjoint spaces, dual pairs, adjoint operators)</li>
-            <li>the calculus of vector-valued functions</li>
+            <li><mark onclick="displayArticle('calculus_of_vector_valued_functions')">the calculus of vector-valued functions</mark></li>
             <li><mark onclick="displayArticle('spectral_theory')">linear operators and spectral theory</mark></li>
             <li><mark onclick="displayArticle('semigroup_theory')">semigroup theory and evolution equations</mark></li>
             <li><mark onclick="displayArticle('distribution_theory')">distribution theory</mark></li>
@@ -299,6 +300,7 @@
               <li onclick="displayArticle('bourbaki')">N.&thinsp;Bourbaki: Éléments de mathématique</li>
               <li onclick="displayArticle('functional_analysis')">Summary of all Subtopics</li>
               <li onclick="displayArticle('topological_linear_spaces')">Topological and Normed Linear Spaces</li>
+              <li onclick="displayArticle('calculus_of_vector_valued_functions')">Calculus of Vector Valued Functions</li>
               <li onclick="displayArticle('spectral_theory')">Linear Operators and Spectral Theory</li>
               <li onclick="displayArticle('fredholm_theory')">Normally Solvable Operators</li>
               <li onclick="displayArticle('self-adjoint_operators')">Self-Adjoint Operators</li>
@@ -572,7 +574,7 @@
           <details open>
             <summary>My articles on functional analysis:</summary>
             <ul>
-              <li><a href="assets/documents/Functional_Analysis.pdf">Functional Analysis</a> (all topics in one document)
+              <li><a href="assets/documents/Functional_Analysis_and_Applications.pdf">Functional Analysis and Applications</a> (all topics in one document)
               <li><a href="assets/documents/Topological_and_Normed_Linear_Spaces.pdf">Topological and Normed Linear Spaces</a></li>
               <li><a href="assets/documents/Linear_Operators_and_Spectral_Theory.pdf">Linear Operators and Spectral Theory</a></li>
               <li><a href="assets/documents/Self-Adjoint_Operators.pdf">Self-Adjoint Operators</a></li>
@@ -1370,7 +1372,7 @@
       <article id='functional_analysis' class='container'>
         <h2>Summary of all Subtopics</h2>
         <section>
-          I wrote an overall document on functional analysis containing the following chapters:
+          I wrote an overall document on functional analysis containing the following sections:
           <ol type="I">
             <li>Topological and Normed Linear Spaces</li>
             <li>Linear Operators in Banach Spaces</li>
@@ -1381,12 +1383,12 @@
             <li>Commutative Banach Algebras</li>
             <li>Linear Operators in Hilbert Space</li>
             <li>Spectral Theory of Self-Adjoint Operators</li>
-            <li>Semigroup Theory and Evolution Equations</li>
+            <li>Semigroups of Bounded Linear Operators</li>
             <li>Coercive Sesquilinear Forms</li>
             <li>Applications to Linear Differential Operators</li>
           </ol>
           <p>
-            <a href="assets/documents/Functional_Analysis.pdf">Here</a> is the link to this document.
+            <a href="assets/documents/Functional_Analysis_and_Applications.pdf">Here</a> is the link to this document.
           </p>
         </section>
       </article>
@@ -1419,6 +1421,34 @@
             <img alt='Hierarchy' src="assets/images/hierarchy.png">
           </div>
         </div>
+      </article>
+
+      <article id='calculus_of_vector_valued_functions' class='container'>
+        <h2>Calculus of Vector-Valued Functions</h2>
+        <section>
+          Many concepts and assertions on real and complex-valued functions can be generalized
+          to so-called <i>vector-valued</i> functions,
+          that is, to functions with values in a real or complex Banach space.
+          Vector-valued functions mostly appear of the form \(f:[0,\tau) \to X\),
+          where \([0,\tau)\) is a time-interval.
+          <p>
+            The subtopics of this class of functions and also the themes,
+            where they are used, can be listed as follows:
+          </p>
+          <ul>
+            <li>spaces of classical differentiable functions</li>
+            <li>Riemann integration</li>
+            <li>linear evolution equations</li>
+            <li>Bochner integration</li>
+            <li>inhomogeneous Cauchy problems</li>
+            <li>weak derivatives and Bochner-Sobolev spaces</li>
+            <li>Hilbert-Bochner-Sobolev spaces</li>
+            <li>holomorphic vector-valued functions</li>
+          </ul>
+          <p>
+            <a href='assets/documents/Calculus_of_Vector-Valued_Functions.pdf'>Here</a> is my text on this important subject in functional analysis.
+          </p>
+        </section>
       </article>
 
       <article id='spectral_theory' class='container'>
@@ -2156,7 +2186,7 @@
 ------------------------------------------------------------------------------->
     <footer id='footer'>
       <hr><hr>
-      © Copyright 2026 by <i>Klaus Höflinger</i> (latest change:&thinsp;13/12/2026).
+      © Copyright 2026 by <i>Klaus Höflinger</i> (latest change:&thinsp;14/12/2026).
       &nbsp;&nbsp;&nbsp;
       <button onclick="displayArticle('home')"     >Home</button>
       <button onclick="displayArticle('about_me')" >About me</button>
