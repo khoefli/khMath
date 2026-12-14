@@ -1,0 +1,783 @@
+%------------------------------------------------------------------------------%
+% CALCULUS OF VECTOR-VALUED FUNCTIONS                                          %
+%------------------------------------------------------------------------------%
+% File  : Calculus_of_Vector-Valued_Functions.tex                              %
+% Author: Klaus Hoeflinger, Beethovenstrasse 11, D-73117 Wangen                %
+% Email : khoeflinger@t-online.de                                              %
+%------------------------------------------------------------------------------%
+
+%------------------------------------------------------------------------------%
+%                       DOCUMENT CLASS and INCLUDE FILES                       %
+%------------------------------------------------------------------------------%
+\documentclass[11pt,twoside]{article}
+\input{Geometry}
+\input{Article}
+\input{Definitions}
+\input{Titles}
+
+\titleformat{\section}
+{\normalfont \bfseries \filcenter}
+{\thesection.\;}{0mm}{}
+
+\titleformat{\subsection}[runin]
+{\normalfont \filcenter}
+{}{0mm}{}
+
+\titleformat{\subsubsection}[runin]
+{\itshape \filcenter}
+{}{0mm}{}
+
+\titlespacing*{\section}      {5pt}{12pt}{ 4pt}
+\titlespacing*{\subsection}   {0pt}{ 6pt}{12pt}
+\titlespacing*{\subsubsection}{0pt}{ 6pt}{ 3pt}
+
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={Distribution Theory},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={locally convex spaces, distributions,
+                         Fourier transformation, partial differential equations},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
+%------------------------------------------------------------------------------%
+%                                BEGIN OF DOCUMENT                             %
+%------------------------------------------------------------------------------%
+\begin{document}
+\thispagestyle{empty}
+
+\def\Title{Calculus of Vector-Valued Functions}
+
+%\centerline{{\textit{Topics in Functional Analysis}}}
+%\vspace{22pt}
+
+\centerline{\large{\textbf{\Title}}}
+\vspace{4pt}
+\centerline{\small{\textsc{\Author}}}
+\vspace{10pt}
+
+\input{footnote}
+\myfootnote{MSC-2020 keywords: 46-XX\,Functional analysis}
+
+\fancyhead[C] {\small{\textsc{\Title}}}
+\fancyhead[OL]{\small{\thepage}}
+\fancyhead[ER]{\small{\thepage}}
+
+%------------------------------------------------------------------------------%
+%                                 INTRODUCTION                                 %
+%------------------------------------------------------------------------------%
+In functional analysis there are many topological and normed linear spaces,
+whose elements are real or complex-valued functions.
+But there are good reasons to extend the definitions of these spaces
+to contain so-called \textit{vector-valued} functions,
+which are nothing but mappings $f\:(a,b) \xto \banX$,
+where $(a,b) \subset \R$ is a finite interval
+and $\banX$ is a real or complex Banach space.
+
+\subparagraph{}
+The most important spaces containing such functions are
+the vector-valued {\HOELDER} spaces,
+the Bochner spaces and
+the Bochner-Sobolev spaces.
+For the latter one the notion of weak differentiability of a vector-valued
+function is required.
+
+%------------------------------------------------------------------------------%
+\section{Spaces of Classical Differentiable Functions}                         %
+%------------------------------------------------------------------------------%
+If $\banX$ is an arbitrary Banach space and $(a,b) \xsubset \R$,
+then a vector-valued function $x \: [a,b] \xto \banX$
+is called \textit{classical differentiable} in $t_0 \xeof (a,b)$,
+if there is an element $x'(t_0) \xeof \banX$ such that
+\[
+\lim_{\,t \xto t_0} \,
+\norm{ \, \frac{x(t)-x(t_0)}{t-t_0}\, - x'(t_0) \, } \= 0.
+\]
+Moreover,
+the function $x$ is called {classical differentiable in} $(a,b)$,
+if $x$ is so in each $t \xeof (a,b)$.
+The linear space consisting of functions having \textit{continuous}
+classical derivatives in $(a,b)$ is denoted $C^1(a,b;\banX)$.
+
+\subparagraph{} %- spaces of k-times differentiable functions
+The spaces $C^k(a,b;\banX)$ ($k \xeof \N$) are defined recursively as usual,
+and the space $C^{\infty}(a,b;\banX)$ is defined
+by taking the intersection of all spaces $C^k(a,b;\banX)$,
+$k \xeof \N_0$.
+
+\paragraph{} %-- vector-valued Hölder spaces
+We continue with the introduction of vector-valued {\HOELDER} spaces.
+First of all,
+let $0 < \alpha \leq 1$ and $C^{\alpha}(a,b;\banX)$ be the linear space of
+\textit{{\HOELDER}-continuous} functions $f:[a,b] \to \banX$,
+defined by the property
+\begin{equation}\label{II_HOELDER_NORM_2}
+\norm{f} _{\alpha} \, := \,
+\sup_{x,y \in [a,b], \, x \neq y} \,
+\frac{\norm{\, f(x) - f(y) \,} }
+     {\norm{x-y} ^{\alpha}}
+\, < \, \infty.
+\end{equation}
+The mapping $f \xeof C^{\alpha}(a,b;\banX) \mapsto \norm{f}_{\alpha}$ is a norm,
+in which the space $C^{\alpha}(a,b;\banX)$ is complete.
+Then for $k \xeof \N$ and $0 < \alpha \leq 1$ we define
+$C^{k,\alpha}(a,b;\banX)$ as the space of functions $f:[a,b] \to \banX$
+such that
+
+\begin{itemize}[leftmargin=15pt]
+\item[(a)]
+$f \xeof C^k(a,b;\banX)$;
+
+\item[(b)]
+the derivatives
+$f^{(1)},f^{(2)},\ldots,f^{(k)}$
+can continuously be extended from $(a,b)$ to the closure $[a,b]$;
+
+\item[(c)]
+The highest derivative $f^{(k)}$ belongs to $C^{\alpha}(a,b;\banX)$.
+\end{itemize}
+
+\subparagraph{}
+In fact, the mapping $\norm{\,\cdot\,}_{k,\alpha}$ defined by
+\[
+\norm{f}_{k,\alpha} \, := \,
+\sum_{i=0}^k \, \sup_{x \in [a,b]} \snorm{f^{(i)}(x)} \, + \,
+\snorm{f^{(k)}}_{\alpha}
+\]
+constitutes a norm on $C^{k,\alpha}(a,b;\banX)$,
+in which this space is complete.
+
+%------------------------------------------------------------------------------%
+\section{Riemann Integration}                                                  %
+%------------------------------------------------------------------------------%
+It is the purpose in the current paragraph
+to sketch the setup of the \textit{Riemann integral}
+for vector-valued functions $f \: [a,b] \xto \banX$.
+Like in the case $\banX \eq \R$,
+one usually starts with a partition
+\[
+\cal{Z} \=
+\{x_0:=a,x_1,\ldots,x_{n-1},x_n:=b\},
+\quad x_{i-1} < x_i \quad (i=1,\ldots,n),
+\]
+where the length $\snorm{\cal{Z}} $ of the largest subinterval
+is called the \textit{grid size} of $\cal{Z}$:
+\[
+\snorm{\cal{Z}} \eqdef \max_{1 \leq i \leq n} \, (x_i-x_{i-1}).
+\]
+Furthermore,
+a \textit{tagged partition} $\cal{Z}(t_1,\ldots,t_n)$
+of $[a,b]$ is a partition $\cal{Z}$
+together with a sequence of intermediate points $t_1,\ldots,t_n$,
+where each $t_i$ belongs to the sub\-interval $[x_{i-1},x_i]$.
+Then the \textit{Riemannian sum} of $f \: [a,b] \xto \banX$
+{\wrt} the tagged partition $\cal{Z}(t_1,\ldots,t_n)$ is given by
+\[
+R(f,\cal{Z}) \eqdef \sum_{i=1}^n f(t_i) \cdot (x_i - x_{i-1}).
+\]
+
+\subparagraph{}
+The \textit{Riemann integral} of $f$ on $[a,b]$
+is defined as the possible limit of Riemannian sums $R(f,\cal{Z})$
+for $\snorm{\cal{Z}} \xto 0$.
+Alternatively,
+a function $f$ is called \textit{Riemann-integrable} on $[a,b]$
+to the value $R_f \xeof \banX$,
+if to each $\epsilon > 0$ there is a number $\delta > 0$ such that
+\[
+\norm{ R_f - R(f,\cal{Z})} < \epsilon
+\]
+for each tagged partition $\cal{Z}(t_1,\ldots,t_n)$
+with $\abs{\cal{Z} } < \delta$,
+and in this case the vector $R_f$ is said to be
+the \textit{Riemann integral} of $f$,
+denoted
+\[
+\int_a^b f \, dx \eqdef R_f.
+\]
+
+\subparagraph{}
+Continuity of a vector-valued function $f$ is a sufficient condition
+for the existence of the Riemann integral for $f$.
+Indeed,
+every continuous function $f \: [a,b] \xto \banX$ is Riemann-integrable.
+The Riemann integral constitues a linear map on $C([a,b],\banX)$,
+satisfying the estimate
+\[
+\norm{\, \int_a^b f(t) \, dt \,} \, \leq \,  \int_a^b \norm{f(t)} \, dt.
+\]
+Moreover, 
+any Riemann-integrable function fulfills the \textit{mean value theorem}
+\[
+\int_a^b f(t) \, dt \= (b-a)\,\overline{f}\,,
+\]
+where the function $\overline{f}$ belongs to the closed convex hull
+of the set $\{\,f(t): t \xeof [a,b]\,\}$.
+
+\subparagraph{}
+As in the scalar-valued case,
+in order to commute integration and taking the limit of a sequence
+$\{f_n\}_{n \in \N}$ of continuous vector-valued functions
+$f_n \: [a,b] \xto \banX$,
+it suffices that
+$\{f_n\}$ is \textit{uniformly convergent}
+to a continuous function $f \: [a,b] \xto \banX$,
+and under this condition
+\[
+\lim_{n \to \infty} \, \int_a^b f_n(t)\,dt \= \int_a^b f(t) \, dt.
+\]
+
+\subparagraph{} %- improper Riemann integral
+Like in classical calculus,
+we also introduce the notion of the \textit{improper} Riemann integral.
+If $f$ is defined on the real line and is R-integrable
+on each compact interval,
+then by the unproper Riemann integral of $f$ on $\R$
+is meant the possible limit
+\[
+\int_{- \infty}^{+ \infty} f(t) \, dt
+\eqdef
+\lim_{a \to \infty} \, \int_{-a}^{+a} f(t) \, dt.
+\]
+
+\paragraph{} %- complex path integrals
+If $f \: \openU \xto \banX$ is defined on a domain $\openU$
+within the complex plane
+and $\gamma \: [a,b] \xto \openO$ is a continuous \textit{path},
+then we define
+\[
+\int_{\gamma} f(z)\, dz \eqdef \int_a^b (f \circ \gamma) dt,
+\]
+and if $\gamma$ is continuously differentiable,
+the path integral may be computed by 
+\[
+\int_a^b f(\gamma(t)) \, \gamma(t) \, dt.
+\]
+
+\subparagraph{}
+The following statement claims
+that Riemann integration of vector-valued functions is commutable
+with the action of closed linear operators:
+
+\begin{theorem1}
+Let $\linA \: \domain{\linA} \xto \banX$ be a closed linear operator
+acting in a Banach space $\banX$
+and $f \: [a,b) \xto \banX$ ($a < b \leq \infty$) continuous.
+Suppose that
+
+\begin{itemize}[leftmargin=22pt]
+\item[1.] $f(t) \in \domain{\linA}$ for all $t \xeof [a,b]$,
+\item[2.] the mapping $t \mapsto \linA f(t)$ is continuous in $[a,b)$,
+\item[3.] the possibly improper integral values $x$ and $y$ exist, where
+\[
+x \, := \, \int_a^b f(t) \, dt
+\quad \and \quad
+y \, := \, \int_a^b \linA f(t) \, dt.
+\]
+\end{itemize}
+Then $x \in \domain{\linA}$ and $\linA x \eq y$ holds.
+\end{theorem1}
+
+\paragraph{} %- Riemann-Stieltjes integration for vector-valued functions
+We finally want to mention the concept
+of \textit{Riemann-Stieltjes integral}
+for a vector-valued function $f \: [a,b] \xto \banX$.
+If $g\:[a,b] \xto \R$ is a further function and
+\[
+\cal{Z} := \{t_0=a,t_1,\ldots,t_n=b;\xi_0,\ldots,\xi_{n-1}\}
+\]
+a tagged partition of $[a,b]$,
+then $f$ is called \textit{Riemann-Stieltjes-integrable},
+if there is an element $R_f \in \banX$ such that
+\[
+\sum_{i=0}^{n-1} \, f(\xi_i) \, [g(t_{i+1})-g(t_i)],
+\quad
+\xi_i \in [t_{i+1},t_i]
+\]
+converges to $R_f$ for $\abs{\cal{Z}} \to 0$,
+and in this case we define
+\[
+\int_a^b f \,dg \, := \, R_f.
+\]
+The mapping $g$ plays the role of a weight function.
+A sufficient criterion for Riemann-Stieltjes integrability
+of a function $f \: [a,b] \xto \banX$ is for example,
+that $f$ is piecewise continuous and $g$ is monotonly growing in $[a,b]$.
+
+\subparagraph{}
+Improper Riemann-Stieltjes integrals may be defined in a similar manner.
+In fact,
+such integrals exist if and only if the following limits exist:
+\[
+\lim_{\genfrac{}{}{0pt}{}{a \to -\infty}{b \to +\infty}}
+\int_a^b f \, dg
+\]
+
+%------------------------------------------------------------------------------%
+\section{Linear Evolution Equations}                                           %
+%------------------------------------------------------------------------------%
+By an \textit{evolution equation} is meant
+an ordinary or partial differential equation
+that describes the behaviour of a dynamical system.
+More precisely,
+it describes the propagation of one or more physical magnitudes along the time,
+where their initial states are given in a starting point $t_0 \xeof \R$.
+
+\subparagraph{} %- example of evolution equation
+An elementary example of an evolution equation
+is given by the differential equation
+$x' + \lambda x \eq \0$ for $x(0) \eq x_0 \xeof \R$ and $\lambda {\,>\,} 0$.
+It is well known that
+this problem is solved by the exponential function
+$x(t,x_0) \eq x_0 \, e^{-\lambda t}$ for $t {\,>\,} 0$.
+
+\paragraph{} %- functional analysis and evolution equations
+Functional analysis provides a rich theory
+on \textit{homogeneous} and \textit{linear} evolution equations of the form
+\begin{equation}\label{V_HOMOGENEOUS_CAUCHY_PROBLEM_1}
+\begin{cases}[1.2]
+\quad x'(t) \+ \linA \, x(t) \= \0,\\ 
+\quad x(0) \= x_0 \xeof \banX,\\
+\end{cases}
+\end{equation}
+where $\linA$ is a linear operator acting in a Banach space $\banX$
+and with domain of definition $\domain{\linA}$.
+The task is to find \textit{vector-valued} solutions $x \: [0,\T) \xto \banX$
+of the equation $x' + \linA x \eq \0$ 
+satisfying the initial value condition $x(0) \eq x_0$.
+The evolution equation \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1} with prescribed
+initial value is denoted the \textit{Cauchy problem of first order}.
+
+\subparagraph{} %- second order equations
+The homogeneous Cauchy problem of \textit{second order} consists of solving
+the initial value problem
+\begin{equation}\label{V_HOMOGENEOUS_CAUCHY_PROBLEM_2}
+\begin{cases}[1.2]
+\quad x''(t) \+ \linA \, x(t) \= \0,\\
+\quad x(0)  \= x_0, \\
+\quad x'(0) \= x_1,\\
+\end{cases}
+\end{equation}
+where $\linA$ is densely defined and closed.
+We also suppose $x_0 \xeof \domain{\linA}$,
+but the element $x_1$ may belong to any other linear subspace of $\banX$.
+
+\paragraph{} %- concepts of solution for homogeneous Cauchy problems
+In the following we want to introduce some concepts of solution
+for the first order Cauchy problem:
+
+\begin{itemize}[leftmargin=12pt]
+\item[1.]
+A vector-valued function
+$x \xeof C([0,\T),\domain{\linA}) \, \cap \, C^1((0,\T),\banX)$ is called
+a \textit{classical solution} of \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1},
+if it satisfies the initial condition $x(0) \eq x_0$
+and the differential equation in each point $t \xeof (0,\T)$.
+
+\item[2.]
+a continuous function $x \: [0,\T) \xto \banX$ is said to be
+a \textit{mild solution} of \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1} if
+\[
+\mbox{(1) } \, \tilde{x}(t) \eqdef
+\int_{\,0}^t x(s) \, ds \, \xeof \domain{\linA}
+\quad \and \quad
+\mbox{(2) } \, \linA \, \tilde{x}(t) \eq x(t)-x_0
+\]
+holds for all $0 {\,<\,} t {\,<\,} \T$,
+where the integral on the right-hand side of (1) 
+is meant in the Riemannian sense.
+One is led to the notion of mild solution in a natural way
+by integrating both sides of the equation $x' + \linA \, x \eq \0$,
+which then becomes into
+\[
+\int_{\,0}^t x' ds \=
+x(t)-x(0) \= -
+\int_{\,0}^t \linA \, x(s) \, ds.
+\]
+If $\linA$ is closed,
+then the action of $\linA$ and performing the integration commutes
+for continuous functions $x \: [0,t] \xto \domain{\linA}$,
+that is,
+\[
+\int_{\,0}^t \linA \, x(s) \, ds  \= \linA \, \int_{\,0}^t x(s) \, ds,
+\]
+and to the end we obtain the equation
+\[
+x(t) \= x(0) - \linA \, \int_{\,0}^t x(s) \,ds
+\quad \quad (t \xeof (0,\T)).
+\]
+\end{itemize}
+
+\subparagraph{} %- comparing classical and mild solutions
+Notice that each classical solution is a mild solution,
+and reversely a mild solution is classical
+iff it is continuously differentiable in $(0,\T)$.
+Thus classical and mild solutions of homogeneous Cauchy problems
+only differ {\wrt} this regularity condition.
+
+\paragraph{} %-- correctly and well-posed Cauchy problems
+%------------------------------------------------------------------------------%
+After having the notions of classical and mild solution
+for the homogeneous Cauchy problem available,
+we want to introduce
+the concepts of \textit{correct posedness} and \textit{well-posedness}.
+
+\subparagraph{} %- definitions of correctly and well-posed problems
+First,
+the homogeneous Cauchy problem \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1}
+is called \textit{correctly posed},
+if there is a unique classical solution $x$
+for any initial value $x_0 \xeof \domain{\linA}$.
+Second,
+it is denoted \textit{well-posed},
+if it is correctly posed and
+the solution $x$ depends continuously on the initial value $x_0$,
+or in other words,
+if for each $\T {\,>\,} 0$ there is $c_{\T} {\,>\,} 0$ such that
+\[
+\norm{x(t)} \leq c_{\T} \norm{x_0}
+\]
+for all $t \xeof (0,\T)$ and all $x_0 \xeof \banX$.
+
+\subparagraph{}
+In \cite{EN}
+the continuous dependency of the solutions from the initial values
+is expressed as follows:
+if $\{x_n\}_{n \xeof \N}$ is a converging sequence in $\domain{\linA}$
+with limit element $\0 \xeof \banX$,
+then the related solutions $t \mapsto x_n(t)$ are uniformly convergent
+to the zero function in all compact intervals $[0,t_0]$
+for $0 {\,<\,} t_0 < \T$
+(similar definitions for correct posedness and well-posedness
+can also be quoted for the second-order homogeneous Cauchy problem
+\eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_2}).
+
+\subparagraph{}
+Let us finally mention that problem \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1}
+governed by a densely defined and closed linear operator $\linA$ is well-posed
+iff
+it is correctly posed and
+in addition $\linA$ is regular,
+that is,
+$\rho(\linA) \ne \emptyset$ holds.
+
+%------------------------------------------------------------------------------%
+\section{Bochner Integration}                                                  %
+%------------------------------------------------------------------------------%
+To introduce a concept of integration for vector-valued functions,
+which generalizes the Lebesgue integral for scalar-valued functions,
+we first have to introduce a suitable notation of measurability 
+for vector-valued functions.
+
+\subparagraph{} %- measurable functions
+A function $f\:\Omega \xto \banX$ is called \textit{weakly measurable},
+if $\phi \circ f\:\Omega \xto \F$ is measurable for every $\phi \xeof \banX^*$.
+Then a weakly measurable function $f\:\Omega \xto \banX$
+is called \textit{Bochner-integrable},
+if
+\[
+\int_{\Omega} \norm{f} \,d\mu \, < \, \infty.
+\]
+For any $p \geq 1$
+we denote $L^p(\Omega,\banX)$ the space of functions $f\:\Omega \xto \banX$
+having Bochner-integrable powers $\abs{f} ^{p}$.
+The elements of this space have also to be understood
+as equivalence classes of functions
+being identical almost everywhere in $\Omega$.
+Endowed with the norm
+\[
+f \mapsto \norm{f}_p \eqdef (\int_{\Omega} \, \norm{f} ^p \, d\mu)^{1/p},
+\]
+the Bochner spaces $L^p(\Omega,\banX)$ are complete
+and thus constitute Banach spaces.
+
+\subparagraph{} %- weak and strong measurability
+It should be mentioned that
+if we suppose the Banach space $\banX$ to be separable,
+then a function $f\:\Omega \xto \banX$ is weakly measurable
+if and only if $f$ is strongly (or Pettis-) measurable.
+The latter notion of measurability uses approximations of $f$ by sequences
+$\{e_n\}_{n \in \N}$ of elementary functions $e_n\:\Omega \xto \banX$,
+and the Bochner integral of $f$ is obtained by taking the limit of the
+Bochner integrals of the functions $e_n$,
+that is,
+\[
+\int_{\Omega} f \,d\mu \eqdef \lim_{n \xto \infty} \int_{\Omega} e_n \, d\mu.
+\]
+This definition proves to be independent of the specific choices
+of the approximating sequences for $f$.
+
+\subparagraph{} %- specific choice of Omega and X for Bochner spaces
+With respect to applications in partial differential equations,
+Bochner spaces are of interest on the one hand 
+for the choices $\Omega \eq \G$ and $\banX \eq \F \xeof \{\R,\C\}$,
+where $\G$ is a domain in one of the Euclidean spaces $\Rd$
+and $L^p(\G,\F)$ is nothing but the Lebesgue space $\Lp$.
+On the other hand,
+in the weak solution theory of evolution equations
+we chose $\Omega$ to be a finite or infinite interval $\J \subset \R$,
+and the Banach space $\banX$ may be any complete function space $\mathbb{F}$
+consisting of differentiable mappings $f\:\G \xto \F$,
+so we are dealing with the Bochner spaces $L^p(\J,\mathbb{F})$ in this case.
+
+%------------------------------------------------------------------------------%
+\section{Inhomogeneous Cauchy Problems}                                        %
+%------------------------------------------------------------------------------%
+In this paragraph we deal with the solution theory
+of the \textit{inhomogeneous} Cauchy problem
+\begin{equation}\label{X_INHOMOGENEOUS_CAUCHY_PROBLEM}
+\begin{cases}[1.2]
+\quad   x'(t) + \linA \, x(t) \, = \, y(t)\\
+\quad \; x(0) \= x_0 \in \banX, \\
+\end{cases}
+\end{equation}
+where $y$ is a function $y \: [0,\T) \xto \banX$ and
+the solution $x \: (0,\T) \xto \banX$ of the problem
+\eqref{X_INHOMOGENEOUS_CAUCHY_PROBLEM} has to be searched.
+
+\subparagraph{} %- Duhamel's principle
+Let us first remember \textsc{Duhamel}\textit{'s principle},
+also called the \textit{method of variation of constants}:
+if $x$ is a classical solution of \eqref{X_INHOMOGENEOUS_CAUCHY_PROBLEM},
+the right hand side $y \: [0,\T) \xto \banX$ is continuous
+and the linear operator $\linA$ is bounded,
+then 
+\begin{equation}\label{DUHAMEL_SOLUTION}
+x(t) \= \linS(t) \, x_0 \, + \, \int_{\,0}^t \linA \, y(s) \, ds,
+\quad (0 < t \leq \T),
+\end{equation}
+where $\linS(t)$ is the solution operator of the homogeneous problem
+\eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_1} at time $t > 0$.
+
+\paragraph{} %- solvability of the inhomogeneous Cauchy problem
+The basic problem in solving the inhomogeneous Cauchy problem is to find
+conditions on the function $y$,
+which ensure existence and uniqueness of a solution.
+We first review the both notions of classical and mild solution:
+
+\begin{itemize}[leftmargin=5mm]
+\item[1.]
+A function $x \: [0,\T] \xto \banX$ is called a \textit{classical solution}
+for problem \eqref{X_INHOMOGENEOUS_CAUCHY_PROBLEM},
+if $u \xeof C([0,\T)) \cap C^1((0,\T))$,
+fulfills the differential equation $x' + \linA x \eq y$ in every $t \in (0,\T)$
+and the initial condition $x(0) \eq x_0$.
+\item[2.]
+A function $x \: [0,\T] \xto \banX$ is called a \textit{mild solution},
+if $x$ fulfills equation \eqref{DUHAMEL_SOLUTION}.
+\end{itemize}
+
+\paragraph{}
+While in the homogeneous case a mild solution is classical
+\iff it is continuously differentiable,
+the validness of this assertion remains true for the inhomogeneous problem
+only
+under some additional regularity properties of the right hand side $y$.
+
+\subparagraph{}
+To be precise,
+we have to check that $y$ belongs to one of the following function spaces:
+
+\begin{itemize}[leftmargin=30pt]
+\item[1.]
+$y \xeof L^1([0,\T),\banX) \, \cap \, C((0,\T),\banX)$,
+
+\item[2.]
+$y(t) \xeof \domain{\linA}$ for each $t \in (0,\T)$,
+
+\item[3.]
+$\linA y \xeof L^1((0,\T),\banX)$.
+\end{itemize}
+
+%------------------------------------------------------------------------------%
+\section{Weak Derivatives and Bochner-Sobolev Spaces}                          %
+%------------------------------------------------------------------------------%
+We next introduce so-called \textit{Bochner-Sobolev spaces},
+which differ by the property
+that their members are at the same time
+Bochner-integrable and \textit{weakly differentiable}.
+
+\subparagraph{}
+Let $\hilH$ be a separable Hilbert space and $L^2(a,b;\hilH)$ be
+the Bochner space consisting of functions $f\:(a,b) \xto \hilH$,
+that is,
+we have
+\[
+\int_a^b \norm{f(t)}^2 \,dt \, < \, \infty
+\]
+for $f \xeof L^2(a,b,;\hilH)$.
+We endow this space with the inner product
+\[
+\scalar{f}{g} \eqdef \int_a^b \scalar{f(t)}{g(t)} \,dt,
+\quad \quad
+f,g \xeof L^2(a,b;\hilH)
+\]
+such that the norm is given as usual by
+$\norm{f}_2 \eq \scalar{f}{f}^{1/2}$.
+Thus $L^2(a,b;\hilH)$ is Hilbertian,
+and if $(a,b)$ is a \textit{finite} interval,
+the inclusion $L^2(a,b;\hilH) \subset L^1(a,b;\hilH)$ holds.
+We shall denote $L^2(a,b;\hilH)$ a \textit{Hilbert-Bochner space}.
+
+\subparagraph{} %- weak derivatives of vector-valued functions
+For $f \xeof L^2(a,b;\hilH)$,
+a further function $g\:(a,b) \xto \hilH$ is said to be
+the \textit{weak derivative} of $f$,
+if
+\[
+\int_a^b g \phi \,dx \= - \int_a^b f \phi' \,dx
+\]
+holds for each $\phi \xeof C_c^{\infty}(a,b,\banX)$,
+that is,
+$\phi$ is an indefinitely differentiable function with compact support
+in $(a,b)$.
+If such a function $g$ exists,
+we denote $f' := g$ in this case,
+which should not be confused with the classical derivative of $f$.
+But notice that if the weak derivative of $f$ is present,
+then $f$ is also classical differentiable.
+
+%------------------------------------------------------------------------------%
+\section{Hilbert-Bochner-Sobolev Spaces}                                       %
+%------------------------------------------------------------------------------%
+Having the notion of weak derivative available,
+we finally introduce the \textit{Hilbert-Bochner-Sobolev space}
+\[
+H^1(a,b;\hilH) :=
+W^{1,2}(a,b,\hilH) :=
+\{f \in L^2(a,b;\hilH): f' \in L^2(a,b;\hilH) \},
+\]
+which is a Hilbert space as well with inner product given by
+\[
+\scalar{f}{g}_1 \eqdef
+\int_a^b \scalar{f}{g} \, dt
+\, + \,
+\int_a^b \scalar{f'}{g'} \, dt\,,
+\quad f,g \in H^1(a,b;\hilH).
+\]
+
+\subparagraph{} %- mixed Bochner-Sobolev spaces
+Finally,
+let $\hilH_1, \hilH_2$ be \textit{real} Hilbert spaces,
+where $\hilH_1$ is continuously embedded into $\hilH_2$.
+Then there is also a continuous embedding
+\[
+H^1(a,b;\hilH_1) \, \overset{\kappa}{\hookrightarrow} \, H^1(a,b;\hilH_2).
+\]
+Consequently,
+given a Hilbert space triple 
+$
+\vecV \, {\overset{\iota_1}{\hookrightarrow}} \,
+\hilH \, {\overset{\iota_2}{\hookrightarrow}} \vecV^*,
+$
+we may regard the space $H^1(a,b;\vecV)$
+as a linear subspace of $H^1(a,b;\vecV^*)$,
+which enables us to define the \textit{mixed Hilbert-Bochner-Sobolev space}
+\[
+H^1(a,b;\vecV,\vecV^*) \eqdef
+\{ f \in L^2(a,b;\vecV): f' \in L^2(a,b;\vecV^*) \}
+\]
+or equivalently
+\[
+H^1(a,b;\vecV,\vecV^*) \eqdef L^2(a,b;\vecV) \, \cap H^1(a,b;\vecV^*).
+\]
+Then the mapping
+\[
+(f,g) \mapsto \scalar{f}{g}_1 \eqdef
+\int_a^b \, \scalar{f(t)}{g(t)}_{\vecV} \, dt
+\, + \,
+\int_a^b \, \scalar{f'(t)}{g'(t)}_{V^*} \, dt
+\]
+fulfills the properties on an inner product
+and makes $H^1(a,b;\vecV,\vecV^*)$ into a Hilbert space
+having the following properties:
+
+\begin{itemize}[leftmargin=17pt]
+\item[(a)]
+Each $f \xeof H^1(a,b;\vecV,\vecV^*)$
+is $\lambda$-nearly everywhere identical
+to a continuous function $f_c\:[a,b] \xto \hilH$,
+and by identifying the functions $f$ and $f_c$
+the space $H^1(a,b;\vecV,\vecV^*)$ can continuously be embedded
+into the space $C([a,b],\hilH)$.
+
+\item[(b)]
+The space $C^{\infty}([a,b],\vecV)$ is dense in $H^1(a,b;\vecV,\vecV^*)$.
+
+\item[(c)]
+The following product rule is valid for each $t \xeof (a,b)$:
+\[
+\frac{d}{dt} \norm{u(t)} ^2
+\=
+2 \re \, \scalar{u'(t)}{u(t)}_1
+\fa u \xeof H^1(a,b;\vecV,\vecV^*).
+\]
+\end{itemize}
+
+%------------------------------------------------------------------------------%
+\section{Holomorphic Vector-Valued Functions}                                  %
+%------------------------------------------------------------------------------%
+To the end we introduce the concept of differentiability
+for functions  $x\:\openO \xto \banX$,
+where $\openO$ is an open and connected subset of the complex plane
+and $\banX$ is a complex Banach space.
+The function $x$ is called \textit{complex differentiable} in a point
+$z_0 \xeof \openO$,
+if 
+\[
+\lim_{z \to z_0} \frac{x(z)-x(z_0)}{z-z_0}
+\]
+exists,
+and this limit is usually denoted $x'(z_0)$,
+called the \textit{complex derivative} of $x$ in $z_0$.
+Furthermore,
+$x$ is said to be \textit{holomorphic} or \textit{analytic}
+in $z_0 \xeof \openO$,
+if there is an open neighbourhood $U$ of $z_0$
+such that $x$ has complex derivative in each $z \xeof U$.
+Finally,
+$x$ is said to be holomorphic or analytic in $\openO$,
+if $x$ is so in each $z_0 \xeof \openO$.
+
+\subparagraph{}
+The property of $x$ being holomorphic in $\openO$ can be characterized
+as follows:
+$x$ is holomorphic \iff
+the functions $f \circ x \: \openO \xto \C$ are holomorphic
+considered as complex-valued functions for each $f \xeof \banX^*$.
+As in complex analysis,
+a holomorphic function $x\:\openO \xto \banX$ can be locally represented
+by a power series with coefficients in $\banX$.
+It should also be mentioned that
+the concepts just introduced also apply to \textit{operator-valued} functions,
+where the Banach space $\banX$ is nothing but the space $\BO{\banY}$
+for some further Banach space $\banY$.
+
+% BIBLIOGRAPHY
+%------------------------------------------------------------------------------%
+\vspace{5mm}
+\begin{thebibliography}{99}
+\begin{small}
+
+\bibitem{DU} J.\,Diestel, J.\,J.\,Uhl:
+\textit{Vector Measures}.
+American Mathematical Soc., 1977.
+
+\bibitem{EN} K.-J.\,Engel, R.\,Nagel:
+\textit{A Short Course on Operator Semigroups}.
+Universitext, Springer, 2006.
+
+\bibitem{Yo} K.\,Yosida:
+\textit{Functional Analysis}.
+Springer, Grund\-lehren der mathematischen Wissenschaften, Band 123, 1965.
+
+\end{small}
+\end{thebibliography}
+
+%------------------------------------------------------------------------------%
+%                               END OF DOCUMENT                                %
+%------------------------------------------------------------------------------%
+\end{document}
