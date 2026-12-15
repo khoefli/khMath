@@ -178,9 +178,8 @@ and some $d \xeof \N$.
  5. & Semi-Fredholm Operators                                        \Df & 13 \\
  6. & Resolvent and Spectrum                                         \Df & 15 \\
  7. & Spectral Theory of Compact Linear Operators                    \Df & 20 \\
- 8. & Fredholm Operators                                             \Df & 21 \\
- 9. & Coercive Sesquilinear Forms                                    \Df & 24 \\
-10. & Linear Operator-Differential Equations                         \Df & 27 \\
+ 8. & Coercive Sesquilinear Forms                                    \Df & 21 \\
+ 9. & Linear Operator-Differential Equations                         \Df & 24 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -195,16 +194,16 @@ and some $d \xeof \N$.
 {
 \begin{tabular}{R{5mm}L{97mm}R{4mm}}
 %------------------------------------------------------------------------------%
-11. & General Theory of Symmetric Operators                          \Df & 32 \\
-12. & The Concept of Self-Adjointness                                \Df & 36 \\
-13. & von\,Neumann's Extension Theory                                \Df & 38 \\
-14. & The Friedrichs Extension of Half-Bounded Operators             \Df & 39 \\
-15. & Perturbation Theory                                            \Df & 41 \\
-16. & Spectra of Symmetric and Self-Adjoint Operators                \Df & 43 \\
-17. & Projection-Valued Measures and Spectral Integrals              \Df & 45 \\
-18. & The Spectral Theorem                                           \Df & 49 \\
-19. & Self-Adjoint Operators with Pure Point Spectrum                \Df & 51 \\
-20. & Evolution Equations and Self-Adjoint Operators                 \Df & 54 \\
+10. & General Theory of Symmetric Operators                          \Df & 30 \\
+11. & The Concept of Self-Adjointness                                \Df & 34 \\
+12. & von\,Neumann's Extension Theory                                \Df & 36 \\
+13. & The Friedrichs Extension of Half-Bounded Operators             \Df & 37 \\
+14. & Perturbation Theory                                            \Df & 39 \\
+15. & Spectra of Symmetric and Self-Adjoint Operators                \Df & 41 \\
+16. & Projection-Valued Measures and Spectral Integrals              \Df & 43 \\
+17. & The Spectral Theorem                                           \Df & 47 \\
+18. & Self-Adjoint Operators with Pure Point Spectrum                \Df & 49 \\
+19. & Evolution Equations and Self-Adjoint Operators                 \Df & 52 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -219,15 +218,15 @@ and some $d \xeof \N$.
 {
 \begin{tabular}{R{5mm}L{97mm}R{4mm}}
 %------------------------------------------------------------------------------%
-21. & Fourier-Plancherel Transformation                              \Df & 59 \\
-22. & Hilbert-Sobolev Spaces                                         \Df & 61 \\
-23. & Realizations of Linear Partial Differential Operators          \Df & 64 \\
-24. & Formally Self-Adjoint Expressions                              \Df & 66 \\
-25. & The Momentum Operator on Various Intervals                     \Df & 67 \\
-26. & Sturm-Liouville Operators                                      \Df & 69 \\
-27. & The Laplacian in Bounded and Unbounded Domains                 \Df & 70 \\
-28. & {\SCHROEDINGER} Operators                                      \Df & 73 \\
-29. & Strongly Elliptic Linear Differential Operators                \Df & 75 \\
+20. & Fourier-Plancherel Transformation                              \Df & 57 \\
+21. & Hilbert-Sobolev Spaces                                         \Df & 59 \\
+22. & Realizations of Linear Partial Differential Operators          \Df & 62 \\
+23. & Formally Self-Adjoint Expressions                              \Df & 64 \\
+24. & The Momentum Operator on Various Intervals                     \Df & 65 \\
+25. & Sturm-Liouville Operators                                      \Df & 67 \\
+26. & The Laplacian in Bounded and Unbounded Domains                 \Df & 68 \\
+27. & {\SCHROEDINGER} Operators                                      \Df & 71 \\
+28. & Strongly Elliptic Linear Differential Operators                \Df & 73 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -237,7 +236,7 @@ and some $d \xeof \N$.
 {
 \begin{tabular}{R{5mm}L{97mm}R{4mm}}
 %------------------------------------------------------------------------------%
-    & References                                                     \Df & 79 \\
+    & References                                                     \Df & 75 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -1383,12 +1382,39 @@ Then
 where $\delta(\zeta,\linA)$ is the positive distance between the point $\zeta$
 and the closed set $\overline{\Theta(\linA)}$.
 Hence the operator $\linA -\zeta$ is bounded below,
-which implies that $\linA-\zeta$ is semi-Fredholm with $\alpha(\linA-\zeta) \eq 0$.
+which implies that $\linA-\zeta$ is semi-Fredholm
+with $\alpha(\linA-\zeta) \eq 0$.
 By this reason the set $\Delta(\linA)$ is sometimes called
 the \textit{field of external regularity} of $\linA$.
 By theorem \ref{PUNCTURED_NEIGHBOURHOOD_THEOREM},
 the index of $\linA-\zeta$ is constant
 in each connected component of $\Delta(\linA)$.
+
+\paragraph{} %-- properties of Fredholm operators
+To the end we collect a couple of non-trivial properties of Fredholm operators:
+
+\begin{itemize}[leftmargin=15pt]
+\item[(a)]
+$\linA^*$ is Fredholm \iff $\linA$ is so.
+
+\item[(b)]
+If one of $\linA$ or $\linA^*$ is Fredholm,
+then the dimensions of the kernels and ranges of $\linA$ and $\linA^*$
+are related to each other by
+$\alpha(\linA^*) \eq \beta(\linA)$ and
+$\beta(\linA^*) \eq \alpha(\linA)$,
+which implies $\chi(\linA^*) \eq - \chi(\linA)$.
+
+\item[(c)]
+Continuous Fredholm operators acting in $\banX$ and
+belonging to one and the same connected component set
+within the operator algebra $\BO{\banX}$ have identical index.
+Thus,
+if $\linA$ is Fredholm and $\linB$ can be reached by a continuous path
+with starting point $\linA$,
+then $\linB$ is Fredholm, too,
+and $\chi(\linB) \eq \chi(\linA)$.
+\end{itemize}
 
 \section{Resolvent and Spectrum}
 %-------------------------------
@@ -1853,224 +1879,6 @@ is a pole of the resolvent function
 $R(\compA,\, \cdot\, ):\rho(\compA) \xto \BO{\banX}$.
 \end{itemize}
 \end{theorem}
-
-\section{Fredholm Operators}
-%---------------------------
-In this section we shall deal with the class of Fredholm operators.
-A continuous linear operator $\linA \: \banX \xto \banY$
-is called \textit{Fredholm},
-if it is lower and upper semi-Fredholm at the same time,
-or equivalently,
-if $\chi(\linA) \xeof \Z$.
-We collect a couple of non-trivial properties of Fredholm operators:
-
-\begin{itemize}[leftmargin=15pt]
-\item[(a)]
-$\linA^*$ is Fredholm \iff $\linA$ is so.
-
-\item[(b)]
-If one of $\linA$ or $\linA^*$ is Fredholm,
-then the dimensions of the kernels and ranges of $\linA$ and $\linA^*$
-are related to each other by
-$\alpha(\linA^*) \eq \beta(\linA)$ and
-$\beta(\linA^*) \eq \alpha(\linA)$,
-which implies $\chi(\linA^*) \eq - \chi(\linA)$.
-
-\item[(c)]
-Continuous Fredholm operators acting in $\banX$ and
-belonging to one and the same connected component set
-within the operator algebra $\BO{\banX}$ have identical index.
-Thus,
-if $\linA$ is Fredholm and $\linB$ can be reached by a continuous path
-with starting point $\linA$,
-then $\linB$ is Fredholm, too,
-and $\chi(\linB) \eq \chi(\linA)$.
-\end{itemize}
-
-\paragraph{} %- left and right parametrix
-A Fredholm operator can be represented by means of
-a \textit{left} and \textit{right parametrix},
-respectively.
-
-\subparagraph{}
-Preliminary,
-if $\linA \: \banX \xto \banY$ is a continuous linear operator,
-then a linear mapping $P_l:\banY \xto \banX$ is called a \textit{left parametrix}
-if $\linA \circ P_l \eq \1_X + \compA_l$
-for some compact operator $\compA_l \xeof \BO{\banX}$.
-In a similar way,
-a linear mapping $P_r:\banY \xto \banY$
-is said to be a \textit{right parametrix} of $\linA$,
-if $P_r \circ \linA \eq \1_Y + \compA_r$
-for some compact operator $\compA_r \xeof \BO{\banY}$.
-Every Fredholm operator owns a left and right parametrix,
-where the involved compact operators $\compA_l,\,\compA_r$
-are of \textit{finite-rank},
-that is,
-they have finite-dimensional ranges.
-
-\paragraph{} %- Fredholm's alternative theorem
-We next cite the \textsc{Fredholm} \textit{alternative theorem}
-as the outstanding result in Fredholm theory
-{\wrt} the solvability of the linear equation $\linA x \eq y$.
-Preliminary,
-the \textit{rank-nullity theorem} known from linear algebra claims that
-if a linear space $\vecV$ is finite-dimensional,
-then a linear mapping $\linA \: \vecV \xto \vecV$ is surjective
-iff it is injective.
-\textsc{Fredholm}'s {alternative theorem}
-is a considerable generalization to general Banach spaces
-and Fredholm operators with vanishing index:
-
-\begin{theorem}\label{FREDHOLM_ALTERNATIVE_THEOREM}
-Let $\banX,\,\banY$ be Banach spaces and
-the continuous linear operator $\linA \: \banX \xto \banY$ be Fredholm
-with index $\chi(\linA) \eq 0$.
-According to the solvability of the linear equation $\linA \, x \eq y$,
-exactly one of the following cases occurs:
-
-\begin{itemize}[leftmargin=15pt]
-\item[(a)]
-$\linA \, x \eq y$ is uniquely solvable for all $y \xeof \banX$,
-so $\linA$ is bijective,
-
-\item[(b)]
-$\linA \, x \eq y$ is not for all $y \xeof \banX$ solvable,
-and in this case the operator $\linA$ is neither injective nor surjective.
-If the equation is solvable for an element $y_0 \xeof \banX$,
-then the set of solutions forms a finite-dimensional subspace of $\banX$.
-In addition,
-the equation $\linA \, x \eq y$ owns a solution $x \xeof \banX$
-\iff
-$y \xeof \,^{\bot}\kernel{\linA^*}$.
-\end{itemize}
-\end{theorem}
-
-\paragraph{} %- usage of Fredholm operators
-A great portion of {Fredholm theory} deals
-with the study of linear operators of type $\1+\compA$, 
-where $\compA \: \banX \xto \banY$ is compact.
-Such operators are indeed Fredholm,
-to which \textsc{Fredholm}'s alternative theorem can be applied.
-On the other hand,
-a continuous semi-Fredholm operator can be represented by means of
-a \textit{left} and \textit{right parametrix},
-respectively.
-Given a continuous linear operator $\linA \: \banX \xto \banY$,
-a linear mapping $P_l:\banY \xto \banY$ is called a \textit{left parametrix}
-if $\linA \circ P_l \eq \1_X + \compA_l$
-for some compact operator $\compA_l \xeof \BO{\banX}$.
-Similarly,
-a linear mapping $P_r:\banY \xto \banY$
-is said to be a \textit{right parametrix} of $\linA$,
-if $P_r \circ \linA \eq \1_Y + \compA_r$
-for some compact operator $\compA_r \xeof \BO{\banY}$.
-
-\subparagraph{} %- equivalence of linear equations
-We emphasize the usage of Fredholm theory by the following consideration,
-which is helpful for applications in partial differential equations.
-Consider the linear equation $\linA x \eq y$,
-where $\banX$ is Banach
-and $\linA \: \banX \xto \banX$ is a continuous linear operator.
-We assume that there is $\zeta \xeof \C$
-such that
-$\linA - \zeta$ is invertible and the mapping $(\linA - \zeta)^{-1}$ is compact.
-Then we obtain
-\[
-\linA \,x \= (\linA -\zeta)\,x + \zeta \,x \= y,
-\]
-and applying the mapping $(\linA -\zeta)^{-1}$ from the left yields
-\[
-x \= \zeta (\linA + \zeta)^{-1}\,x \= \tilde{y} := (\linA -\zeta)^{-1}\,y
-\]
-or equivalently $x + \tilde{\compA} \,x \eq \tilde{y}$,
-where $\tilde{\compA} := - \zeta (\linA-\zeta)^{-1}$ is compact.
-
-\subparagraph{}
-The equations $\linA \,x \eq y$ and $(\1 + \tilde{\compA})\,x \eq \tilde{y}$
-are called \textit{equivalent to each other},
-since $x$ is a solution of the first one
-\iff
-it is a solution of the second one.
-By \textsc{Atkinson}'s theorem,
-the operator $\1 + \tilde{\compA}$ is Fredholm with vanishing index,
-so theorem \ref{FREDHOLM_ALTERNATIVE_THEOREM} is applicable
-and provides assertions also for the solution of the equation $\linA x \eq y$.
-We summarize this statement to the following theorem:
-
-\begin{theorem}\label{FREDHOLM_ALTERNATIVE_THEOREM_II}
-Let $\linA \: \domain{\linA} \xsubset \banX \xto \banX$ be an operator,
-for which there is $\zeta \xeof \C$ such that $\linA -\zeta$ is invertible.
-Then the equation $\linA x \eq y$ is equivalent to a equation
-of the form $(\1+\compA)x \eq y$,
-and \textsc{Fredholm}'s alternative theorem for $\linA x \eq y$ is valid.
-\end{theorem}
-
-\paragraph{} %- Fredholm property of closed linear operators
-We have discussed the (semi-)Fredholm property of linear operators
-under the basic assumption
-that they are continuous and everywhere defined in their domain spaces.
-If $\linA$ is only closed instead of continuous
-however,
-we define the possible Fredholm property by regarding
-$\linA$ as a continuous linear operator $\linA \: \domain{\linA} \xto \banY$,
-where $\domain{\linA}$ is endowed
-with the graph norm $\norm{\,\cdot\,}_{\linA}$ defined by \eqref{GRAPH_NORM}.
-
-\paragraph{} %- solvability of linear equations
-We close this section with a collection of concepts regarding solvability
-of linear equations of the form $\linA x \eq y$,
-where $\linA$ is a closed linear operator acting between Banach spaces
-$\banX$ and $\banY$.
-Following \cite{Kr} and \cite{Br2},
-the equation $\linA x \eq y$ is called
-
-\begin{itemize}[leftmargin=15pt]
-\item[(a)]
-\textit{uniquely solvable} (\cite{Kr}),
-if $\linA$ is injective;
-
-\item[(b)]
-\textit{everywhere solvable} (\cite{Kr}),
-if $\linA$ is surjective;
-
-\item[(c)]
-\textit{solvable} (\cite{Br2}),
-if it is uniquely and everywhere solvable;
-
-\item[(d)]
-\textit{well-posed},
-if it is solvable and $\linA^{-1}$ is continuous;
-
-\item[(e)]
-\textit{completely solvable} (\cite{Br2}),
-if it is solvable and $\linA^{-1}$ is compact;
-
-\item[(f)]
-\textit{densely solvable} (\cite{Kr}),
-if $\overline{\range{\linA}} \eq \banY$;
-
-\item[(g)]
-\textit{normally solvable} (\cite{Kr}),
-if $\overline{\range{\linA}} \eq \range{\linA}$;
-
-\item[(h)]
-\textit{correctly solvable} (\cite{Kr}),
-if $\linA$ is bounded below;
-
-\item[(i)]
-\textit{semi-solvable} (\cite{Br2}), if $\linA$ is Fredholm;
-
-\item[(j)]
-\textit{almost solvable} or \textit{regularly solvable} (\cite{Br2}),
-if $\linA$ is semi-solvable and $\chi(\linA) \eq 0$.
-\end{itemize}
-
-%\subparagraph{}
-%To the end,
-%remember again the important result based on the closed graph theorem:
-%if $\linA$ is continuous and closed,
-%then (a)\,+\,(b) implies (d).
 
 \section{Coercive Sesquilinear Forms}
 %------------------------------------

@@ -65,7 +65,7 @@
 \vspace{10pt}
 
 \input{footnote}
-%\myfootnote{MSC-2020 keywords: 46-XX\,Functional Analysis, 35-XX\,Partial Differential Equations}
+\myfootnote{MSC-2020 keywords: 46-XX\,Functional Analysis}
 
 \fancyhead[OL]{\small{\thepage}}
 \fancyhead[ER]{\small{\thepage}}
@@ -93,41 +93,42 @@ and valuable contributions have been done by
 {J.-L.\;Lions} and others.
 
 \subparagraph{}
-The topics within functional analysis are mainly divided into two parts:
+The topics within functional analysis can be divided into two parts:
 the linear and the non-linear theory.
-In our treatise we shall exclusively deal with the linear one,
-hence the fundamental concept of {"linear operator"}
+In our treatise we shall exclusively deal with the linear theory,
+hence the fundamental concept of \textit{linear operator}
 will play a central role in our considerations.
 Especially
-what historically is meant by the concept of unbounded operator
+what historically is meant by the concept of \textit{unbounded operator}
 is of great importance,
 since the theory of this specific class of mappings can be successfully applied
 to the study of partial differential operators
 and their related boundary and initial-value problems.
 
 \paragraph{}
-It is assumed that
+We suppose that
 the reader is familiar with elementary concepts in linear algebra,
-general topology and measure theory.
+general topology, measure theory and some facts coming from complex analysis.
 In fact,
 functional analysis can be seen as the synthesis of the both first subjects,
 especially {\wrt} infinite-dimensional linear spaces.
 Further preliminaries
-will be introduced as soon as there is the need to use them.
+will be introduced as soon as there is the need to take usage of them.
 
 \subparagraph{}
-It is not the idea of this text to give all the proofs of the stated theorems,
+It is not the intention of this text to give the proofs of the quoted theorems,
 except in the case where these are elementary.
 Instead,
 the main purpose is a transparent and overall presentation of the topics,
-especially for readers, which have learned functional analysis in the past
-and want to have a refresh of the main results now.
+especially for readers,
+which have learned functional analysis in the past
+and want to have a refresh of the main results again.
 
-\paragraph{} %- honoration to Prof. Dr. Werner
-I wrote the treatise in honour of Prof.\;Dr.\;P.\;Werner (1932-2018),
-who conveyed my fascination of these beautiful mathematical topics
-by his lessons hold in 1984 and 1985 at
-Mathematical Institute A of University Stuttgart.
+%\paragraph{} %- honoration to Prof. Dr. Werner
+%I wrote the treatise in honour of Prof.\;Dr.\;P.\;Werner (1932-2018),
+%who conveyed my fascination of these beautiful mathematical topics
+%by his lessons hold in 1984 and 1985 at
+%Mathematical Institute A of University Stuttgart.
 
 %------------------------------------------------------------------------------%
 %                              TABLE OF CONTENTS                               %
@@ -544,13 +545,14 @@ This equivalence is founded by the fact
 that a metric space fulfills the \textit{first countability axiom}.
 
 \paragraph{} %- continuous embeddings
-In the sequel we also use the notion of \textit{continuous embedding}
+We also use the notion of \textit{continuous embedding}
 of a topological linear space $\banX$ into a topological linear space $\banY$,
-which is nothing but a continuous and \textit{injective} linear mapping
-$\iota\:\banX \xto \banY$\footnote{
+which is a continuous and \textit{injective} linear mapping
+$\iota \: \banX \xto \banY$\footnote{
 \,The linearity of $\iota$ means that
 $\iota(\alpha x + \beta y) \eq \alpha \iota(x) + \beta \iota(y)$ holds
-for all $\alpha, \beta \xeof \F$ and $x,y \xeof \banX$.}.
+for all $\alpha, \beta \xeof \F$ and $x,y \xeof \banX$.}
+(notation: $\banX {\hookrightarrow} \banY$).
 
 \subparagraph{} %- linear homeomorphisms
 If $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
@@ -1177,7 +1179,7 @@ where the supremum is taken over all finite partitions of $[a,b]$.
 The space $BV(a,b)$ forms a Banach space in this norm.
 
 \subparagraph{} %- the space AC[a,b]
-A measurable function $f\:[a,b] \xto \R$ is called 
+A measurable function $f \: [a,b] \xto \R$ is said to be 
 \textit{absolutely continuous},
 if for each $\epsilon > 0$ there is $\delta > 0$ 
 such that for a finite decomposition
@@ -1753,9 +1755,13 @@ Wiley \& Sons, 1958.
 \textit{Modern Methods of Mathematical Physics I: {\FA}},
 Academic Press Inc., 1980.
 
-%\bibitem{I_Yo} K.\,Yosida:
-%\textit{Functional Analysis}.
-%Springer, 1980.
+\bibitem{I_Tr} F.\,Trèves:
+\textit{Topological Vector Spaces, Distributions and Kernels}.
+Academic Press, 1967.
+
+\bibitem{I_Yo} K.\,Yosida:
+\textit{Functional Analysis}.
+Springer, 1980.
 
 \end{small}
 \end{thebibliography}
@@ -10544,23 +10550,6 @@ associated with this kind of mapping.
 
 \paragraph{} %-- linear partial differential operators
 %------------------------------------------------------------------------------%
-Remember first the notation of \textit{multi-index},
-which is nothing but a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
-with values $\alpha_i \xeof \N_0$
-and with modulus $\abs{\alpha} := \alpha_1 + \ldots + \alpha_d$.
-Multi-indices are used to shorten multiple partial derivatives
-$
-\PA f \eqdef \partial_1^{\alpha_1}
-             \partial_2^{\alpha_2} \ldots
-             \partial_d^{\alpha_d} f
-$
-of a sufficiently often differentiable and complex-valued function $f$,
-but also to denote the multiple powers
-$\xi^{\alpha} := \xi_1^{\alpha_1}
-\cdot \xi_2^{\alpha_2} \cdot \ldots \cdot \xi_d^{\alpha_d}$
-of a vector $\,\xi \eq (\xi_1,\xi_2,\ldots,\xi_d) \xeof \C^d$.
-
-\subparagraph{} %- linear differential operators
 By the usage of multi-indices,
 a \textit{linear partial differential operator} $\A$ of even order $2m$
 is defined by
