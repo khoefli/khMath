@@ -575,9 +575,13 @@ const TextBook_Data =
     t:'<a href=\'https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kato1.pdf\'>Perturbation Theory of Linear Operators</a>',
     p:'Springer Grundl.',
     y:'1966'},
-  { a:'F.&thinsp;Treves',
+  { a:'F.&thinsp;Trèves',
     t:'Locally convex spaces and linear partial differential equations',
     p:'Springer Grundl.',
+    y:'1967'},
+  { a:'F.&thinsp;Trèves',
+    t:'<a href=\'https://www.rexresearch1.com/TopologyLibrary/TopologicalVectorSpacesTreves.pdf\'>Topological Vector Spaces, Distributions and Kernels</a>',
+    p:'Academic Press',
     y:'1967'},
   { a:'D.&thinsp;Gilbarg, N.&thinsp;Trudinger',
     t:'Elliptic partial differential equations of second order',
@@ -654,6 +658,10 @@ const TextBook_Data =
   { a:'M.&thinsp;Reed, B.&thinsp;Simon',
     t:'<a targer=\'_new\' href=\'https://www.astrosen.unam.mx/~aceves/Metodos/ebooks/reed_simon2.pdf\'>Methods of Modern Mathematical Physics II: Fourier Analysis, Self-Adjointness</a>',
     p:'Elsevier Science',
+    y:'1975'},
+  { a:'F.&thinsp;Trèves',
+    t:'Basic Linear Differential Equations',
+    p:'Academic Press',
     y:'1975'},
   { a:'M.&thinsp;Schechter',
     t:'Modern methods in partial differential equations',
@@ -927,10 +935,6 @@ const TextBook_Data =
     t:'Problems in Real and Functional Analysis',
     p:'GSM',
     y:'2015'},
-  { a:'F.&thinsp;Trèves',
-    t:'Topological Vector Spaces, Distributions and Kernels',
-    p:'Elsevier',
-    y:'2016'},
   { a:'M.&thinsp;Einsiedler, T.&thinsp;Ward',
     t:'Functional Analysis, Spectral Theory, and Applications',
     p:'Springer GTM',
@@ -1456,6 +1460,19 @@ function showHome()
   const footer = document.getElementById('footer');
   footer.style.display = 'block';
 }
+
+/*----------------------------------------------------------------------------*/
+/* Clarity tracking code for https://khoefli.github.io/khMath/                */
+/*----------------------------------------------------------------------------*/
+/*
+(function(c,l,a,r,i,t,y)
+{
+  c[a]=c[a]||function()
+  {(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "yx3xgoysh3");
+*/
 
 /*----------------------------------------------------------------------------*/
 /* call main functions                                                        */
