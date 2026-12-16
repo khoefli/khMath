@@ -794,14 +794,12 @@ since the mapping $\linA \mapsto \norm{\linA}_{HS} $
 owns the properties of a norm.
 
 \subparagraph{}
-The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$
-is topologically and algebraically closed in $\BO{\hilH}$
-{\wrt} the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
-hence $\HS{\hilH}$ endowed with norm
-$\norm{\,\cdot\,}_{HS}$ is a Banach space in its own right.
+The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$,
+endowed with the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
+and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
 Since {Hilbert-Schmidt} operators are compact,
-the set $\HS{\hilH}$ forms a two-sided ideal within the space $\CO{\hilH}$
-of compact linear operators acting in $\hilH$.
+$\HS{\hilH}$ constitutes a two-sided ideal
+within the space $\CO{\hilH}$ of compact linear operators acting in $\hilH$.
 
 \item[3.] %-- graph-closed operators
 %------------------------------------------------------------------------------%
@@ -3153,13 +3151,12 @@ in the mathematical area of functional analysis
 and has important applications in physics and engineering science.
 
 \subparagraph{} %-- the spectrum of self-adjoint operators
-First of all,
-we may characterize the self-adjointness of a linear operator
-acting in a Hilbert space by means of its spectrum,
+Let us begin with a characterization of self-adjointness
+for a symmetric operator by means of its spectrum,
 which is an immediate consequence of the range condition \ref{RANGE_CONDITION}:
 
 \begin{theorem}
-A linear operator $\linA$ is self-adjoint
+A symmetric linear operator $\linA$ is self-adjoint
 iff $\sigma(\linA) \xsubset \R$.
 \end{theorem}
 
@@ -3298,13 +3295,8 @@ and $\linP_{\nu} \eq \linP_{\mu}$ for each $\nu \xeof (\alpha,\beta)$.
 $\mu \xeof \R$ belongs to the \textit{point spectrum} $\sigma_p(\linA)$
 iff
 \[
-0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu}) < \infty.
+0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu}).
 \]
-%Besides for some number $\epsilon > 0$
-%the subspace
-%$\setA_{\mu+\epsilon} \ominus \setA_{\mu-\epsilon}$ is finite-dimensional.
-%Hence $\mu$ is not only an eigenvalue of $\linA$,
-%but also belongs to the set $\sigma_d(\linA)$.
 
 \item[3.]
 $\mu \xeof \R$ belongs to the \textit{continuous spectrum} $\sigma_c(\linA)$
@@ -3401,9 +3393,9 @@ let $x \xeof \hilH$ be arbitrary, then
 The presented functional calculus provides applications
 to initial value problems for evolution equations
 governed by self-adjoint and positive linear operators.
-In the rest of this section we shall elaborate the usage of this method.
 
 \subparagraph{} %- differentiable vector-valued functions
+In the rest of this section we elaborate the usage of the functional calculus.
 First of all let us clarify
 what is meant by a differentiable vector-valued function.
 If $\banX$ is an arbitrary Banach space and $[a,b] \xsubset \R$,
@@ -3501,7 +3493,7 @@ the initial value problem
 \begin{equation}\label{HOMOGENEOUS_CAUCHY_PROBLEM_II}
 \begin{cases}[1.2]
 \quad \ddot{x}(t) \+ \linA \, x(t) \= \0,\\
-\quad x(0)  \= x_0,
+\quad x(0)  \= x_0,\\
 \quad \dot{x}(0) \= x_1,\\
 \end{cases}
 \end{equation}
@@ -3525,14 +3517,14 @@ the \textit{energy conservation law}
 \quad (0 < t < \T),
 \]
 which implies that the problem owns mostly one solution.
+
+\subparagraph{} %- construction of the solution
 Let $\{\linP_{\lambda}\}_{\lambda \xeof \R}$ be
 the spectral resolution of $\linA$.
 Then we define a function $x \: [0,\T) \xto \hilH$
 by means of the spectral operator $\linL_t$,
 which itself is induced by the functions
 $t \mapsto \cos(t)$ and $t \mapsto \sin(t)$.
-
-\subparagraph{}
 Indeed,
 for $0 \leq t {\,<\,} \T$
 the operator $x \mapsto \linL_t x$ is built up
@@ -3656,7 +3648,8 @@ having finite algebraical multiplicity
 E_{gen}(\linA,\lambda) \eqdef \bigcup_{n \in \N} \, E(\linA^n,\lambda)
 \]
 of \textit{generalized} eigenvalues of $\linA$).
-The elements of the set $\sigma_d(\linA)$ are called \textit{normal eigenvalues}.
+The elements of the set $\sigma_d(\linA)$
+are called \textit{normal eigenvalues}.
 It is meaningful to say
 that $\linA$ has \textit{pure point spectrum}
 if $\sigma(\linA) \eq \sigma_d(\linA)$ and 
@@ -3830,12 +3823,10 @@ This statement is the content of
 the celebrated \textit{Hilbert-Schmidt} \textit{spectral theorem}:
 
 \begin{theorem}\label{DISCRETE_SPECTRAL_THEOREM}
-If the linear operator $\compA$
-acting in a separable Hibert space $\hilH$
-is compact and symmetric,
-then the collection $\orthO \xsubset \hilH$ of normed eigenvectors of $\compA$
-is complete and constitutes an orthonormal system in $\hilH$,
-respectively.
+If the Hibert space $\hilH$ is separable
+and the linear operator $\compA$ is compact and symmetric,
+then there exists an orthonormal base in $\hilH$
+consisting of eigenvectors of $\compA$.
 \end{theorem}
 
 \subparagraph{} %- spectral decomposition of operators with pure point spectrum

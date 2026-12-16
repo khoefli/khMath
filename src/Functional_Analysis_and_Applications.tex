@@ -2085,14 +2085,12 @@ since the mapping $\linA \mapsto \norm{\linA}_{HS} $
 owns the properties of a norm.
 
 \subparagraph{}
-The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$
-is topologically and algebraically closed in $\BO{\hilH}$
-{\wrt} the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
-hence $\HS{\hilH}$ endowed with norm
-$\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
-Each {Hilbert-Schmidt} operator is compact,
-so $\HS{\hilH}$ forms a two-sided ideal within the space $\CO{\hilH}$
-of compact linear operators in $\hilH$.
+The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$,
+endowed with the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
+and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
+Since {Hilbert-Schmidt} operators are compact,
+$\HS{\hilH}$ constitutes a two-sided ideal
+within the space $\CO{\hilH}$ of compact linear operators acting in $\hilH$.
 
 \section{Closed and Closable Linear Operators}
 %------------------------------------------------------------------------------%
@@ -7639,8 +7637,9 @@ to the notion of \textit{self-adjointness},
 due to the following theorem:
 
 \begin{theorem1}\label{CRITERION_FOR_SELF-ADJOINTNESS}
-A closed linear operator $\linA$ is self-adjoint \iff
-\,$\sigma(\linA) \subseteq \R$,
+A symmetric linear operator $\linA$ is self-adjoint
+\iff
+$\sigma(\linA) \subseteq \R$,
 and in this case we have for $\im \zeta \neq 0$ the resolvent estimation
 \[
 \norm{R(\linA,\zeta)} \leq \frac{1}{\abs{\im \zeta} }.
@@ -7857,9 +7856,10 @@ into a sequence of $\compA$-invariant subspaces:
 Let the Hilbert space $\hilH$ be separable.
 Given a compact-symmetric linear operator $\compA\:\hilH \xto \hilH$,
 there is a null sequence $\{\lambda_n\}_{n \in \N}$
-consisting of real eigenvalues and an orthonormal base in $\hilH$
+of real eigenvalues and an orthonormal base in $\hilH$
 consisting of eigenvectors $\{x_n\}_{n \in \N}$ of $\compA$
-such that for all $x \xeof \hilH$ the following representation holds:
+such that
+for all $x \xeof \hilH$ the following representation holds:
 \begin{equation}\label{IX_HILBERT_SCHMIDT_REPRESENTATION}
 \compA \,x \=
 \sum_{n=1}^{\infty} \, \lambda_n \, \scalar{x}{x_n} \, x_n.
@@ -8336,13 +8336,8 @@ Then
 $\mu \xeof \R$ belongs to the \textit{point spectrum} $\sigma_p(\linA)$
 iff
 \[
-0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu}) < \infty.
+0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu}).
 \]
-%Besides for some number $\epsilon > 0$
-%the subspace
-%$\setA_{\mu+\epsilon} \ominus \setA_{\mu-\epsilon}$ is finite-dimensional.
-%Hence $\mu$ is not only an eigenvalue of $\linA$,
-%but also belongs to the set $\sigma_d(\linA)$.
 
 \item[(b)]
 $\mu \xeof \R$ belongs to the \textit{continuous spectrum} $\sigma_c(\linA)$

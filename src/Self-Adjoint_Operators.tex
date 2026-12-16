@@ -3541,7 +3541,8 @@ that self-adjoint operators differ from other operators
 by the specific location of their spectra:
 
 \begin{theorem}\label{CRITERION_FOR_SELF-ADJOINTNESS}
-A closed linear operator $\linA$ is self-adjoint \iff
+A symmetric linear operator $\linA$ is self-adjoint
+\iff
 $\sigma(\linA) \subseteq \R$,
 and in this case we have for $\im \zeta \neq 0$ the resolvent estimation
 \[
@@ -4127,12 +4128,7 @@ Then
 \item[1.]
 $\mu \xeof \R$ belongs to the \textit{point spectrum} $\sigma_p(\linA)$
 iff
-$0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu}) < \infty$.
-%Besides for some number $\epsilon > 0$
-%the subspace
-%$\setA_{\mu+\epsilon} \ominus \setA_{\mu-\epsilon}$ is finite-dimensional.
-%Hence $\mu$ is not only an eigenvalue of $\linA$,
-%but also belongs to the set $\sigma_d(\linA)$.
+$0 < \dim \; (\setA_{\mu+0} \ominus \setA_{\mu})$.
 
 \item[2.]
 $\mu \xeof \R$ belongs to the \textit{continuous spectrum} $\sigma_c(\linA)$
@@ -4217,7 +4213,7 @@ into a sequence of $\compA$-invariant subspaces:
 \begin{theorem}\label{DISCRETE_SPECTRAL_THEOREM}
 Let the Hilbert space $\hilH$ be separable.
 For each symmetric-compact linear operator $\compA \: \hilH \xto \hilH$
-there is a null sequence $\{\lambda_n\}$ consisting of real eigenvalues
+there is a null sequence $\{\lambda_n\}$ of real eigenvalues
 and an ortho\-normal base in $\hilH$
 consisting of eigenvectors $(x_n)$ of $\,\compA$
 such that for all $x \xeof \hilH$ the following representation holds:
