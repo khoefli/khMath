@@ -93,7 +93,7 @@ and valuable contributions have been done by
 {J.-L.\;Lions} and others.
 
 \subparagraph{}
-The topics within functional analysis can be divided into two parts:
+The topics in functional analysis can be divided into two parts:
 the linear and the non-linear theory.
 In our treatise we shall exclusively deal with the linear theory,
 hence the fundamental concept of \textit{linear operator}
@@ -559,16 +559,16 @@ If $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
 then both mappings are called \textit{linear homeomorphisms}
 between $\banX$ and $\banY$.
 By $\banX \cong \banY$ we mean
-that $\banX$ and $\banY$ are linear-homeomorphic to each another.
+that $\banX$ and $\banY$ are linear-homeomorphic to one another.
 
 \section{Seminorms and Locally Convex Spaces}
 %------------------------------------------------------------------------------%
 The class of \textit{locally convex spaces} can be seen as
-the most important one within all kinds of topological linear spaces.
+the most important one of all kinds of topological linear spaces.
 The topology $\topT_{\,\vecV}$ of a locally convex space $\vecV$ distinguishes
 by the fact
 that its origin $\0$
-(and thus any other element in $\vecV$) owns a neighbourhood base
+(and thus any other element in $\vecV$) has a neighbourhood basis
 consisting of \textit{convex}, \textit{balanced} and \textit{absorbing} sets.
 
 \subparagraph{} %- seminorms
@@ -581,7 +581,7 @@ we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(SN-1)] \quad
 $\abs{\lambda x} \eq \abs{\lambda} \cdot \abs{x} \for \lambda \xeof \F$
-\textit{(homogenity)},
+\textit{(homogeneity)},
 
 \item[(SN-2)] \quad
 $\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \xeof \vecV$
@@ -645,7 +645,7 @@ is called a \textit{pre-{\FRECHET} space}.}.
 Alternatively,
 a locally convex space is {\FRECHET}
 \iff
-it is complete and its family of seminorms is mostly countable.
+it is complete and its family of seminorms is at most countable.
 In this case
 we may define a translation-invariant metric on a {\FRECHET} space $\vecV$
 according to
@@ -696,7 +696,7 @@ $\norm{x} \geq 0$ and $\norm{x} \eq 0 \Leftrightarrow x \eq \0$.
 Linear spaces can be furnished with different norms.
 Then two arbitrary norms $\norm{\,\cdot\,}_{\alpha}$
 and $\norm{\,\cdot\,}_{\beta}$ defined on a linear space $\banX$
-are called \textit{equivalent} to each another,
+are called \textit{equivalent} to one another,
 if there are constants $c_1,c_2 > 0$ such that
 $
 c_1 \norm{x}_{\alpha} \leq \norm{x}_{\beta}  \leq c_2 \norm{x}_{\alpha} 
@@ -727,7 +727,7 @@ generates the so-called \textit{standard topology} on $\banX$.
 \paragraph{} %- Riesz's lemma
 The following assertion,
 known as \textit{Riesz's lemma},
-quotes
+states
 that if $\banX$ is a normed space
 and $U \subsetneq \banX$ is a proper closed subspace,
 then for every $0 < \alpha < 1$ there is a unit vector $v \xeof \banX$
@@ -747,7 +747,7 @@ and in this case both spaces are called \textit{norm-isomorphic} to each other
 
 \subparagraph{} %- separable spaces
 A normed linear space $\banX$ is called \textit{separable}
-if there is a mostly countable subset lying dense in $\banX$.
+if there is an at most countable subset lying dense in $\banX$.
 
 \paragraph{} %- norm convergence
 We finally introduce the concept of convergence
@@ -792,7 +792,7 @@ that the \textit{inner} line segment $(x,y)$
 between $x,y \xeof S_1(\0)$ lies completely in the interior of $B_1(\0)$,
 that is
 $\norm{\,\alpha x + (1-\alpha)\,y\,} < 1$ for $0 < \alpha < 1$.
-Each linear subspace of a uniformly convex Banach space owns this feature.
+Each linear subspace of a uniformly convex Banach space has this feature.
 In the light of the forthcoming theorem \ref{I_APPROXIMATION_THEOREM},
 it is an important fact
 that uniformly convex spaces are also strictly convex.
@@ -818,7 +818,7 @@ Then we have:
 \begin{itemize}[leftmargin=17pt,itemsep=5pt]
 \item[(a)] \textit{Uniqueness}:
 if $\banX$ is \textit{strictly convex},
-then there is mostly one element $y_0 \xeof \convC$
+then there is at most one element $y_0 \xeof \convC$
 such that $\norm{y_0-y} \eq \inf_{x \xeof \convC} \norm{y-x}$.
 
 \item[(b)] \textit{Existence}:
@@ -1012,37 +1012,37 @@ can be expressed by the formula
 However,
 if $\orthO$ consists of arbitrarily many elements,
 the inequality $\scalar{x}{e_{\alpha}} \neq 0$ can only be valid
-for mostly countable many elements $e_{\alpha} \xeof \orthO$,
+for at most countable many elements $e_{\alpha} \xeof \orthO$,
 which in conclusion enables to add the coefficients $\scalar{x}{e_{\alpha}}$
 together about all elements of $\orthO$.
 
 \subparagraph{} %- orthonormal bases
 An orthonormal system $\orthO$ is called
-an \textit{orthonormal base} in $\hilH$,
+an \textit{orthonormal basis} in $\hilH$,
 if its span $[ \orthO ]$ lies dense in $\hilH$.
 In this case we may represent each $x \xeof \hilH$ according to
 \begin{equation}\label{I_FOURIER_COEFFICIENTS}
 x \= \sum_{e_{\alpha} \in \, \orthO} \, \scalar{x}{e_{\alpha}} \, e_{\alpha},
 \end{equation}
 which is primarily a formal sum,
-but consists of mostly countable many summands.
+but consists of at most countable many summands.
 The inner products $\scalar{x}{e_{\alpha}}$ are called
 the \textit{Fourier coefficients} of $x$ {\wrt} $\orthO$.
 The right hand side of \eqref{I_FOURIER_COEFFICIENTS}
-consists of \textit{mostly countable many} non-zero summands,
+consists of \textit{at most countable many} non-zero summands,
 and this series is invariant
-by realignments of the elements $e_{\alpha} \xeof \orthO$.
+by rearrangements of the elements $e_{\alpha} \xeof \orthO$.
 
 \subparagraph{}
 There is the need to determine,
-whether a given orthonormal system $\orthO$ forms an orthonormal base.
+whether a given orthonormal system $\orthO$ forms an orthonormal basis.
 In fact,
 it can be shown that
 the following statements are equivalent:
 
 \begin{itemize}[leftmargin=20pt]
 \item[(a)]
-$\orthO$ is an orthonormal base in $\hilH$.
+$\orthO$ is an orthonormal basis in $\hilH$.
 
 \item[(b)]
 $\orthO$ is \textit{complete},
@@ -1056,12 +1056,12 @@ $\sum_{e_{\alpha} \in \,\orthO} \;
 \end{itemize}
 
 \paragraph{} %- existence of orthonormal bases
-It is also nearby to ask for the existence of orthonormal bases.
+It is also natural to ask for the existence of orthonormal bases.
 First of all,
 the collection of all orthonormal systems in a Hilbert space $\hilH$
 forms a partial ordered set,
 and under the assumption that \textsc{Zorn}{'s lemma}\,\footnote{\,
-\,The \textit{axion of choice} claims that
+\,The \textit{axiom of choice} claims that
 if $\cal{F}$ is a disjoint family $F_{\alpha}$ ($\alpha \in \J$)
 of non-empty sets,
 then there is a set $A$ that shares exactly one element
@@ -1069,7 +1069,7 @@ with each other set $F_{\alpha} \in \cal{F}$.}
 is valid,
 it contains a \textit{maximal} element $\orthO$
 that cannot be increased,
-hence each Hilbert space $\hilH \neq \{\0\}$ owns an orthonormal base.
+hence each Hilbert space $\hilH \neq \{\0\}$ has an orthonormal basis.
 
 \subparagraph{} %- Hilbert space dimension
 Furthermore,
@@ -1078,12 +1078,12 @@ then there is a bijective mapping between them,
 thus they own identical cardinal numbers.
 This legitimates us to introduce the notation
 of \textit{Hilbert space dimension} $\abs{\hilH} $
-being the cardinal number of any orthonormal base in $\hilH$.
+being the cardinal number of any orthonormal basis in $\hilH$.
 
 \subparagraph{} %- separable Hilbert spaces
 The space $\hilH$ is separable \iff $\abs{ \hilH} \leq \abs{\N} $.
 Indeed,
-each orthonormal base in $\hilH$ forms a mostly countable set in this case,
+each orthonormal basis in $\hilH$ forms an at most countable set in this case,
 and $\hilH$ proves to be norm-isomorphic to the Hilbert space $\ell^2$
 of square summarizable sequences $f\:\N \xto \F$.
 \end{itemize}
@@ -1149,7 +1149,7 @@ which assigns to each measurable set $A \xeof \salgB$ the value
 \, := \,
 \sup \, \sum_{n=1}^{\infty} \, \norm{\,\mu(A_n)},
 \]
-where $(A_n)$ may be any mostly countable and disjoint decomposition
+where $(A_n)$ may be any at most countable and disjoint decomposition
 of $A$ into measurable subsets of $A$.
 Indeed,
 the mapping $\abs{\mu} $ is a positive measure,
@@ -1200,7 +1200,7 @@ is a Banach space in its own right.
 Let us continue with the consideration of function spaces,
 where the underling set $\G$ is a \textit{domain} in $\Rd$,
 that is,
-an open and connected set within an Euclidean space $\Rd$,
+an open and connected set in an Euclidean space $\Rd$,
 which may be bounded, unbounded or even the space $\Rd$ itself.
 
 \subparagraph{} %- multi-indices
@@ -1209,7 +1209,7 @@ which are nothing but $d$-tuples
 $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
 with values $\alpha_i \xeof \N_0$
 and modulus $\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d$.
-They are mostly used to shorten multiple partial derivatives
+They are used to shorten multiple partial derivatives
 $
 \PA f \eqdef \partial_1^{\alpha_1}
          \partial_2^{\alpha_2} \ldots
@@ -1633,7 +1633,7 @@ so $H^k(\G)$ forms a Hilbert space in its own right.
 \item[(c)] The space $\TF$ of test functions can surely be endowed
 with the norms $\abs{\cdot} _{k,p}$,
 but this leads to uncomplete normed spaces.
-Hence it is nearby to introduce the spaces $\WN{k,p}{\G}$ for $k \xeof \N$
+Hence it is considerable to introduce the spaces $\WN{k,p}{\G}$ for $k \xeof \N$
 by completion of the space $\TF$ {\wrt} the Sobolev norms:
 \[
 \WN{k,p}{\G} \, \eqdef \, \overline{\TF_{\abs{\cdot} _{k,p}}}.
@@ -1815,7 +1815,7 @@ In this case it is usual to say
 that $\linA$ is \textit{densely defined} in $\banX$.
 However,
 if the set $\domain{\linA}$ is \textit{not} dense in $\banX$,
-it is nearby to consider the closure $\banX_0$ of $\domain{\linA}$ in $\banX$
+it is natural to consider the closure $\banX_0$ of $\domain{\linA}$ in $\banX$
 and to pay attention to the slightly modified but densely defined operator
 $\linA_0\:\domain{\linA} \xsubset \banX_0 \xto \banY$.
 
@@ -1887,7 +1887,7 @@ the \textit{range} $\range{\linA} :=
 \item[3.]
 the \textit{cokernel} $\cokernel{\linA} \xsubset \banY$,
 that is,
-the linear-algebraic complement of $\range{\linA}$ within the space $\banY$,
+the algebraic complement of $\range{\linA}$ in the space $\banY$,
 hence
 $\range{\linA} \oplus \cokernel{\linA} \eq \banY$.
 \end{itemize}
@@ -1973,7 +1973,7 @@ If $\banY \eq \banX$,
 the set $\BO{\banX} := \BO{\banX,\banX}$ constitutes a \textit{normed algebra}
 with composition $(\linA_1,\linA_2) \mapsto \linA_2 \circ \linA_1$
 as its multiplicative operation
-and owns the property
+and has the property
 \[
 \norm{\linA_1 \circ \linA_2} \, \leq \, \norm{\linA_1} \cdot \norm{\linA_2}.
 \]
@@ -2031,7 +2031,7 @@ if one of them is so;
 \item[(c)]
 the first and second property together imply that
 the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
-is a \textit{closed} ideal within the operator algebra $\BO{\banX} $,
+is a \textit{closed} ideal in the operator algebra $\BO{\banX} $,
 hence it is complete and forms a Banach algebra in its own right;
 
 \item[(d)]
@@ -2066,14 +2066,14 @@ $\compA$ is the norm-limit of a sequence of finite-rank operators
 (but this is not necessarily true in the general setting of Banach spaces).
 
 \paragraph{} %- Hilbert Schmidt operators
-Let $\basB \eq \{e_1,e_2,\ldots\}$ be any orthonormal base
+Let $\basB \eq \{e_1,e_2,\ldots\}$ be any orthonormal basis
 of a separable Hilbert space $\hilH$ and let $\linA \xeof \BO{\hilH}$.
 We define the number $S(\linA)$ according to
 \[
 S(\linA) \eqdef \sum_{i \in \basB} \, \norm{ \linA \, e_i}^2.
 \]
 Then it turns out this definition for $S(\linA)$
-does not depend on the choice of the orthonormal base.
+does not depend on the choice of the orthonormal basis.
 In case of $S(\linA) < \infty$
 the operator $\linA$ is called a \textsc{Hilbert-Schmidt} \textit{operator},
 and the number
@@ -2090,7 +2090,7 @@ endowed with the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
 and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
 Since {Hilbert-Schmidt} operators are compact,
 $\HS{\hilH}$ constitutes a two-sided ideal
-within the space $\CO{\hilH}$ of compact linear operators acting in $\hilH$.
+in the spaces  $\CO{\hilH}$ and $\BO{\hilH}$.
 
 \section{Closed and Closable Linear Operators}
 %------------------------------------------------------------------------------%
@@ -2432,7 +2432,7 @@ which can easily be proved.
 
 \paragraph{} %- weak topologies
 Recall also from section I
-that a normed linear space $\banX$ owns a specific topology,
+that a normed linear space $\banX$ has a specific topology,
 called the \textit{norm topology},
 which is the coarsest one to make the norm into a continuous mapping.
 But there is a further and useful topology on $\banX$,
@@ -3845,7 +3845,7 @@ which implies $\chi(\linA^*) \eq - \chi(\linA)$.
 \item[3.]
 Fredholm operators acting in $\banX$ and
 belonging to one and the same connected component
-within the algebra $\BO{\banX}$ have identical index.
+in the algebra $\BO{\banX}$ have identical index.
 Thus,
 if $\linA$ is Fredholm and the linear operator $\linB$ can be reached
 by a continuous path in $\BO{\banX}$ with starting point $\linA$,
@@ -3876,7 +3876,7 @@ for some compact operator $\compA_r \xeof \BO{\banY}$.
 
 \subparagraph{} %- characterization of Fredholm operators
 A linear operator $\linA$ is Fredholm if and only if
-it owns a left and right parametrix,
+it has a left and right parametrix,
 where the involved compact operators $\compA_l$ and $\compA_r$
 are even of \textit{finite-rank},
 that is,
@@ -3919,7 +3919,7 @@ However,
 if the equation is solvable for an element $y_0 \xeof \banX$,
 then the set of solutions forms a finite-dimensional subspace of $\banX$.
 Moreover,
-the equation $\linA \, x \eq y$ owns a solution $x \xeof \banX$
+the equation $\linA \, x \eq y$ has a solution $x \xeof \banX$
 \iff
 $y \xeof \,^{\bot}\kernel{\linA^*}$.
 \end{itemize}
@@ -4239,7 +4239,7 @@ is meant the possible limit
 
 \paragraph{} %- complex path integrals
 If $f \: \openU \xto \banX$ is defined on a domain $\openU$
-within the complex plane
+in the complex plane
 and $\gamma \: [a,b] \xto \openO$ is a continuous \textit{path},
 then we define
 \[
@@ -4916,7 +4916,7 @@ R(\linA,\zeta_1) - R(\linA,\zeta_2)
 for $\zeta_1,\zeta_2 \xeof \rho(\linA)$,
 which especially implies that
 the linear operators $R(\linA,\zeta_1)$ and $R(\linA,\zeta_2)$
-commute with each another.
+commute with one another.
 
 \paragraph{} %- norm estimate of the resolvent
 Estimates for the operator norm of resolvents play an important role
@@ -5121,7 +5121,7 @@ Then the following assertions hold:
 
 \begin{itemize}[leftmargin=15pt]
 \item[(a)]
-The spectrum $\sigma(\compA) \subset \C$ is mostly countable.
+The spectrum $\sigma(\compA) \subset \C$ is at most countable.
 
 \item[(b)]
 $\lambda \eq 0$ is the only possible limit point of $\sigma(\compA)$.
@@ -5170,7 +5170,7 @@ where $\gamma$ is the image of $[a,b]$ under $g$.
 
 \paragraph{} %- Cauchy's integral theorem
 \textsc{Cauchy}\textit{'s integral theorem} is a corner stone in
-complex analysis and quotes that if $f$ is analytic in $\G$,
+complex analysis and asserts that if $f$ is analytic in $\G$,
 then
 for \textit{every} closed curve $\gamma$ we have
 \[
@@ -5293,7 +5293,7 @@ we collect the properties of the mapping $\pi_{\lambda}$ to the following list:
 $\pi_{\lambda}$ is linear.
 
 \item[2.]
-$\pi_{\lambda}$ owns the \textit{projection property}
+$\pi_{\lambda}$ has the \textit{projection property}
 $\pi_{\lambda} \circ \pi_{\lambda} \eq \pi_{\lambda}$.
 
 \item[3.]
@@ -5326,7 +5326,7 @@ $\Pi_{\lambda}$ and $\Pi_{\lambda}^{\bot}$
 The mapping $\pi_{\lambda}^{\bot} := \1_{\banX} {-} \pi_{\lambda}$
 is a projection again,
 and both projections $\pi_{\lambda}$ and $\pi_{\lambda}^{\bot}$
-are \textit{orthogonal} to each another,
+are \textit{orthogonal} to one another,
 that is,
 $\pi_{\lambda}        \circ \pi_{\lambda}^{\bot} \eq 
  \pi_{\lambda}^{\bot} \circ \pi_{\lambda}        \eq \0$.
@@ -5468,7 +5468,7 @@ the \textit{operator norm} $\norm{x}_A := \norm{x} + \norm{\linA x}$.
 
 \paragraph{} %- order of the eigenvalues
 The eigenvalues of a linear operator $\linA$ with pure point spectrum
-are mostly countable and can be ordered by their moduli,
+are at most countable and can be ordered by their moduli,
 that is,
 there is a sequence $\{ \lambda_n \}_{n \xeof \N}$ consisting
 of eigenvalues of $\linA$
@@ -5579,7 +5579,7 @@ then $\banB \cong \C$.
 
 \subparagraph{}
 In other words, 
-theorem \ref{GELFAND_MAZUR_THEOREM} quotes that
+theorem \ref{GELFAND_MAZUR_THEOREM} states that
 the field of complex numbers is essentially the only complex Banach algebra,
 in which each element $x \neq 0$ is invertible.
 
@@ -5663,7 +5663,7 @@ The multiplication is defined by convolution of measures:
 \]
 for any Borel set $B \subset \topG$.
 This Banach algebra is even unital, 
-since the so-called \textit{Dirac measure} $\mu_0$ owns the property
+since the so-called \textit{Dirac measure} $\mu_0$ has the property
 $\mu_0 \ast \nu \eq \nu \ast \mu_0 \eq \nu$
 for all $\nu \xeof \cal{M}^r(\topG)$.
 \end{itemize}
@@ -6316,7 +6316,7 @@ the group isomorphisms ${\Rn}^* \cong \Rn$ hold for any integer $n$.
 
 \paragraph{} %-- locally compact Abelian groups
 Recall that a topological space is called \textit{locally compact},
-if every subset owns a compact neighbourhood.
+if every subset has a compact neighbourhood.
 The abbreviation \textit{LCA group} usually stands
 for a \textit{locally compact Abelian group}.
 The meaning of locally compact groups is based on the fact
@@ -6465,7 +6465,7 @@ of $C_(\Gamma_{\topG})$,
 which lies even dense in $C_0(\Gamma_{\topG})$. 
 
 \paragraph{} %- Fourier transformation for the groups R,Z,T
-It is nearby to consider Fourier transformation
+It is natural to consider Fourier transformation
 on $L^1(\topG,+,\ast)$ for the classical groups
 $\R$, $\R^n$, $\Z$ and $\mathbb{T}$:
 
@@ -6473,7 +6473,7 @@ $\R$, $\R^n$, $\Z$ and $\mathbb{T}$:
 \item[1.]
 If $\topG \eq \R$,
 then the character group of $(\R,+)$ is the group $(\R,+)$ itself.
-Hence a function $f \xeof L^1(\R)$ owns the Fourier transform
+Hence a function $f \xeof L^1(\R)$ has the Fourier transform
 $\hat{f} \:\R \xto \C$,
 whose function values are defined as follows:
 \[
@@ -6527,7 +6527,7 @@ from the function values of the corresponding Fourier transforms.
 \paragraph{}
 Since the adjoint group $\topG^*$ of a LCA group $\topG$
 with Haar measure $\mu$ is LCA again,
-it owns a Haar measure as well,
+it has a Haar measure as well,
 hence the convolution algebra $L^1(\topG^*)$ is well-defined.
 Let $f$ be an element of $L^1(\topG)$
 fulfilling the additional condition $\hat{f} \xeof L^1(\topG^*)$.
@@ -6604,7 +6604,7 @@ of two measures $\mu_1$ und $\mu_2$ is defined to be the measure
 (\mu_1 * \mu_2)(B) \eqdef (\mu_1 \times \mu_2)(B')
 \quad (B \in \Borel{\topG}),
 \]
-which owns the following properties:
+which has the following properties:
 
 \begin{itemize}[leftmargin=12pt]
 \item[1.]
@@ -6997,8 +6997,8 @@ and is defined by
 \Theta(\linA) :=
 \{ \scalar{\linA}{x} \: x \xeof \domain{\linA}, \norm{x} \eq 1 \}.
 \]
-The \textit{Toeplitz-Hausdorff theorem} quotes
-that $\Theta(\linA)$ is a convex set within the complex plane.
+The \textit{Toeplitz-Hausdorff theorem} asserts
+that $\Theta(\linA)$ is a convex set in the complex plane.
 
 \subparagraph{} %- relationship between numerical range and some kinds of spectra
 There are relationships between the numerical range
@@ -7519,7 +7519,7 @@ In this section we give an outline on the spectral properties
 of self-adjoint linear operators.
 A linear operator $\linA$ of this type is also suitable to be decomposed
 into sums of projection operators,
-where the sum may be mostly countable or be given by an integral representation.
+where the sum may be at most countable or be given by an integral representation.
 Having such a decomposition available,
 it is possible to define \textit{spectral operators} of the form $f(\linA)$,
 where the function $f\:\sigma(\linA) \xto \C$ is at least measurable.
@@ -7810,7 +7810,7 @@ is called a \textit{Weyl sequence}.
 In summary,
 any number $\lambda \xeof \C$ belongs
 to the spectrum of a self-adjoint linear operator $\linA$,
-if it owns a (possibly terminating) Weyl sequence.
+if it has a (possibly terminating) Weyl sequence.
 
 \section{The Discrete Spectral Theorem}
 %------------------------------------------------------------------------------%
@@ -7835,7 +7835,7 @@ the related eigenspaces $E_{\lambda_n}$ are finite-dimensional.
 By the \textit{Gram-Schmidt orthogonalization method},
 one can define an orthogonal system $\orthO$ of eigenvectors of $\compA$
 such that $\orthO$ spans a dense subspace in $\hilH$
-and consequently forms an \textit{orthonormal base} in $\hilH$.
+and consequently forms an \textit{orthonormal basis} in $\hilH$.
 
 \paragraph{} %- discrete spectral theorem
 The \textit{Hilbert-Schmidt spectral theorem},
@@ -7843,7 +7843,7 @@ also often called the \textit{discrete spectral theorem},
 claims that
 a compact-symmetric operator $\compA$
 acting in a separable Hilbert space $\hilH$
-can be represented as a mostly \textit{countable} sum
+can be represented as an at most \textit{countable} sum
 of linear operators $\compA_{\lambda_n}$,
 each of them being a simple multiplication operator
 $\compA_{\lambda_n} := \lambda_n \1_H$
@@ -7856,7 +7856,7 @@ into a sequence of $\compA$-invariant subspaces:
 Let the Hilbert space $\hilH$ be separable.
 Given a compact-symmetric linear operator $\compA\:\hilH \xto \hilH$,
 there is a null sequence $\{\lambda_n\}_{n \in \N}$
-of real eigenvalues and an orthonormal base in $\hilH$
+of real eigenvalues and an orthonormal basis in $\hilH$
 consisting of eigenvectors $\{x_n\}_{n \in \N}$ of $\compA$
 such that
 for all $x \xeof \hilH$ the following representation holds:
@@ -7884,7 +7884,7 @@ Then the resolvent operators $R(\linA,\zeta)$ of $\linA$ are symmetric-compact,
 too,
 and by the discrete spectral theorem \ref{DISCRETE_SPECTRAL_THEOREM} 
 the set of eigenvectors of each $R(\linA,\zeta), (\zeta \xeof \rho(\linA)$
-forms an orthonormal base in $\hilH$.
+forms an orthonormal basis in $\hilH$.
 By the spectral mapping theorem,
 the eigenvectors of $R(\linA,\zeta)$ are determined
 by the eigenvectors of $\linA$.
@@ -7900,7 +7900,7 @@ $\{\zeta + {\xi_n}^{-1}: n \in \N \}$.
 As the projection theorem in Hilbert space shows,
 projection mappings
 are in one-to-one relationship to closed linear subspaces in $\hilH$.
-So it is nearby
+So it is considerable
 to call two projections $\pi_1,\pi_2$ \textit{orthogonal} to each other,
 if their related closed subspaces have this property,
 and in this case the identity
@@ -8142,7 +8142,7 @@ by going on step by step.
 
 \subparagraph{} %- main axis theorem
 In linear algebra
-the \textit{main axis theorem} quotes
+the \textit{main axis theorem} states
 that each hermitean matrix is diagonalizable
 and has purely real-valued eigenvalues.
 The generalization of this assertion,
@@ -8508,7 +8508,7 @@ the \textit{energy conservation law}
 \norm{\dot{x}(0)}^2 \+ \snorm{\sqrt{\linA} \, x(0)}^2
 \quad (0 < t < \T),
 \]
-which implies that the problem owns mostly one solution.
+which implies that the problem has at most one solution.
 Let $\{\linP_{\lambda}\}_{\lambda \xeof \R}$ be
 the spectral resolution of $\linA$.
 Then we define a function $x \: [0,\T) \xto \hilH$
@@ -8625,7 +8625,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 123, 1965.
 %------------------------------------------------------------------------------%
 Our aim in this part
 is to sketch the basic notions of \textit{semigroup theory},
-which forms one of the most important topics within functional analysis
+which forms one of the most important topics in functional analysis
 {\wrt} applications to ordinary and partial differential equations.
 
 \subparagraph{}
@@ -9133,7 +9133,7 @@ e^{-t \linA} x \eqdef
 which generalizes the \textit{Riesz-Dunford} \textit{formula}
 \eqref{RIESZ-DUNFORD_FORMULA}.
 Here by the symbol $\gamma$ is meant a rectificable path in the complex plane
-that drifts within the sector $S_{\phi,\omega}$
+that drifts in the sector $S_{\phi,\omega}$
 and includes the spectrum of $\linA$.
 
 \subparagraph{}
@@ -9616,7 +9616,7 @@ for any right-hand side $f \xeof \vecV_a^*$:
 \begin{theorem}\label{LAX-MILGRAM_THEOREM}
 If $\sql \: \vecV \xtimes \vecV \xto \C$ is bounded and coercive,
 then for each $f \xeof \vecV_a^*$
-the equation \eqref{VARIATIONAL_EQUATION} owns exactly
+the equation \eqref{VARIATIONAL_EQUATION} has exactly
 one solution $x_f \xeof \vecV$.
 In addition,
 $\norm{x_f} \leq \theta^{-1} \norm{f}$ holds.
@@ -9864,7 +9864,7 @@ forms linear homeomorphism between the normed spaces
 $(\hilH,\norm{\,\cdot\,})$
 and $(\domain{\linA_{\sql}},\abs{\,\cdot\,} )$,
 so the latter one forms a closed subspace
-within the normed space $(\vecV,\abs{\,\cdot\,} )$.
+in the normed space $(\vecV,\abs{\,\cdot\,} )$.
 By this reason,
 \[
 x_n = (\linA_{\sql}+\lambda)^{-1} (\linA_{\sql}+\lambda) x_n
@@ -10218,7 +10218,7 @@ which suggests to define $\linA_{\sql} \, x := y$.
 \end{theorem}
 
 \paragraph{} %- properties of the operator
-The operator $\linA_{\sql}$ owns some more properties:
+The operator $\linA_{\sql}$ has some more properties:
 
 \begin{itemize}[leftmargin=5mm]
 \item[(a)]
@@ -10273,7 +10273,7 @@ but $\range{\linA}$ may be a proper subspace of $\hilH$.
 \paragraph{}
 The main result in this section is given by the fact
 that each densely defined and half-bounded linear operator $\linA$
-acting in a Hilbert space owns at least one \textit{self-adjoint extension}.
+acting in a Hilbert space has at least one \textit{self-adjoint extension}.
 
 \subparagraph{}
 First notice that if $\linA$ is half-bounded with $\theta \xeof \R$,
@@ -10293,7 +10293,7 @@ called the \textit{Friedrichs extension} of $\linA$.
 The domain of definition $\domain{\linA_{\sql}}$ of the operator $\linA_{\sql}$
 coincides with the linear subspace $\hilH_{\sql} \, \cap \, \domain{\linA^*}$.
 Moreover,
-the operator $\linA_{\sql}$ owns a useful property:
+the operator $\linA_{\sql}$ has a useful property:
 if one adds to the half-bounded operator $\linA$ the multiplication operator 
 $x \xeof \hilH \mapsto \theta x$ with $\theta \xeof \R$,
 then the {Friedrichs} extensions of $\linA$ and $\linA + \theta$
@@ -10934,7 +10934,7 @@ of order $2m$ and defined by
 \]
 so the functions in $\domain{\linA_D}$ satisfy the $m$ boundary conditions
 of the homogeneous Dirichlet system \eqref{HOMOGENEOUS_DIRICHLET_SYSTEM}.
-By this reason it is nearby to denote this realization $\linA_D$
+By this reason it is natural to denote this realization $\linA_D$
 a \textit{Dirichlet operator}.
 
 \paragraph{} %- closeness of strongly elliptic differential operators
@@ -11313,7 +11313,7 @@ $A(x)$ with $x \xeof \G$.
 
 \section{Weak Solutions of Boundary Value Problems}
 %------------------------------------------------------------------------------%
-Our theorem \ref{GARDING_INEQUALITY_THEOREM} quotes that
+Our theorem \ref{GARDING_INEQUALITY_THEOREM} asserts that
 if $\A$ is a strongly elliptic differential operator of order $2m$,
 then the Dirichlet form $\DF_{\A + \zeta}$ of the perturbed operator
 $\A + \zeta$ is coercive for all $\re \zeta \geq \lambda_0$.
@@ -11387,7 +11387,7 @@ and acting in the pivot space $\Lh$ of this triple:
 
 \begin{theorem}
 For $\re \zeta \geq \lambda_0$,
-the equation $\linA u + \zeta \,u \eq f$ owns for each $f \xeof \Lh$
+the equation $\linA u + \zeta \,u \eq f$ has for each $f \xeof \Lh$
 a unique solution $u$ in $\{ v \xeof \HN{m}{\G} \: \A u \xeof \Lh \}$
 (the domain of definition of $\linA$),
 which depends continuously on $f$.
@@ -11424,7 +11424,7 @@ the \textit{parabolic} initial-value problem
 \quad u(0) = u_0.\\
 \end{cases}
 \]
-This problem owns a uniquely defined weak solution
+This problem has a uniquely defined weak solution
 in the space $H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 which fulfills the variational equation $\lambda$-nearly everywhere in $[0,\T)$.
 Notice that this assertion is especially true if $\A \eq -\Delta$.
@@ -11972,7 +11972,7 @@ $u \xeof D_{\pm}$ holds
 \iff $u$ solves the differential equation $i u' \eq \pm  i \, u$,
 which has the solutions $u_{\pm}(x) \eq e^{\pm x}$.
 Hence the deficiency indices are $n_+ \eq n_- \eq 1$,
-which implies that $\overline{\linA}$ owns self-adjoint extensions.
+which implies that $\overline{\linA}$ has self-adjoint extensions.
 
 \subparagraph{}
 There is a one-parameter family $S_{\alpha}$ ($\alpha \xeof [0,2\pi)$)
@@ -12027,7 +12027,7 @@ has domain of definition
 \[
 \domain{\linA_{sl,F}} = H^2(a,b) \, \cap \, \HN{1}{a,b}.
 \]
-This operator owns pure point spectrum,
+This operator has pure point spectrum,
 since the interval $(a,b)$ is bounded.
 Especially in case of $p(x) \eq 1$ and $q(x) \eq 0$ for $x \xeof [a,b]$, 
 the eigen\-values and eigen\-functions
@@ -12038,14 +12038,14 @@ the eigenvalue distribution of $\A_{sl,F}$ is given by
 \lambda_n \= \frac{n^2 \pi^2}{(b-a)^2} \quad \quad (n \xeof \N),
 \]
 so the asymptotical behaviour of the eigen\-values is $\lambda_n \sim n^2$.
-Each eigen\-value $\lambda_n$ owns a one-dimensional eigen\-space,
+Each eigen\-value $\lambda_n$ has a one-dimensional eigen\-space,
 and the eigen\-function $u_n$ of $\lambda_n$ is given by
 \[
-u_n(x) \eqdef \sin \, (\frac{n \pi x}{b-a}) \quad \for x \in [a,b].
+u_n(x) \eqdef \sin \, (\frac{n \pi (x-a)}{b-a}) \quad \for x \in [a,b].
 \]
 Finally,
 the sequence of the eigen\-functions $u_n$
-constitutes after suitable renormations an ortho\-normal base in $L^2(a,b)$.
+constitutes after suitable renormations an ortho\-normal basis in $L^2(a,b)$.
 
 \item[(c)] \textit{The negative Laplacian in various domains $\G \xsubset \Rd$.}
 In order to apply the theory of self-adjoint operators
@@ -12085,7 +12085,7 @@ hence $\linA_{-\Delta,0}$ is half-bounded with lower bound $0$
 and fulfills the prerequisites
 to apply \textsc{Friedrichs}' extension method.
 Hence we may quote
-that the operator $\linA_{-\Delta,0}$ owns at least one self-adjoint extension,
+that the operator $\linA_{-\Delta,0}$ has at least one self-adjoint extension,
 and this assertion is true actually for arbitrary domains $\G \xsubset \Rd$.
 
 \paragraph{} %- realizations of the Laplacian
@@ -12153,7 +12153,7 @@ or the \textit{Dirichlet-Laplacian} for short.
 We obviously have
 $\HN{1}{\G} \cap H^2(\G) \xsubset \domain{\linA_D}$,
 and one can prove that
-if $\G$ is bounded and owns a $C^2$-boundary or $\G \eq \R_+^n$,
+if $\G$ is bounded and has a $C^2$-boundary or $\G \eq \R_+^n$,
 then the reversed inclusion also holds,
 hence $\domain{\linA_D} \eq \HN{1}{\G} \cap H^2(\G)$.
 This equality is even true in the case,
@@ -12184,7 +12184,7 @@ be defined by
 The realization $\linA_N$ is said to be the
 \textit{(negative) Laplacian with Neumann boundary condition}
 or the \textit{Neumann-Laplacian} for short.
-It owns $\lambda \eq 0$ as the minimal eigen\-value,
+It has $\lambda \eq 0$ as the minimal eigen\-value,
 and all constant functions in $\domain{\linA_N}$ are eigen\-functions
 of $\lambda \eq 0$.
 \end{itemize}
@@ -12284,7 +12284,7 @@ N(\HAM_q) \, \leq \, \frac{1}{16 \pi^2} \, B_q.
 
 \item[2.]
 The \textit{Lieb-Cwikel-Rozenblum} \textit{theorem}
-quotes an estimate on the number $N_(\HAM_q)$
+states an estimate on the number $N_(\HAM_q)$
 of negative eigen\-values of the operator $\HAM_q$:
 if $d > 3$ and $q \xeof L_{loc}^{\infty}(\Rd)$,
 then
@@ -12296,7 +12296,7 @@ where $c_d$ is a constant only depending on the dimension $d$.
 \item[3.]
 Our last result is often denoted as \textit{Kato}\textit{'s theorem}.
 It does not make assertions on bounds for the discrete spectrum,
-but quotes the absence of positive eigen\-values
+but asserts the absence of positive eigen\-values
 under mild assumptions on the function $q$:
 if $q \xeof L_{loc}^{\infty}(\Rd)$ and
 \[
@@ -12342,7 +12342,7 @@ and the related eigenfunctions are the mappings
 \[
 u_n(x) \, := \, \sin \, (\frac{n \pi x}{b-a}) \; \for x \in (a,b)\,
 \]
-forming an orthonormal base in $L^2(a,b)$.
+forming an orthonormal basis in $L^2(a,b)$.
 Thus,
 the smallest eigenvalue is the number $\pi^2/(b-a)^2$,
 and the asymptotical behaviour of the eigenvalues is $\lambda_n \sim n^2$.
@@ -12551,7 +12551,7 @@ the \textit{wave operator}.
 The fundamental solution $\Phi_{\Delta}^d$ of the Laplacian $\Delta$
 depends on the number of spatial coordinates.
 Since $\Delta$ is invariant {\wrt} translations and rotations,
-it is nearby to conjecture $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
+it is considerable to conjecture $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
 Indeed,
 the functions 
 \[
@@ -12917,7 +12917,7 @@ S_{\DO_c}(i \xi) \, \hat{u}(\xi) \= \hat{f}(\xi)
 \quad \quad (\xi \xeof \Rd).
 \end{equation}
 Now,
-if the symbol function $S_{\DO_c}$ of $\DO_c$ owns the property
+if the symbol function $S_{\DO_c}$ of $\DO_c$ has the property
 \begin{equation}\label{SYMBOL_CONDITION}
 S_{\DO_c}(i \xi) \neq 0
 \qfa \xi = (\xi_1,\ldots,\xi_d) \xeof \Rd,

@@ -70,7 +70,7 @@
 %------------------------------------------------------------------------------%
 The theory of \textit{self-adjoint linear operators} in Hilbert space
 proves to be one of the first well-elaborated subjects
-within the mathematical area of Functional Analysis.
+in the mathematical area of Functional Analysis.
 Its corner stones have mainly been developed by the mathematicians 
 \textsc{D.\,Hilbert},
 \textsc{F.\,Riesz},
@@ -105,7 +105,7 @@ the spectral theorem for unbounded self-adjoint operators is one
 of the most celebrated assertions in Functional Analysis
 and can be seen as the highlight of our subject.
 But besides this, 
-a further fact will be of interest:
+a second fact will be of interest:
 if a self-adjoint operator is even \textit{half-bounded} in a sense,
 then it appears as the infinitesimal generator
 of a strongly continuous and analytic semigroup,
@@ -290,7 +290,7 @@ $\norm{x} \eq 0$ \iff $x \eq \0$.
 Linear spaces can of course be furnished with different norms.
 Arbitrary norms $\norm{\,\cdot\,}_{\alpha}$ and $\norm{\,\cdot\,}_{\beta}$
 defined on a linear space $\banX$
-are called \textit{equivalent} to each another,
+are called \textit{equivalent} to one another,
 if there are constants $c_1,c_2 > 0$ such that
 $
 c_1 \norm{x}_{\alpha} \leq
@@ -592,7 +592,7 @@ that each linear subspace $\setA$ of $\hilH$
 has a topological complement\footnote{
 \,A linear subspace $\setA \subset \banX$ of a normed space $\banX$
 is said to be topologically complementable,
-if there is a further closed subspace $\setB$
+if there is a closed subspace $\setB$
 such that $\setA \cap \setB \eq \{0\}$ and $[\setA \cup \setB] \eq \banX$,
 hence $\setB$ is the algebraic complement of $\setA$.},
 which is of course the space $\setA^{\bot}$.
@@ -611,13 +611,13 @@ can be expressed by the formula
 However,
 if $\orthO$ consists of arbitrarily many elements,
 the inequality $\scalar{x}{e_{\alpha}} \neq 0$ can only be valid
-for mostly countable many elements $e_{\alpha} \xeof \orthO$,
+for at most countable many elements $e_{\alpha} \xeof \orthO$,
 which enables us to summarize the coefficients $\scalar{x}{e_{\alpha}}$
 about all elements of $\orthO$.
 
 \subparagraph{}
 An orthonormal system $\orthO$ is called
-an \textit{orthonormal base} in $\hilH$,
+an \textit{orthonormal basis} in $\hilH$,
 if its span $[ \orthO ]$ lies dense in $\hilH$,
 that is,
 $\closure{ [ \orthO ] } \eq \hilH$.
@@ -629,18 +629,18 @@ The values $\scalar{x}{e_{\alpha}}$ are called
 the \textit{Fourier coefficients} of $x$ {\wrt} $\orthO$.
 Notice that for each $x \xeof \hilH$
 the right hand side of \eqref{FOURIER_COEFFICIENTS}
-consists of mostly countable many non-zero summands and the series is invariant
-by realignments of the elements $e_{\alpha} \xeof \orthO$.
+consists of at most countable many non-zero summands and the series is invariant
+by rearrangements of the elements $e_{\alpha} \xeof \orthO$.
 
 \subparagraph{}
 There is the need to determine,
-whether a given orthonormal system $\orthO$ forms an orthonormal base.
+whether a given orthonormal system $\orthO$ forms an orthonormal basis.
 It can be shown that
 the following statements are equivalent to each other:
 
 \begin{itemize}[leftmargin=20pt]
 \item[(i)]
-$\orthO$ is an orthonormal base in $\hilH$.
+$\orthO$ is an orthonormal basis in $\hilH$.
 
 \item[(ii)]
 $\orthO$ is \textit{complete},
@@ -655,13 +655,13 @@ $\sum_{e_{\alpha} \xeof \,\orthO} \;
 \end{itemize}
 
 \paragraph{}
-It is also nearby to ask for the existence
-of an orthonormal base in arbitrary Hilbert spaces.
+It is also natural to ask for the existence
+of an orthonormal basis in arbitrary Hilbert spaces.
 First of all,
 the collection of all orthonormal systems in a Hilbert space $\hilH$
 forms a partial ordered set,
 and under the assumption that \textsc{Zorn}{'s lemma}\,\footnote{\,
-\,The \textit{axion of choice} claims that
+\,The \textit{axiom of choice} claims that
 if $\cal{F}$ is a disjoint family $F_{\alpha}$ ($\alpha \xeof \J$)
 of non-empty sets,
 then there is a set $A$ that shares exactly one element
@@ -670,9 +670,9 @@ is valid,
 there is a maximal orthonormal system $\orthO$ in $\hilH$
 which cannot be increased.
 Indeed,
-such a set forms an orthonormal base,
+such a set forms an orthonormal basis,
 which ensures that
-every Hilbert space $\hilH \neq \{\0\}$ has an orthonormal base.
+every Hilbert space $\hilH \neq \{\0\}$ has an orthonormal basis.
 
 \subparagraph{}
 Furthermore,
@@ -681,17 +681,17 @@ then there is a bijective mapping between them,
 thus they own identical cardinal numbers.
 This legitimates us to introduce the notation
 of \textit{Hilbert space dimension} $\abs{\hilH} $
-being the cardinal number of any orthonormal base in $\hilH$.
+being the cardinal number of any orthonormal basis in $\hilH$.
 
 \subparagraph{}
 A Hilbert space $\hilH$ is called \textit{separable}
-if there is a mostly countable subset $D \subset \hilH$
+if there is an at most countable subset $D \subset \hilH$
 lying dense in $\hilH$.
 It can be shown that $\hilH$ is separable
 \iff
 $\abs{ \hilH} \leq \abs{\N} $.
 In fact,
-each orthonormal base in $\hilH$ forms a mostly countable set in this case,
+each orthonormal basis in $\hilH$ forms an at most countable set in this case,
 and $\hilH$ proves to be norm-isomorphic to the space $\ell^2$
 of square summarizable sequences $f\:\N \xto \C$.
 
@@ -793,7 +793,7 @@ each $x \xeof \banX$ can be approximated
 by a sequence $(x_n)$ of elements in $\domain{\linA}$.
 However,
 if the domain of definition $\domain{\linA}$ is \textit{not} dense in $\banX$,
-it is nearby to consider the closure
+it is natural to consider the closure
 $\banX_0 := \overline{\domain{\linA} } \xsubset \banX$ 
 and to pay attention to the slightly modified but densely defined operator
 $\linA_0 \: \domain{\linA} \xsubset \banX_0 \xto \banY$.
@@ -883,7 +883,7 @@ the \textit{range} $\range{\linA} \eq
 
 \item[3.]
 the \textit{cokernel} $\cokernel{\linA}$,
-being the algebraic complement of the range $\range{\linA}$ within $\banY$,
+being the algebraic complement of the range $\range{\linA}$ in $\banY$,
 that is,
 $\banY \eq \range{\linA} \oplus \cokernel{\linA}$.
 \end{itemize}
@@ -991,7 +991,7 @@ thus we obtain the following chain of implications:
 \]
 
 \paragraph{}
-We are going on with some further questions concerning the correspondence
+We are going on with some other questions concerning the correspondence
 between continuity and closeness of linear operators,
 which are meaningful in what follows.
 
@@ -1060,7 +1060,7 @@ but also injective,
 then theorem \ref{OPEN_MAPPING_THEOREM}
 is known as the \textit{bounded inverse theorem}
 or as \textsc{Banach}'s \textit{isomorphism theorem}.
-It quotes that under the just mentioned conditions
+It states that under the just mentioned conditions
 the inverse (linear) operator
 $\linA^{-1}:\banY \xto \banX$ is even bounded,
 so $\linA$ and $\linA^{-1}$ both are homeomorphisms
@@ -1257,7 +1257,7 @@ if it is lower and upper semi-Fredholm as well, thus $\chi(\linA) \xeof \Z$.
 \end{itemize}
 
 \paragraph{} % operators having closed range
-We continue with a further class of linear operators,
+We continue with a class of linear operators,
 which is of importance {\wrt} solvability of equations
 of the form $\linA x \eq y$,
 where $x,y$ are elements of the Banach spaces $\banX$ and $\banY$.
@@ -1296,7 +1296,7 @@ due to \textsc{S.\,Banach} claims
 that the property of a closed linear operator $\linA$ having closed range
 is strongly related to that property of the adjoint operator $\linA^*$.
 Moreover,
-it also quotes that,
+it also states that,
 concerning the orthogonality relations \eqref{ORTHOGONALITY_RELATIONS},
 the closures of the ranges of $\linA$ and $\linA^*$ 
 may be substituted by the ranges themselves,
@@ -1357,7 +1357,7 @@ in a Hilbert space $\hilH$ and with domain of definition $\domain{\linA}$ by
 \{\,\scalar{\linA \,x}{x}: x \xeof \domain{\linA}, \norm{x}=1 \,\}.
 \]
 It is a known fact that
-$\Theta(\linA)$ is a convex set within the complex plane.
+$\Theta(\linA)$ is a convex set in the complex plane.
 Moreover,
 let $\Delta(\linA) := \C \setminus \overline{\Theta(\linA)}$
 be the complement of the closure of $\Theta(\linA)$.
@@ -1408,7 +1408,7 @@ which implies $\chi(\linA^*) \eq - \chi(\linA)$.
 \item[(c)]
 Continuous Fredholm operators acting in $\banX$ and
 belonging to one and the same connected component set
-within the operator algebra $\BO{\banX}$ have identical index.
+in the operator algebra $\BO{\banX}$ have identical index.
 Thus,
 if $\linA$ is Fredholm and $\linB$ can be reached by a continuous path
 with starting point $\linA$,
@@ -1805,7 +1805,7 @@ each compact linear operator is continuous,
 which can easily be shown by contradiction;
 \item[4.]
 $\CO{\banX}$, the set of compact operators $\compA \: \banX \xto \banX$
-constitutes a \textit{closed} ideal within the operator algebra $\BO{\banX} $;
+constitutes a \textit{closed} ideal in the operator algebra $\BO{\banX} $;
 \item[5.]
 $\CO{\banX}$ is complete and thus a Banach algebra in its own right.
 \end{itemize}
@@ -1815,11 +1815,11 @@ A linear operator $F \: \banX \xto \banY$ is said to have \textit{finite rank},
 if the range $\range{F}$ is finite-dimensional,
 which of course implies compactness of $F$.
 Assume that $(F_n)$ is a sequence of finite-rank operators
-converging to a further operator $\linA$ {\wrt} the operator norm,
+converging to an operator $\linA$ {\wrt} the operator norm,
 then $\linA$ also proves to be compact.
 Thus compact operators are part of
 the closure of the set $\mathscr{F}(\banX,\banY)$ of finite-rank operators,
-which itself lies within the set $\mathscr{C}(X,Y)$ of compact operators.
+which itself lies in the set $\mathscr{C}(X,Y)$ of compact operators.
 
 \subparagraph{}
 Reversely,
@@ -1861,7 +1861,7 @@ Then the following assertions hold:
 
 \begin{itemize}[leftmargin=12pt]
 \item[1.]
-The spectrum $\sigma(\compA) \xsubset \C$ is mostly countable.
+The spectrum $\sigma(\compA) \xsubset \C$ is at most countable.
 
 \item[2.]
 $\zeta \eq 0$ is the only possible limit point of $\sigma(\compA)$.
@@ -2003,7 +2003,7 @@ $\norm{\iota_1 v}_{\hilH} \leq c \norm{v}_{\vecV}$ for all $v \xeof \vecV$.
 \end{itemize}
 By means of the embedding $\iota_1$,
 one can also think of $\vecV$ as a dense linear subspace
-within the larger space $\hilH$.
+in the larger space $\hilH$.
 
 \subparagraph{} %- triples of Hilbert spaces
 Moreover,
@@ -2159,7 +2159,7 @@ forms linear homeomorphism between the normed linear spaces
 $(\hilH,\norm{\,\cdot\,})$
 and $(\domain{\linA_{\sql}},\abs{\,\cdot\,} )$,
 so the latter one forms a closed subspace
-within the normed space $(\vecV,\abs{\,\cdot\,} )$.
+in the normed space $(\vecV,\abs{\,\cdot\,} )$.
 By this reason,
 \[
 x_n = (\linA_{\sql}+\lambda)^{-1} (\linA_{\sql}+\lambda) x_n
@@ -2322,7 +2322,7 @@ is to solve the initial-value problem
 \end{cases}
 \end{equation}
 where $u_0 \xeof \domain{\linA}$,
-but $u_1$ may be an element of an enlarged subspace within $\banX$.
+but $u_1$ may be an element of an enlarged subspace in $\banX$.
 A function $u \xeof C([0,\T],\domain{\linA}) \, \cap \, C^2((0,\T],\banX)$
 is said to be a \textit{classical solution}
 of \eqref{SECOND_ORDER_HOMOGENEOUS_CAUCHY_PROBLEM},
@@ -2461,7 +2461,7 @@ this theorem has limited worth {\wrt} applications.
 However,
 the original theorem
 for generators of \textit{contraction semigroups}
-due to \textsc{Hille} and \textsc{Yosida} in 1948 quotes
+due to \textsc{Hille} and \textsc{Yosida} in 1948 asserts
 that in this case only the first inequality
 ($n \eq 1$, with $\omega \eq 0$ and $M \eq 1$)
 of \eqref{HILLE-YOSIDA_CONDITION} has to be verified:
@@ -2619,7 +2619,7 @@ which rely on the presence of the inner product and cannot be defined
 in arbitrary Banach spaces.
 
 \subparagraph{} %- normal operators
-The concept of adjoint operator gives rise to a further class
+The concept of adjoint operator gives rise to a class
 of linear operators in Hilbert space,
 which are denoted \textit{normal}.
 More precisely,
@@ -2701,7 +2701,7 @@ and $\linA_+ := \norm{\linA} \1$.
 
 \subparagraph{}
 On the other hand,
-the \textsc{Hellinger-Toeplitz} \textit{theorem} quotes
+the \textsc{Hellinger-Toeplitz} \textit{theorem} states
 that if $\linA$ is symmetric and $\domain{\linA}$ is the whole of $\hilH$,
 then $\linA$ must be bounded,
 which to the end is a consequence of the {closed graph theorem}.
@@ -3295,7 +3295,7 @@ $\sql_{\linA}$ by letting
 \]
 But $\sql_{\linA}$ only becomes into an inner product
 on the subspace $\domain{\sql_A}$,
-if $\theta > 0$ or a further term is added
+if $\theta > 0$ or another term is added
 to make $\sql_{\linA}$ into a positive definite form.
 In fact,
 let $\linA$ be half-bounded with lower bound $\theta$,
@@ -3703,7 +3703,7 @@ by going on step by step.
 As the projection theorem shows,
 projection mappings acting in a Hilbert space $\hilH$
 are in one-to-one relationship to closed linear subspaces in $\hilH$.
-So it is nearby
+So it is considerable
 to call two projections $\pi_1,\pi_2$ \textit{orthogonal} to each other,
 if their related closed subspaces have this property,
 and in this case the identity
@@ -3860,7 +3860,7 @@ Define
 \int_{\R} f \, d\linP \eqdef \sum_{n=1}^N f_n \linP(\chi^{-1}(f_n)),
 \]
 where $\chi^{-1}(f_n)$ is the preimage of $f_n$ in $\Borel{\R}$.
-We further mention
+We also mention
 that
 \[
 I_{0,\linP} \: f \mapsto \int_{\R} f \, d\linP
@@ -3935,7 +3935,7 @@ the self-adjoint operator $\linS_P := \linS(\linP,\1)$ is defined by
 \section{The Spectral Theorem}
 %-----------------------------
 In linear algebra
-the \textit{main axis theorem} quotes
+the \textit{main axis theorem} asserts
 that each hermitean matrix is diagonalizable
 and has purely real-valued eigenvalues.
 The generalization of this assertion,
@@ -4018,7 +4018,7 @@ where $X$ is the base set of a suitable chosen measure space $(X,\salgB,\mu)$.
 
 \paragraph{} % projection measure variant of the spectral theorem
 Using the notion of projection-valued measure,
-we are now able to quote a further variant of
+we are now able to quote a second variant of
 the \textit{spectral theorem for self-adjoint operators}:
 
 \begin{theorem}\label{SPECTRAL_THEOREM_VERSION_II}
@@ -4195,7 +4195,7 @@ By the \textsc{Gram-Schmidt} orthogonalization method,
 one can define a subset $\orthO$ of the totality
 of eigenvectors of $\compA$
 such that $\orthO$ spans a dense subspace in $\hilH$
-and consequently constitutes an \textit{orthonormal base} in $\hilH$.
+and consequently constitutes an \textit{orthonormal basis} in $\hilH$.
 
 \subparagraph{}
 It is the assertion of the \textsc{Hilbert-Schmidt} \textit{spectral theorem},
@@ -4214,7 +4214,7 @@ into a sequence of $\compA$-invariant subspaces:
 Let the Hilbert space $\hilH$ be separable.
 For each symmetric-compact linear operator $\compA \: \hilH \xto \hilH$
 there is a null sequence $\{\lambda_n\}$ of real eigenvalues
-and an ortho\-normal base in $\hilH$
+and an ortho\-normal basis in $\hilH$
 consisting of eigenvectors $(x_n)$ of $\,\compA$
 such that for all $x \xeof \hilH$ the following representation holds:
 \begin{equation}\label{HILBERT_SCHMIDT_REPRESENTATION}
@@ -4299,7 +4299,7 @@ Let $\linA$ be a self-adjoint linear operator with pure point spectrum.
 Then each resolvent of $\linA$ is symmetric and compact, 
 and by the \textsc{Hilbert-Schmidt} spectral theorem
 \ref{DISCRETE_SPECTRAL_THEOREM} 
-the set of eigenvectors forms an orthonormal base in $\hilH$.
+the set of eigenvectors forms an orthonormal basis in $\hilH$.
 But these eigenvectors are precisely those,
 that also belong to the eigenvalues of $\linA$.
 
@@ -4629,7 +4629,7 @@ which proves to be separable.
 
 \paragraph{} %- examples of orthonormal bases in L2(I)
 As it has been elaborated in section 2,
-each Hilbert space owns at least one orthonormal base.
+each Hilbert space owns at least one orthonormal basis.
 In what follows,
 we enumerate some orthonormal bases in Hilbert spaces $L^2(\J)$,
 where $\J \xsubset \R$ denotes a finite or infinite open interval:
@@ -4646,11 +4646,11 @@ the \textit{trigonometrical functions} given by the functions
 \frac{1}{\sqrt{\pi}} \sin(2x), \;
 \frac{1}{\sqrt{\pi}} \cos(2x), \; \dots
 \]
-form an orthonormal base in the Hilbert space $L^2((-\pi,\pi))$.
+form an orthonormal basis in the Hilbert space $L^2((-\pi,\pi))$.
 
 \item[2.]
 In case of $\J=(-1,1)$,
-an orthonormal base, founded on polynomials,
+an orthonormal basis, founded on polynomials,
 is given by the so-called \textit{Legendre polynomials}
 \[
 P_n(x)
@@ -4673,7 +4673,7 @@ x^{\alpha/2} e^{-x/2}
 \cal{L}_n^{\alpha}(x),
 \quad n \xeof \N
 \]
-forms an orthonormal base in the space $L^2(0,\infty)$,
+forms an orthonormal basis in the space $L^2(0,\infty)$,
 where $\cal{L}_n^{\alpha}$ are called the \textit{Laguerre polynomials},
 defined by the equations
 \[
@@ -4685,7 +4685,7 @@ defined by the equations
 
 \item[4.]
 In case of $\J$ being the entire set $\R$,
-an orthonormal base of $L^2(\R)$ is given by the sequence
+an orthonormal basis of $L^2(\R)$ is given by the sequence
 of \textit{Hermite functions}
 \[
 \cal{H}_n(x) \eqdef e^{-\frac{x^2}{2}} H_n(x),
@@ -4892,7 +4892,7 @@ Notice that $\TF$ is a dense linear subspace in Hilbert space $\Lh$.
 \subparagraph{}
 A function $f \xeof \Lc$ is called \textit{weakly differentiable}
 {\wrt} the multi-index $\alpha$,
-if there is a further function $g \xeof \Lc$
+if there is a function $g \xeof \Lc$
 such that 
 \[
 \int_{\,\G} g(x) \, \phi(x) \, dx
@@ -4981,7 +4981,7 @@ so for elements in this space there is no instrinsic notion of derivative.
 Hence one introduces the notion of \textit{strong derivative} for
 $u \xeof \cal{H}^{k}(\G)$: 
 given a multi-index $\alpha$ ($\abs{\alpha} \leq k$),
-a further function $\PA u \xeof \cal{H}^k(\G)$
+a function $\PA u \xeof \cal{H}^k(\G)$
 is defined to be the strong derivative of $u$ {\wrt} $\alpha$,
 if there is a sequence $\{\phi_n\} \xeof C_k^{\infty}(\G)$
 such that $\abs{\PA u - \PA \phi_n)} _k \xto 0$ for $n \xto \infty$.
@@ -5001,7 +5001,7 @@ Let C$_c^k(\G)$ be the space
 of $k$-times continuously differentiable functions $f \: \G \xto \C$
 with compact support in $\G$.
 Since this space is not dense in $H^k(\G)$ {\wrt} the norm $\abs{\,\cdot\,} _k$,
-it is nearby to define the closure
+it is natural to define the closure
 \[
 \HN{k}{\G} \eqdef \overline{C_c^k(\G)} _{\norm{\,\cdot\,}_k},
 \]
@@ -5034,7 +5034,7 @@ then for each $k \xeof \N$ there is a compact embedding
 This theorem implies
 that all Hilbert-Sobolev spaces $\HN{k}{\G}$ are compactly embedded
 into the space $\Lh$.
-Hence each bounded sequence within $\HN{k}{\G}$ owns a convergent subsequence
+Hence each bounded sequence in $\HN{k}{\G}$ owns a convergent subsequence
 {\wrt} the norm $\norm{\,\cdot\,}_2$ of $\Lh$.
 Notice that in theorem \ref{RELLICH_EMBEDDING_THEOREM}
 there are no restrictions regarding the smoothness
@@ -5057,7 +5057,7 @@ like measurability, boundedness, continuity or differentiability.
 
 \subparagraph{}
 We assign to a linear differential expression $\DO$
-two further possible features.
+two possible features.
 First,
 $\DO$ is said to be \textit{essentially real}
 if the top-order coefficients $c_{\alpha}$ with $\abs{\alpha} \eq k$
@@ -5452,9 +5452,9 @@ in this case the eigenvalue distribution is represented by
 where each $\lambda_n$ owns a one-dimensional eigenspace,
 and the related eigenfunctions $u_n$ are the mappings
 \[
-u_n(x) \eqdef \sin \, (\frac{n \pi x}{b-a}) \; \for x \xeof (a,b)\,
+u_n(x) \eqdef \sin \, (\frac{n \pi (x-a)}{b-a}) \; \for x \xeof (a,b)\,
 \]
-forming an orthonormal base in Hilbert space $L^2(a,b)$.
+forming an orthonormal basis in Hilbert space $L^2(a,b)$.
 Thus,
 the smallest eigenvalue is the number $\pi^2/(b-a)^2$,
 and the asymptotical behaviour of the eigenvalues
@@ -5751,7 +5751,7 @@ but the spectrum of the operator $-\Delta + q$
 with $q \: x \mapsto \frac{1}{2}x^2$ consists of discrete points only.
 
 \paragraph{}
-It is a further and interesting problem in quantum mechanics
+It is an interesting problem in quantum mechanics
 to determine lower and upper bounds for the discrete spectrum of the
 operator $\HAM_q$.
 In the following we present three assertions,
@@ -5795,7 +5795,7 @@ where the constant $c_n$ only depends from the space dimension $d$.
 The subsequent result is often denoted as \textsc{Kato}\textit{'s theorem}.
 Indeed, 
 it does not describe bounds of the discrete spectrum,
-but quotes the absence of positive eigenvalues under relative mild
+but states the absence of positive eigenvalues under relative mild
 assumptions on the potential function $q$:
 if $q \xeof L_{loc}^{\infty}(\Rd)$ and
 \[

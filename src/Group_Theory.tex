@@ -86,7 +86,7 @@ respective the \textit{positive integers}
 enumerated by $\N := \{1,2,3,\ldots\}$.
 
 \subparagraph{}
-A further possibility is 
+Another possibility is 
 to describe the content of a set $\setM$ by means of a property $E(x)$,
 which is true exactly for all $x \xeof \setM$,
 where the symbol $x$ stands for the elements of a second set $\setN$
@@ -101,7 +101,7 @@ In this case we obtain $\N \eq \{i \xeof \Z \: i > 0\}$.
 
 \section{Set Operations}
 %-------------------------------------------------------------------------------
-One may define sets by \textit{operations} on further and already defined sets.
+One may define sets by \textit{operations} on already defined sets.
 In the following we shall collect the most important concepts, symbols
 and operations dealing with sets:
 
@@ -253,15 +253,15 @@ and the equivalence relation itself is denoted by $(M,\sim)$.
 In this case the element $x$ is said to be
 \textit{in relation with $y$}.
 Another phrase is to say
-that the elements $x,y$ are \textit{equivalent to each another}.
+that the elements $x,y$ are \textit{equivalent to one another}.
 The relation $\setM/\sim$ causes a disjoint decomposition of the set $\setM$.
 
 \subparagraph{}
 Given an equivalence relation $(\setM,\sim)$,
-the subset of all elements being equivalent to each another is called an 
+the subset of all elements being equivalent to one another is called an 
 \textit{equivalence class}.
 Every element $x \xeof \setM$ is obviously contained
-in one and only one equivalence class within $(\setM,\sim)$,
+in one and only one equivalence class in $(\setM,\sim)$,
 denoted $[x]$.
 
 \subparagraph{}
@@ -306,7 +306,7 @@ we usually write $x \leq y$.
 
 \subparagraph{}
 Let $\leq$ be a order relation on a given set $\setM$.
-We introduce some further concepts as follows:
+We introduce some more concepts as follows:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
@@ -421,7 +421,7 @@ is called the \textit{pre-image} of $\setN'$ in $\setM$.
 \item[2.] \textit{Composition.}
 If $M_1,M_2,M_3$ are ordinary sets and $f \: M_1 \xto M_2$ rsp.
 $g \: M_2 \xto M_3$ are mappings,
-then there is a further mapping $g \circ f \: M_1 \xto M_3$ defined by
+then there is a mapping $g \circ f \: M_1 \xto M_3$ defined by
 $(g \circ f)(x) := g(f(x))$ for all $x \xeof M_1$,
 called the \textit{composition} of $f$ and $g$.
 
@@ -570,7 +570,7 @@ Then $\setM$ and $\setN$ have identical cardinality.
 \end{theorem}
 
 \paragraph{}
-The following theorem quotes
+The following theorem states
 that the power set of a given set has always larger cardinality
 as the set itself.
 
@@ -657,7 +657,7 @@ So in this case we have $x \circ y \eq y \circ x$
 for all elements $x,y \xeof \grpH$
 (for a commutativee group the inner operation $\circ$ is usually denoted by $+$).
 If a unital element is present,
-then it is mostly denoted $0$).
+then it is usually denoted $\0$).
 
 \paragraph{}
 The following assertions are valid:
@@ -685,7 +685,7 @@ The unital element is given by the set $\setM$ itself.
 An element $y$ of a monoid $\grpG$ is called \textit{inverse}
 to the element $x \xeof \grpG$,
 if $x \circ y \eq y \circ x \eq \1$.
-For each $x \xeof \grpG$ there is mostly one inverse element,
+For each $x \xeof \grpG$ there is at most one inverse element,
 usually denoted by $x^{-1}$,
 and if $x$ owns an inverse element,
 then it is called $x$ \textit{invertable}
@@ -1015,7 +1015,7 @@ For any fixed subgroup $\grpU$ of $\grpG$ let
 N_{\grpU} \eqdef \set{g \in \grpG}{g \circ \grpU \circ g^{-1} \eq \grpU}
 \]
 be set of all elements of $\grpG$,
-wich map $\grpU$ by conjugation to itself.
+which map $\grpU$ by conjugation to itself.
 This set is called the \textit{normalizer} of $\grpU$ and forms a subgroup
 of $\grpG$ in its own right,
 which contains $\grpU$ as a further subgroup.
@@ -1236,7 +1236,7 @@ forms a normal subgroup of $\grpG_1$,
 hence one can perform the factor group $\grpG_1 / \kernel{\phi}$.
 
 \paragraph{}
-The \textit{homomorphism theorem of group theory} quotes
+The \textit{homomorphism theorem of group theory} asserts
 that the factor group $\grpG_1 / \kernel{\phi}$ and the image
 $\phi(\grpG_1)$ are structurally identical.
 
@@ -1250,7 +1250,7 @@ are isomorphic to each other.
 \subparagraph{}
 On the other hand,
 if $\setN \subset \grpG_1$ is a normal subgroup of $\grpG_1$
-and $\grpG_2$ a further group,
+and $\grpG_2$ a group,
 then there is a group homomorphism $\phi \: \grpG_1 \xto \grpG_2$
 with $\kernel{\phi} \eq \setN$.
 The normal subgroups of a group $\grpG$ correspond with the kernels
@@ -1537,7 +1537,7 @@ the Abelian group $(\Z,+)$ of unsigned integers.
 \section{The Tensor Product of Abelian Groups}
 %-------------------------------------------------------------------------------
 Given two Abelian groups $\grpA$ and $\grpB$,
-there is a further Abelian group $\tensor{\grpA}{\grpB}$,
+there is an Abelian group $\tensor{\grpA}{\grpB}$,
 called the \textit{tensor product} of $\grpA$ and $\grpB$.
 It is constructed as follows:
 let $F(\grpA,\grpB) := \Z^{\grpA \times \grpB}$ be the Abelian group
@@ -1568,7 +1568,7 @@ a \otimes (b_1 + b_2) = a \otimes b_1 + a \otimes b_2.
 Moreover,
 the isomorphism
 $\Hom{\grpA \otimes \grpB,\grpC} \cong \Hom{\grpA, \Hom{\grpB,\grpC}}$
-holds for any further Abelian group $\grpC$.
+holds for any other Abelian group $\grpC$.
 Now,
 performing the tensor product is compatible with taking the direct sums,
 that is,
@@ -1705,7 +1705,7 @@ In each case it is the cyclic group $\Z_5, \Z_7, \Z_{11}, \ldots$.
 
 If $n \eq 6$,
 then the cyclic group $\Z_6$ is isomorphic to $\Z_2 \oplus \Z_3$.
-There is a further group,
+There is another group,
 the dieder group $D_3$,
 which is not isomorphic to $\Z_6$,
 also forming the smallest non-Abelian existing group.
@@ -1714,7 +1714,7 @@ also forming the smallest non-Abelian existing group.
 
 If $n \eq 8$,
 then there are five groups,
-which are not pairwise isomorphic to each another.
+which are not pairwise isomorphic to one another.
 They are the non-commutative groups $Q_8$, $D_4$ and the commutative groups
 $\Z_8$, $\Z_4 \oplus \Z_4$, $V_4 \oplus \Z_2$.
 
@@ -1805,7 +1805,7 @@ if $\sigma(x) \eq x$.
 Two permutations $\sigma, \tau \xeof S_n$ are called \textit{disjoint},
 if the sets of fixpoints of $\sigma$ and $\tau$ are so.
 It is obvious
-that disjoint permutations commute with each another,
+that disjoint permutations commute with one another,
 that is,
 $\sigma \circ \tau \eq \tau \circ \sigma$ holds.
 
@@ -1821,9 +1821,9 @@ z(x_2) = x_3,
 \quad
 z(x_r) = x_1
 \]
-as well as $z(y) \eq y$ for all further elements $y \xeof \setM$.
+as well as $z(y) \eq y$ for further elements $y \xeof \setM$.
 Hence the permutation $z$ moves exactly $r$ elements,
-whereas all further elements are fixpoints of $z$.
+whereas all other elements are fixpoints of $z$.
 Especially for $r \eq 2$ each $2$-cycle
 is called a \textit{transposition} of $\setM$.
 
@@ -1881,8 +1881,8 @@ The alternating group $A_3$ consists of the cycles $Id,(123),(132)$.
 \end{itemize}
 
 \subparagraph{}
-Besides the alternating group $A_n$ there is a further subgroup in $S_n$
-of interest:
+Besides the alternating group $A_n$,
+there is a further subgroup in $S_n$ of interest:
 the \textit{dieder group} of degree $n$.
 It is denoted by $D_n$ and is generated by the permutations
 \[
@@ -1993,7 +1993,7 @@ is called the \textit{canonical projection} of $\setM$ on $\setM / \grpG$.
 \section{Transitive Operations and Fixpoints}
 %-------------------------------------------------------------------------------
 A group action $T$ is called \textit{transitive},
-if any pair of elements $x,y \xeof \setM$ can be transmitted into each another
+if any pair of elements $x,y \xeof \setM$ can be transmitted into one another
 by an element $g \xeof \grpG$:
 $y \eq g\,x$.
 Hence transitive actions own exactly one orbit in $\setM$.
@@ -2028,7 +2028,7 @@ if it does not own any fixpoint.
 \subparagraph{}
 If two elements $x,y \xeof \setM$ belong to one and the same orbit,
 then the related isotropy groups $\grpG_x,\grpG_y$
-are conjugated to each another,
+are conjugated to one another,
 where each $g \xeof \grpG$ fulfilling $g\,x \eq y$
 forms a conjugating element.
 

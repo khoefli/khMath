@@ -321,7 +321,7 @@ A collection of $d$-dimensional charts,
 whose domains cover the manifold $\topM$,
 is denoted a $d$-dimensional \textit{atlas} for $\topM$.
 The validness of the second countability axiom implies
-that every topological manifold owns mostly one countable atlas.
+that every topological manifold owns at least one countable atlas.
 
 \subparagraph{}
 Topological manifolds are locally path-connected
@@ -332,7 +332,7 @@ Each connected component forms an open set,
 an its complementary set is open, too.
 Moreover,
 the second countability axiom implies
-that a topological manifold owns mostly countable connected components.
+that a topological manifold has at most countable connected components.
 
 \begin{comment}
 \subparagraph{}
@@ -344,7 +344,7 @@ that the manifold owns a \textit{universal covering}.
 \subparagraph{}
 Every topological manifold $\topM$ is \textit{locally compact}.
 Since a locally compact Hausdorff space forms the union
-of mostly countable many compact subspaces, 
+of at most countable many compact subspaces, 
 the set $\topM$ itself proves to be \textit{paracompact}.
 
 \section{Differentiable Manifolds}
@@ -622,7 +622,6 @@ the sphere $S^7$ has in total 28 different differentiable
 \paragraph{}
 The notion of \textit{rank} of a differentiable mapping $f$ is based
 on the Jacobi-matrix $J_p f$ within an admissable chart:
-
 
 \begin{definition}
 (Rank of a differentiable mapping).
@@ -1032,7 +1031,7 @@ the \textit{cotangential space} of $\difM$ in $p$.
 \subparagraph{}
 Let $\difM$ be a differentiable manifold and $p \xeof \difM$.
 Each chart $(\Off,\kappa)$ with $p \xeof \Off$ induces
-a base of the tangential space $T_p \difM$.
+a basis of the tangential space $T_p \difM$.
 
 \subparagraph{}
 For any $i \xeof \{1,\ldots,n\}$
@@ -1049,7 +1048,7 @@ The mapping $\frac{\partial}{\partial x_i}$ owns all properties
 of a tangent vector.
 Let $B_p$ be the set of tangent vectors defined on this way.
 Then enth\"alt $B_p$ genau $d$ linearly independent vectors and
-and thus forms a base of the tangential space $T_p \difM$.
+and thus forms a basis of the tangential space $T_p \difM$.
 It is called the \textit{induced base} in $p$ of the chart $(\Off,\kappa)$
 The vectors of these bases are denoted as $\partial_i$.
 
@@ -1059,16 +1058,16 @@ then the related tangential space $T_p \difM$ in each point $p \xeof \difM$
 is a $d$-dimensional vector space.
 
 \begin{definition}
-A base $B$ of the tangential space $T_p \difM$ in a point $p \xeof \difM$
+A basis $B$ of the tangential space $T_p \difM$ in a point $p \xeof \difM$
 is called \textit{natural},
 if there is a chart $(\Off,\kappa)$ with $p \xeof \Off$
 such that
-$B$ is the induced base of $(\Off,\kappa)$.
+$B$ is the induced basis of $(\Off,\kappa)$.
 \end{definition}
 
 \subparagraph{}
-If a base $B$ of $T_p \difM$ is natural,
-let $dx^i, \ldots, dx^n$ be the covectors of the dual base of $B$
+If a basis $B$ of $T_p \difM$ is natural,
+let $dx^i, \ldots, dx^n$ be the covectors of the dual basis of $B$
 in the cotangential space.
 They assign to each tangent vector $v \xeof T_p \difM$ its $i$-te coordinate
 {\wrt} the base vector $\partial_i$,
@@ -1168,7 +1167,7 @@ as possible.
 \begin{definition}
 Let $\difM$ be a differentiable manifold.
 Then two submanifolds $\difM_1,\difM_2$ of $\difM$
-are called \textit{transversal} to each another,
+are called \textit{transversal} to one another,
 if for $p \xeof \difM_1 \cap \difM_2$
 the equality $T_p\,\difM_1 + T_p\,\difM_2 \, \eq \, T_p\,\difM$ holds.
 \end{definition}
@@ -1180,7 +1179,7 @@ the total tangential space of $\difM$.
 \begin{theorem}
 Let $\difM$ be a differentiable manifold.
 If two submanifolds $\difM_1, \difM_2 \subseteq \difM$ are transversal
-to each another,
+to one another,
 then $\difM_1 \cap \difM_2$ is a submanifold of $\difM$.
 \end{theorem}
 
@@ -1380,8 +1379,8 @@ T \otimes ( U \otimes V ) \eq ( T \otimes U ) \otimes V.
 
 \paragraph{}
 Let $V$ be an $n$-dimensional vector space.
-A base of the vector space $T_{r,s}(V)$ can be setup from a base of the
-vector space $V$ and its cobase in $V^\*$. 
+A basis of the vector space $T_{r,s}(V)$ can be setup from a basis of the
+vector space $V$ and its cobasis in $V^\*$. 
 Let $\{e_1,\ldots,e_n\}$ be base vectors in $V$ and 
 $\{\epsilon^1,\ldots,\epsilon^n\}$ be base covectors in $V^\*$. 
 Then for a ($r$,$s$)-tensor$T$ the following representation holds:
@@ -1413,8 +1412,8 @@ Consider the following examples:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-Let $V$ be an $n$-dimensional vector space, $e_i$ a base of $V$ and 
-$\epsilon^j$ the dual base in $V^\*$.
+Let $V$ be an $n$-dimensional vector space, $e_i$ a basis of $V$ and 
+$\epsilon^j$ the dual basis in $V^\*$.
 Then we briefly write $v \eq v^i \, e_i$ for $v \xeof V$ and
 $f \eq f_i \, \epsilon^i$ for $f \xeof V^\*$.
 
@@ -1457,8 +1456,8 @@ The pairs of vectors $(v, \iota v) \xeof \cross{V}{V^\*}$
 are called \textit{associated to each other} {\wrt} the inner product.
 
 \subparagraph{}
-Chosing a base $\{e_i\}$ in $V$ and
-the corresponding dual base $\{\epsilon^j\}$ in the dual space ${V^\*}$ ,
+Chosing a basis $\{e_i\}$ in $V$ and
+the corresponding dual basis $\{\epsilon^j\}$ in the dual space ${V^\*}$ ,
 for the coordinates of $v$ and $f := \iota v$
 \[
 f(w) \eq f_i w^i \eq g(v^i e_i, w^k e_k) \eq g_{ik} \,
@@ -1493,7 +1492,7 @@ by covariant argument $\iota^{-1} f_i$.
 In both cases the stage and the function value of the tensor does not change.
 Tensors,
 which are characterized by such substitutions,
-are called \textit{associated with each another}.
+are called \textit{associated with one another}.
 
 \subparagraph{}
 Consider the following examples:
@@ -1513,11 +1512,11 @@ such that
 \[
 v(g) \eq f(\iota^{-1} g), \qquad g \xeof V^\*.
 \]
-The tensors $v$ and $f$ are associated to each another.
+The tensors $v$ and $f$ are associated to one another.
 
 \item [2.]
 The (0,2)-tensor $T_1$, the (1,1)-tensor $T_2$ and the (2,0)-tensor $T_3$
-are associated with each another,
+are associated with one another,
 if
 \[
 T_1(v,w) \eq T_2(\iota v, w) \eq T_3(\iota v, \iota w) \qquad
@@ -1583,7 +1582,7 @@ is an anti-symmetric tensor of stage $(0,d)$.
 \end{definition}
 
 \subparagraph{}
-A linear mapping $\phi \: V \xto V$ can be represented for a given base 
+A linear mapping $\phi \: V \xto V$ can be represented for a given basis 
 $\{e_i\}$ by means of a $(d,d)$-matrix $A$. 
 The columns of $A$ are the coordinates of the vectors $A(e_i)$ {\wrt} this base.
 The problem,
@@ -1596,7 +1595,7 @@ the column vectors of $A$ are linear dependent.
 \subparagraph{}
 A determinant function is called \textit{trivial}
 if it adopts the value $0$ for arguments $e_1,\ldots,e_n$
-forming a base of $V$.
+forming a basis of $V$.
 Two non-trivial determinant functions $\delta_1, \delta_2$
 differ in their values {\wrt} the arguments 
 $v_1,\ldots,v_n$ by a \textit{constant} factor only, 
@@ -1695,7 +1694,7 @@ and $s_2$-fold covariant tensor $T_2$ with $s_1 + s_2 > d$.
 As an example,
 let us compute the exterior product of two covectors 
 $f,g \xeof \Lambda^1 \, V$ of a two-dimensional vector spaces $V$.
-Let $\{\epsilon^1,\epsilon^2\}$ be a base of $V^\*$,
+Let $\{\epsilon^1,\epsilon^2\}$ be a basis of $V^\*$,
 then with $f \eq f_1 \epsilon^1 + f_2 \epsilon^2$ and
 $g \eq g_1 \epsilon^1 + g_2 \epsilon^2$ for the exterior product $f \wedge g$,
 applied to two vectors $u,v \xeof V$ we obtain
@@ -1718,14 +1717,14 @@ $f \wedge g \eq (f_1 g_2 - f_2 g_1) \, \cdot \, \epsilon^1 \wedge \epsilon^2$.
 Tensors,
 which are built up by $s$-fold performing the exterior product
 of dual base vectors $\epsilon^i$,
-form a base of the vector spaces $\Lambda^s \, V$, 
+form a basis of the vector spaces $\Lambda^s \, V$, 
 where the products with ascending indication of the factors
 are already sufficient to form this base. 
-The following representation theorem for anti-symmetric tensors is nearby: 
+The following representation theorem for anti-symmetric tensors is natural: 
 
 \begin{theorem}
 Let $T \xeof \Lambda^s V$ be an anti-symmetric covariant tensor and
-$\{\epsilon^i\}$ be a base of $V^\*$.
+$\{\epsilon^i\}$ be a basis of $V^\*$.
 Then there are real coefficients $t_{l_1 l_2 \ldots l_n}$
 such that
 \[
@@ -1736,7 +1735,7 @@ T \eq \sum_{l_1 < l_2 < \ldots < l_s} t_{l_1 l_2 \ldots l_s} \cdot
 
 \subparagraph{}
 This identity is called the \textit{canonic representation}
-of an anti-symmetric tensor {\wrt} the base $\{\epsilon^1,\ldots,\epsilon^d\}$.
+of an anti-symmetric tensor {\wrt} the basis $\{\epsilon^1,\ldots,\epsilon^d\}$.
 
 \subparagraph{}
 A similar representation for $r$-fold contravariant tensors in the space
@@ -1745,7 +1744,7 @@ $\Lambda^r \, V^\*$ is valid:
 T \eq \sum_{l_1 < l_2 < \ldots < l_r} t^{l_1 l_2 \ldots l_r} \cdot
 e_{l_1} \wedge e_{l_2} \ldots \wedge e_{l_r},
 \]
-where the vectors $e_1,\ldots,e_d$ form a base of $V$.
+where the vectors $e_1,\ldots,e_d$ form a basis of $V$.
 Since it is possible to elect from a set of $n$ elements exactly $\binom{n}{s}$ 
 ordered $s$-tuples,
 the spaces $\Lambda^s\,V$ and $\Lambda^r\,V^\*$ own the dimensions
@@ -1824,7 +1823,7 @@ The vector space $\Lambda^n\,V$ of the determinant functions on $V$
 is one-dimensional.
 Selecting the \textit{canonical volume form} $\epsilon$ as a base
 of this space and
-assigning to each positive oriented orthonormal base $B \subset V$
+assigning to each positive oriented orthonormal basis $B \subset V$
 the value $+1$,
 then
 \[
@@ -2237,7 +2236,7 @@ with scalar fields,
 $\cal{V}(\difM,\R)$ forms a Lie algebra over the ring $C^{\infty}(\difM,\R)$.
 
 \subparagraph{}
-Let $\{\partial_1,\ldots,\partial_n\}$ be a natural base of $T_p \difM$
+Let $\{\partial_1,\ldots,\partial_n\}$ be a natural basis of $T_p \difM$
 and $\vecX^i, \vecY^i$ be the coordinates of the vector fields $\vecX,\vecY$.
 Then for the coordinates of the Lie-product $[\vecX,\vecY]$
 the following identity holds:
@@ -2363,7 +2362,7 @@ then the forms
 \[
 dx^i \wedge dx^j \wedge \ldots \wedge dx^s \qquad (i < j < \ldots < s)
 \]
-constitute a base of the vector space of anti-symmetric tensors of degree $s$
+constitute a basis of the vector space of anti-symmetric tensors of degree $s$
 over $T_p \difM$.
 Hence a differential form $\omega$ in such a domain $O$
 has the representation
@@ -2611,7 +2610,7 @@ if it is contained in the domain $\Off$ a chart $(\Off,\kappa)$.
 \end{definition}
 
 \subparagraph{}
-Each differentiable manifold can be decomposed into mostly countable
+Each differentiable manifold can be decomposed into at most countable
 many small, measurable and pairwise disjoint subsets.
 This enables the definition of an integral for differential form
 of degree $d$ as integrands.
@@ -2883,7 +2882,7 @@ In this each closed differential form $\omega$ is exact
 \end{example}
 
 \paragraph{}
-The following and central theorem quotes
+The following and central theorem states
 that for manifolds both cohomology theories are one and the same:
 
 \begin{theorem}
@@ -2928,7 +2927,7 @@ sinc the product of two manifolds is a manifold again.
 It is sufficient to require in the 
 definition of a Lie group only the continuity of the group operation.
 In 1952 it was proved by \textsc{Montgomery} and \textsc{Zippin}
-that continuity of the group operation within a Lie group already implies
+that continuity of the group operation in a Lie group already implies
 differenciability.
 
 \paragraph{}
@@ -2981,7 +2980,7 @@ If $\1 \xeof \lieG$ is the unit of a Lie group,
 then its connected component $Z_{\1}$ is a Lie normal subgroup in $\lieG$.
 Each other connected component of $\lieG$ is diffeomorphic to $Z_{\1}$.
 Since $\lieG$ as a manifold satisfies the second countability axiom,
-a Lie group owns mostly countable many connected components.
+a Lie group owns at most countable many connected components.
 
 \begin{definition}
 Let $\lieG,\lieH$ be Lie groups.
@@ -3104,7 +3103,7 @@ on obtains the following
 \begin{theorem}
 Two Lie groups $\lieG,\lieH$ are locally isomorphic
 iff
-their Lie algebras $\g,\h$ are isomorphic to each another
+their Lie algebras $\g,\h$ are isomorphic to one another
 (in the sense of an isomorphism between Lie algebras).
 \end{theorem}
 
@@ -3137,7 +3136,7 @@ with the universal covering group $\lieG_0$ as follows:
 Let $\g$ be a finite-dimensional Lie-Algebra
 and $\lieG_0$ a simply connected Lie group with Lie-Algebra $\g$.
 Let $\lieG$ be a further connected Lie group with Lie-Algebra $\g$.
-Then there is a mostly countable, discrete Lie normal subgroup $\difN$
+Then there is an at most countable, discrete Lie normal subgroup $\difN$
 of $\lieG_0$,
 which lies in the center of $\lieG_0$,
 such that $\lieG \= \lieG_0 / \difN$.
@@ -3452,7 +3451,7 @@ are linear forms over $\R^2$.
 \subparagraph{}
 The coefficients $\Gamma^i_{jk}$ of these linear forms are functions of
 the first and second partial derivatives of $f$ and are called the
-\textit{\"Ubertragungskoeffizienten} {\wrt} the natural base $(dx_1, dx_2)$.
+\textit{\"Ubertragungskoeffizienten} {\wrt} the natural basis $(dx_1, dx_2)$.
 
 \subparagraph{}
 In this example is the comparison of two tangent vectors in benachbarten
@@ -3667,7 +3666,7 @@ gew\"ohnliche vector field $X:\difM \xto T\,\difM$.
 \end{remark}
 
 \subparagraph{}
-If a natural base is given,
+If a natural basis is given,
 then the target vectors of a vector-valued differential form
 of degree $s$ can be decomposed {\wrt} the base vectors $\partial_i$,
 \[
@@ -4056,7 +4055,7 @@ then in each point
 \]
 holds.
 Here $Y^i(t) := Y^i \circ c(t)$ is the $i$-th coordinate of the function
-$Y \circ c:[a,b] \xto T_p(M)$ {wrt} a natural base and
+$Y \circ c:[a,b] \xto T_p(M)$ {wrt} a natural basis and
 $x_i(t)$ the $i$-te coordinate of the function $(\kappa \circ c)(t)$.
 The parallel transport of a vector along a curve depends in general
 from the governing curve,
@@ -4310,7 +4309,7 @@ such that $\pi^{-1}(U_p) \cong \cross{U_p}{F}$
 \end{definition}
 
 Hence the sets $\pi^{-1}(U_p)$ and $\cross{U_p}{F}$ are homeomorphic
-to each another,
+to one another,
 and a fiber bundle locally looks like a product of topological spaces.
 Indeed,
 the concept of fiber bundle forms a generalization of such a product.
@@ -4444,7 +4443,7 @@ Homomorphisms between vector bundles carry fibers again to fibers.
 
 \begin{example}
 The tangent bundle and the cotangent bundle over of a differentiable
-manifold are isomorphic to each another.
+manifold are isomorphic to one another.
 \end{example}
 
 \subparagraph{}
