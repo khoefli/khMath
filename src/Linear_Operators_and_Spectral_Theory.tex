@@ -5396,8 +5396,8 @@ We denote
 \;$\BDO_0(x,u) \eq u_{\nu}(x)$ for $x \xeof \bndG$ a \textit{Neumann condition},
 
 \item[(BC-3)]
-\;$\BDO_0(x,u) \eq \alpha(x)u(x)+\beta(x) u_{\nu}(x) \eq 1$ for $x \xeof \bndG$ 
-a \textit{Robin condition},
+\;$\BDO_0(x,u) \eq \alpha(x)u(x)+\beta(x) u_{\nu}(x) \eq g(x)$
+for $x \xeof \bndG$ a \textit{Robin condition},
 where the functions $\alpha, \beta$ must fulfill 
 \[
 \alpha(x)^2 + \beta(x)^2 \neq 0 \quad \quad (x \in \bndG).
@@ -6354,9 +6354,9 @@ is a bijective mapping between the spaces $\domain{\linA_D}$ and $\Lh$
 for $\zeta \xeof \{z \xeof \C \: \re z \geq \lambda_0\}$,
 we obtain
 \[
-\{ \zeta \xeof \C \: \re \zeta \geq \lambda_0\} \xsubset \rho(\linA_D)
+\{ \zeta \xeof \C \: \re \zeta \geq -\lambda_0 \} \xsubset \rho(\linA_D)
 \mbox{ rsp. }
-\sigma(\linA_D) \xsubset \{ \zeta \xeof \C: \re \zeta < \lambda_0\}.
+\sigma(\linA_D) \xsubset \{ \zeta \xeof \C: \re \zeta > -\lambda_0 \}.
 \]
 
 \paragraph{} %- sectoriality of the Dirichlet operator
@@ -6377,10 +6377,10 @@ which,
 of course,
 is a free space problem.
 Theorem \ref{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC} ensures
-that the realization $-\Delta_D$ in Hilbert space $L^2(\Rd)$
+that the realization $\Delta_D$ in Hilbert space $L^2(\Rd)$
 with domain of definition
 $
-\domain{-\Delta_D} \eq H^2(\Rd)
+\domain{\Delta_D} \eq H^2(\Rd)
 $
 is the infinitesimal generator
 of a sectorially contractive analytic semigroup $\{W(t)\}_{t \geq 0}$,
@@ -6821,7 +6821,7 @@ $v \xeof D_- := \kernel{\overline{\linA}^{\,*} {+} i}$
 iff
 $v$ is the solution of the differential equation $iv' \eq -iv$.
 But since its solution $v(t) \eq e^{-t}$ is $L^2$-integrable,
-if follows that
+it follows that
 $D_-$ is a nontrivial subspace of $L^2(\J)$ and $n_- \eq 1$.
 Thus the deficiency indices of the operator $\overline{\linA}$ are $(0,1)$
 and there is no self-adjoint extension of $\overline{\linA}$.
@@ -6878,7 +6878,7 @@ A second example of a formally self-adjoint linear differential operator
 \A_{sl}(u,x) \eqdef -(p(x)\, u'(x))' \+ q(x)\, u(x),
 \quad \quad x \xeof (a,b)
 \]
-in a finit interval $(a,b)$
+in a finite interval $(a,b)$
 with $p(x) {\,>\,} 0$,
 $q(x) \geq 0$ for $x \xeof [a,b]$,
 $p \xeof C^1(a,b)$ and
@@ -7163,7 +7163,7 @@ The \textit{Lieb-Cwikel-Rozenblum} \textit{theorem}
 provides an estimate on the number $N_(\HAM_q)$
 of negative eigen\-values of the operator $\HAM_q$:
 if $d > 3$,
-$q \xeof L_{loc}^{\infty}(\Rd)$ and $q(x) \leq 0$ for $x \xeof \R^3$,
+$q \xeof L_{loc}^{\infty}(\Rd)$ and $q(x) \leq 0$ for $x \xeof \R^d$,
 then
 \[
 N(\HAM_q) \, \leq \, c_d \int_{\,\Rd} \min \{q(x),0\}^{d/2} \, dx,
