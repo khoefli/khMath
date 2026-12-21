@@ -115,13 +115,13 @@ a $\sigma$-algebra $\salgB$ is said to be a \textit{measurable space}.
 \section{Generators of \textsigma-Algebras}
 %------------------------------------------------------------------------------%
 We now describe two methods,
-how $\sigma$-algebras can be established supposed a base set $X$ is given.
+how $\sigma$-algebras can be established for a given base set $X$.
 
 \subparagraph{}
 First,
-we may claim
+we may assert
 that the intersection of arbitrarily many $\sigma$-algebras
-forms a $\sigma$-algebra again.
+is also a $\sigma$-algebra.
 Thus,
 for a given collection $\setA$ of subsets of the set $X$
 (think of the collection of finite intervals in $\R$ for instance),
@@ -155,20 +155,20 @@ which is also called the Borel $\sigma$-algebra on $X$.
 \section{Positive Measures}
 %------------------------------------------------------------------------------%
 Given any collection of measurable sets,
-a measure is nothing but a \textit{set function} acting additively
+a measure is simply a \textit{set function} acting additively
 on sequences of pairwise disjoint measurable sets.
 
 \subparagraph{}
 Let $(X,\salgB)$ a measurable space.
 Then a \textit{measure} is a mapping
-$\mu \: \salgB \xto \R^+ \cup \{\infty\}$
-satisfying (1) $\mu(\emptyset)=0$ and (2) the main condition
+$\mu \: \salgB \xto \R^+ \cup \{\infty\}$,
+for which (1) $\mu(\emptyset)=0$ and (2) the main condition
 \[
 \mu (\, \bigsqcup_{i=1}^{\infty} M_i \,) \= \sum_{i=1}^{\infty} \, \mu(M_i)
 \]
 for any sequence of pairwise disjoint sets
-$\{M_1,M_2,M_3, \ldots\} \xsubset \salgB$,
-which is the fundamental property of a measure
+$\{M_1,M_2,M_3, \ldots\} \xsubset \salgB$.
+This is the fundamental property of a measure,
 denoted \textit{countable additivity} or \textit{$\sigma$-additivity}.
 
 \subparagraph{}
@@ -287,14 +287,14 @@ is a real linear space.
 Given a signed measure $\mu$,
 the measure $\abs{\mu} := \mu_+ + \mu_-$ is called
 the \textit{total variation} of $\mu$,
-which in case of $\abs{\mu} < \infty$ is called of \textit{bounded variation}.
+which in the case of $\abs{\mu} < \infty$ is called of \textit{bounded variation}.
  
 \section{Complex Measures}
 %------------------------------------------------------------------------------%
 In contrast to positive and signed measures,
 a \textit{complex measure} on the measurable space $(X,\salgB)$
 is a $\sigma$-additive set function $\mu \: \salgB \xto \C$.
-and the condition $\mu(\emptyset) \eq 0$ is fulfilled by itself,
+and the condition $\mu(\emptyset) \eq 0$ is satisfied by itself,
 so it need not be part of the definition of this notation.
 
 \subparagraph{}
@@ -311,16 +311,16 @@ which assigns to each measurable set $A$ the value
 where the sequences $(A_n)$ may be any at most countable disjoint
 decompositions of $A$ in measurable subsets.
 It is a surprising result
-that for each complex measure $\mu$
-the variation $\abs{\mu} $ is actually a \textit{finite} positive measure.
+that for a complex measure $\mu$
+the variation $\abs{\mu} $ is a \textit{finite} positive measure.
 
 \subparagraph{}
 The \textit{total variation} of a complex measure $\mu$
-is defined to be the variation of the entire set $X$,
+is defined to be the variation of the whole set $X$,
 that is,
 $\abs{\mu} := \abs{\mu} (X)$.
 Since $\abs{\mu} < \infty$,
-each complex measure proves to be of \textit{bounded variation}.
+each complex measure is of \textit{bounded variation}.
 
 \section{Measurable Functions}
 %------------------------------------------------------------------------------%
@@ -350,12 +350,14 @@ for functions between topological spaces.
 
 \subparagraph{}
 The measurablility of a given function $f$ is ensured,
-if the pre-images of those subsets in $X'$ are measurable in $X$,
+if the preimages of those subsets in $X'$ are measurable in $X$,
 which form a generator of the $\sigma$-algebra $\salgB'$.
-Especially in case of a measurable space $(X,\salgB)$
+Especially in the case of a measurable space $(X,\salgB)$
 and a real-valued function $f \: X \xto \R$,
 the function $f$ is measurable {\wrt} the $\sigma$-algebra
-$\cal{B}(\R)$, if and only if the pre-images of the half-bounded intervals
+$\cal{B}(\R)$
+\iff
+the preimages of the half-bounded intervals
 $A_{\lambda} := \set{x \xeof \R}{x \leq \lambda}$ are elements of $\salgB$,
 and in this case the mapping $f$ is called a \textit{Borel function}.
 
@@ -389,8 +391,8 @@ iff both the real and imaginary part of $f$ are measurable.
 Integration is a way of assigning a mean value to a given function.
 The basic idea of \textit{Lebesgue integration} is to decomposite
 the range of a function $f \: X \xto \R$ into intervals
-and to measure the pre-images of them.
-If these pre-images are measurable sets {\wrt} a measurable space $(X,\salgB)$,
+and to measure the preimages of them.
+If these preimages are measurable sets {\wrt} a measurable space $(X,\salgB)$,
 we can do a first step to assign a real number to $f$,
 which may be regarded as the integral of $f$.
 
@@ -421,7 +423,7 @@ such that $e(x) \xeof \{a_1,\ldots,a_n\}$ for all $x \xeof \R$,
 that is, the range of a simple function is a finite set.
 Equivalently,
 a simple function $e$ is a linear combination of characteristic functions,
-and we define the Lebesgue integral for $e$ by the setting
+and we define the Lebesgue integral for $e$ according to
 \[
 \int_{\,X} e \, d \mu \eqdef
 \sum_{i=1}^m a_i \cdot \int_{\,X} \chi_{A_i} \, d \mu.
@@ -538,13 +540,13 @@ if $A \xeof \salgB$ is measurable, then
 
 \subparagraph{}
 For a fixed measure space $(X,\salgB,\mu)$,
-one can construct further measures,
-using Lebesgue integration by the setting
+one can construct further measures
+using Lebesgue integration
 \[
 \mu_f(A) \eqdef \int_{\,X} f {\cdot} \chi_A \, d \mu \qquad (A \in \salgB),
 \]
 where $f \: X \xto [0,\infty]$ is any nonnegative measurable function.
-If $g$ is another function fullfilling these properties,
+If $g$ is another function satisfying these properties,
 the formula
 \[
 \int_{\,X} g \, d \mu_f \= \int_{\,X} g {\cdot} f \, d \mu
@@ -610,7 +612,7 @@ $f_n \: X \xto \R$ has the property
 \lim_{n \to \infty} f_n = f \quad \mu \mbox{-almost everywhere}
 \]
 and there is a Lebesgue-integrable function $g$
-fulfilling $\abs{f_n} \leq g$ for all $n \xeof \N$,
+satisfying $\abs{f_n} \leq g$ for all $n \xeof \N$,
 then $f$ is Lebesgue-integrable,
 too.
 In this case integration can be commuted with taking the limit,
@@ -715,12 +717,11 @@ into equivalence classes and denote each of them a \textit{measure class}.
 Given any positive measure $\mu$,
 the related absolutely continuous measures {\wrt} $\mu$ can easily be found.
 If $f \: X \xto [0,\infty)$ is a Lebesgue integrable function,
-then $f$ causes by means of the mapping
+then $f$ causes an absolutely continuous measure $\nu_f$ {\wrt} $\mu$
+using the map
 \[
-\nu_f(A) \=
-\int_{A} f \, d\mu, \quad A \in \salgB
+\nu_f(A) \= \int_{A} f \, d\mu, \quad A \in \salgB.
 \]
-an absolutely continuous measure $\nu_f$ {\wrt} $\mu$.
 
 \subparagraph{}
 Thus Lebesgue integrable functions can be regarded as
@@ -769,7 +770,7 @@ such that
 
 \paragraph{}
 We finish with the \textsc{Lebesgue} \textit{decomposition theorem},
-claiming that
+stating that
 for a given $\sigma$-finite measure space $(X,\salgB,\mu)$
 each complex measure $\nu$ can be represented as the sum
 of an absolutely continuous measure $\nu_c$ and a singular measure $\nu_s$,
@@ -826,7 +827,7 @@ i.e. if $\mu$ is concentrated to a sequence of single points
 of the space $\topX$.
 
 \subparagraph{}
-Remember also
+Recall also
 that bounded subsets of the Euclidean spaces $\Rd$ have a finite measure.
 This property can be extended to topological spaces by the request,
 that a measure should adopt finite values for compact sets.
@@ -857,7 +858,7 @@ each locally finite measure is a Borel measure.
 Let $\topX$ be a topological space and $\mu$ be a positive measure on its
 Borel $\sigma$-algebra.
 Then a Borel set $B \subseteq \topX$
-is called \textit{inner regular} {\wrt} $\mu$, if
+is called \textit{inner regular} {\wrt} $\mu$ if
 \[
 \mu(B) \= \sup \,
 \set{\mu(\compK)} {\compK \subset B, \, \compK \mbox{ compact}}.
@@ -897,7 +898,7 @@ the value $\mu(B)$ of such a measure $\mu$ can be approximated
 by its values for compact subsets and open supersets of $B$.
 
 \paragraph{}
-There are a couple of sufficient conditions on the topology in $\topX$,
+There are sufficient conditions on the topology in $\topX$,
 which ensure
 that Borel measures are regular.
 For example,
@@ -914,7 +915,7 @@ that every Borel measure on $[a,b]$ is Radon.
 
 \subparagraph{}
 The meaning of regular measures primarily relies on the fact
-that so-called \textit{density theorems} can be quoted.
+that so-called \textit{density theorems} can be stated.
 They ensure the possibility to approximate Lebesgue-integrable functions
 by continuous ones.
 
@@ -926,8 +927,8 @@ forms the foundation of another mathematical area
 called \textit{abstract harmonic analysis}.
  
 \subparagraph{}
-Remember
-that a topological group is an algebraic one together with a topology $\topT$,
+Recall
+that a topological group is an ordinary group together with a topology $\topT$
 such that the group operations are continuous mappings.
 A measure $\mu$ defined on the Borel sets of a topological group $\topG$
 is called \textit{left invariant} respectively \textit{right invariant},
@@ -1025,7 +1026,7 @@ in contrary to all other thinkable measures on space $\Rd$.
 We turn back to Lebesgue's decomposition theorem, 
 now considered for the measurable space $(\R,\Borel{\R})$
 and the Lebesgue-Borel measure $\LB^1$.
-In it general form it claims
+In it general form it states
 that each positive measure $\nu$ can be represented in the form
 \[
 \nu = \nu_{ac} + \nu_d + \nu_{cs},
@@ -1050,7 +1051,8 @@ the monotonic increasing function
 F_{\mu}(a) \eqdef \mu(-\infty,a), \quad a \in \R
 \]
 is called the \textit{distribution function} of $\mu$.
-Now, if $\mu \ll \lambda$ is absolutely continuous,
+Now,
+if $\mu \ll \lambda$ is absolutely continuous,
 then the associated distribution function is called absolutely continuous, too.
 In general,
 each mapping $f \: [a,b] \xto \R$ is called \textit{absolutely continuous},
@@ -1074,12 +1076,12 @@ forms a linear space denoted $\AC{[a,b]}$.
 
 \section{Comparison of Lebesgue and Riemann Integration}
 %------------------------------------------------------------------------------%
-To the end,
+Finally,
 let us have a look to the question
 how the Lebesgue integral is comparable with the classical Riemann integral
 for ordinary mappings $f \: [a,b] \xto \R$.
 For this purpose we will review in brief the setup and the basic properties
-of the Riemannian integral.
+of the Riemann integral.
 
 \subparagraph{}
 To define this concept for a function $f \: [a,b] \xto \R$,
@@ -1110,14 +1112,14 @@ where each point $t_i$ is contained in the subinterval $[x_i,x_{i+1}]$.
 \subparagraph{}
 Now, 
 for a tagged decomposition $P(t_0,\ldots,t_n)$ 
-the \textit{Riemannian sum} $R(f,P)$
+the \textit{Riemann sum} $R(f,P)$
 for the function $f\:[a,b] \xto \R$ is defined by
 \[
 R(f,P) \eqdef \sum_{i=1}^n f(t_i) \cdot (x_i - x_{i-1}),
 \]
 and the \textit{Riemann integral} of $f$ is received as
-possible limit value of Riemannian sums $R(f,P)$ by decreasing the
-grid to zero.
+possible limit value of Riemann sums $R(f,P)$
+by decreasing the grid to zero.
 The function $f$ is called \textit{Riemann integrable} on $[a,b]$
 (briefly \textit{R-integrable}) to the value $R_f$,
 if for every $\epsilon > 0$ there is $\delta > 0$
@@ -1172,7 +1174,7 @@ the \textit{formula of partial integration}.
 
 \paragraph{}
 However,
-the reverse statement of the last theorem does not hold.
+the converse statement of the last theorem does not hold.
 Consider the \textit{Dirichlet function} $d \: \R \xto \R$ defined by
 \[
 d(x) \=

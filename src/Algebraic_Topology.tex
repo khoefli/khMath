@@ -171,7 +171,7 @@ A morphism $g \xeof \operatorname{Mor}(N,M)$ is called \textit{inverse}
 to the morphism $f \xeof \operatorname{Mor}(M,N)$,
 if $f \circ g \eq 1_N$ rsp. $g \circ f \eq 1_M$.
 Those morphisms of a category,
-which own an inverse morphism, 
+which have an inverse morphism, 
 are called the \textit{isomorphisms} of the category,
 and in this case the related objects are called \textit{isomorph} to each other.
 \end{definition}
@@ -215,7 +215,7 @@ of the category \textit{(gr)} of groups.
 \section{Functors}
 %------------------------------------------------------------------------------%
 \textit{Functors} are mappings between the objects rsp. the morphisms 
-between two categories fullfilling certain properties:
+between two categories satisfying certain properties:
 
 \begin{definition} %- functor
 Let $\cal{C}$ and $\cal{D}$ be categories.
@@ -248,8 +248,8 @@ with the linear operators as morphisms
 and $(vec^{\*})$ the category of dual spaces of $\F$-vector spaces.
 Let $F$ be that mapping,
 which assigns to each vector space $V$ its dual space $V^\*$.
-Then each homomorphism $\phi \: V \xto W$ gives rise
-to a homomorphism $\phi^* \: W^* \xto V^*$
+Then each homomorphism $\phi \: V \xto W$ defines
+a homomorphism $\phi^* \: W^* \xto V^*$
 according to $\phi^* (w^*) := v^*$,
 where $v^*(v) := w^*(\phi(v))$ for all $v \xeof V$.
 Let us define $F(\phi) := \phi^*$.
@@ -286,7 +286,7 @@ for all morphisms $\phi \xeof Mor(A,B)$ we have
 \[
 G(\phi) \circ \eta_A \eq \eta_B \circ F(\phi).
 \]
-The functors $F$, $G$ are called \textit{naturally equivalent to each another},
+The functors $F$, $G$ are called \textit{naturally equivalent to one another},
 if there is a natural transformation between them
 and each morphism $\eta_A$ is even an isomorphism.
 \end{definition}
@@ -323,7 +323,7 @@ For example,
 let $\cal{C}$ be the category \textit{(vec)} of $\R$-vector spaces
 and $\cal{D}$ be the category of bidual spaces of $\R$-vector spaces.
 Then the functors $Id \: V \mapsto V$ and $Bi \: V \mapsto V^{**}$
-are naturally equivalent to each another
+are naturally equivalent to one another
 and the morphisms $\eta_V$ are the embedding mappings
 $\iota \: V \hookrightarrow V^{**}$.
 
@@ -342,7 +342,7 @@ Let us start with the precise definition of a homotopic mapping:
 \begin{definition}
 Let $\topX,\topY$ be topological spaces and $I := [0,1] \xsubset \R$.
 Two mappings $f \: \topX \xto \topY$ and $g\:\topX \xto \topY$ are called
-\textit{homotopic to each another} (notation: $f \simeq g$),
+\textit{homotopic to one another} (notation: $f \simeq g$),
 if there is a further continuous mapping $h \: \cross{I}{\topX} \xto \topY$
 such that
 $h(0,p) \eq f(p)$ and $h(1,p) \eq g(p)$ for all $p \xeof \topX$.
@@ -377,7 +377,7 @@ with $\gamma(0) \eq f(p)$ and $\gamma(1) \eq g(p)$.
 
 \subparagraph{}
 The property of two mappings to be homotopic to each other
-gives rise to an equivalence relation on the set of all continuous mappings
+defines an equivalence relation on the set of all continuous mappings
 between topological spaces.
 Let $[f]$ be the equivalence class of a continuous mapping $f\:\topX \xto \topY$,
 then $[f]$ is called the \textit{homotopy class} of $f$.
@@ -395,7 +395,7 @@ and a further topological space $\topY$ exactly correspond
 to the set $\pi_0(\topY)$ of path-connected components of $\topY$.
 
 \subparagraph{}
-Forming the homotopy classes is compatible
+Forming the homotopy classes is consistent
 with the composition of continuous mappings:
 if $f,f'\:\topX \xto \topY$ and $g,g'\:\topY \xto \topZ$
 are continuous with $f \simeq f'$ and $g \simeq g'$,
@@ -405,11 +405,11 @@ together with the homotopy classes $[\topX,\topY]$ as the morphisms.
 
 \section{Homotopy Equivalences}
 %------------------------------------------------------------------------------%
-The notation of \textit{homotopy equivalence} is of fundamental meaning
+The notion of \textit{homotopy equivalence} is of fundamental meaning
 in algebraic topology,
 sind it provides a way to classify topological spaces.
 But this classification is not so exact as that given by homeomorphisms.
-But both classifications are compatible in the sense
+But both classifications are consistent in the sense
 that homeomorphic spaces are also homotopy equivalent.
 
 \subparagraph{}
@@ -439,7 +439,7 @@ and the mappings $f$ and $g$ are called
 \textit{inverse homotopy equivalences} in this case.
 For example,
 two homeomorphic spaces are homotopy-equivalent to each other.
-But the reverse statement does not hold:
+But the converse statement does not hold:
 the sets $\{0\}$ and $\R$ are merely homotopy-equivalent,
 but not homeomorphic.
 
@@ -508,7 +508,7 @@ The set $\setM$ is called a
 Each point in $\setM$ remains fixed under this deformation.
 For example,
 the origin $\{0\} \xeof \R^d$ is a strong deformation retract
-of the unit ball $D^d$ as well as the entire space $\R^d$.
+of the unit ball $D^d$ as well as the whole space $\R^d$.
 
 \section{Fundamental Groups}
 %------------------------------------------------------------------------------%
@@ -581,7 +581,7 @@ by the mapping $f$.
 
 \subparagraph{}
 The group operations of the fundamental group $\pi_1(\topX,p)$
-and $\pi_1(\topY,q)$ are compatible with $f$ in the sense
+and $\pi_1(\topY,q)$ are consistent with $f$ in the sense
 that $f(\gamma_2 \circ \gamma_1) \eq f(\gamma_2) \circ f(\gamma_1)$ holds.
 Thus the mapping $f$ induces a group homomorphism
 $f_{\*} \: \pi_1(\topX,p) \xto \pi_1(\topY,q)$.
@@ -613,7 +613,7 @@ imply isomorphy of the corresponding fundamental groups:
 Let $\topX,\topY$ be path-connected topological spaces.
 If $\topX$ and $\topY$ are homotopy-equivalent,
 then the fundamental groups $\pi_1(\topX)$ and $\pi_1(\topY)$
-are isomorphic to each another.
+are isomorphic to one another.
 \end{theorem1}
 
 \subparagraph{}
@@ -706,8 +706,8 @@ Here $\ast$ is the free product of the groups $\pi_1(A,p)$ and $\pi_1(B,p)$.
 
 \subparagraph{}
 For example,
-the spaces $S^d$ fulfill the assumptions of this theorem.
-Especially in case of $d \eq 2$ one obtains a disjunction of the sphere $S^2$
+the spaces $S^d$ satisfy the assumptions of this theorem.
+Especially in the case of $d \eq 2$ one obtains a disjunction of the sphere $S^2$
 by defining sufficiently large neighbourhoods of the north and south pole
 such that
 their intersection forms a simply connected neighbourhood of the equator.
@@ -752,7 +752,7 @@ $f \ast g := [f' \* g']$.
 The composition is independent of the chosen representants.
 
 \paragraph{}
-Higher homotopy groups own the following properties:
+Higher homotopy groups have the following properties:
 
 \begin{theorem1}
 Let $\topX$ be a topological space and $d \geq 2$.
@@ -767,9 +767,9 @@ a topological space is called $d$-fold connected,
 if $\pi_i(\topX) \cong 0$ for $i \eq 0,\ldots,d$.
 
 \subparagraph{}
-Especially the topological spaces $S^d$ own the homotopy groups
+Especially the topological spaces $S^d$ possess the homotopy groups
 $\pi_n(S^d)$.
-Its computation is a non-trivial task and not finished up to today.
+Its computation is a nontrivial task and not finished up to today.
 The most important results are collected to the following
 
 \begin{theorem1}\,
@@ -812,7 +812,7 @@ If $f$ is not surjective, then $\operatorname{grad} (f) \eq 0$.
 
 \section{Basic Concepts}
 %------------------------------------------------------------------------------%
-The notation of \textit{topological covering} trat historisch zum ersten
+The notion of \textit{topological covering} trat historisch zum ersten
 al in complex analysis auf.
 
 \begin{definition} %- covering
@@ -827,7 +827,7 @@ such that
 $V_q$ is path-connected.
 
 \item
-the preimage $\pi^{-1}(V_q)$ is the disjoint union of mostly
+the preimage $\pi^{-1}(V_q)$ is the disjoint union of at most
 countable many open sets $\topU_{\alpha} \xsubset E$,
 die zu $V_q$ jeweils hom\"oomorph are \textit{(lokale Trivialisierung)}.
 \end{itemize}
@@ -835,7 +835,7 @@ die zu $V_q$ jeweils hom\"oomorph are \textit{(lokale Trivialisierung)}.
 
 \subparagraph{}
 Es gilt also in diesem Fall $\pi^{-1}(V_q) \cong V_q \times I$
-with a mostly countable
+with an at most countable
 and with the discrete topology versehenen index set $I$.
 This definition implies
 that to each $p \xeof E$ there is an open neighbourhood $U_p \xsubset E$,
@@ -854,7 +854,7 @@ the \textit{Bl\"atterzahl} of the covering.
 \begin{examples}
 \begin{itemize}
 \item
-Let $\topX$ be a mostly countable set
+Let $\topX$ be an at most countable set
 endowed with the discrete topology.
 Then $\cross{\topX}{B}$ together with the projection mapping
 is a covering of $B$.
@@ -1029,7 +1029,7 @@ $S^1$ is sufficiently connected.
 \end{example}
 
 \subparagraph{}
-Sufficiently connected spaces own the following features:
+Sufficiently connected spaces have the following features:
 
 \begin{theorem1}
 Let $\B$ be a sufficiently connected topological space.
@@ -1111,7 +1111,7 @@ $\cal{D}(\R) \cong \Z$, hence $\pi_1(S^1) \cong \Z$.
 
 \item
 $\cal{D}(S^n) \cong \Z_2$ for $n \geq 2$.
-The coverings $(S^n,\pi, \R\,P^n)$ fulfill the preliminaries
+The coverings $(S^n,\pi, \R\,P^n)$ satisfy the preliminaries
 of the last theorem.
 Hence $\pi_1(\R\,P^n) \cong \Z_2$ for $n \geq 2$ and
 $\pi_1(\R\,P^1) \cong \pi_1(S^1) \cong \Z$.
@@ -1209,7 +1209,7 @@ They can be defined and examined in a purely algebraic manner.
 %------------------------------------------------------------------------------%
 Im folgenden werden Folgen of $R$-modules betrachtet,
 die durch module homomorphisms miteinander verbunden sind. 
-The homomorphisms should own the properties 
+The homomorphisms should have the properties 
 that the composition of homomorphisms close to each other is always
 the null mapping.
 
@@ -1233,7 +1233,7 @@ we always have the inclusion $f(M_1) \subseteq \operatorname{Kern}(g)$.
 Of special interest are cases, in which these sets are identical:
 
 \begin{definition}
-A short sequence is called \textit{exact}, if $f(M) \eq \operatorname{Kern}(g)$.
+A short sequence is called \textit{exact} if $f(M) \eq \operatorname{Kern}(g)$.
 \end{definition}
 
 \begin{example}
@@ -1338,7 +1338,7 @@ $d_{i+1}(M_{i+1}) \subseteq \operatorname{Kern} (d_i)$ holds.
 Since the kernel of a module homomorphism is a $R$-module, too,
 one can define for each $i \xeof \Z$ the factor module
 $\operatorname{Kern} (d_i) / d_{i+1}(M_{i+1})$.
-This gives rise to the definition:
+This motivates the definition:
 
 \begin{definition}
 Let $(K,d)$ a chain complex and $i \xeof \Z$.
@@ -1367,7 +1367,7 @@ Hence the homology-modules of a chain complex measure the deviation of the compl
 with respect to exactness.
 
 \subparagraph{}
-An element $x \xeof M_{i}$ is called a \textit{cycle}, if $d_i(x) \eq 0$.
+An element $x \xeof M_{i}$ is called a \textit{cycle} if $d_i(x) \eq 0$.
 If $x \eq d_{i-1}(y)$ holds for a $y \xeof M_{i-1}$,
 then $x$ is called a \textit{boundary}.
 Due to the complex condition, each cycle is a boundary.
@@ -1587,8 +1587,8 @@ for $x \xeof M'_i$ and $y \xeof M''_i$.
 \subparagraph{}
 Let $(K' \oplus K'', d' \oplus d'')$ be the direct sum of the chain complexes
 $(K',d')$ and $(K'',d'')$.
-The homology modules of this direct sum can be computed by means of
-the homology modules of the summands:
+The homology modules of this direct sum can be computed
+using the homology modules of the summands:
 \[
 H_i(K' \oplus K'') \cong H_i(K') \oplus H_i(K'') \quad \fa i \xeof \Z.
 \]
@@ -1619,7 +1619,7 @@ This sequence owns module-homomorphisms
 d''[x]: M_i/U_i \to M_{i-1}/U_{i-1}, \quad d''[x] := [d(x)]
 \]
 such that,
-by setting $M''_i := K_i/U_i$,
+by defining $M''_i := K_i/U_i$,
 the sequence $(K'',d'')$ forms a chain complex again,
 denoted 
 the factor complex rsp. quotient complex of the chain complex $(K,d)$
@@ -1832,12 +1832,12 @@ dass points, edges, Dreiecke usw. zur Deckung gebracht werden,
 so erh\"alt man einen sogenannten \textit{simplicialen complex}.
 
 \begin{definition}
-A set $\simK$ of Simplices is called a \textit{simplicialer complex}
-bzw. a \textit{Polyeder}, if gilt:
+A set $\simK$ of simplices is called a \textit{simplicialer complex}
+rsp. a \textit{polyeder} if 
 
 \begin{itemize}
 \item
-it each Simplex $\simS \xeof \simK$ enth\"alt $\simK$ auch
+each Simplex $\simS \xeof \simK$ enth\"alt $\simK$ auch
 s\"amtliche Teilsimplices of $\simS$.
 \item
 The intersection of je zwei Simplices $\simS_1$, $\simS_2 \xeof \simK$
@@ -1911,7 +1911,7 @@ $f(\simS) \xeof \simL$ for each simplex $\simS \xeof \simK$.
 A simplicial mapping is uniquely defined by the images of the corners
 rsp. the $0$-simplices.
 If $\simK$ and $\simL$ are simplicial complexes with each $m$ rsp. $n$ corners,
-then there is mostly $n^m$ simplicial mappings $f \: \simK \xto \simL$
+then there are at most $n^m$ simplicial mappings $f \: \simK \xto \simL$
 (meistens are es jedoch weniger).
 
 \subparagraph{}
@@ -2076,7 +2076,7 @@ Es gilt $d_{n-1} \circ d_{n} \eq 0$ for $n \geq 2$.
 \subparagraph{}
 Hence the sequence of $\riR$-modules $C_n(\simK,R)$ together
 with the homomorphisms $d_n$ forms a chain complex $(C(\simK,R),d)$.
-It is nearby to study the homology-modules of this chain complex:
+It is natural to study the homology-modules of this chain complex:
 
 \begin{definition} %- simplicial homology module
 Let $(\simK,<)$ an ordered simplicial complex.
@@ -2172,7 +2172,7 @@ die zum Begriff des \textit{CW-complexes} f\"uhren:
 \begin{definition} %- CW-complex
 Let $\topX$ a Hausdorffscher topological space and $\cal{E}$
 eine cellszerlegung of $\topX$.
-Then is called $(\cal{E},\topX)$ a \textit{CW-complex}, if
+Then a \textit{CW-complex} is called $(\cal{E},\topX)$ if
 
 \begin{itemize}[leftmargin=22pt]
 \item[1.]
@@ -2198,7 +2198,7 @@ in the \textit{(weak topology)}.
 \subparagraph{}
 If a cell zerlegung is finite,
 then the requirement for H\"ullen-Endlichkeit
-and the weak topology is already fulfilled.
+and the weak topology is already satisfied.
 
 \paragraph{}
 Consider the following examples of CW-complexes:
@@ -2239,7 +2239,7 @@ with a $2i$-cell for each $i \eq 0,\ldots,n$.
 CW-complexe are closed with respect to intersection and union operations.
 
 \paragraph{}
-The Aufbau of CW-complexen erfolgt gew\"ohnlich by means of \textit{$n$-Ger\"usten},
+The Aufbau of CW-complexen erfolgt usually by means of \textit{$n$-Ger\"usten},
 which are defined as follows:
 
 \begin{definition} %- n-Gerüst
@@ -2312,7 +2312,7 @@ Each compact subset of a CW-complexes is contained in a finite subcomplex.
 A \textit{homology theory} is a topological-algebraical functor,
 which assigns to each topological space a chain complex.
 The underlying ring $\riR$ of this chain complex is assumed to be
-commutative and to own a unit element.
+commutative and to have a unit element.
 
 \subparagraph{}
 The am meisten betrachtete homology theory is the \textit{singular} homology,
@@ -2374,7 +2374,7 @@ is called the \textit{$i$-te Seite} of $\sigma$.
 \end{definition}
 
 \subparagraph{}
-The Seitenbildung of an element $ \sigma \xeof S_n(\topX)$ fulfills the identity
+The Seitenbildung of an element $ \sigma \xeof S_n(\topX)$ satisfies the identity
 $(\partial_i \circ \partial_{i-1}) \sigma \eq 0$.
 
 \subparagraph{}
@@ -2449,7 +2449,7 @@ Then gilt for $\sigma \xeof S_n(\topX)$:
 \Rand{n+1} \circ f^{\*}(\sigma) \eq f^{\*} \circ \Rand{n+1} (\sigma),
 \]
 that is,
-$f$ gives rise to a homomorphism $\phi_f$
+$f$ defines a homomorphism $\phi_f$
 between the chain complexes $K(\topX;\riR)$ and $K(\topY;\riR)$.
 
 \subparagraph{}
@@ -2479,8 +2479,8 @@ then the homomorphism $\phi_f$ between den chain complexes
 $K(\topX;\riR)$ and $K(\topY;\riR)$ is chain-homotopic.
 
 \subparagraph{}
-The singular homology is with homotopy theory compatible in the sense
-that homotopy-equivalent spaces own isomorphic homology-modules.
+The singular homology is with homotopy theory consistent in the sense
+that homotopy-equivalent spaces have isomorphic homology-modules.
 This implies with respect to the induced chain mappings:
 
 \begin{theorem1}
@@ -2651,7 +2651,7 @@ H^{\star}(\topX,\Z) \cong H^{\star}(\topY,\Z)
 \quad
 H_{\star}(\topX,\Z) \cong H_{\star}(\topY,\Z).
 \]
-The reverse statements do not hold.
+The converse statements do not hold.
 since it is possible to give counterexamples for them.
 
 %------------------------------------------------------------------------------%

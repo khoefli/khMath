@@ -61,7 +61,7 @@ like \textit{functional analysis}, \textit{differential topology},
 \textit{Riemannian geometry} and other ones.
 Topological concepts are frequently required to understand
 mathematical analysis on a high and abstract level.
-One may justly claim
+One may justly assert
 that analysis today is unthinkable
 without including the extremely useful notions provided by topology.
 
@@ -77,7 +77,7 @@ and the first one has to consider is that of a \textit{topological space}.
 Given a non-empty set $\topX$,
 any collection $\topT$ of subsets of $\topX$ is called
 a \textit{topology} on $\topX$
-iff the following conditions are fulfilled:
+\iff the following conditions hold:
 
 \begin{itemize}[leftmargin=10mm,itemsep=1pt]
 \item[(T-1)]
@@ -137,9 +137,9 @@ of $\setA$.
 Conversely,
 consider for a given set $\setA$ the intersection $\overline{\setA}$
 of all closed sets containing $\setA$.
-Then the set $\overline{\setA}$ is closed again and is called
-the \textit{closure} of $\setA$,
-and each point $x \xeof \overline{\setA}$ is said to be a \textit{limit point}
+Then $\overline{\setA}$ is also closed,
+so it is called the \textit{closure} of $\setA$.
+Each point $x \xeof \overline{\setA}$ is said to be a \textit{limit point}
 of $\setA$.
 \end{itemize}
 
@@ -170,7 +170,7 @@ in \eqref{CHAIN}.
 If it can be replaced by the equality $\emptyset \eq \interior{\setA}$,
 then $\setA$ is called \textit{discrete}.
 On the other hand,
-in case of $\overline{\setA} \eq \topX$,
+in the case of $\overline{\setA} \eq \topX$,
 the set $\setA$ is called \textit{dense} in $\topX$,
 that is,
 every point $x \xeof \topX$ can be obtained as a limit point of $\setA$.
@@ -222,7 +222,7 @@ an element $x \xeof \topX$,
 if for each neighbourhood $\U$ of $x$ there are only
 finitely many members of $(\phi_n)$ being not in $\U$.
 We will study the convergence of sequences again
-in the setting of metric spaces (see Part II).
+in the context of metric spaces (see Part II).
 
 \subparagraph{} %- neighbourhood bases, first countablility axiom
 A \textit{neighbourhood base} of a point $x$ is a family $\famF$
@@ -311,19 +311,20 @@ depends on the choice of the topology in both spaces.
 \subparagraph{} %- homeomorphisms
 If a continuous mapping $f \: \topX \xto \topY$ is bijective,
 we cannot conclude
-that the inverse mapping $f^{-1} \: \topY \xto \topX$ is continuous, too.
+that the inverse map $f^{-1} \: \topY \xto \topX$ is continuous, too.
 This fact justifies the notion of \textit{homeomorphism}
 between topological spaces:
 a bijective continuous mapping $f \: \topX \xto \topY$
 is called a \textit{homeomorphism},
-if the inverse mapping $f^{-1}$ is continuous as well.
+if $f^{-1}$ is continuous as well.
 Thus a homeomorphism carries over exactly the open sets in open sets again.
 If there is a homeomorphism between the topological spaces
 $\topX$ and $\topY$,
 then the spaces are called \textit{homeomorphic} to each other
 (denoted $\topX \cong \topY$).
-In this case we can talk about structural identity of the spaces $\topX$
-and $\topY$ {\wrt} their topological properties.
+In this case
+we can talk about structural identity of the spaces $\topX$ and $\topY$
+{\wrt} their topological properties.
 A property of a topological space is called
 a \textit{topological invariant},
 if it is preserved by homeomorphic mappings.
@@ -363,7 +364,7 @@ a \textit{connected component} of a point $x \xeof \topX$ is defined as
 the union of all connected sets which contain this point.
 Each such set is obviously connected
 and cannot be extended to a larger connected set by adding further points.
-Since the closure of a connected set is connected again,
+Since the closure of a connected set is connected,
 the connected components of a topological space are always closed.
 They form a disjoint decomposition of the space into connected subsets,
 being the coarsest qualitative information about the global structure
@@ -373,13 +374,13 @@ of a space.
 \section{Generators of New Topologies}                                         %
 %------------------------------------------------------------------------------%
 It can be shown
-that for a base set $\topX$ the intersection of arbitrarily
-many topologies on $\topX$ forms a topology on $\topX$ again.
+that for a base set $\topX$ the intersection of arbitrarily many topologies
+on $\topX$ is also a topology on $\topX$.
 Thus for a given collection $\setS$ of subsets of $\topX$,
 we define the topology $[\setS]$ to be the intersection
 of all topologies on $\topX$ containing $\setS$.
 The set $\setS$ is denoted a \textit{generator} of the topology $[\setS]$,
-and reversely $[\setS]$ is said to be \textit{generated} by $\setS$.
+and conversely $[\setS]$ is said to be \textit{generated} by $\setS$.
 
 \subparagraph{} %- standard topology in the real line
 As a first application of this method we define the \textit{standard topology}
@@ -397,8 +398,8 @@ We consider the collection $\setS$ of preimages $f_i^{-1}(\openO)$
 for all the open sets $\openO \xsubset \topY_i$.
 Then the topology $[\setS]$ generated by $\setS$ is the coarsest
 topology on $\topX$ such that all mappings $f_i$ remain still continuous.
-It is called the \textit{initial topology} {\wrt} the family
-$\{f_i\}_{i \in \indI}$.
+It is called the \textit{initial topology}
+{\wrt} the family $\{f_i\}_{i \in \indI}$.
 
 \paragraph{} %- derived topologies
 Using initial topologies,
@@ -408,21 +409,20 @@ we introduce the \textit{subset topology} and the \textit{product topology}:
 \item[1.]
 Let $\topX$ be a topological space
 and $\setM \xsubset \topX$ be a proper subset of $\topX$.
-We define the \textit{subset topology}
-$\topT_{\setM}$ on $\setM$
-as the initial topology {\wrt} the inclusion mapping
-$\setM \hookrightarrow \topX$,
+We define the \textit{subset topology} $\topT_{\setM}$ on $\setM$
+as the initial topology
+{\wrt} the inclusion mapping $\setM \hookrightarrow \topX$,
 that is,
-the subset topology is the smallest one such that
+this topology is the smallest one such that
 the inclusion of $\setM$ into $\topX$ is continuous.
-The pair $(\setM,\topT_{\setM})$ is a topological space in its own right,
+The pair $(\setM,\topT_{\setM})$ constitutes a topological space,
 and a subset $\openO \xsubset \setM$ is open {\wrt} $\topT_{\setM}$
-iff there is an open set $\openO'$ in $\topX$
+\iff
+there is an open set $\openO'$ in $\topX$
 such that $\openO \eq \setM \cap \openO'$.
 
 \subparagraph{}
-It should be mentioned
-that the subset topology in $\setM$ can also be received by definition
+Note that the subset topology in $\setM$ can also be received by definition
 of its open sets,
 \[
 \topT_{\setM} \eqdef \{ \setM \cap \openO': \openO' \in {\topT} \}.
@@ -435,12 +435,12 @@ of $\topY$.
 
 \item[2.]
 The \textit{product topology} $\topT_{\topX \times \topY}$
-on the cartesian product $\cross{\topX}{\topY}$ is defined to be
-the initial topology {\wrt} the projection mappings
+on the cartesian product $\cross{\topX}{\topY}$ is defined
+to be the initial topology {\wrt} the projection mappings
 $\pi_X \: \cross{\topX}{\topY} \xto \topX$ and
 $\pi_Y \: \cross{\topX}{\topY} \xto \topY$.
 In other words,
-it is the coarsest topology
+the product topology is the coarsest topology
 for which the both mappings are continuous.
 This definition of the product topology can be extended
 to the cartesian product of arbitrarily many topological spaces.
@@ -465,7 +465,7 @@ of the space $\R$ is used.
 One of the most useful concepts coming from topology
 is that of \textit{compactness}.
 It is a property of finiteness defined for subsets of a topological space.
-Preliminary,
+First,
 given a topological space $\topX$,
 an \textit{open covering} of a set $\compK \subseteq \topX$
 is a collection $\famF$ of open sets such that
@@ -486,7 +486,8 @@ Note that compactness is an {inner property} of a subset,
 that is,
 a subset $\compK \xsubset \topX$ is compact
 {\wrt} the topology $\topT$ on $\topX$
-\iff it is compact in its subset topology $\topT_{\compK}$.
+\iff
+it is compact in its subset topology $\topT_{\compK}$.
 
 \subparagraph{} %- relatively compact sets
 The property of compactness of a set is inherited to its subsets
@@ -501,18 +502,18 @@ We shall call a subset \textit{relatively compact},
 if its closure is compact.
 
 \subparagraph{} %- compactness criterion for homeomorphisms
-Compactness provides also a helpful criterion to decide
+Compactness provides also a useful criterion to decide
 whether a given map $f \: \topX \xto \topY$ is homeomorphic.
 In particular,
 let $\topX$ be a compact space and $\topY$ be a Hausdorff space,
-then each continuous and bijective mapping is a homeomorphism.
+then each continuous bijection is a homeomorphism.
 
 \paragraph{} %- locally compactness
 Since compactness is a rather ambitious property,
 topological spaces having this property are very sparse.
 But there is a weaker property,
 called \textit{locally compactness},
-which is fulfilled by a larger number of topological spaces.
+which is satisfied by a larger number of topological spaces.
 Locally compactness is a property
 which has to be satisfied by all the elements of a space:
 a topological space $\topX$ is called \textit{locally compact},
@@ -543,13 +544,12 @@ of \textit{continuous} mappings $f \: \topX \xto \topY$.
 It is our goal to equip the set $C(\topX,\topY)$ with a suitable topology.
 
 \subparagraph{} %- definition of compact-open topologies
-Preliminary,
-for a compact subset $\compK \xsubset \topX$ and an open subset
+For a compact subset $\compK \xsubset \topX$ and an open subset
 $\topU \xsubset \topY$ we introduce the family of mappings
 \[
 S(\compK,\openO) \eqdef \{f \in C(\topX,\topY): f(\compK) \subset \openO \}.
 \]
-Then the set $C(\topX,\topY)$ can be furnished with the topology $\topT_{co}$,
+Then the set $C(\topX,\topY)$ can be equipped with the topology $\topT_{co}$,
 which is generated by the collection of all such sets $S(\compK,\openO)$,
 called the \textit{compact-open topology} on $C(\topX,\topY)$.
 It turns out
@@ -583,7 +583,7 @@ has empty interior, too.
 This definition is equivalent to the following one:
 if the union of countable many closed subsets has an interior point,
 then at least one of them must have an interior point.
-\textsc{Baire}\textit{'s category theorem} claims
+\textsc{Baire}\textit{'s category theorem} states
 (as a special variant of a more general theorem)
 that \textit{every LCH space is a Baire space}.
 The word "category" is due to \textsc{Baire}'s original terminology,
@@ -658,14 +658,14 @@ Any set $\metrS$ can be made into a metric space in different ways
 by employing different metric functions.
 
 \subparagraph{}
-There is a natural way to furnish a metric space with a distinguished topology.
+There is a natural way to endow a metric space with a distinguished topology.
 Let $(\metrS,\d)$ be a metric space,
 then any set of the form
 $
 B_{\epsilon}(x) := \{y \xeof \metrS: \d(x,y) < \epsilon \}
 $
 is called an \textit{$\epsilon$-ball} around a point $x \xeof \metrS$.
-We then introduce open sets in $\metrS$ by means of $\epsilon$-balls:
+We then introduce open sets in $\metrS$ using $\epsilon$-balls:
 a subset $\openO \subseteq \metrS$ is called open,
 if for every point $x \xeof \openO$
 there is a ball $B_{\epsilon}(x)$
@@ -702,9 +702,9 @@ and the second metric
 \d_2(x,y) \eqdef \frac{ \abs{x-y} }{1 + \abs{x-y} }
 \quad \quad (x,y \in \R).
 \]
-Then the identity mapping $\iota \:(\R,\d_2) \xto (\R,\d_1)$ is a homeomorphism,
-but the diameter of the entire set $\R$ related to the metric $\d_2$ is finite,
-whereas {\wrt} the metric $\d_1$ it is infinite.
+Then the identity mapping $\iota \:(\R,\d_2) \xto (\R,\d_1)$ is a homeomorphism.
+But the diameter of the whole set $\R$ is finite {\wrt} $\d_2$,
+whereas it is infinite {\wrt} $\d_1$.
 
 \paragraph{} %- isometries
 Let $(\metrS_1,\d_1)$ and $(\metrS_2,\d_2)$ be metric spaces.
@@ -721,7 +721,7 @@ Two metric spaces $\metrS_1,\metrS_2$ are said to be
 \textit{isometric} to each other,
 if there is a \textit{surjective} isometry between them.
 In particular,
-isometric spaces are homeomorphic to each other {\wrt} their metric topologies.
+isometric spaces are homeomorphic {\wrt} their metric topologies.
 
 %------------------------------------------------------------------------------%
 \section{Convergence and Completeness}                                         %
@@ -778,7 +778,7 @@ every convergent sequence is a Cauchy sequence,
 but the converse statement does not hold:
 consider Cauchy sequences in the space $\Q$ of rational numbers,
 which in general do not have a limit point in $\Q$.
-This counterexample gives rise to introduce the concept
+This counterexample motivates to introduce the concept
 of \textit{completeness} for a metric space,
 which is of outstanding meaning in higher analysis:
 indeed,
@@ -832,7 +832,7 @@ Complete metric spaces turn out to be Baire spaces.
 %------------------------------------------------------------------------------%
 \section{Compactness in Metric Spaces}                                         %
 %------------------------------------------------------------------------------%
-In the setting of metric spaces 
+In the context of metric spaces 
 the property of compactness and relatively compactness of a given subset
 can be expressed in terms of \textit{sequentially compactness}
 (\textsc{Bolzano-Weierstrass} \textit{theorem}):
@@ -844,7 +844,7 @@ iff each sequence in $\setA$ has a convergent subsequence.
 
 \subparagraph{}
 For a compact subset $\compK$ in $\metrS$,
-the limit point of such a subsequence must be a member of $\compK$ again,
+the limit point of such a subsequence must also be an element of $\compK$,
 since $\compK$ is closed.
 Furthermore,
 every compact metric space is \textit{complete},
@@ -923,7 +923,7 @@ and one may introduce a metric $\d$ on the set $C(\topX,\C)$ by
 
 \subparagraph{}
 It is an important task to identify the compact subsets
-of the set $C(\topX,\C)$ {\wrt} its metric topology.
+of the set $C(\topX,\C)$ {\wrt} the metric topology.
 More precisely,
 the question arises,
 under which conditions a subset of $C(\topX)$ is relatively compact.
@@ -976,9 +976,8 @@ then every continuous function $f \: M_1 \xto M_2$ is uniformly continuous.
 \end{theorem}
 
 \subparagraph{}
-Uniformly continuous functions map Cauchy sequences
-to Cauchy sequences again,
-but this is not true in case of non-uniformly continuous functions.
+Uniformly continuous functions map Cauchy sequences to Cauchy sequences again,
+but this does not hold in the case of non-uniformly continuous functions.
 Furthermore,
 the uniform continuity of a function $f$ is a global property,
 and each such function clearly is continuous.
@@ -1003,7 +1002,7 @@ each {\HOELDER} continuous function $f \: M_1 \xto M_2$
 is actually uniformly continuous.
 In case of $\alpha \eq 0$,
 {\HOELDER} continuity means that the function $f$ is simply bounded,
-whereas in case of $\alpha \eq 1$ it is equivalent to the inequality
+whereas in the case of $\alpha \eq 1$ it is equivalent to the inequality
 \[
 \d_2(f(x),f(y)) \, \leq \, c \cdot \d_1(x,y),
 \]
@@ -1016,7 +1015,7 @@ the function is called a \textit{contraction}.
 Contractions in the context of complete metric spaces
 are very useful,
 because they ensure the existence and uniqueness
-of the solution for a couple of nonlinear equations.
+of the solution for some nonlinear equations.
 This fact is based on the \textsc{Banach} \textit{fixpoint theorem}:
 
 \begin{theorem}\label{BANACH_FIXPOINT_THEOREM}
@@ -1089,7 +1088,7 @@ and each inverse element $x^{-1}$ is denoted $-x$.
 %------------------------------------------------------------------------------%
 These are mathematical objects having the algebraic structure of a group
 and a topological structure together.
-Both kinds must be compatible to each other in the following sense:
+Both must be consistent to each other in the following sense:
 let $(\topG,\circ)$ be an ordinary group and
 a topological space $(\topG,\topT)$ at once.
 Then $\topG$ is called a \textit{topological group},
@@ -1128,8 +1127,7 @@ the additive groups $(\R,+)$ and $(\C,+)$,
 \item[6.]
 each subgroup $\topU$ of a topological group $\topG$
 endowed with the subspace topology
-and its closure $\overline{\topU}$ are
-topological groups in its own right.
+and its closure $\overline{\topU}$ are topological groups as well.
 \end{itemize}
 
 \paragraph{} %- homomorphisms between topological groups
@@ -1159,7 +1157,7 @@ isomorphisms on the group $\topG$ to itself.
 Hence the topological properties of a topological group $\topG$
 are completely determined by the topology in a neighbourhood
 of the identity element $\1 \xeof \topG$,
-which gives rise to call a topological group to be \textit{homogeneous}.
+which motivates to call a topological group \textit{homogeneous}.
 
 \subparagraph{}
 The kind,
@@ -1170,10 +1168,10 @@ In particular,
 
 \begin{itemize}[leftmargin=9mm,itemsep=1pt]
 \item[1.]
-$\topU \xsubset \topG$ is open, iff $\1$ is an inner point of $\topU$.
+$\topU \xsubset \topG$ is open iff $\1$ is an inner point of $\topU$.
 
 \item[2.]
-$\topU$ is discrete, iff $\1$ is an isolated point of $\topU$.
+$\topU$ is discrete iff $\1$ is an isolated point of $\topU$.
 \end{itemize}
 
 \paragraph{} %- circle group
@@ -1202,9 +1200,9 @@ topological group $\topG$ to the circle group $\mathbb{T}$
 (in the sense of topological groups) and hence a continuous mapping.
 We denote $\topG^*$ the set of all characters $\chi \: \topG \xto \mathbb{T}$,
 which turns out to be a subset of the function space $C(\topG,\mathbb{T})$.
-The set $\topG^*$ can be made into a topological space
-by choosing the topology $\topT_{\topG^*}$ on $\topG^*$ to be
-the subset topology {\wrt} the compact-open topology on $C(\topG,\mathbb{T})$.
+The set $\topG^*$ can be made into a topological space by choosing
+the topology $\topT_{\topG^*}$ on $\topG^*$ to be the subset topology
+{\wrt} the compact-open topology on $C(\topG,\mathbb{T})$.
 
 \paragraph{} %- definition of the dual group
 Now,
@@ -1222,9 +1220,9 @@ called the \textit{character group} or the \textit{dual group} of $\topG$.
 
 \subparagraph{}
 Furthermore,
-one can prove
-that the group operation in $\topG^*$ is continuous {\wrt}
-the topology $\topT_{\topG^*}$,
+one it can be shown
+that the group operation in $\topG^*$ is continuous
+{\wrt} the topology $\topT_{\topG^*}$,
 hence the dual group of any topological group is a topological group as well.
 
 \paragraph{} %- examples of classical topological Abelian groups
@@ -1264,7 +1262,7 @@ the group isomorphisms $(\Rd)^* \cong \Rd$ hold for any integer $d$.
 By the abbreviation \textit{LCA group} is usually meant
 a \textit{locally compact Abelian group}.
 The meaning of locally compact groups is based on the fact
-that they own non-trivial characters,
+that they have nontrivial characters,
 that is,
 we have $\topG^* \neq \{\chi_1\}$ for such a group $\topG$,
 where $\chi_1$ is the character with $\chi_1(x) \eq 1$ for all $x \xeof \topG$.
@@ -1289,11 +1287,10 @@ then $\topG$ and its bidual group $\topG^{**}$ are isomorphic to each other.
 
 \subparagraph{}
 Notice that
-each group element $g \xeof \topG$ gives rise to a character $\chi_x$
-on the dual group $\topG^*$ defined by $\chi_x(\xi) := \xi(x)$
-for all $\xi \xeof \topG^*$.
-Thus the mapping $x \mapsto \chi_x \xeof \topG^{**}$ is an injective group
-homomorphism,
+each $g \xeof \topG$ defines a character $\chi_x$
+on $\topG^*$ given by $\chi_x(\xi) := \xi(x)$ for $\xi \xeof \topG^*$.
+Thus the mapping $x \mapsto \chi_x \xeof \topG^{**}$
+is an injective group homomorphism,
 and Pontryagin duality means
 that the canonical embedding $\iota \: \topG \xto {\topG}^{**}$,
 $x \mapsto \chi_x$ is also surjective.
@@ -1352,9 +1349,9 @@ $[p] := \{ q \xeof \topX \: q \eq T(g,p), \, g \xeof \grpG \}$.
 The set of all orbits of $\topX$ under the action $T$
 forms a disjoint decomposition of the space $\topX$ in equivalence classes,
 called the \textit{orbit space} $\topX/\topG$ of $\topX$ {\wrt} $T$.
-This space can be made into a topological space
-by means of the quotient topology,
-but it is in general not a Hausdorff space.
+Using the quotient topology,
+this space can be made into a topological space,
+but which is in general not a Hausdorff space.
 
 \subparagraph{}
 A group action $T \: \grpG \to \topX$ is called \textit{transitive},
@@ -1378,12 +1375,12 @@ that the assignment $\topG/\topG_p \mapsto [p]$ is continuous and bijective.
 \subparagraph{}
 In the special case,
 where $\topG$ is compact and $\topX$ is Hausdorff,
-the inverse mapping $\phi^{-1}$ is continuous,
+the inverse map $\phi^{-1}$ is continuous,
 too,
 and for each point $p \xeof \topX$ the orbit $[p]$
 and the space $\topG/\topG_p$ are homeomorphic to each other.
 Thus,
-if these conditions are fulfilled,
+if these conditions are satisfied,
 the orbits can be regarded as quotient spaces $\topG/\topG_p$.
 
 \subparagraph{}

@@ -112,7 +112,7 @@ $\lim_{\,t \downarrow 0} \, \linS(t)\,x \eq x$ for all $x \xeof X$.
 
 \paragraph{}
 It follows from (G-2),
-which is nothing but strong continuity from the right in $t \eq 0$,
+which is simply strong continuity from the right in $t \eq 0$,
 that $\linS(0) \eq \1_{\banX}$.
 The conditions (G-1) and (G-2) together
 imply continuity from the right of the semigroup even in each $t > 0$.
@@ -176,7 +176,7 @@ it is differentiable from the right in $t \eq 0$ only.
 If {\SG} is a strongly continuous semigroup,
 then its \textit{generating operator} or \textit{infinitesimal generator}
 (briefly denoted the \textit{generator})
-is defined as a mapping $\linA$ in $\banX$ by means of the graph
+is defined as a mapping $\linA$ in $\banX$ using the graph
 \[
 \Gamma_{\linA}
 \eqdef
@@ -197,7 +197,7 @@ and the mapping $\linA$ is linear,
 so $\linA$ constitutes a "linear operator" in $\banX$.
 
 \paragraph{} %- theorem 3.1
-The following theorem contains a couple of assertions,
+The following theorem contains some assertions,
 which will later be used to prove the main theorems of this text.
 
 \begin{theorem}\label{XXX}
@@ -295,8 +295,8 @@ $\kernel{\linA} := \{x \xeof \domain{\linA}: \linA x \eq \0\}$
 is closed.
 
 \subparagraph{} %- sequentially closed operators
-It is a matter of fact
-that a linear operator $\linA$ acting between normed linear spaces is closed
+In fact,
+a linear operator $\linA$ acting between normed linear spaces is closed
 iff it is \textit{sequentially closed},
 that is,
 $x_n \xto x$ and $\linA x_n \xto y$ implies
@@ -313,7 +313,7 @@ x \xeof \domain{\linA} \, \and \, \linA x \eq y.
 This can be verified by the fact
 that a subset of a normed linear space is closed
 \iff it is sequentially closed.
-Checking the sequentially closeness is the usual method
+Checking sequential closedness is the usual method
 to prove that a given linear operator is graph-closed.
 
 \subparagraph{}
@@ -368,7 +368,7 @@ and $\linA x \eq y$.
 
 \paragraph{} %- the uniqueness theorem for generators
 Using the fact that infinitesimal generators are densely defined,
-we may quote the following uniqueness theorem:
+we may state the following uniqueness theorem:
 
 \begin{theorem}
 If $\linA$ and $\linB$ are generators of C$_0$-semigroups,
@@ -395,7 +395,7 @@ is constant and in particular its values at $s \eq 0$
 and $s \eq t$ are the same,
 that is,
 $T(t)x \eq S(t)x$.
-This is true for any $x \xeof \domain{\linA}$,
+This holds for any $x \xeof \domain{\linA}$,
 since by theorem \ref{GENERATORS_ARE_DENSELY_DEFINED_AND_CLOSED}
 the domain of definition $\domain{\linA}$ is dense in $\banX$
 and $T(t)$ and $S(t)$ are bounded,
@@ -418,15 +418,15 @@ The task is to find \textit{vector-valued} solutions $x \: [0,\T) \xto \banX$
 of $\dot{x} \eq \linA x$ with $x(0) \eq x_0$.
 
 \paragraph{} %- solution concepts for the Cauchy problem
-Remember that a vector-valued function $x \: [a,b] \xto \banX$
-is called \textit{classical differentiable} in $t_0 \xeof (a,b)$,
+Recall that a vector-valued function $x \: [a,b] \xto \banX$
+is \textit{classically differentiable} in $t_0 \xeof (a,b)$,
 if there is an element $x'(t_0) \xeof \banX$ such that
 \[
 \lim_{\,t \xto t_0} \,
 \norm{ \, \frac{x(t)-x(t_0)}{t-t_0}\, - x'(t_0) \, } \= 0.
 \]
 Moreover,
-the function $x$ is called {classical differentiable in} $(a,b)$,
+the function $x$ is called {classically differentiable in} $(a,b)$,
 if $x$ is so in each $t \xeof (a,b)$.
 The linear space consisting of functions having \textit{continuous}
 classical derivatives in $(a,b)$ is denoted $C^1(a,b;\banX)$.
@@ -460,7 +460,7 @@ a \textit{mild solution} of \eqref{HOMOGENEOUS_CAUCHY_PROBLEM} if
 \]
 holds for all $0 {\,<\,} t {\,<\,} \T$,
 where the integral on the right-hand side of (1) 
-is meant in the Riemannian sense.
+is meant in the sense of Riemann.
 One is led to the notion of mild solution in a natural way
 by integrating both sides of the equation $\dot{x} \eq \linA \, x$,
 which then becomes into
@@ -476,7 +476,7 @@ that is,
 \[
 \int_{\,0}^t \linA \, x(s) \, ds  \= \linA \, \int_{\,0}^t x(s) \, ds,
 \]
-and to the end we obtain the equation
+and we finally obtain the equation
 \[
 x(t) \= x(0) + \linA \, \int_{\,0}^t x(s) \,ds
 \quad \quad (t \xeof (0,\T)).
@@ -485,7 +485,7 @@ x(t) \= x(0) + \linA \, \int_{\,0}^t x(s) \,ds
 
 \subparagraph{} %- comparing classical and mild solutions
 Notice that each classical solution is a mild solution,
-and reversely a mild solution is classical
+and conversely a mild solution is classical
 iff it is continuously differentiable in $(0,\T)$.
 Thus classical and mild solutions of homogeneous Cauchy problems
 only differ {\wrt} this regularity property.
@@ -652,14 +652,14 @@ Thus $x \xeof \range{(\zeta-\linA)^{-1}} \eq \domain{\linA}$.
 When applying $(\zeta-\linA)^{-1}$ from left to \eqref{XXX_TOOL},
 we obtain $\zeta x -\linA x \eq \zeta x -y$,
 hence $\linA x \eq y$,
-which is nothing but closeness of $\linA$.
+which is precisely closedness of $\linA$.
 \qed
 
 \paragraph{}
 Thus a reasonable spectral theory makes only sense
 for linear operators being at least continuous or closed.
 Those operators,
-which are closed and in addition own non-empty resolvent sets,
+which are closed and in addition have non-empty resolvent sets,
 are often called \textit{regular}.
 
 \paragraph{} %- Laplace transforms
@@ -749,7 +749,7 @@ to be an infinitesimal generator:
 
 \begin{corollary}
 In order $\linA$ to be the generator of a C$_0$-semigroup of type $(M,\omega)$,
-the following properties must be fulfilled.
+the following properties must be satisfied.
 
 \begin{itemize}[leftmargin=15pt]
 \item[(a)]
@@ -764,7 +764,7 @@ $(\omega,\infty) \xsubset \rho(\linA)$ and
 \end{corollary}
 
 \subparagraph{}
-The family of inequalities quoted in (b) of this corollary is often denoted
+The family of inequalities presented in (b) of this corollary is often denoted
 the \textit{Hille-Yosida condition}.
 
 \subparagraph{}
@@ -772,15 +772,15 @@ In the case, where $(M,\omega) \eq (1,\omega)$,
 that is,
 the semigroup is \textit{quasi-contractive},
 we have $\norm{R(\linA,\zeta)} \leq (\zeta-\omega)^{-1}$ for $\zeta > \omega$ ($n \eq 1$),
-which implies that all the conditions for $n > 1$ are also fulfilled.
+which implies that all the conditions for $n > 1$ are also satisfied.
 Hence the family of conditions in \eqref{RESOLVENT_ESTIMATION_HY} reduces to
 a single one, and this can often verified very easily.
 Due to the importance of this fact,
-we quote this special case in a further corollary:
+we assert this special case in a further corollary:
 
 \begin{corollary}
 In order $\linA$ to be the generator of a C$_0$-semigroup of type $(1,\omega)$,
-the following properties must be fulfilled.
+the following properties must be satisfied.
 
 \begin{itemize}[leftmargin=15pt]
 \item[(a)]
@@ -799,7 +799,7 @@ $(\omega,\infty) \xsubset \rho(\linA)$ and
 As it has already been elaborated in the third section,
 to each strongly continuous semigroup {\SG} of bounded operators
 there is a linear operator $\linA$ as its infinitesimal generator.
-Reversely,
+Conversely,
 the question arises,
 under which conditions a linear operator constitutes
 the infinitesimal generator of a C$_0$-semigroup.
@@ -827,7 +827,7 @@ The operator $\linA$ generates a C$_0$-semigroup of type $(M,\omega)$.
 
 \item[(b)]
 the operator $\linA$ is densely defined and closed,
-the resolvent set of $\linA$ fulfills $(\omega,\infty) \xsubset \rho(\linA)$
+the resolvent set of $\linA$ satisfies $(\omega,\infty) \xsubset \rho(\linA)$
 and for $\zeta > \omega$ the resolvent $R(\linA,\zeta)$
 satisfies the Hille-Yosida conditions
 
@@ -842,7 +842,7 @@ satisfies the Hille-Yosida conditions
 \Proof:
 It was already shown in the last section that (a) implies (b)
 (see corollary 5.1).
-Reversely,
+Conversely,
 it is to prove that (b) implies (a).
 First of all,
 we shall reformulate and prove theorem \ref{GENERAL_HY-THEOREM}
@@ -868,11 +868,11 @@ $\norm{R(\linA,\zeta)} \leq (\zeta-\omega)^{-1}$ holds.
 \subparagraph{}
 \Proof:
 If $\linA$ is an infinitesimal generator,
-then the validness of conditions (a) and (b) was already quoted
+then the validness of conditions (a) and (b) was already presented
 in corollary 5.2.
 
 \subparagraph{}
-Reversely,
+Conversely,
 we want to sketch how the assertions (a) and (b) imply
 that $\linA$ generates a quasi-contractional C$_0$-semigroup.
 First of all,
@@ -974,8 +974,8 @@ Since $G$ is the generator of a contraction semigroup,
 we have $\lambda \xeof \rho(G)$.
 Hence $\lambda - G$ is also a bijection from $\domain{G}$ onto $\banX$.
 But $\lambda-G$ coincides with $\lambda-\linA$ on $\domain{\linA}$,
-which is only possible in case of $\domain{\linA} \eq \domain{G}$
-and $\linA \eq G$.
+which is only possible
+when $\domain{\linA} \eq \domain{G}$ and $\linA \eq G$.
 \qed
 
 \paragraph{}
@@ -992,7 +992,7 @@ $\linA$ generates a strongly continuous semigroup of type $(1,0)$.
 
 \item[(b)]
 $\linA$ is densely defined and closed,
-the resolvent set of $\linA$ fulfills $(0,\infty) \xsubset \rho(\linA)$
+the resolvent set of $\linA$ satisfies $(0,\infty) \xsubset \rho(\linA)$
 and the resolvent function $R(\linA,\zeta)$ satisfies
 \[
 \norm{R(\linA,\zeta)}
@@ -1008,7 +1008,8 @@ for each stationary equation $\linA x - \zeta x \eq y$,
 where $\zeta > 0$ and $y \xeof \banX)$ is arbitrary.
 
 \paragraph{}
-To the end we come back to theorem \ref{GENERAL_HY-THEOREM}
+Finally,
+we come back to theorem \ref{GENERAL_HY-THEOREM}
 that can be proved
 by using the assertion of the already proved theorem \ref{HY-THEOREM_2}
 together with certain rescaling techniques.
@@ -1017,9 +1018,8 @@ For details of this proof see \cite{EN}, page\,70.
 
 \section{The Lumer-Phillips Theorem}
 %------------------------------------------------------------------------------%
-Preliminary,
-the first theorem in this section deals with operators
-having the \textit{bounded-below} property.
+Our first theorem in this section deals with operators
+having the \textit{bounded below} property.
 
 \subparagraph{} %- bounded below property
 A linear operator $\linA$ acting in a Banach space $\banX$
@@ -1030,11 +1030,11 @@ if there is $\theta {\,>\,} 0$ such that
 \end{equation}
 
 \subparagraph{} %- bounded below theorem
-The \textit{bounded-below theorem} is a fundamental assertion
-in operator theory and is helpful to verify the closeness of $\range{\linA}$:
+The \textit{bounded below theorem} is a fundamental assertion
+in operator theory and is useful to verify the closedness of $\range{\linA}$:
 
 \begin{theorem}\label{BOUNDED_BELOW_THEOREM}
-If $\linA$ fulfills \eqref{BOUNDED_BELOW_PROPERTY},
+If $\linA$ satisfies \eqref{BOUNDED_BELOW_PROPERTY},
 then $\linA$ is injective and the operator
 $\linA^{-1} \: \range{\linA} \xsubset \banX \xto \banX$ is bounded
 with operator norm $\norm{\linA^{-1}} \leq \theta^{-1}$.
@@ -1064,14 +1064,14 @@ with operator norm $\theta^{-1}$.
 \qed
 
 \paragraph{} %- dissipative operators
-For the rest of this section we switch to the Hilbert space setting
+For the rest of this section we switch to the Hilbert space context
 and assume $\banX \eq \hilH$ to be a complex Hilbert space.
  
 \subparagraph{}
 A linear operator $\linA$ acting in $\hilH$ is said to be \textit{dissipative},
 if the numerical range
 $\Theta(\linA):=\{\scalar{\linA x}{x}\:x \xeof \domain{\linA}, \norm{x} \eq 1\}$
-fulfills
+satisfies
 \[
 \Theta(\linA) \subseteq \C^- \eqdef \{\zeta \xeof \C \: \re \zeta \leq 0\},
 \]
@@ -1134,7 +1134,7 @@ To verify that $\linA$ is densely defined,
 let $y \xeof \domain{\linA} ^{\bot}$
 and $x \xeof \domain{\linA} $ be a vector
 such that $x - \linA x \eq y$.
-Surely,
+Clearly,
 such a vector exists since $\1-\linA$ is surjective.
 Then we compute
 \[
@@ -1219,12 +1219,12 @@ we have $\Lambda \eq (0,\infty)$.
 \paragraph{} %- estimate for the inverse of a m-dissipative operator
 Finally,
 for all $\zeta > 0$ and $y \xeof \range{\zeta-\linA}$
-the following estimation is valid:
+the following estimate holds:
 \[
 \snorm{(\zeta-\linA)^{-1}y} \, \leq \, \zeta^{-1} \norm{y}.
 \]
 This is a consequence of the fact that $\zeta - \linA$ is closed
-and of the bounded-below theorem,
+and of the bounded below theorem,
 which states that $\range{\zeta-\linA}$ is closed.
 In fact,
 in this case the inverse operator
@@ -1237,7 +1237,7 @@ so the operator $(\zeta-\linA)^{-1}$ forms a contraction for all $\zeta \geq 1$.
 
 \paragraph{} %- Lumer-Phillips theorem
 Let us now switch to the main theorem of this section.
-By means of the notation of m-dissipativity,
+By means of the notion of m-dissipativity,
 the \textit{Lumer-Phillips} \textit{theorem} classifies the linear operators
 being the infinitesimal generators of contractive C$_0$-semigroups.
 
@@ -1269,7 +1269,7 @@ Thus the Hille-Yosida theorem yields that
 $\linA$ is the infinitesimal generator of a C$_0$-semigroup of contractions.
 
 \subparagraph{}
-Reversely,
+Conversely,
 if $\linA$ is the infinitesimal generator of a C$_0$-semigroup of contractions,
 then by theorem \ref{HY-THEOREM_3} we have $(0,\infty) \xsubset \rho(\linA)$
 and therefore $\range{\zeta-\linA} \eq \hilH$ for all $\zeta > 0$.
@@ -1287,7 +1287,7 @@ and
 Dividing this line by $t > 0$ and letting $t \downarrow 0$ yields
 $\re \, \scalar{\linA x}{x} \leq 0$,
 which shows that $\linA$ is dissipative.
-In summary, the operator $\linA$ proves to be m-dissipative.
+In summary, the operator $\linA$ is m-dissipative.
 \qed
 
 \paragraph{} 
@@ -1302,7 +1302,7 @@ $
 for all $x \xeof \domain{\linA}$ and $y \xeof \domain{\linA^*}$.
 
 \subparagraph{}
-Having the concept of Hilbert adjoint available,
+Having the concept of adjoint operator available,
 we obtain a further criterion for $\linA$ to be
 the generator of a contraction C$_0$-semigroup: 
 
@@ -1332,10 +1332,10 @@ contradicting the construction of $x$.
 
 \paragraph{} %- the Lumer-Phillips theorem in a Banach space
 We have formulated the Lumer-Phillips theorem
-in the setting of a complex Hilbert space.
+in the context of a complex Hilbert space.
 Let us finally mention that this theorem is also valid when $\linA$ is a
 linear operator acting in a complex Banach space.
-In order to quote an analogous theorem,
+In order to present an analogous theorem,
 we have to substitute the inner product in a Hilbert space
 by a similar mapping,
 where \textit{dual pairs} are used.
@@ -1372,7 +1372,7 @@ especially with respect to linear partial differential operators.
 
 \begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.]
-We consider the Laplacian $\Delta$ in the entire Euclidean space $\Rd$.
+We consider the Laplacian $\Delta$ in the whole Euclidean space $\Rd$.
 Then theorem \ref{LUMER-PHILLIPS_THEOREM} ensures
 that the realization $\linA_{\Delta}$ in Hilbert space $\banX \eq L^2(\Rd)$
 of square-integrable functions $u \: \Rd \xto \C$
@@ -1400,8 +1400,8 @@ for the homogeneous Cauchy problem
 \]
 with initial mapping $u_0 \xeof H^2(\Rd)$.
 Furthermore,
-it is possible to represent the semigroup {\GG}
-explicitly by means of the \textit{heat kernel} function
+it is possible to represent the semigroup {\GG} explicitly
+by means of the \textit{heat kernel} function
 \[
 \Phi_d(t,x) \eqdef \frac{1}{(4 \pi t)^{d/2}} \; e^{- \abs{x} ^2/4t},
 \]
@@ -1418,7 +1418,7 @@ for all $t > 0$ and $x \xeof \Rd$ we have
 
 \item[2.]
 Next we consider the Laplacian $\Delta$ in a bounded domain $\G \xsubset \Rd$.
-The differential expression gives rise to a linear operator $\linA_{\Delta}$
+The differential expression defines a linear operator $\linA_{\Delta}$
 in Hilbert space $\Lh$ and with domain of definition
 \[
 \domain{\linA_{\Delta}} \eqdef
@@ -1435,8 +1435,8 @@ By means of \textsc{Green}'s formula it can be shown that
 the operator $\linA_{\Delta}$ is dissipative.
 Moreover,
 using Hilbert space methods and especially the Lax-Milgram lemma,
-$\linA_{\Delta}$ fulfills the range condition
-and hence proves to be m-dissipative.
+$\linA_{\Delta}$ satisfies the range condition
+and hence is m-dissipative.
 Thus it is the infinitesimal generator of a C$_0$-semigroup.
 
 \subparagraph{}
@@ -1457,7 +1457,7 @@ by a kernel function.
 Let $\banX = L^2(\R)$ and $\linA u:= i\,u''$
 for $u \xeof \domain{\linA} :=  H^2(\R)$.
 Since the operator $u \xeof H^2(\R) \mapsto u''$ is self-adjoint,
-it follows that the operator $\linA$ and its adjoint $\linA^*$ fulfill
+it follows that the operator $\linA$ and its adjoint $\linA^*$ satisfies
 the properties
 $\scalar{\linA u}{u} \xeof i\R$ and $\scalar{\linA^* u}{u} \xeof i\R$,
 hence they are dissipative.

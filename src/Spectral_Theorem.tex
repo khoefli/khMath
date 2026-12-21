@@ -68,7 +68,8 @@ and is one of the eldest and most important results
 in the mathematical theory of \textit{functional analysis}.
 
 \subparagraph{}
-Nowadays there are several formulations of this theorem available,
+Nowadays,
+there are several formulations of this theorem available
 and they are in fact equivalent to one another. 
 Let $\hilH$ be a complex Hilbert space.
 Then the classical form of the theorem states
@@ -99,8 +100,8 @@ parametrized by the real numbers.
 The family $P$ itself is called a \textit{spectral measure},
 and the integral in \eqref{ST_1} means to integrate
 the identity mapping $\1 \: \lambda \xeof \R \mapsto \lambda$
-{\wrt} the family $\{P_{\lambda}\}_{\lambda \in \R}$ in the sense of vector-valued
-Riemann-Stieltjes integration and Bochner integration,
+{\wrt} the family $\{P_{\lambda}\}_{\lambda \in \R}$ in the sense of
+vector-valued Riemann-Stieltjes integration and Bochner integration,
 respectively.
 
 \subparagraph{}
@@ -120,7 +121,7 @@ and $\norm{x} := \sqrt{\scalar{x}{x}}$ be the derived norm of $x \xeof \hilH$.
 \subparagraph{}
 We are dealing with \textit{linear} operators
 $\linA \:\domain{\linA} \xsubset \hilH \xto \hilH$,
-so they are fulfilling the computation rules
+so they satisfy the computation rules
 \[
 \linA(\lambda x+ \mu y) = \lambda \linA x + \mu \linA y
 \quad \quad (x,y \xeof \domain{\linA}, \; \lambda,\mu \xeof \C).
@@ -137,12 +138,12 @@ its \textit{adjoint operator} $\linA^*$ is uniquely defined
 due to \textsc{Riesz}'s representation theorem,
 and the domain of definition $\domain{\linA^*}$
 of $\linA^*$ consists of those elements $y \xeof \hilH$,
-for which there is $y^* \xeof \hilH$ fulfilling
+for which there is $y^* \xeof \hilH$ satisfying
 \[
 \scalar{\linA \,x}{y} \eq \scalar{x}{y^*} \fa x \xeof \domain{\linA}.
 \]
 We then define $\linA^* y := y^*$ and denote the linear operator $\linA^*$
-the \textit{Hilbert adjoint} of $\linA$.
+the \textit{Hilbert space adjoint} of $\linA$.
 It is well-known
 that if $\linA$ is \textit{closable},
 then $\linA^*$ is densely defined,
@@ -177,8 +178,7 @@ there is obviously no difference between symmetry and self-adjointness.
 We finally want to introduce some basic concepts from \textit{spectral theory}.
 Let again $\linA$ be a linear operator in $\hilH$,
 but not necessarily densely defined.
-The a complex number $\zeta \xeof \C$ is called a \textit{regular value}
-{\wrt} $\linA$,
+The a complex number $\zeta \xeof \C$ is called a \textit{regular value} of $\linA$,
 if $\linA-\zeta \1$
 (from now on shortly denoted $\linA-\zeta$)
 is bijective and the \textit{inverse operator}
@@ -188,7 +188,7 @@ is bijective and the \textit{inverse operator}
 is bounded.
 The \textit{bounded inverse theorem} implies that
 if $\linA-\zeta$ is closed and bijective,
-then $(\linA-\zeta)^{-1}$ proves to be bounded,
+then $(\linA-\zeta)^{-1}$ is bounded,
 so boundedness of the inverse does not have to be postulated in addition
 to ensure regularity of $\zeta$.
 
@@ -261,7 +261,7 @@ are locally constant for all numbers $\lambda$ with $\im \lambda \neq 0$.
 
 \subparagraph{}
 On the other hand,
-the following theorem shows that that the reverse statement is also true:
+the following theorem shows that that the converse statement also holds:
 
 \begin{theorem}\label{RANGE_CONDITION2}
 Let $\linA$ be self-adjoint.
@@ -282,7 +282,7 @@ We compute for $y \in \kernel{\linA^* - \overline{\lambda}}$
 \]
 since $\scalar{\linA y}{y}$ is real.
 
-To the end,
+Finally,
 remember from the previous subsection
 that $\linA-\lambda$ has closed range for $\im \lambda \neq 0$,
 which implies the assertion.
@@ -318,7 +318,7 @@ so $\linA-\zeta$ is also surjective.
 Hence $\zeta$ belongs to the resolvent set $\rho(\linA)$,
 which implies the assertion.
 
-The resolvent estimation \eqref{RESOLVENT_ESTIMATE} is a special form
+The resolvent estimate \eqref{RESOLVENT_ESTIMATE} is a special form
 of a more general estimate,
 quoting that the norm of $R(\linA,\zeta)$ is bounded by the distance
 $\delta(\zeta,\sigma(\linA)$
@@ -333,7 +333,7 @@ according to
 \section{Projection Operators}                                                 %
 %------------------------------------------------------------------------------%
 Let $\setA \xsubset \hilH$ be a \textit{closed} linear subspace.
-Then the \textit{projection theorem} claims that
+Then the \textit{projection theorem} states that
 for each $x \xeof \hilH$ there is exactly one $x_0 \xeof \setA$
 such that
 \[
@@ -349,7 +349,7 @@ is linear,
 denoted the \textit{projection} of $\hilH$ onto $\setA$.
 Alternatively,
 a \textit{projection} is a linear operator
-$\pi \:\hilH \xto \hilH$ fulfilling the conditions $\pi  \circ \pi  \eq \pi $
+$\pi \:\hilH \xto \hilH$ satisfying the conditions $\pi  \circ \pi  \eq \pi $
 and $\pi \eq \pi ^*$.
 Projections are important examples of symmetric rsp. self-adjoint operators.
 
@@ -408,7 +408,7 @@ by means of a set of base vectors $e_1,\ldots,e_n$ in $\setA$, namely
 \item[5.]
 Let $\mathscr{P}(\hilH)$ be the set of projections in $\hilH$,
 then there is a partial order relation $\prec$ on $\mathscr{P}(\hilH)$,
-defined by means of inclusion between the related closed subspaces:
+defined using inclusion between the related closed subspaces:
 \[
 \pi_{\setA_1} \prec \pi_{\setA_2} \quad
 : \Longleftrightarrow \quad \setA_2 \subseteq \setA_1.
@@ -420,14 +420,14 @@ defined by means of inclusion between the related closed subspaces:
 %------------------------------------------------------------------------------%
 The proof of the spectral theorem given in the next section requires some
 additional utilites from other mathematical areas.
-We especially need the the concept of \textit{complex measure} and the conept
+We especially need the concept of \textit{complex measure} and the conept
 of a \textit{Herglotz function} from complex analysis.
 
 \paragraph{} %-- complex measures
 In contrast to positive measures,
 a \textit{complex measure} on the measurable space $(X,\salgB)$
 is a $\sigma$-additive set function $\mu \: \salgB \xto \C$.
-The condition $\mu(\emptyset) \eq 0$ is fulfilled by itself
+The condition $\mu(\emptyset) \eq 0$ is satisfied by itself
 and need not be part of the definition.
 
 \subparagraph{}
@@ -449,7 +449,7 @@ the variation $\abs{\mu} $ is actually a \textit{finite} positive measure.
 
 \subparagraph{}
 The \textit{total variation} of a complex measure $\mu$ is defined
-to be the variation of the entire set $X$,
+to be the variation of the whole set $X$,
 that is,
 $\abs{\mu} := \abs{\mu} (X)$.
 Since $\abs{\mu} < \infty$,
@@ -473,7 +473,7 @@ with $C \xeof \R$, $D \geq 0$ and $\mu$ being a Borel measure satisfying the est
 \[
 \int_{\R} \frac{1}{1+\abs{\lambda} ^2} \,d\mu < \infty.
 \]
-Reversely,
+Conversely,
 every function defined by \eqref{Nevanlinna} is Herglotz.
 The Borel measure $\mu$ can be recovered from $\Phi$ by
 \begin{equation}\label{INVERSION_FORMULA}
@@ -512,7 +512,7 @@ and the fixed chosen vector $x \xeof \domain{\linA}$.
 Let $\Borel{\R}$ be the Borel $\sigma$-algebra of the real line.
 Then by a \textit{projection-valued measure}
 is meant a mapping $P \: \Borel{\R} \xto \BO{\hilH}$,
-which fulfills the following properties:
+which satisfies the following properties:
 
 \begin{itemize}[leftmargin=12mm]
 \item[(P-1)]
@@ -578,7 +578,7 @@ $f\:\R \xto \C$ and endowed with the supremum norm
 \[
 \norm{f}_{\infty} \eqdef \sup_{x \in \R} \, \abs{f(x) } < \infty,
 \]
-which in fact proves to be a Banach space.
+which in fact is a Banach space.
 Any function $e \xeof B(\R)$ is called \textit{simple},
 if it adopts only finitely many values $e_1,\ldots, e_N$.
 The norm of $e \xeof S(\R)$ is given by
@@ -597,8 +597,8 @@ by the following five steps:
 \begin{itemize}[leftmargin=12pt,itemsep=2mm]
 \item[1.]
 First of all,
-each spectral measure $P$ gives rise
-to a complex and real-valued Borel measure on the real line.
+each spectral measure $P$ defines a complex and real-valued Borel measure
+on the real line.
 For arbitrary $x,y \xeof \hilH$
 let the complex measure $\mu_{x,y}$ be defined by
 \[
@@ -636,13 +636,13 @@ to the Banach space $\BO{\hilH}$ with operator norm $\norm{I_{0,P}} \eq 1$.
 We shall continue with the integration
 of \textit{bounded measurable functions} {\wrt} $P$.
 Due to the B.L.T. theorem\footnote{
-\,The B.L.T. theorem claims that each continuous and densely defined linear operator
+\,The B.L.T. theorem states that each continuous and densely defined linear operator
 may be extended to a continuous linear operator on the whole of the domain space,
 where the operator norm is preserved.},
 there exists a unique extension $I_P$ from $I_{0,P}$
 to the closure $B(\R) \eq \overline{S(\R)}$,
 where $\norm{I_P} \eq \norm{I_{0,P}}$.
-The mapping $I_P$ is also linear and fulfills
+The mapping $I_P$ is also linear and satisfies
 \[
 \begin{cases}[1.2]
 \quad I_P(\1_{\R}) = \1_{\hilH}\\
@@ -658,7 +658,7 @@ the function algebra $B(\R)$ and the operator algebra $\BO{\hilH}$.
 \item[4.]
 We will also define $I_P$
 for an \textit{arbitrary measurable function} $f\:\R \xto \C$.
-But this is only possible for those elements $x \xeof \hilH$ fulfilling
+But this is only possible for those elements $x \xeof \hilH$ satisfying
 \begin{equation}\label{PVM_OPERATOR}
 \int_{\R} \abs{f} ^2 \, d \mu_x < \infty.
 \end{equation}
@@ -675,7 +675,7 @@ hence $I_P(f_n)$ is Cauchy in $\hilH$,
 where $I_P$ is the previously defined operator acting on the space $B(\R)$.
 
 \item[5.]
-To the end,
+Finally,
 for a fixed measurable function $f$
 we may define an operator $S(P,f)$ by virtue of
 \begin{equation}\label{SPECTRAL_OPERATOR}
@@ -725,7 +725,7 @@ where the domain of definition $\domain{f(\linA)}$ is given by
 \subparagraph{}
 For example,
 let $f(\lambda) := e^{-\lambda}$,
-then the operator $\exp(A) := \linS(P,f)$ proves to be self-adjoint.
+then the operator $\exp(A) := \linS(P,f)$ is self-adjoint.
 If $f(\lambda) := e^{i \lambda}$, however,
 then $\exp(iA)$ constitutes an unitary operator in $\hilH$.
 Further operators like $\sqrt{\linA}$, $\sin(\linA)$, $\cos(\linA)$,
@@ -734,7 +734,7 @@ It should be emphasized that the spectral operators
 $\exp(iA)$, $\sin(\linA)$, $\cos(\linA)$ are everywhere defined in $\hilH$.
 
 \subparagraph{}
-To the end,
+Finally,
 let $\linA$ be a spectrally decomposible operator and $\zeta \xeof \rho(\linA)$.
 Then the inverse operator $R(\linA,\zeta) := (\linA-\zeta)^{-1}$ exists and we
 obtain with $r_{\zeta}(\lambda) := (\lambda-\zeta)^{-1}$
@@ -770,7 +770,7 @@ where
 %------------------------------------------------------------------------------%
 As already mentioned in the introductory section of this text,
 the spectral theorem for unbounded self-adjoint operators
-may be quoted as follows:
+may be stated as follows:
 
 \begin{theorem}\label{SPECTRAL_THEOREM}
 If a linear operator $\linA$ acting in a complex Hilbert space
@@ -837,7 +837,7 @@ that is, \eqref{ST_2} must be valid.
 \paragraph{}
 So we have to show that the representation formula \eqref{REP_1}
 holds for some spectral measure $P$.
-Remember the integral representation of a Herglotz function
+Recall the integral representation of a Herglotz function
 and the Stieltjes inversion formula \eqref{INVERSION_FORMULA},
 quoting that there is a Borel measure $\mu$ such that
 \begin{equation}\label{INVERSION_FORMULA_2}

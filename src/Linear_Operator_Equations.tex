@@ -84,7 +84,7 @@ so the operator under consideration appears as a mapping
 \[
 \linA \: \domain{\linA} \xsubset \banX \xto \banY
 \]
-fulfilling the linearity properties
+satisfying the linearity properties
 \[
 (L) \;
 \begin{cases}[1.3]
@@ -141,7 +141,7 @@ $\norm{A_{ext}} \eq \norm{A}$.
 \paragraph{}
 A linear operator $\compA \: \banX \xto \banY$ between Banach spaces
 $\banX,\,\banY$ is called \textit{compact},
-if the image of each bounded set under $\compA$ is relative compact,
+if the image of every bounded set under $\compA$ is relatively compact,
 or equivalently,
 if $\{x_n\}_{n \in \N}$ is a bounded sequence in $\banX$,
 then the sequence $\{\compA \, x_n\}_{n \in \N}$ in $\banY$
@@ -154,7 +154,7 @@ if at least one of the spaces $\banX$ and $\banY$ is finite-dimensional.
 In case of $\banY \eq \banX$,
 the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
 iff $\banX$ is finite-dimensional.
-Compact operator own a couple of useful properties:
+Compact operators have some useful properties:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
@@ -168,9 +168,9 @@ if one of them is so;
 \item[(c)]
 the first and second property together imply that
 the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
-is a \textit{closed} ideal within the Banach algebra $\BO{\banX} $
+is a \textit{closed} ideal in the Banach algebra $\BO{\banX} $
 of bounded linear operators $\linA \: \banX \xto \banX$,
-hence it is complete and forms a Banach algebra in its own right;
+hence it is complete and forms a Banach algebra;
 
 \item[(d)]
 finite linear combinations of compact linear operators are compact, too;
@@ -190,18 +190,18 @@ Suppose that $(\linFR_n)$ is a sequence of finite-rank operators
 converging to the operator $\linA$ {\wrt} the norm of $\BO{\banX,\banY}$.
 Then $\linA$ is compact
 and the set $\CO{\banX,\banY}$ of compact linear operators
-proves to be a subset of the closure of the set $\FR{\banX,\banY}$
+is a subset of the closure of the set $\FR{\banX,\banY}$
 of finite-rank operators,
 {\ie}
 $\CO{\banX,\banY} \xsubset \overline{\FR{\banX,\banY}}$.
 
 \subparagraph{}
-Reversely,
-in the setting of Hilbert spaces 
+Conversely,
+in the context of Hilbert spaces 
 each compact linear operator $\compA$ appears in this way,
 that is,
 $\compA$ is the norm-limit of a sequence of finite-rank operators
-(but this is not necessarily true in the general setting of Banach spaces).
+(but this is not necessarily true in the general context of Banach spaces).
 
 \paragraph{}
 We finally want to introduce a third class of Banach space operators,
@@ -221,8 +221,8 @@ This property especially implies that
 the kernel $\kernel{\linA}$ of $\linA$ forms a closed set in $\banX$.
 
 \subparagraph{} %- sequentially closed operators
-It is a matter of fact
-that an operator $\linA$ is closed \iff it is \textit{sequentially closed},
+In fact,
+an operator $\linA$ is closed \iff it is \textit{sequentially closed},
 that is,
 $x_n \xto x$ and $\linA x_n \xto y$ implies
 $x \xeof \domain{\linA}$ and $\linA x \eq y$,
@@ -235,16 +235,16 @@ for short
 \quad \Longrightarrow \quad
 x \xeof \domain{\linA} \, \and \, \linA x \eq y.
 \]
-This can easily proved by the fact
+This can easily proved observing
 that a subset of a normed linear space is closed
 \iff it is sequentially closed.
-Checking the sequentially closeness is the usual method
+Checking sequential closedness is the usual method
 to verify that a given linear operator is graph-closed.
 But notice that the equivalence of these both notations is in general not valid,
 if $\banX$ and $\banY$ are non-metrizable topological linear spaces.
 
 \subparagraph{} %- graph norm
-It is often helpful to make the domain of definition $\domain{\linA}$
+It is often useful to make the domain of definition $\domain{\linA}$
 of a linear operator $\linA$ into a normed linear space by its own.
 This can be done by introducing the so-called \textit{graph norm}
 \[
@@ -257,12 +257,12 @@ forms a normed linear space,
 which constitutes a Banach space \iff 
 $\linA$ is sequentially closed.
 This equivalence provides a further method
-to verify closeness of a given linear operator.
+to verify closedness of a given linear operator.
 
-\paragraph{} %- closeness of operators based on Schauder estimates
+\paragraph{} %- closedness of operators based on Schauder estimates
 The following theorem
 uses the possible validity of an abstract \textit{Schauder} \textit{estimate}
-to ensure sequentially closenss:
+to ensure sequential closedness:
 
 \begin{theorem}\label{BROWDER_THEOREM}
 Let $\linA_0 \: \banX \xto \banY$ be a continuous linear operator,
@@ -274,7 +274,7 @@ If the estimate
 c \cdot
 \{ \,\norm{\iota x}_{\banY} + \norm{\linA_0 \, x}_{\banY} \, \}
 \end{equation}
-is fulfilled for some $c {\,>\,} 0$ and all $x \xeof \banX$,
+is satisfied for some $c {\,>\,} 0$ and all $x \xeof \banX$,
 then the linear operator $\linA$ acting in $\banY$ with
 $\domain{\linA} := \iota(\banX)$ and
 $\linA\, \iota x := \linA_0 \, x$ for $x \xeof \banX$ is closed.
@@ -282,12 +282,12 @@ $\linA\, \iota x := \linA_0 \, x$ for $x \xeof \banX$ is closed.
 
 \paragraph{}
 Let us emphasize that in general 
-the concepts of closeness and continuity of a linear operator $\linA$
+the concepts of closedness and continuity of a linear operator $\linA$
 are not comparable.
 However,
 if $\banX$ and $\banY$ are Banach or Hilbert spaces
 and $\domain{\linA}$ is a \textit{closed} set in $\banX$,
-then closeness of $\linA$ is an easy consequence of continuity of $\linA$.
+then closedness of $\linA$ is an easy consequence of continuity of $\linA$.
 This is especially true in the following situation:
 if $\linA$ is densely defined and continuous,
 then $\linA$ can be extended to a continuous linear operator
@@ -299,9 +299,9 @@ fit in a natural way
 into the class of densely defined and closed linear operators.
 
 \subparagraph{} %-- the closed graph theorem
-Reversely,
-the \textit{closed graph theorem} claims that if $\domain{\linA}$ is closed,
-then closeness implies continuity,
+Conversely,
+the \textit{closed graph theorem} states that if $\domain{\linA}$ is closed,
+then closedness implies continuity,
 so both concepts are equivalent to each other
 under this restrictive condition.
 
@@ -310,7 +310,7 @@ The following application of the closed graph theorem is of outstanding meaning:
 if a linear operator $\linA$ is closed and bijective,
 then its inverse $\linA^{-1}$ is also linear and closed,
 and since the domain of definition $\domain{\linA^{-1}}$
-is the entire space $\banY$,
+is the whole space $\banY$,
 the closed graph theorem implies that $\linA^{-1} \: \banY \xto \banX$
 is continuous and bounded,
 respectively.

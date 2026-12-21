@@ -77,8 +77,7 @@ This text consists of a series of articles
 on the mathematical area of {functional analysis}
 and of a final one concerning with the applications of the abstract theory
 to linear partial differential equations,
-which arise as models for problems
-in mathematical physics and engineering science.
+which arise as models for problems in mathematical physics and engineering.
 
 \subparagraph{}
 Functional analysis was mainly developed
@@ -113,22 +112,16 @@ In fact,
 functional analysis can be seen as the synthesis of the both first subjects,
 especially {\wrt} infinite-dimensional linear spaces.
 Further preliminaries
-will be introduced as soon as there is the need to take usage of them.
+will be introduced as soon as there is the need to take use of them.
 
 \subparagraph{}
-It is not the intention of this text to give the proofs of the quoted theorems,
+It is not the intention of this text to give the proofs of the presented theorems,
 except in the case where these are elementary.
 Instead,
 the main purpose is a transparent and overall presentation of the topics,
 especially for readers,
 which have learned functional analysis in the past
-and want to have a refresh of the main results again.
-
-%\paragraph{} %- honoration to Prof. Dr. Werner
-%I wrote the treatise in honour of Prof.\;Dr.\;P.\;Werner (1932-2018),
-%who conveyed my fascination of these beautiful mathematical topics
-%by his lessons hold in 1984 and 1985 at
-%Mathematical Institute A of University Stuttgart.
+and now want to obtain an update of the main results again.
 
 %------------------------------------------------------------------------------%
 %                              TABLE OF CONTENTS                               %
@@ -512,7 +505,7 @@ $B_r(x) \eqdef \{y \xeof \metrS: \d(x,y) < r\}$
 with center $x \xeof \metrS$ and radius $r > 0$.
 }
 such that the metric topology associated with $\d$
-resembles the given topology $\topT_{\,\vecV}$.
+coincides with the given topology $\topT_{\,\vecV}$.
 
 \item[2.]
 A sequence $\{x_n\}_{n \in \N}$ with values
@@ -522,9 +515,9 @@ there is an integer $N_{\U}$
 such that $x_n - x_m \in \U$ for all $m,n > N_{\U}$.
 Then $\vecV$ is called \textit{sequentially complete},
 if every Cauchy sequence converges to a unique element $x \xeof \vecV$.
-In the setting of metric spaces,
+In the context of metric spaces,
 however,
-the definition of Cauchy sequence may be simplified by means of the metric:
+the definition of Cauchy sequence may be simplified using the metric:
 $\{x_n\}_{n \in \N}$ is Cauchy,
 if for each $\epsilon > 0$ there is an integer $N_{\epsilon}$ 
 such that
@@ -536,12 +529,12 @@ is the open ball with radius $\epsilon$ and center $\0 \xeof \vecV$.
 \subparagraph{}
 For a topological linear space being metrizable and sequentially complete
 at the same time,
-both concepts of completeness are compatible to each other,
+both concepts of completeness are consistent to each other,
 that is,
 such a space is complete as a metric space
 \iff
 it is sequentially complete as a topological linear space.
-This equivalence is founded by the fact
+This equivalence is based on the fact
 that a metric space fulfills the \textit{first countability axiom}.
 
 \paragraph{} %- continuous embeddings
@@ -661,7 +654,7 @@ whose infinite sum converges.
 \section{Normed Linear Spaces}
 %------------------------------------------------------------------------------%
 Based on the preceded results,
-a normed linear space is nothing but a pre-{\FRECHET} space,
+a normed linear space is simply a pre-{\FRECHET} space,
 whose family of separating seminorms consists of only one element
 $\norm{\,\cdot\,} \eqdef \abs{\,\cdot\,} _0$,
 which of course must be a separating one,
@@ -675,7 +668,7 @@ in a direct way,
 and locally convex spaces.
 Following this approach,
 a \textit{normed space} $\banX$ is a $\F$-linear space
-that differs from other abstract linear spaces
+that distinguishes from other abstract linear spaces
 by the presence of a particular mapping $\norm{\,\cdot\,}: \banX \xto \R$,
 denoted the \textit{norm} on $\banX$,
 which fulfills for all $x,y \xeof \banX$ and $\lambda \xeof \F$
@@ -718,7 +711,7 @@ both definitions lead to the same collection of open subsets in $\banX$,
 so $\topT \eqdef \topT_{\norm{\cdot}} \eq \topT_d$,
 which justifies to speak of \textit{the} topology of a normed linear space.
 Clearly,
-equivalent norms on $\banX$ own one and the same topology.
+equivalent norms on $\banX$ have one and the same topology.
 For example,
 if $\banX$ is a finite-dimensional linear space,
 then all norms on $\banX$ are equivalent and each of them
@@ -733,7 +726,7 @@ and $U \subsetneq \banX$ is a proper closed subspace,
 then for every $0 < \alpha < 1$ there is a unit vector $v \xeof \banX$
 such that $\norm{v{-}u} \geq \alpha$ for all $u \xeof U$.
 This is a useful tool,
-which can help to prove a couple of other theorems in functional analysis.
+which can help to prove some other theorems in functional analysis.
 
 \subparagraph{} %- norm-isomorphisms
 if $\banX$ and $\banY$ are normed linear spaces
@@ -844,16 +837,16 @@ such that $\norm{x-x_n} \xto 0$ for $n \xto \infty$.
 Each complete normed linear space is denoted a \textit{Banach space}.
 Like in the non-complete case,
 a Banach space $\banX$ with norm $\norm{\,\cdot\,}$
-is nothing but a {\FRECHET} space,
+is precisely a {\FRECHET} space,
 whose separating family of seminorms contains only this norm.
 
 A complex (real) \textit{Hilbert space} differs
 from an arbitrary Banach space by the presence of an \textit{inner product},
-which is nothing but a symmetric and positive sesquilinear (bilinear) form
+which is simply a symmetric and positive sesquilinear (bilinear) form
 on such a space.
 This form defines the norm and the metric topology of the Hilbert space,
 but also determines the inner geometry to be close
-to that of an Euclidean space.
+to that of a Euclidean space.
 
 \subparagraph{} %-- inner geometry of Hilbert spaces
 Let us make these assertions more precise.
@@ -907,7 +900,7 @@ or shortly \textit{Hilbertian},
 if it is complete {\wrt} the norm defined by \eqref{I_DERIVED_NORM}.
 
 \subparagraph{} %- parallelogram equation and polarization formula
-The pleasant geometric properties of inner product spaces
+The useful geometric properties of inner product spaces
 may be attributed to the validness of the \textit{parallelogram equation}
 \begin{equation}\label{I_PARALLELOGRAM_EQUATION}
 2 \norm{x}^2 + 2 \norm{y}^2 \= \norm{x+y}^2 + \norm{x-y}^2
@@ -942,7 +935,7 @@ the polarization formula simplifies to
 \paragraph{} %- properties of Hilbert spaces
 In the following we want to point out
 that Hilbert spaces differ from general Banach spaces
-by a couple of desirable properties:
+by some desirable properties:
 
 \begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.] \textit{Orthogonality}.
@@ -976,13 +969,13 @@ $\pi \circ \pi \eq \pi$ and
 $\scalar{\pi x}{y} \eq \scalar{x}{\pi y}$ for all $x,y \xeof \hilH$.
 
 \item[3.] \textit{Decomposition Theorem}.
-Using the notation of orthogonal space $\setA^{\bot}$,
+Using the notion of orthogonal space $\setA^{\bot}$,
 the projection of an element $x$ onto $\setA$ is characterized as follows:
 $x_0 \eq \pi_{\setA} x$ iff $x-x_0 \xeof \setA^{\bot}$.
 Hence each $x \xeof \hilH$ can be uniquely represented by the formula
 $x \eq x_0 + x^{\bot}$,
 where $x_0 \xeof \setA$ and $x^{\bot} \xeof \setA^{\bot}$,
-so the entire space $\hilH$ is isometrically isomorphic
+so the whole space $\hilH$ is isometrically isomorphic
 to the direct sum $\setA \, \oplus \, \setA^{\bot}$
 of the closed subspaces $\setA$ and $\setA^{\bot}$.
 This fact is known as \textit{decomposition theorem} in Hilbert spaces.
@@ -1010,7 +1003,7 @@ can be expressed by the formula
 \pi_{[\orthO]} \, x \= \sum_{i=1}^n \, \scalar{x}{e_i} \, e_i.
 \]
 However,
-if $\orthO$ consists of arbitrarily many elements,
+if $\orthO$ consists of infinitely many elements,
 the inequality $\scalar{x}{e_{\alpha}} \neq 0$ can only be valid
 for at most countable many elements $e_{\alpha} \xeof \orthO$,
 which in conclusion enables to add the coefficients $\scalar{x}{e_{\alpha}}$
@@ -1059,24 +1052,24 @@ $\sum_{e_{\alpha} \in \,\orthO} \;
 It is also natural to ask for the existence of orthonormal bases.
 First of all,
 the collection of all orthonormal systems in a Hilbert space $\hilH$
-forms a partial ordered set,
+forms a partially ordered set,
 and under the assumption that \textsc{Zorn}{'s lemma}\,\footnote{\,
-\,The \textit{axiom of choice} claims that
+\,The \textit{axiom of choice} states that
 if $\cal{F}$ is a disjoint family $F_{\alpha}$ ($\alpha \in \J$)
 of non-empty sets,
 then there is a set $A$ that shares exactly one element
 with each other set $F_{\alpha} \in \cal{F}$.}
 is valid,
 it contains a \textit{maximal} element $\orthO$
-that cannot be increased,
+that cannot be enlarged,
 hence each Hilbert space $\hilH \neq \{\0\}$ has an orthonormal basis.
 
 \subparagraph{} %- Hilbert space dimension
 Furthermore,
 if $\orthO_1$ and $\orthO_2$ are orthonormal bases in $\hilH$,
 then there is a bijective mapping between them,
-thus they own identical cardinal numbers.
-This legitimates us to introduce the notation
+thus they have the same cardinality.
+This allows us to introduce the notation
 of \textit{Hilbert space dimension} $\abs{\hilH} $
 being the cardinal number of any orthonormal basis in $\hilH$.
 
@@ -1084,8 +1077,8 @@ being the cardinal number of any orthonormal basis in $\hilH$.
 The space $\hilH$ is separable \iff $\abs{ \hilH} \leq \abs{\N} $.
 Indeed,
 each orthonormal basis in $\hilH$ forms an at most countable set in this case,
-and $\hilH$ proves to be norm-isomorphic to the Hilbert space $\ell^2$
-of square summarizable sequences $f\:\N \xto \F$.
+and $\hilH$ is norm-isomorphic to the Hilbert space $\ell^2$
+of square-summable sequences $f\:\N \xto \F$.
 \end{itemize}
 
 \section{Spaces of Scalar-Valued Functions and Measures}
@@ -1192,20 +1185,19 @@ the condition $\sum_{k=1}^n \abs{f(x_k)-f(x_{k-1})} < \delta$ is valid.
 Every absolutely continuous function is of bounded variation.
 The etenge $AC[a,b]$ of absolutely continuous functions on $[a,b]$
 endowed with the norm $\norm{\,\cdot\,}_{BV}$
-forms a closed linear subspace of $BV[a,b]$ and hence 
-is a Banach space in its own right. 
+forms a closed linear subspace of $BV[a,b]$ and hence is a Banach space. 
 \end{itemize}
 
 \paragraph{} %- spaces of functions defined on a domain G
 Let us continue with the consideration of function spaces,
 where the underling set $\G$ is a \textit{domain} in $\Rd$,
 that is,
-an open and connected set in an Euclidean space $\Rd$,
+an open and connected set in a Euclidean space $\Rd$,
 which may be bounded, unbounded or even the space $\Rd$ itself.
 
 \subparagraph{} %- multi-indices
 We will also work in the sequel with \textit{multi-indices},
-which are nothing but $d$-tuples
+which are simply $d$-tuples
 $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
 with values $\alpha_i \xeof \N_0$
 and modulus $\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d$.
@@ -1241,7 +1233,7 @@ It has been shown
 that the spaces $C^k(\clG)$ are not very convenient
 for the investigation of partial differential equations,
 but the so-called \textit{{\HOELDER} spaces} $C^{k,\gamma}(\clG)$ are so.
-Preliminary,
+As a preliminary step,
 a function $f\:\G \xto \F$ is called \textit{{\HOELDER}-continuous}
 {\wrt} the parameter $\gamma \xeof (0,1]$,
 if its \textit{{\HOELDER}-norm} is finite,
@@ -1282,14 +1274,14 @@ C(\clG).
 
 \item[7.] \textit{Spaces of smooth functions}.\\
 Next we consider three function spaces
-consisting of indefinitely differentiable functions $f\:\G \xto \F$
+consisting of infinitely differentiable functions $f\:\G \xto \F$
 that frequently occure in applied analysis
 and constitute {\FRECHET} spaces respectively
 complete locally convex linear spaces.
 
 \begin{itemize}[leftmargin=17pt]
 \item[(a)]
-The space $\SF$ of functions $f\:\G \xto \F$ being indefinitely differentiable.
+The space $\SF$ of functions $f\:\G \xto \F$ being infinitely differentiable.
 Unfortunately,
 there is no norm that makes $\SF$ into a complete normed space,
 but after all it is possible to define a countable family $\famF$
@@ -1334,7 +1326,7 @@ making $\TF$ into a {\FRECHET} space nor is $\TF$ completely metrizable.
 But it is still possible to define a locally convex topology $\topT$ on $\TF$
 such that $\TF$ is complete in the sense of a topological linear space.
 Instead of saying how the open sets of this topology $\topT$ look like,
-let us define $\topT$ by means of a suitable notion of convergence,
+let us define $\topT$ using a suitable notion of convergence,
 known as $\D$-convergence in $\TF$:\,
 a sequence $(\phi_n)$ in $\TF$ is convergent to $\phi \xeof \TF$,
 if there is a compact set $\compK \subset \G$
@@ -1429,7 +1421,7 @@ The \textit{Lebesgue norm} in $\Lp$ is given by
 \big( \int_{\,\G} \abs{f} ^p \, d\mu \,\big) \, ^{\frac{1}{p}}.
 \]
 Finally,
-the \textsc{Fischer-Riesz} \textit{theorem} claims
+the \textsc{Fischer-Riesz} \textit{theorem} states
 that the spaces $\Lp$ are complete {\wrt} the Lebesgue norm.
 It turns out that $\Lp$ is separable \iff $1 \leq p < \infty$.
 
@@ -1506,7 +1498,7 @@ briefly written
 \]
 Sobolev spaces are of course linear spaces,
 and especially for $k \eq 0$
-the spaces $W^{0,p}(\G)$ are nothing but the Lebesgue spaces $\Lp$ themselves.
+the spaces $W^{0,p}(\G)$ are precisely the Lebesgue spaces $\Lp$ themselves.
 
 \subparagraph{} %- Sobolev norms
 For functions $f \xeof \SobW$ let the mapping $f \mapsto \abs{f} _{k,p}$
@@ -1522,7 +1514,7 @@ It fulfills all the properties of a norm,
 thus the space $\SobW$ is actually a normed space,
 and the mapping defined by \eqref{I_SOBOLEV_NORM}
 is usually denoted a \textit{Sobolev norm}.
-With respect to the question of completeness,
+Regarding completeness,
 it is not hard to show that
 the spaces $\SobW$ are complete
 and therefore constitute Banach spaces as well.
@@ -1557,7 +1549,7 @@ Sobolev spaces are reflexive for $1 < p < \infty$,
 but not for $p \eq 1$.
 
 \paragraph{} %- Meyers-Serrin theorem
-The \textsc{Meyers-Serrin} \textit{theorem} claims
+The \textsc{Meyers-Serrin} \textit{theorem} states
 $\cal{W}^{k,p}(\G) \cong \SobW$ in the sense of Banach space isomorphisms.
 Moreover,
 the notions of strong and weak derivative are equivalent
@@ -1628,7 +1620,7 @@ Each space $H^k(\G)$ can be endowed with the inner product
 \]
 and with norm
 $\abs{f} _k \eq \scalar{f}{f}^{1/2}$ for $f \xeof H^k(\G)$,
-so $H^k(\G)$ forms a Hilbert space in its own right.
+so $H^k(\G)$ actually forms a Hilbert space.
 
 \item[(c)] The space $\TF$ of test functions can surely be endowed
 with the norms $\abs{\cdot} _{k,p}$,
@@ -1777,8 +1769,8 @@ is to present some fundamental facts on linear operators
 acting between Banach spaces.
 Furthermore,
 we want to introduce various classes of linear operators
-by means of the validness of certain topological properties,
-which to the end lead to the concept of
+using the validness of certain topological properties,
+which finally lead to the concept of
 \textit{continuous},
 \textit{compact},
 \textit{closed} and
@@ -1806,7 +1798,7 @@ whereas $\banY$ is said to be the \textit{range space} of $\linA$.
 
 \subparagraph{} %- choices of the domain space
 The domain of definition $\domain{\linA}$ may of course
-coincide with the entire space $\banX$,
+coincide with the whole space $\banX$,
 but it is often sufficient to require that 
 $\domain{\linA}$ lies dense in $\banX$,
 so each $x \xeof \banX$ can be approximated
@@ -1842,16 +1834,16 @@ the operator $\lambda \linA$ is well-defined by
 $\domain{\lambda \linA} := \domain{\linA}$ and
 $(\lambda \linA) x := \lambda (\linA x)$
 for $x \xeof \domain{\lambda \linA}$
-and is called a \textit{dilatation} in $\banX$.
+and is called a \textit{scalar multiple} in $\banX$.
 
 \subparagraph{} %- extensions of linear operators
 If the domain of definition is a proper subset of the domain space,
 the concept of \textit{extension} is meaningful.
 Let $\linA_1$ and $\linA_2$ be linear operators
-with domain of definitions $\domain{\linA_1} \xsubset \banX$
+with domains of definition $\domain{\linA_1} \xsubset \banX$
 and $\domain{\linA_2} \xsubset \banX$,
 respectively.
-We introduce the partial ordered relation
+We introduce the partially ordered relation
 \[
 \linA_1 \prec \linA_2
 : \Longleftrightarrow 
@@ -1896,7 +1888,7 @@ $\range{\linA} \oplus \cokernel{\linA} \eq \banY$.
 A first classification of linear operators
 between a domain space $\banX$ and a range space\,$\banY$
 can be performed by checking certain properties,
-which are defined by means of the norm topologies in these spaces.
+which are defined using the norm topologies in these spaces.
 This ultimately leads to the concepts of \textit{continuous}, \textit{compact},
 \textit{closed} and \textit{closable} operators.
 
@@ -1922,7 +1914,7 @@ and\,$\banY$ is said to be \textit{norm-bounded} or simply \textit{bounded},
 if there is $c \geq 0$
 such that $\norm{\linA x} \leq c \cdot \norm{x}$
 for each $x \xeof \domain{\linA}$.
-It is easy to check that $\linA$ is continuous iff $\linA$ is bounded,
+It is readily verified that $\linA$ is continuous iff $\linA$ is bounded,
 hence these concepts are equivalent.
 In this case the \textit{operator norm} of $\linA$ is well-defined according to
 \begin{equation}\label{OPERATOR_NORM}
@@ -1934,11 +1926,11 @@ If a linear operator $\linA$ is continuous and
 $\domain{\linA}$ is a dense subset of the domain space $\banX$,
 then $\linA$ can uniquely be extended to a linear mapping
 defined on the closure $\overline{\domain{\linA}} \eq \banX$,
-which proves to be continuous as well.
+which is continuous as well.
 This is the assertion of the \textit{B.L.T.\,theorem}
-(written out the \textit{bounded linear transformation theorem},
+(short for the \textit{bounded linear transformation theorem},
 see \cite{II_RS1}, page 6).
-It is founded by the fact that
+Due to the fact that
 any continuous linear operator $\linA$ is even \textit{uniformly} continuous,
 that is,
 for each $\epsilon > 0$ there exists $\delta > 0$,
@@ -1949,7 +1941,7 @@ such that
 \norm{\linA x - \linA y}_{\banY} < \epsilon
 \]
 for $x,y \xeof \domain{\linA}$,
-hence $\delta$ can be chosen independently of $x,y$.
+the value $\delta$ can be chosen independently of $x,y$.
 Thus we may basically assume
 that if $\linA$ is continuous,
 then $\domain{\linA} \eq \banX$ by applying this canonical extension,
@@ -1966,7 +1958,7 @@ and furnished with the norm given by \eqref{OPERATOR_NORM}
 it is even a normed linear space.
 This space is complete,
 if $\banY$ is so,
-and in this case $\BO{\banX,\banY}$ forms a Banach space in its own right.
+and in this case $\BO{\banX,\banY}$ forms a Banach space.
 
 \subparagraph{} %- the operator algebra B(X)
 If $\banY \eq \banX$,
@@ -1978,7 +1970,7 @@ and has the property
 \norm{\linA_1 \circ \linA_2} \, \leq \, \norm{\linA_1} \cdot \norm{\linA_2}.
 \]
 It is called the \textit{operator algebra} associated with $\banX$
-and actually forms a Banach algebra if\,$\banY$ is complete.
+and actually forms a Banach algebra if $\banX$ is complete.
 
 \paragraph{} %- main theorem on continuous linear operators
 Let us collect the obtained results 
@@ -1987,7 +1979,7 @@ where $\banX$ and\,$\banY$ are assumed to be normed linear spaces:
 
 \begin{theorem}\label{CONTINUITY_THEOREM}
 For $\linA \: \banX \xto \banY$ being a linear operator,
-the subsequent assertions are equivalent to each other:
+the following assertions are equivalent to each other:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $\linA$ is continuous;
@@ -2002,7 +1994,7 @@ the subsequent assertions are equivalent to each other:
 %------------------------------------------------------------------------------%
 A linear operator $\compA \: \banX \xto \banY$ between Banach spaces
 $\banX,\,\banY$ is called \textit{compact},
-if the image of each bounded set under $\compA$ is relative compact,
+if the image of every bounded set under $\compA$ is relatively compact,
 or equivalently,
 if $\{x_n\}_{n \in \N}$ is a bounded sequence in $\banX$,
 then the sequence $\{\compA \, x_n\}_{n \in \N}$ in $\banY$
@@ -2017,7 +2009,7 @@ the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
 iff $\banX$ is finite-dimensional.
 
 \paragraph{} %- properties of compact operators
-Compact operator own a couple of useful properties:
+Compact operators have some useful properties:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
@@ -2032,7 +2024,7 @@ if one of them is so;
 the first and second property together imply that
 the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
 is a \textit{closed} ideal in the operator algebra $\BO{\banX} $,
-hence it is complete and forms a Banach algebra in its own right;
+hence it is complete and forms a Banach algebra;
 
 \item[(d)]
 finite linear combinations of compact linear operators are compact, too;
@@ -2052,18 +2044,18 @@ Suppose that $(\linFR_n)$ is a sequence of finite-rank operators
 converging to the operator $\linA$ {\wrt} the norm of $\BO{\banX,\banY}$.
 Then $\linA$ is compact
 and the set $\CO{\banX,\banY}$ of compact linear operators
-proves to be a subset of the closure of the set $\FR{\banX,\banY}$
+is a subset of the closure of the set $\FR{\banX,\banY}$
 of finite-rank operators,
 {\ie}
 $\CO{\banX,\banY} \xsubset \overline{\FR{\banX,\banY}}$.
 
 \subparagraph{}
-Reversely,
-in the setting of Hilbert spaces 
+Conversely,
+in the context of Hilbert spaces 
 each compact linear operator $\compA$ appears in this way,
 that is,
 $\compA$ is the norm-limit of a sequence of finite-rank operators
-(but this is not necessarily true in the general setting of Banach spaces).
+(but this is not necessarily true in the general context of Banach spaces).
 
 \paragraph{} %- Hilbert Schmidt operators
 Let $\basB \eq \{e_1,e_2,\ldots\}$ be any orthonormal basis
@@ -2087,7 +2079,7 @@ owns the properties of a norm.
 \subparagraph{}
 The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$,
 endowed with the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
-and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space in its own right.
+and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space.
 Since {Hilbert-Schmidt} operators are compact,
 $\HS{\hilH}$ constitutes a two-sided ideal
 in the spaces  $\CO{\hilH}$ and $\BO{\hilH}$.
@@ -2107,8 +2099,8 @@ This property especially implies that
 the kernel $\kernel{\linA}$ of $\linA$ forms a closed set in $\banX$.
 
 \subparagraph{} %- sequentially closed operators
-It is a matter of fact
-that an operator $\linA$ is closed \iff it is \textit{sequentially closed},
+It fact,
+an operator $\linA$ is closed \iff it is \textit{sequentially closed},
 that is,
 $x_n \xto x$ and $\linA x_n \xto y$ implies
 $x \xeof \domain{\linA}$ and $\linA x \eq y$,
@@ -2121,10 +2113,10 @@ for short
 \quad \Longrightarrow \quad
 x \xeof \domain{\linA} \, \and \, \linA x \eq y.
 \]
-This can easily proved by the fact
+This can easily proved observing
 that a subset of a normed linear space is closed
 \iff it is sequentially closed.
-Checking the sequentially closeness is the usual method
+Checking sequential closedness is the usual method
 to verify that a given linear operator is graph-closed.
 But notice that the equivalence of these both notations is in general not valid,
 if $\banX$ and $\banY$ are non-metrizable topological linear spaces.
@@ -2143,12 +2135,12 @@ forms a normed linear space,
 which constitutes a Banach space \iff 
 $\linA$ is sequentially closed.
 This equivalence provides a further method
-to verify closeness of a given linear operator.
+to verify closedness of a given linear operator.
 
-\paragraph{} %- closeness of operators based on Schauder estimates
+\paragraph{} %- closedness of operators based on Schauder estimates
 The following theorem
 uses the possible validity of an abstract \textit{Schauder} \textit{estimate}
-to ensure sequentially closenss:
+to ensure sequential closedness:
 
 \begin{theorem}\label{BROWDER_THEOREM}
 Let $\linA_0 \: \banX \xto \banY$ be a continuous linear operator,
@@ -2189,7 +2181,7 @@ then there is a \textit{minimal closed extension} $\linA_c$ of $\linA$,
 called the \textit{closure} of $\linA$.
 This mapping $\linA_c$ is given by the fact
 that each other closed extension of $\linA$ extends $\linA_c$,
-and $\linA_c$ is nothing but the intersection
+and $\linA_c$ is simply the intersection
 of all closed extensions of $\linA$.
 Clearly,
 each closed operator is closable,
@@ -2233,7 +2225,7 @@ which implies $y=\0$.
 
 \subparagraph{}
 On the other hand,
-let $\linA$ own the following property:
+let $\linA$ have the following property:
 $x_n \xto \0$ with $x_n \xeof \domain{\linA}$
 and $\linA x_n \xto y$ implies $y=\0$.
 We introduce the subspace $D$ consisting of all
@@ -2283,12 +2275,12 @@ $x \xeof D$ and $\overline{\linA} x \eq y$.
 \section{The Closed Graph Theorem}
 %------------------------------------------------------------------------------%
 Let us emphasize that in general 
-the concepts of closeness and continuity of a linear operator $\linA$
+the concepts of closedness and continuity of a linear operator $\linA$
 are not comparable.
 However,
 if $\banX$ and $\banY$ are Banach or Hilbert spaces
 and $\domain{\linA}$ is a \textit{closed} set in $\banX$,
-then closeness of $\linA$ is an easy consequence of continuity of $\linA$.
+then closedness of $\linA$ is an easy consequence of continuity of $\linA$.
 This is especially true in the following situation:
 if $\linA$ is densely defined and continuous,
 then $\linA$ can be extended to a continuous linear operator
@@ -2300,9 +2292,9 @@ fit in a natural way
 into the class of densely defined and closed linear operators.
 
 \subparagraph{} %-- the closed graph theorem
-Reversely,
-the \textit{closed graph theorem} claims that if $\domain{\linA}$ is closed,
-then closeness implies continuity,
+Conversely,
+the \textit{closed graph theorem} states that if $\domain{\linA}$ is closed,
+then closedness implies continuity,
 so both concepts are equivalent to each other
 under this restrictive condition.
 
@@ -2311,7 +2303,7 @@ The following application of the closed graph theorem is of outstanding meaning:
 if a linear operator $\linA$ is closed and bijective,
 then its inverse $\linA^{-1}$ is also linear and closed,
 and since the domain of definition $\domain{\linA^{-1}}$
-is the entire space $\banY$,
+is the whole space $\banY$,
 the closed graph theorem implies that $\linA^{-1} \: \banY \xto \banX$
 is continuous and bounded,
 respectively.
@@ -2368,7 +2360,7 @@ Springer, 1980.
 %------------------------------------------------------------------------------%
 It is often useful to combine the study of a topological or normed linear space
 $\banX$ with that of its \textit{dual space} $\banX^*$,
-which is nothing but the set of continuous and $\F$-valued linear mappings
+which is precisely the set of continuous and $\F$-valued linear mappings
 endowed with a linear-algebraic structure.
 Dual spaces are sometimes of interest in its own right,
 since they may constitute extensions of the original space $\banX$,
@@ -2401,7 +2393,7 @@ called the \textit{adjoint space} or the \textit{dual space} of $\banX$.
 If the topology on $\banX$ is locally convex,
 then a specific version of the celebrated \textit{Hahn-Banach} \textit{theorem}
 ensures that
-there are non-trivial continuous linear mappings on $\banX$,
+there are nontrivial continuous linear mappings on $\banX$,
 thus we may assume $\banX^* \neq \{\0\}$.
 
 \subparagraph{} %- conjugate linear functionals
@@ -2525,7 +2517,7 @@ then all these spaces prove to be pairwise unisomorphic to each other.
 \subparagraph{} %- Milman-Pettis theorem
 Important examples of reflexive Banach spaces are given
 by the \textit{Milman-Pettis} \textit{theorem},
-which claims that
+which states that
 \textit{each uniformly convex Banach space is reflexive}.
 
 \paragraph{} %- weak* topologies
@@ -2539,7 +2531,7 @@ for each $x \xeof \banX$ the linear functional $\phi_x$ remains continuous.
 The weak*-topology on the adjoint space $\banX^*$ may possibly contain
 fewer open sets than the weak topology and is therefore coarser.
 But $\banX^*$ is at least a Hausdorff space {\wrt} the weak*-topology.
-The main result concerning weak*-topologies in adjoint spaces in the setting
+The main result concerning weak*-topologies in adjoint spaces in the context
 of normed linear spaces is given by the \textit{Alaoglu theorem}:
 
 \begin{theorem1}\label{III_ALAOGLU_BOURBAKI_THEOREM}
@@ -2551,7 +2543,7 @@ $B_1(\0) : = \{ f \in \banX^*: \norm{f} \leq 1 \}$ is compact
 \section{Representation Theorems for Adjoint Spaces}
 %------------------------------------------------------------------------------%
 In this paragraph we describe the adjoint spaces
-for a couple of normed linear spaces $\banX$ arising in applied analysis
+for several normed linear spaces $\banX$ arising in applied analysis
 by quoting a linear homeomorphism $\banX^* \cong \banY$,
 where the representation space $\banY$ has to be chosen in a suitable way.
 Indeed,
@@ -2602,7 +2594,7 @@ is Radon in the sense of a positive measure on $\G$.
 \subparagraph{}
 Notice that $\abs{\mu} $ is always finite.
 The space of complex Radon measures $\MCR{\G}$
-proves to be complete {\wrt} the norm $\norm{\mu} := \abs{\mu} $
+is complete {\wrt} the norm $\norm{\mu} := \abs{\mu} $
 for $\mu \xeof \MCR{\G}$.
 
 \paragraph{} %- Riez-Markov theorem II
@@ -2623,7 +2615,7 @@ so $C_0(\G)^*$ is norm-isomorphic to the Banach space $\MCR{\G}$
 of complex Radon measures.
 
 \item[3.] \textit{The adjoint space of $C[a,b]$.}\\
-Especially in the case $\G \eq [a,b]$ we may quote
+Especially in the case $\G \eq [a,b]$ we may assert
 that \textit{every} continuous linear functional $G$ on $C[a,b]$ arises
 as Riemann-Stieltjes integral
 {\wrt} a certain function $g$ of bounded variation,
@@ -2664,7 +2656,7 @@ Since the inner product is positive definite,
 $\Phi$ turns out to be injective.
 
 \subparagraph{} %- Riesz's representation theorem
-\textit{Riesz}\textit{'s representation theorem} claims
+\textit{Riesz}\textit{'s representation theorem} states
 that the mapping $\Phi$ is actually surjective,
 so there is a canonical correspondence
 between the elements of $\hilH$ and those of $\hilH_a^*$:
@@ -2683,7 +2675,7 @@ there is a unique element $x_{\phi} \xeof \hilH$,
 which fulfills the equation
 $\scalar{x_{\phi}}{y} \eq \phi(y)$ for every $y \xeof \hilH$.
 Moreover,
-the \textsc{Riesz} map gives rise to introduce an inner product
+the \textsc{Riesz} map allows us to introduce an inner product
 on the conjugate space $\hilH_a^*$ by
 \[
 \scalar{\phi}{\psi} \, \eqdef \, \scalar{\Phi^{-1}(\phi)}{\Phi^{-1}(\psi)}
@@ -2780,7 +2772,7 @@ the \textit{Dirac distributions}
 Regarding the {\FRECHET} space $\E(\G)$,
 each element $\disF \xeof \E'(\G) \eqdef \E(\G)^*$ is called
 a \textit{distribution with compact support}.
-This notion is founded by the fact
+This notion is based on the fact
 that for such $\disF$ there is a compact set $K_{\disF} \subset \G$,
 called the \textit{support} of $\disF$
 such that
@@ -2821,7 +2813,7 @@ which in turn gives rise to a Schwartz distribution.
 \end{itemize}
 
 \paragraph{} %- convolutions and tensor products
-The usage of distributions for the solution theory of linear partial
+The use of distributions for the solution theory of linear partial
 differential equations can only be exhausted in full strength
 if the notions of \textit{convolution} and \textit{tensor product}
 between elements of the spaces $\D'(\Rd)$ and $\E'(\Rd)$ has been introduced
@@ -2870,7 +2862,7 @@ the condition is always fulfilled
 if at least one of the distributions $\disF, \disG$
 is compactly supported.
 Notice also that
-convolution on the space $\D'(\Rd)$ is commutative, if exists.
+convolution on the space $\D'(\Rd)$ is commutative.
 
 \subparagraph{}
 Especially the convolution between $\disF \xeof \D'(\G)$
@@ -2886,7 +2878,7 @@ holds,
 provided that the involved convolutions exist.
 
 \item[2.] \textit{Tensor products.}
-Besides the notation of convolution one also requires
+Besides the notion of convolution one also requires
 that of \textit{tensor product} between distributions.
 Tensor products are useful to transform an inital value
 of a distributional differential equation
@@ -2926,7 +2918,7 @@ The concept of {adjoint operator} is helpful to generalize
 the domains of linear partial differential operators and Fourier transformation
 to the very extensive spaces of distributions,
 but one first has to introduce this notion
-in the setting of locally convex spaces.
+in the context of locally convex spaces.
 
 \subparagraph{}
 Let $\banX,\banY$ be locally convex topological linear spaces
@@ -2981,7 +2973,7 @@ or equivalently
 for all $\disF \xeof \D'(\G)$ and $\phi \xeof \D(\G)$.
 
 \subparagraph{}
-This definition is chosen in order to obtain compatibility
+This definition is chosen in order to obtain consistent
 with possible classical derivatives of \textit{regular} distributions.
 In fact,
 if $F_f \xeof \D'(\G)$ is the distribution generated
@@ -2989,7 +2981,7 @@ by a differentiable function $f \:\G \xto \C$,
 then $\PA_{\D} F_f \eq F_{\PA f}$ holds.
 
 \paragraph{} %- compatibility between convolution and tensor product
-The mapping $\disF \mapsto \PA_{\D} \disF$ proves to be continuous
+The mapping $\disF \mapsto \PA_{\D} \disF$ is continuous
 on the Schwartz space $\D'(\G)$.
 We also have the following compatibility rules
 between convolutions and tensor products:
@@ -3054,7 +3046,7 @@ $\scalar{\linA \,x}{y^*} \eq \scalar{x}{x^*}$ for all $x \xeof \banX$,
 which gives rise to define $\linA^* y^* \eqdef x^*$.
 
 \paragraph{} %- properties of the adjoint 
-Adjoint operators enjoy a couple of nice properties:
+Adjoint operators enjoy some nice properties:
 
 \begin{theorem1}\label{III_MAIN_THEOREM_ON_ADJOINT_OPERATORS}
 Let $\linA\:\domain{\linA} \subset \banX \xto \banY$ be densely defined.
@@ -3102,7 +3094,7 @@ $\linA^*\:\banY^* \xto \banX^*$ and the following assertions can be done:
 \begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.]
 If $\linA$ is bijective,
-then $\linA^*$ proves to be continuous and bijective,
+then $\linA^*$ is continuous and bijective,
 too,
 and $(\linA^*)^{-1} \eq (\linA^{-1})^*$ holds.
 
@@ -3130,7 +3122,7 @@ the operator $\linA$ is compact \iff $\linA^*$ is compact.
 \end{itemize}
 
 \paragraph{} %- formally adjoint pairs
-To the end
+Finally,
 we introduce the concept of \textit{adjoint pair} of linear operators.
 The densely defined linear operators
 $\linA\:\domain{\linA} \subset \banX   \xto \banY$ and
@@ -3149,9 +3141,8 @@ $\domain{\linB_r} :=
 \{ x \in \banX: \mbox{there is } y \in \banY \mbox{ such that }
 (\linB f)\,x \eq f(y) \fa f \in \domain{\linB} \}$
 and $\linB_r \, x \eqdef y$.
-The mapping $\linB_r$ acts between the Banach spaces $\banX$ and $\banY$
-and proves to be linear.
-We may reformulate the notation of {formally adjoint pair} by saying that 
+The mapping $\linB_r$ acts from $\banX$ to $\banY$ and is linear.
+We may reformulate the notion of {formally adjoint pair} by saying that 
 $\linA$ and $\linB$ are formally adjoint to one another
 if $\linB_r$ is an extension of $\linA$.
 
@@ -3165,7 +3156,7 @@ so $\linA \prec R \prec \linB_r$ holds.
 \section{Hilbert Adjoints and Normal Operators}
 %------------------------------------------------------------------------------%
 We finally give a more direct definition of the adjoint operator
-in the Hilbert space setting, 
+in the Hilbert space context, 
 that in conclusion leads to the concept of \textit{normal operator}.
 
 \subparagraph{}
@@ -3177,8 +3168,8 @@ antilinear functionals $\phi \:\hilH \xto \C$.
 Then,
 given a linear operator $\linA$ with dense domain $\domain{\linA}$ in $\hilH$,
 the operator $\linA_H^*$,
-often called the \textit{Hilbert adjoint} of $\linA$,
-is nothing but the adjoint $\linA^*$ conjugated by the Riesz map,
+often called the \textit{Hilbert space adjoint} of $\linA$,
+is simply the adjoint $\linA^*$ conjugated by the Riesz map,
 that is,
 \begin{equation}\label{III_ADJOINT_OPERATOR}
 \linA_H^* \, \eqdef \, \tilde{\Phi}^{-1} \circ \linA^* \circ \tilde{\Phi}.
@@ -3196,11 +3187,11 @@ whenever we consider an adjoint operator in a Hilbert space,
 we will write $\linA^*$ instead of $\linA_H^*$,
 so $\linA^*$ has to be understood as an operator acting in $\hilH$.
 
-\paragraph{} %- another definition of the Hilbert adjoint
+\paragraph{} %- another definition of the Hilbert space adjoint
 In the following
 we use a direct approach to define the operator $\linA^*$
 that does not rely on the concept of adjoint operator
-in the Banach space setting.
+in the Banach space context.
 
 \subparagraph{}
 If $\linA$ is linear and densely defined in $\hilH$,
@@ -3209,7 +3200,7 @@ consists of those elements $y \xeof \hilH$,
 for which there is $y^* \xeof \hilH$ fulfilling
 $\scalar{\linA \,x}{y} \eq \scalar{x}{y^*}$ for all $x \xeof \domain{\linA}$.
 We then define $\linA^* y \eqdef y^*$ in this case,
-and $\linA^*$ proves to be linear.
+and $\linA^*$ is linear.
 
 \subparagraph{}
 The set $\domain{\linA^*}$ coincides with the set of elements $y \xeof \hilH$,
@@ -3296,7 +3287,7 @@ The domain of definition of the operator $(\linA - \lambda \1_H)^*$ is given by
 \item[(d)]
 $(\lambda \linA)^* \eq \overline{\lambda} \linA^*$
 for $\lambda \xeof \C \setminus \{0\}$ 
-(but this is not true in case of $\lambda \eq 0$).
+(but this is not true when $\lambda \eq 0$).
 
 \item[(e)]
 If $\linA$ is closable with closure $\overline{\linA}$,
@@ -3382,30 +3373,31 @@ we have
 (\Psi \, (\Psi (\Gamma_{\linA})^{\bot}))^{\bot} \=
 (\Psi \, \Gamma_{\linA^*})^{\bot}.
 \end{equation}
-After these preliminaries we are able to prove the claim of the theorem.
-First, if $\linA^*$ is densely defined,
+After these preliminaries we are able to prove the assertion of the theorem.
+First,
+if $\linA^*$ is densely defined,
 then $\linA^{**}$ exists and
 $\Psi \,(\Gamma_{\linA})^{\bot} \eq \Gamma_{\linA^*}$
 together with \eqref{III_CRITERION_FOR_CLOSABILITY} implies
 $\Gamma_{\overline{A}} \eq \overline{\Gamma_{\linA}} \eq \Gamma_{\linA^{**}}$.
 
 \subparagraph{}
-Reversely,
+Conversely,
 suppose that $\domain{\linA^*}$ is not a dense subset in $\hilH$.
 Then there exists $\0 \neq z \xeof \domain{\linA^*} ^{\bot}$
 fulfilling the equations $\scalar{y}{z} \eq 0$
 for all $y \xeof \domain{\linA^*}$,
-which means nothing but $(z,0) \xeof (\Gamma_{\linA^*})^{\bot}$.
+which means precisely $(z,0) \xeof (\Gamma_{\linA^*})^{\bot}$.
 But then the set $ \Psi \, (\Gamma_{\linA^*}^{\bot})$
 contains $(0,z)$ and cannot be the graph of any operator.
 If $\linA$ would be closable,
-we necessarily would have
+we necessarily have
 $\Gamma_{\overline{\linA}} \eq \psi \, (\Gamma_{\linA^*})^{\bot}$
-in opposite to the conclusion above.
+in contrast to the conclusion above.
 Thus $\linA$ is not closable.
 
 \subparagraph{}
-To the end,
+Finally,
 if $\linA^*$ is densely defined and $\linA$ has a closure,
 the operator $\linA^{**}$ is well-defined and
 $\Gamma_{\overline{\linA}} \eq \psi \, (\Gamma_{\linA^*})^{\bot} =
@@ -3416,12 +3408,12 @@ $\Gamma_{\overline{\linA}} \eq \psi \, (\Gamma_{\linA^*})^{\bot} =
 \end{theorem1}
 
 \subparagraph{}
-Statement (f) is also true in the Banach space setting
+Statement (f) is also true in the Banach space context
 under the condition that the involved Banach spaces are reflexive.
 
 \paragraph{} %- formally adjoint pairs in Hilbert space
 Furthermore,
-in the Hilbert space setting the densely defined and closed linear operators
+in the Hilbert space context the densely defined and closed linear operators
 $\linA,\,\linB$ constitute a formally adjoint pair,
 if $\scalar{\linA x}{y} \eq \scalar{x}{\linB y}$
 for all $x \xeof \domain{\linA}$
@@ -3438,13 +3430,13 @@ another,
 but also the operators $\linA+\lambda$ and $\linA^*+\overline{\lambda}$ are so.
 
 \paragraph{} %- adjoints of continuous linear operators
-Let us consider the Hilbert adjoints of \textit{continuous}
+Let us consider the Hilbert space adjoints of \textit{continuous}
 and everywhere defined operators more in detail.
 If $\linA$ is continuous and densely defined,
 then the adjoint $\linA^*$ is continuous and everywhere defined,
 too.
 Hence both operators belong to the Banach algebra $\BO{\hilH}$,
-which proves to be closed {\wrt} taking the adjoint.
+which is closed {\wrt} taking the adjoint.
 But the mapping $*\:\BO{\hilH} \xto \BO{\hilH}$
 has some more salient properties:
 
@@ -3478,7 +3470,7 @@ which makes $\BO{\hilH}$ into a unital \textit{C*-\,algebra}
 \end{itemize}
 
 \paragraph{} %- normal operators
-The concept of Hilbert adjoint gives rise
+The concept of adjoint operator gives rise
 to introduce the class of \textit{normal} linear operators:
 a densely defined linear operator $\linA$ is denoted \textit{normal},
 if
@@ -3497,7 +3489,7 @@ The next theorem characterizes normality of a linear operator $\linA$
 by other conditions:
 
 \begin{theorem1}
-The subsequent statements are equivalent:
+The following statements are equivalent:
 
 \begin{itemize}[leftmargin=30pt]
 \item[(a)] $\linA$ is normal;
@@ -3511,7 +3503,7 @@ The subsequent statements are equivalent:
 \subparagraph{}
 Let us also mention that
 the class of \textit{normal} and \textit{bounded} linear operators
-in Hilbert space includes a couple of important subclasses:
+in Hilbert space includes several important subclasses:
 
 \begin{itemize}[leftmargin=12pt]
 \item[1.] 
@@ -3559,7 +3551,7 @@ $\banX$ and\,$\banY$,
 the orthogonality relations in part III can be improved
 if the ranges of $\linA$ and $\linA^*$ are \textit{closed} subspaces
 of $\banY$ and\,$\banX^*$,
-so in these cases we actually would have
+so in these cases we actually have
 \begin{equation}\label{IV_ORTHOGONALITY_RELATIONS}
 {\range{\linA} } \= ^{\bot}\kernel{\linA^*}
 \quad \and \quad
@@ -3576,13 +3568,13 @@ which means that $\linA$ has closed range.
 The \textit{closed range theorem}
 is a classical result in functional analysis 
 and provides equivalent conditions
-for a densely defined and closed linear operator to own closed range:
+for a densely defined and closed linear operator to have closed range:
 
 \begin{theorem}\label{CLOSED_RANGE_THEOREM}
 Let $\banX,\,\banY$ be Banach spaces
 and $\linA \: \domain{\linA} \xsubset \banX \xto \banY$
 be densely defined and closed.
-Then it is equivalent to quote:
+The following statements are equivalent:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $\range{\linA}$ is closed.
@@ -3598,7 +3590,7 @@ Then it is equivalent to quote:
 For a proof of this theorem see for example \cite{IV_Yo}, pp. 205-207.
 The statement was originally proved by \textsc{S.\,Banach}
 for continuous linear operators and
-have later been extended to closed linear operators by \textsc{F.\,E.\,Browder},
+was later extended to closed linear operators by \textsc{F.\,E.\,Browder},
 see \cite{IV_Br1}, theorem\,1.1 and theorem\,1.2.
 
 \section{Operators Bounded Below}
@@ -3620,7 +3612,7 @@ if there is $\theta {\,>\,} 0$ such that
 \paragraph{} %- bounded below theorem
 The \textit{bounded-below theorem} provides a fundamental assertion
 in operator theory
-and is helpful to verify closeness of the set $\range{\linA}$:
+and is helpful to verify closedness of the set $\range{\linA}$:
 
 \begin{theorem}\label{BOUNDED_BELOW_THEOREM}
 If $\linA$ fulfills \eqref{BOUNDED_BELOW_CONDITION},
@@ -3636,11 +3628,11 @@ then $\range{\linA}$ is a closed set in $\banY$.
 Indeed,
 injectivity of the operator $\linA$ can easily proved,
 supposed \eqref{BOUNDED_BELOW_CONDITION} holds,
-and closeness of $\range{\linA}$ is a consequence of sequentially closeness
+and closedness of $\range{\linA}$ is a consequence of sequential closedness
 of $\linA$.
 
 \subparagraph{} %- field of regularity
-Rather a linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banX$
+If a linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banX$
 is not bounded below,
 one can study the perturbed operators $\linA{-}\zeta$ for $\zeta \xeof \C$
 for this desired property.
@@ -3653,7 +3645,7 @@ We obviously have $\rho(\linA) \xsubset \Pi(\linA)$.
 %------------------------------------------------------------------------------%
 We want to extend our considerations
 to a more general class of linear operators.
-Preliminary,
+First,
 let $\alpha(\linA)$ (the \textit{nullity index} of $\linA$)
 and $\beta(\linA)$ (the \textit{deficiency index} of $\linA$)
 be the Hamel dimensions of the linear subspaces
@@ -3727,7 +3719,7 @@ these operators are upper semi-Fredholm with vanishing nullity index.
 \paragraph{} %- Schauder estimates and Peetre's lemma
 If a continuous linear operator $\linA$ satisfies
 an abstract \textit{Schauder estimate},
-one may quote a sufficient condition for $\linA$ to be upper semi-Fredholm,
+one may present a sufficient condition for $\linA$ to be upper semi-Fredholm,
 which is known as \textit{Peetre}\textit{'s lemma}:
 
 \begin{theorem}\label{PEETRE_THEOREM}
@@ -3749,18 +3741,17 @@ For a proof of this theorem, see \cite{IV_Wl}, theorem 12.12, page 180.
 
 \section{Perturbations of Semi-Fredholm Operators}
 %------------------------------------------------------------------------------%
-Nowadays there is a well-elaborated \textit{perturbation theory}
-for semi-Fredholm operators available,
+A well-developed \textit{perturbation theory} is now available,
 where conditions are studied,
 under which a linear operator of the form $\linA {+}\linB$ is semi-Fredholm,
 assumed $\linA$ is semi-Fredholm and $\linB$ fulfills certain properties.
 In this case the operator $\linB$ is regarded as a perturbation of $\linA$.
 
 \subparagraph{}
-We next quote two theorems {\wrt} conditions on $\linB$,
-which ensure the semi-Fredholm property of the operator $\linA {+}\linB$.
+We next present two theorems {\wrt} conditions on the operator $\linB$,
+which ensure the semi-Fredholm property of the sum $\linA {+}\linB$.
 We basically assume that $\banX$ and $\banY$ are Banach spaces and
-first quote \textit{Yood}\textit{'s theorem}:
+first state \textit{Yood}\textit{'s theorem}:
 
 \begin{theorem}\label{YOOD_THEOREM}
 Let $\linA \: \banX \xto \banY$ be semi-Fredholm
@@ -3809,8 +3800,8 @@ if $\chi(\linA)$ is finite,
 The relationships \eqref{IV_ORTHOGONALITY_RELATIONS} imply
 that if $\linA$ is densely defined and Fredholm,
 then $\linA^*$ is also Fredholm and $\chi(\linA^*) \eq -\chi(\linA)$ holds.
-Sure,
-if $\linA$ is at once self-adjoint and Fredholm,
+Clearly,
+if $\linA$ is both self-adjoint and Fredholm,
 we have $\chi(\linA) \eq 0$.
 
 \paragraph{} %- the Fredholm property of closed linear operators
@@ -3825,10 +3816,11 @@ where the domain of definition $\domain{\linA}$ is endowed
 with the graph norm.
 Indeed,
 the pair $(\domain{\linA},\norm{\,\cdot\,}_{\linA})$
-constitutes a Banach space due since $\linA$ is assumed to be closed.
+constitutes a Banach space,
+because $\linA$ is assumed to be closed.
 
 \paragraph{} %- properties of Fredholm operators
-We first collect a couple of properties of Fredholm operators:
+We first collect some properties of Fredholm operators:
 
 \begin{itemize}[leftmargin=4mm]
 \item[1.]
@@ -3880,7 +3872,7 @@ it has a left and right parametrix,
 where the involved compact operators $\compA_l$ and $\compA_r$
 are even of \textit{finite-rank},
 that is,
-they own finite-dimensional ranges.
+they have finite-dimensional ranges.
 This assertion is known as \textit{Atkinson's theorem}.
 
 \section{Fredholm's Alternative Theorem}
@@ -3889,7 +3881,7 @@ In the following we cite the \textit{Fredholm} \textit{alternative theorem}
 as the outstanding result in Fredholm theory
 {\wrt} the solvability of the linear equation $\linA x \eq y$.
 Remember the \textit{rank-nullity theorem} in linear algebra,
-claiming that if a linear space $\vecV$ is finite-dimensional,
+which states that if a linear space $\vecV$ is finite-dimensional,
 then a linear mapping $\linA \: \vecV \xto \vecV$ is surjective
 iff it is injective.
 
@@ -4005,7 +3997,7 @@ if $\overline{\range{\linA}} \eq \range{\linA}$;
 if $\linA$ is bounded below;
 
 \item[(d)]
-\textit{semi-solvable} (\cite{IV_Br1}), if $\linA$ is Fredholm;
+\textit{semi-solvable} (\cite{IV_Br1}) if $\linA$ is Fredholm;
 
 \item[(e)]
 \textit{almost solvable} or \textit{regularly solvable} (\cite{IV_Br1}),
@@ -4069,7 +4061,7 @@ In part I we have considered topological and normed linear spaces,
 whose elements are real or complex-valued functions.
 There are good reasons to extend the definitions of some of these spaces
 to contain so-called \textit{vector-valued} functions,
-which are nothing but mappings $f\:(a,b) \xto \banX$,
+which are simply mappings $f\:(a,b) \xto \banX$,
 where $(a,b) \subset \R$ is a finite interval
 and $\banX$ is a real or complex Banach space.
 
@@ -4085,14 +4077,14 @@ function is required.
 %------------------------------------------------------------------------------%
 If $\banX$ is an arbitrary Banach space and $(a,b) \xsubset \R$,
 then a vector-valued function $x \: [a,b] \xto \banX$
-is called \textit{classical differentiable} in $t_0 \xeof (a,b)$,
+is called \textit{classically differentiable} in $t_0 \xeof (a,b)$,
 if there is an element $x'(t_0) \xeof \banX$ such that
 \[
 \lim_{\,t \xto t_0} \,
 \norm{ \, \frac{x(t)-x(t_0)}{t-t_0}\, - x'(t_0) \, } \= 0.
 \]
 Moreover,
-the function $x$ is called {classical differentiable in} $(a,b)$,
+the function $x$ is called {classically differentiable in} $(a,b)$,
 if $x$ is so in each $t \xeof (a,b)$.
 The linear space consisting of functions having \textit{continuous}
 classical derivatives in $(a,b)$ is denoted $C^1(a,b;\banX)$.
@@ -4252,7 +4244,7 @@ the path integral may be computed by
 \]
 
 \subparagraph{}
-The following statement claims
+The following statement states
 that Riemann integration of vector-valued functions is commutable
 with the action of closed linear operators:
 
@@ -4397,7 +4389,7 @@ that is,
 \[
 \int_{\,0}^t \linA \, x(s) \, ds  \= \linA \, \int_{\,0}^t x(s) \, ds,
 \]
-and to the end we obtain the equation
+and we finally obtain the equation
 \[
 x(t) \= x(0) - \linA \, \int_{\,0}^t x(s) \,ds
 \quad \quad (t \xeof (0,\T)).
@@ -4406,7 +4398,7 @@ x(t) \= x(0) - \linA \, \int_{\,0}^t x(s) \,ds
 
 \subparagraph{} %- comparing classical and mild solutions
 Notice that each classical solution is a mild solution,
-and reversely a mild solution is classical
+and conversely a mild solution is classical
 iff it is continuously differentiable in $(0,\T)$.
 Thus classical and mild solutions of homogeneous Cauchy problems
 only differ {\wrt} this regularity condition.
@@ -4445,7 +4437,7 @@ then the related solutions $t \mapsto x_n(t)$ are uniformly convergent
 to the zero function in all compact intervals $[0,t_0]$
 for $0 {\,<\,} t_0 < \T$
 (similar definitions for correct posedness and well-posedness
-can also be quoted for the second-order homogeneous Cauchy problem
+can also be given for the second-order homogeneous Cauchy problem
 \eqref{V_HOMOGENEOUS_CAUCHY_PROBLEM_2}).
 
 \subparagraph{}
@@ -4461,7 +4453,7 @@ $\rho(\linA) \ne \emptyset$ holds.
 %------------------------------------------------------------------------------%
 To introduce a concept of integration for vector-valued functions,
 which generalizes the Lebesgue integral for scalar-valued functions,
-we first have to introduce a suitable notation of measurability 
+we first have to introduce a suitable notion of measurability 
 for vector-valued functions.
 
 \subparagraph{} %- measurable functions
@@ -4487,7 +4479,7 @@ the Bochner spaces $L^p(\Omega,\banX)$ are complete
 and thus constitute Banach spaces.
 
 \subparagraph{} %- weak and strong measurability
-It should be mentioned that
+Note that
 if we suppose the Banach space $\banX$ to be separable,
 then a function $f\:\Omega \xto \banX$ is weakly measurable
 if and only if $f$ is strongly (or Pettis-) measurable.
@@ -4499,7 +4491,7 @@ that is,
 \[
 \int_{\Omega} f \,d\mu \eqdef \lim_{n \xto \infty} \int_{\Omega} e_n \, d\mu.
 \]
-This definition proves to be independent of the specific choices
+This definition is independent of the specific choices
 of the approximating sequences for $f$.
 
 \subparagraph{} %- specific choice of Omega and X for Bochner spaces
@@ -4507,7 +4499,7 @@ With respect to applications in partial differential equations,
 Bochner spaces are of interest on the one hand 
 for the choices $\Omega \eq \G$ and $\banX \eq \F \xeof \{\R,\C\}$,
 where $\G$ is a domain in one of the Euclidean spaces $\Rd$
-and $L^p(\G,\F)$ is nothing but the Lebesgue space $\Lp$.
+and $L^p(\G,\F)$ is precisely the Lebesgue space $\Lp$.
 On the other hand,
 in the weak solution theory of evolution equations
 we chose $\Omega$ to be a finite or infinite interval $\J \subset \R$,
@@ -4622,13 +4614,13 @@ if
 \]
 holds for each $\phi \xeof C_c^{\infty}(a,b,\banX)$,
 that is,
-$\phi$ is an indefinitely differentiable function with compact support
+$\phi$ is an infinitely differentiable function with compact support
 in $(a,b)$.
 If such a function $g$ exists,
 we denote $f' := g$ in this case,
 which should not be confused with the classical derivative of $f$.
 But notice that if the weak derivative of $f$ is present,
-then $f$ is also classical differentiable.
+then $f$ is also classically differentiable.
 
 \section{Hilbert-Bochner-Sobolev Spaces}
 %------------------------------------------------------------------------------%
@@ -4708,7 +4700,8 @@ The following product rule is valid for each $t \xeof (a,b)$:
 
 \section{Holomorphic Vector-Valued Functions}
 %------------------------------------------------------------------------------%
-To the end we introduce the concept of differentiability
+Finally,
+we introduce the concept of differentiability
 for functions  $x\:\openO \xto \banX$,
 where $\openO$ is an open and connected subset of the complex plane
 and $\banX$ is a complex Banach space.
@@ -4726,7 +4719,7 @@ $x$ is said to be \textit{holomorphic} or \textit{analytic}
 in $z_0 \xeof \openO$,
 if there is an open neighbourhood $U$ of $z_0$
 such that $x$ has complex derivative in each $z \xeof U$.
-Finally,
+Moreover,
 $x$ is said to be holomorphic or analytic in $\openO$,
 if $x$ is so in each $z_0 \xeof \openO$.
 
@@ -4739,9 +4732,9 @@ considered as complex-valued functions for each $f \xeof \banX^*$.
 As in complex analysis,
 a holomorphic function $x\:\openO \xto \banX$ can be locally represented
 by a power series with coefficients in $\banX$.
-It should also be mentioned that
+Also notice that
 the concepts just introduced also apply to \textit{operator-valued} functions,
-where the Banach space $\banX$ is nothing but the space $\BO{\banY}$
+where the Banach space $\banX$ is simply the space $\BO{\banY}$
 for some further Banach space $\banY$.
 
 % BIBLIOGRAPHY
@@ -4807,7 +4800,7 @@ $\linA {-} \zeta := \linA {-} \zeta \, \1_{\banX} \: \domain{\linA} \xto \banX$
 is bjective,
 
 \item[(R-2)]
-the inverse mapping $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
+the inverse map $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
 is continuous,
 \end{itemize}
 
@@ -4824,7 +4817,7 @@ and does not have to be postulated by its own.
 The resolvent set $\rho(\linA)$
 may be the empty set, a proper subset of the complex plane
 or the set $\C$ itself.
-We summarize a couple of further properties of the resolvent set
+We summarize some further properties of the resolvent set
 in the following
 
 \begin{theorem}
@@ -4864,7 +4857,7 @@ Thus $x \xeof \range{(\linA {-} \zeta)^{-1}} \eq \domain{\linA}$.
 Applying $(\linA {-} \zeta)^{-1}$ from left to \eqref{XXX_TOOL},
 we obtain $\linA x - \zeta x \eq y -\zeta x$,
 hence $\linA x \eq y$,
-which is nothing but closeness of $\linA$.
+which is precisely closedness of $\linA$.
 \qed
 \end{comment}
 
@@ -4951,7 +4944,7 @@ for all $\zeta \xeof \rho(\linA)$.
 
 \section{Different Kinds of Spectra}
 %------------------------------------------------------------------------------%
-We next will have a look at the spectrum 
+We next consider the spectrum 
 of a linear operator $\linA$ acting in a Banach space $\banX$.
 Here are the possible reasons for $\lambda \xeof \sigma(\linA)$ 
 that prevent the operator $\linA {-} \lambda$ from being bijective:
@@ -4974,7 +4967,7 @@ the set $\sigma_p(\linA)$ of all eigen\-values of $\linA$.
 Clearly,
 for $\lambda \xeof \sigma_p(\linA)$ the operator
 $\linA {-} \lambda$ is not injective,
-since its kernel is non-trivial.
+since its kernel is nontrivial.
 \end{itemize}
 
 If $\linA {-} \lambda$ is injective,
@@ -5035,7 +5028,7 @@ where $\sigma(\linA) \eq \emptyset$ or $\sigma(\linA) \eq \C$.
 \paragraph{} %- resolvent set and spectrum of adjoint operators
 Up to now we did not assume that
 the linear operators under consideration are densely defined.
-But if this is true for a linear operator $\linA$,
+But if this holds for a linear operator $\linA$,
 then the adjoint $\linA^*$ is uniquely defined,
 and one may ask for relations between the spectra of $\linA$ and $\linA^*$.
 In fact,
@@ -5078,7 +5071,7 @@ When $\A$ is not diagonalizable,
 its structure is captured by the \textit{Jordan canonical form},
 which decomposes $\C^d$ into generalized eigenspaces.
 For an eigenvalue $\lambda$,
-the generalized eigenspace is nothing but $\kernel{\A{-}\lambda}^m$,
+the generalized eigenspace is simply $\kernel{\A{-}\lambda}^m$,
 where $m$ is the \textit{index} of $\lambda$,
 defined as the smallest positive integer
 such that $\kernel{\A{-}\lambda}^m \eq \kernel{\A{-}\lambda}^{m+1}$.
@@ -5159,7 +5152,7 @@ which is a Banach space {\wrt} the norm
 
 \subparagraph{} %- contour integrals
 Let $\G \xsubset \C$ be an open and connected subset of the complex plane,
-$g \: [a,b] \xto \G$ be a rectificable path
+$g \: [a,b] \xto \G$ be a rectifiable path
 and $f \: \G \xto \C$ be a complex-valued function.
 Then
 \[
@@ -5179,7 +5172,7 @@ for \textit{every} closed curve $\gamma$ we have
 Furthermore,
 \textsc{Cauchy}\textit{'s integral formula} says
 that for each $z_0 \xeof \G$ belonging to the interior
-of a closed curve $\gamma$ the value $f(z_0)$ is nothing but
+of a closed curve $\gamma$ the value $f(z_0)$ is precisely
 \begin{equation}\label{CAUCHY_INTEGRAL_FORMULA_1}
 f(z_0) \= \frac{1}{2 \pi i} \int_{\,\gamma} \, \frac{f(z)}{z-z_0} \, dz,
 \end{equation}
@@ -5193,7 +5186,7 @@ defined by
 $Z_0 \,\zeta := z_0 \cdot \zeta$
 for $\zeta \xeof \C$,
 then the spectrum of $\Z_0$ consists of the single point $z_0$
-and the resolvent adopts the form
+and the resolvent takes the form
 $R(Z_0,\zeta) \eq (\zeta-z_0)^{-1}$.
 Using \eqref{CAUCHY_INTEGRAL_FORMULA_1}, 
 we obtain
@@ -5207,8 +5200,8 @@ The formula \eqref{CAUCHY_INTEGRAL_FORMULA_2} serves as a pattern
 for the \textit{holomorphic} or \textit{analytic functional calculus}
 in unital and complex Banach algebras like the operator algebra $\BO{\banX}$.
 Let $\linA$ be a bounded linear operator acting in $\banX$
-(so the spectrum $\sigma(\linA)$ is non-emtpy and bounded),
-let $\gamma$ be a closed and rectificable path with winding number $1$
+(so the spectrum $\sigma(\linA)$ is non-empty and bounded),
+let $\gamma$ be a closed and rectifiable path with winding number $1$
 containing $\sigma(\linA)$
 and $f \: \G \xto \C$ be a bounded and analytic function
 defined on an open set $\G \supset \sigma(\linA)$.
@@ -5242,7 +5235,7 @@ from $H^{\infty}(\openO)$ to $\BO{\banB}$,
 that is,
 the mapping $\Phi_{\linA}$ is linear, norm-preserving
 and respects the multiplicative operations in both algebras.
-But $\Phi_{\linA}$ also maps polyomials $p \xeof H^{\infty}(\openO)$
+But $\Phi_{\linA}$ also maps polynomials $p \xeof H^{\infty}(\openO)$
 to polynomials $p(\linA) \xeof \BO{\banB}$.
 Due to these properties,
 $\Phi_{\linA}$ is called a \textit{functional calculus},
@@ -5255,24 +5248,23 @@ associated with $\linA$ and $f \xeof H^{\infty}(\G)$.
 
 \paragraph{} %-- spectral mapping theorems
 %------------------------------------------------------------------------------%
-It should be mentioned 
-that for this kind of functional calculus the
+Note that for this kind of functional calculus the
 \textit{spectral mapping theorem} is also valid,
 namely
 $\sigma(f(\linA)) \eq f(\sigma(\linA))$
 for $\linA \xeof \BO{\banB}$ and $f \xeof H^{\infty}(\openO)$,
 which is a generalization of theorem \ref{SPECTRAL_MAPPING_THEOREM}.
 It implies that the spectrum of the perturbed operator
-$\linA+\zeta$ ($\zeta \xeof \C$) is nothing but the set
+$\linA+\zeta$ ($\zeta \xeof \C$) is simply the set
 $\{\lambda+\zeta \: \lambda \xeof \sigma(\linA)\}$.
 
 \paragraph{} %-- projections in a Banach space
 %------------------------------------------------------------------------------%
-In the following we suppose that
+Henceforth, we assume that
 $\lambda$ is an \textit{isolated} point of the spectrum $\sigma(\linA)$,
 so $\sigma(\linA) \cap \U_{\lambda} \eq \{\lambda\}$ holds
 for every sufficiently small neighbourhood $\U_{\lambda}$ of $\lambda$.
-Let $\gamma_{\lambda}$ be a closed and rectificable path,
+Let $\gamma_{\lambda}$ be a closed and rectifiable path,
 which surrounds only $\lambda$,
 but not any other element of $\sigma(\linA)$.
 Then for $x \xeof \banX$ the contour integral
@@ -5285,7 +5277,7 @@ called the \textsc{Riesz} \textit{projection} of $\linA$
 {\wrt} the spectral value $\lambda$.
 
 \paragraph{} %- properties of the Riesz projection
-To the end,
+Finally,
 we collect the properties of the mapping $\pi_{\lambda}$ to the following list:
 
 \begin{itemize}[leftmargin=12pt]
@@ -5320,7 +5312,7 @@ $\linA \, \Pi_{\lambda}        \xsubset \Pi_{\lambda}$ and
 $\linA \, \Pi_{\lambda}^{\bot} \xsubset \Pi_{\lambda}^{\bot}$.
 One also says that the subspaces 
 $\Pi_{\lambda}$ and $\Pi_{\lambda}^{\bot}$
-\textit{reduce} the entire space $\banX$.
+\textit{reduce} the whole space $\banX$.
 
 \item[8.]
 The mapping $\pi_{\lambda}^{\bot} := \1_{\banX} {-} \pi_{\lambda}$
@@ -5361,7 +5353,7 @@ $\sigma_{ess,2}(\linA) := \{\lambda \xeof \C:
 
 \item[\,] 
 $\sigma_{ess,3}(\linA) := \{\lambda \xeof \C:
-\linA {-} \lambda \mbox{ is not emi-Fredholm} \}$,
+\linA {-} \lambda \mbox{ is not semi-Fredholm} \}$,
 
 \item[\,] 
 $\sigma_{ess,4}(\linA) := \{\lambda \xeof \C:
@@ -5396,7 +5388,7 @@ and by definition we have the chain of inclusions
 \]
 
 \subparagraph{}
-In the Hilbert space setting,
+In the Hilbert space context,
 however
 all sets $\sigma_{ess,k}(\linA)$ coincide and form the largest subset
 $\sigma_{ess}(\linA) \xsubset \sigma(\linA)$ such that
@@ -5409,7 +5401,7 @@ for every compact linear operator $\compA \xeof \BO{\banX}$
 The \textit{discrete spectrum} $\sigma_d(\linA)$ of a linear operator $\linA$
 acting in a complex Banach space is by definition
 the relative complement of $\sigma_{ess,6}(\linA)$
-{\wrt} the entire spectrum $\sigma(\linA)$.
+{\wrt} the whole spectrum $\sigma(\linA)$.
 Hence the set $\sigma_d(\linA)$ contains
 those points $\lambda \xeof \sigma(\linA)$,
 which are isolated in $\sigma(\linA)$
@@ -5602,7 +5594,7 @@ then any other element $x' \xeof \banB$ having the property
 \[
 \norm{ x - x'} \, < \, \frac{1}{\snorm{x^{-1}}}
 \]
-proves to be invertible, too.
+is invertible, too.
 Thus all elements in a sufficiently small neighbourhood
 of an invertible element have convergent Neumann series
 and are invertible,
@@ -5621,7 +5613,7 @@ Here are some examples of commutative Banach algebras:
 \begin{itemize}[leftmargin=12pt,itemsep=4pt]
 \item[1.]
 The field $\C$ of complex numbers may be regarded
-as a complex unital Banach algebra in its own right.
+as a complex unital Banach algebra.
 
 \item[2.]
 For any topological space $\topX$
@@ -5739,7 +5731,7 @@ which is called a \textit{Banach algebra isomorphism} in this case
 
 \paragraph{} %- Gelfand representation
 The \textit{Gelfand representation} is a powerful mapping
-in the setting of commutative Banach algebras
+in the context of commutative Banach algebras
 and provides a Banach algebra homomorphism
 between an arbitrary commutative Banach algebra $\banB$ and
 the algebra $C_0(\topX)$ of continuous functions vanishing at infinity,
@@ -5822,8 +5814,8 @@ is equal to the set $\{\0\}$.
 
 \section{Involutional Algebras and C*-Algebras}
 %------------------------------------------------------------------------------%
-We now will have a look at the theory of C*-algebras
-and especially at the Banach algebra $\BO{\hilH}$
+We now consider the theory of C*-algebras
+and especially the Banach algebra $\BO{\hilH}$
 of bounded linear operators in a complex Hilbert space $\hilH$.
 This algebra contains an important subclass of linear operators,
 which are called \textit{normal}
@@ -5866,10 +5858,10 @@ an element $x \xeof \algA$ is called
 
 \begin{itemize}[leftmargin=30pt]
 \item[1.] \textit{normal},       if $x x^* \eq x^* x$.
-\item[2.] \textit{self-adjoint}, if $x^* \eq x$.
-\item[3.] \textit{skew-adjoint}, if $x^* \eq -x$.
-\item[4.] \textit{projection},   if $x x \eq x \eq x^*$.
-\item[5.] \textit{unitary},      if $\algA$ is unital,
+\item[2.] \textit{self-adjoint}  if $x^* \eq x$.
+\item[3.] \textit{skew-adjoint}  if $x^* \eq -x$.
+\item[4.] \textit{projection}    if $x x \eq x \eq x^*$.
+\item[5.] \textit{unitary}       if $\algA$ is unital,
                                     $x$ is invertible and $x^* \eq x^{-1}$.
 \end{itemize}
 
@@ -5911,7 +5903,7 @@ the involution does not satisfy the C*-property,
 hence this algebra cannot be a C*-algebra.
 
 \paragraph{} %- properties of C*-algebras
-There are a couple of important properties,
+There are some important properties,
 which differ a C*-algebra from an arbitrary involutional algebra.
 The first one is given by the fact
 that the spectrum of any element $x \xeof \banC$ does not increase
@@ -5950,7 +5942,7 @@ In this paragraph we want to elaborate the Gelfand-Naimark theorem
 and the continuous functional calculus based on this theorem.
 
 \subparagraph{} %- C*-subalgebras and generators
-Preliminary,
+As a preliminary step,
 two further concepts are meaningful when dealing with C*-algebras:
 
 \begin{itemize}[leftmargin=12pt]
@@ -5976,9 +5968,9 @@ and $C_0(\Gamma)$.
 In this context, the topological space $\Gamma$
 is the structure space of $\banB$,
 which turned out to be a locally compact Hausdorff space.
-It was also quoted
+It was also stated
 that the Gelfand transformation is injective for each semisimple Banach algebra,
-and this statement is especially true in case of a C*-algebra.
+and this statement is especially true in the case of a C*-algebra.
 Note
 that in general the Gelfand representation
 of a semisimple commutative Banach algebra is not surjective,
@@ -5996,7 +5988,7 @@ As already mentioned,
 a necessary condition is that of $\banB$ being semisimple,
 and a sufficient condition is given by the fact
 that $\banB$ is a C*-algebra,
-which legitimates the meaning of this class of algebras.
+which emphasizes the meaning of this class of algebras.
 
 \paragraph{} %- Gelfand-Naimark theorem
 We collect these results to the \textit{Gelfand-Naimark theorem}:
@@ -6023,14 +6015,14 @@ Thus,
 by this theorem,
 each element of a commutative C*-algebra can be considered
 as a continuous function defined on a locally compact Hausdorff space.
-The theorem emphasizes the meaning of the Banach algebras $C_0(\topX)$
-and $C(\topX)$ in case of $\topX$ being a locally compact Hausdorff space.
+The theorem emphasizes the meaning of the Banach algebras $C_0(\topX)$ and $C(\topX)$
+when $\topX$ is a locally compact Hausdorff space.
 
 \subparagraph{}
 Conversely,
 for a fixed normal element $x \xeof \banC$,
 one may send each function $f \xeof C(\sigma(x))$ to a C*-algebra element $f(x)$
-by the inverse mapping of the Gelfand representation.
+by the inverse of the Gelfand representation.
 Given a normal element $x \xeof \banC$,
 the family of mappings $f \mapsto f(x)$
 is called a \textit{continuous functional calculus} for $x$.
@@ -6079,7 +6071,7 @@ $h_x \: \Gamma_x \xto \sigma(x)$,
 where $\sigma(x)$ is the spectrum of $x$.
 Since $\Gamma_x$ is compact and the set $\sigma(x)$ is Hausdorff
 {\wrt} its metric topology induced by that in $\C$,
-a well-known theorem from point-set topology claims
+a well-known theorem from point-set topology states
 that $\Gamma_x$ and $\sigma(x)$ are homeomorphic to each other.
 As a consequence,
 there is also a homeomorphism
@@ -6253,7 +6245,7 @@ continuous functions $f \:\topG \xto \mathbb{T}$.
 By furnishing this set with the compact-open topology,
 it becomes into a Hausdorff space.
 
-\subparagraph{} %- characters in the setting of topological groups
+\subparagraph{} %- characters in the context of topological groups
 A \textit{character} $\chi$ is a (topological) group homomorphism from a
 topological group $\topG$ to the circle group $\mathbb{T}$
 and hence a continuous mapping.
@@ -6320,7 +6312,7 @@ if every subset has a compact neighbourhood.
 The abbreviation \textit{LCA group} usually stands
 for a \textit{locally compact Abelian group}.
 The meaning of locally compact groups is based on the fact
-that these groups have non-trivial characters,
+that these groups have nontrivial characters,
 that is,
 we have $\topG^* \neq \{\chi_1\}$ for such a group ${\topG}$,
 where $\chi_1$ is the character with $\chi_1(x) \eq 1$ for all $x \xeof \topG$.
@@ -6400,7 +6392,7 @@ that is defined according to
 \[
 \gamma(\chi) \eqdef \int_{\topG} \, f \, \overline{\chi} \, d\mu,
 \]
-and reversely each continuous multiplicative functional
+and conversely each continuous multiplicative functional
 $\gamma \xeof \Gamma_{\topG}$ can be represented in this way,
 Thus,
 we identify the structure space of the convolution algebra $L^1(\topG,+,\ast)$
@@ -6495,7 +6487,7 @@ The Fourier transform of $f \xeof L^1(\R^n)$ is the function defined by
 
 \item[3.]
 Let $\topG \eq \Z$.
-The normed Haar measure on this group is nothing but the counting measure,
+The normed Haar measure on this group is precisely the counting measure,
 and the character group $(\Z,+)$ is isomorphic to the multiplicative group
 $(\mathbb{T},\cdot)$.
 Hence the Fourier transform of a sequence $\{f_n\}_{n \in \N}$
@@ -6520,9 +6512,9 @@ $f \: \mathbb{T} \xto \R$ is the sequence $\hat{f}:\Z \xto \C$ with members
 \end{itemize}
 
 \paragraph{} %- inverse Fourier transformation
-By \textit{inverse Fourier transformation} is meant the procedure,
-how certain functions in the algebra $L^1(\topG)$ can be retrieved
-from the function values of the corresponding Fourier transforms.
+\textit{inverse Fourier transformation} is the method,
+how a function in the algebra $L^1(\topG)$ can be retrieved
+from the function values of its Fourier transform.
 
 \paragraph{}
 Since the adjoint group $\topG^*$ of a LCA group $\topG$
@@ -6668,7 +6660,7 @@ complex conjugation.
 
 \section{Fourier Transformation in Euclidean Spaces}
 %------------------------------------------------------------------------------%
-To the end we elaborate \textit{Fourier transformation} in the spaces $\Rd$,
+Finally we elaborate \textit{Fourier transformation} in the spaces $\Rd$,
 which is an important tool in advanced analysis with many useful applications,
 especially to the study of
 linear differential operators with constant coefficients.
@@ -6683,7 +6675,7 @@ having the property
 \]
 
 \subparagraph{} %- convolution in L^1
-Preliminary,
+First,
 for elements $f,g \xeof L^1(\Rd)$ 
 a multiplication $f \ast g$ is defined by
 \[
@@ -6701,7 +6693,7 @@ constitutes a commutative but non-unital Banach algebra.
 
 \paragraph{} %- Fourier transformation in L1
 L1-Fourier transformation in Euclidean space $\Rd$
-is nothing but the Gelfand mapping
+is simply the Gelfand mapping
 $\FT \: f \xto \hat{f}$ \xeof $C_0(\Rd)$,
 which sends each function $f \xeof L^1(\Rd)$
 to the function $\hat{f} \xeof C_0(\Rd)$,
@@ -6796,7 +6788,7 @@ to the space $L^2(\Rd)$.
 
 \subparagraph{}
 It is a crucial fact now
-that $L^{1,2}(\Rd)$ proves to be dense in $L^2(\Rd)$.
+that $L^{1,2}(\Rd)$ is dense in $L^2(\Rd)$.
 Since the mapping $\FT$ is linear and continuous on $L^{1,2}(\Rd)$ ,
 it is even \textit{uniformly continuous} on that space
 and can be extended to an \textit{unitary},
@@ -6809,8 +6801,7 @@ or the \textit{$L^2$-Fourier transformation} in $L^2(\Rd)$.
 \subparagraph{}
 But in general a function $u \xeof L^2(\Rd)$ is not an element of $L^1(\Rd)$.
 Thus it is not possible to define the $L^2$-Fourier transform $\hat{u}$
-of every $u \xeof L^2(\Rd)$
-by means of formula \eqref{L2_FOURIER_TRANSFORM}.
+of every $u \xeof L^2(\Rd)$ using formula \eqref{L2_FOURIER_TRANSFORM}.
 However,
 for $u \xeof L^2(\Rd)$ and $R > 0$ the function
 \[
@@ -6902,7 +6893,7 @@ $\hat{\phi} \xeof \SRd$ according to the well-known formula
 \end{equation}
 
 \subparagraph{}
-The extraordinary meaning of Schwartz functions is founded by the fact that
+The extraordinary meaning of Schwartz functions is founded on the fact that
 the Fourier transformation has excellent properties on the space $\SRd$.
 More precisely,
 besides the well-known features of Fourier transformation in $L^1(\Rd,+,\ast)$,
@@ -6942,7 +6933,7 @@ $\delta_0 \xeof \cal{S}'(\R)$ is the continuous linear functional
 \frac{1}{\sqrt{2\pi}} \, \int_{\,\R} \phi(x) \, dx,
 \quad \phi \xeof \SR1\,,
 \]
-so $\FT(\delta_0)$ is nothing but the distribution induced by
+so $\FT(\delta_0)$ is precisely the distribution induced by
 the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
 
 % BIBLIOGRAPHY
@@ -6978,7 +6969,8 @@ For example,
 a linear operator $\linA$ with domain of definition $\domain{\linA}$ acting
 in a Hilbert space $\hilH$ is called \textit{normal},
 if $\linA \linA^* \eq \linA^* \linA$ holds,
-where $\linA^*$ is the Hilbert adjoint, an operator acting in $\hilH$ as well,
+where $\linA^*$ is the Hilbert space adjoint,
+an operator acting in $\hilH$ as well,
 which is well-defined whenever $\linA$ is densely defined.
 
 \subparagraph{}
@@ -7037,7 +7029,7 @@ which in fact is positive,
 since both sets are closed and have empty intersection.
 Clearly,
 each regular value $\zeta \xeof \rho(\linA)$ belongs to $\Delta(\linA)$,
-and the quoted inequalities imply the resolvent estimate
+and the previous inequalities imply the resolvent estimate
 \[
 \norm{R(\linA,\zeta)} \, \leq \, \frac{1}{\mbox{dist}(\zeta,\Theta(\linA))}.
 \]
@@ -7115,14 +7107,14 @@ It can be shown
 that if $\linA$ is densely defined,
 then the both mentioned concepts of symmetry are equivalent. 
 Moreover,
-the \textit{Hellinger-Toeplitz theorem} claims
+the \textit{Hellinger-Toeplitz theorem} states
 that if the domain of definition $\domain{\linA}$
 of a symmetric operator $\linA$ is the whole of $\hilH$,
 then $\linA$ is bounded.
 
 \paragraph{} %- properties of symmetric operators
 Densely defined and symmetric linear operators distinguish
-by a couple of properties.
+by several properties.
 Indeed, if $\linA$ is symmetric, then
 
 \begin{itemize}[leftmargin=9mm]
@@ -7142,7 +7134,7 @@ are \textit{orthogonal} to each other.
 A useful property of symmetric closed operators is given by the fact
 that the operators $\linA {+} \zeta$ are bounded below
 for all complex values $\zeta$ with $\im \zeta \neq 0$,
-hence they are injective and own closed ranges,
+hence they are injective and have closed ranges,
 hence they are semi-Fredholm operators with $\alpha(\linA {+} \zeta) \eq 0$.
 Due to the stability theorem for semi-Fredholm operators,
 the deficiency indices $\beta(\linA {+} \zeta)$ are constant
@@ -7275,7 +7267,7 @@ which is denoted a \textit{Weyl} \textit{sequence} {\wrt} $\lambda$.
 On the other hand,
 the discrete spectrum
 $\sigma_d(\linA) := \sigma(\linA) \setminus \sigma_{ess}(\linA)$
-is nothing but the set of \textit{isolated} eigenvalues of $\linA$
+is simply the set of \textit{isolated} eigenvalues of $\linA$
 with finite geometric multiplicity.
 
 \paragraph{} %- range condition
@@ -7296,13 +7288,13 @@ iff there is $\zeta \xeof \C$ such that
 \subparagraph{}
 If it is even possible to find $\zeta \xeof \R$
 fulfilling the range condition $\range{\linA {+} \zeta} \eq \hilH$,
-then of course $\linA$ also proves to be self-adjoint.
+then of course $\linA$ also is self-adjoint.
 
 \section{Essentially Self-Adjointness}
 %------------------------------------------------------------------------------%
 A symmetric, but not necessarily closed linear operator
 is called \textit{essentially self-adjoint},
-if its closure proves to be self-adjoint.
+if its closure is self-adjoint.
 There is a comparable criterion for essentially self-adjointness available:
 
 \begin{theorem}\label{RANGE_CONDITION_2}
@@ -7316,7 +7308,7 @@ iff there is $\zeta \xeof \C$ such that
 \end{theorem}
 
 \subparagraph{}
-Essentially self-adjointness can also be characterized by means of the adjoint:
+Essentially self-adjointness can also be characterized using the adjoint:
 a densely defined and symmetric linear operator $\linA$ is essentially
 self-adjoint
 iff
@@ -7399,8 +7391,9 @@ One can conclude from \eqref{NEUMANN_DECOMPOSITION}
 that $\linA$ is already self-adjoint iff $n_+ \eq n_- \eq 0$ holds.
 
 \subparagraph{}
-To extend in case of $n_+ \eq n_-$ the symmetric linear operator $\linA$
-to a self-adjoint one,
+To extend
+the symmetric linear operator $\linA$ to a self-adjoint one
+in the case of $n_+ \eq n_-$,
 it suffices to provide a isometric and linear mapping
 \begin{equation}\label{ISOMETRIC_EXTENSION}
 \linU \: \kernel{\linA^*+i} \to \kernel{\linA^*-i}.
@@ -7421,7 +7414,7 @@ of the form \eqref{ISOMETRIC_EXTENSION}.
 \subparagraph{}
 However,
 if $n_+ \neq n_-$ holds,
-then the operator $\linA$ does not own a self-adjoint extension.
+then the operator $\linA$ does not have a self-adjoint extension.
 
 \section{Perturbations of Self-Adjoint Operators}
 %------------------------------------------------------------------------------%
@@ -7435,7 +7428,7 @@ conditions on the operator $\linB$
 to obtain self-adjointness of $\linA {+} \linB$.
 
 \subparagraph{} %- A-boundedness
-The following concept proves to be useful:
+The following concept is useful:
 a symmetric linear operator $\linB \: \domain{\linB} \xsubset \hilH \xto \hilH$
 with $\domain{\linA} \xsubset \domain{\linB}$
 is called $\linA$\textit{-bounded},
@@ -7613,18 +7606,18 @@ symmetric operator $\linA$ looks like:
 \begin{itemize}[leftmargin=20pt,itemsep=2pt]
 \item[1.]
 $\sigma(\linA) \eq \C$
-in case of $\mathbb{H}^+ \cup \mathbb{H}^- \subset \sigma_r(\linA)$,
+in the case of $\mathbb{H}^+ \cup \mathbb{H}^- \subset \sigma_r(\linA)$,
 \item[2.]
 $\sigma(\linA) \eq \overline{\mathbb{H}^+}$
-in case of $\mathbb{H}^+ \subset \sigma_r(\linA)$ and
+in the case of $\mathbb{H}^+ \subset \sigma_r(\linA)$ and
 $\mathbb{H}^- \subset \rho(\linA)$,
 \item[3.]
 $\sigma(\linA) \eq \overline{\mathbb{H}^-}$
-in case of $\mathbb{H}^- \subset \sigma_r(\linA)$ and
+in the case of $\mathbb{H}^- \subset \sigma_r(\linA)$ and
 $\mathbb{H}^+ \subset \rho(\linA)$,
 \item[4.]
 $\sigma(\linA) \subset \R$
-in case of $\mathbb{H}^+ \cup \mathbb{H}^- \subset \rho(\linA)$.
+in the case of $\mathbb{H}^+ \cup \mathbb{H}^- \subset \rho(\linA)$.
 \end{itemize}
 
 \subparagraph{}
@@ -7640,7 +7633,7 @@ due to the following theorem:
 A symmetric linear operator $\linA$ is self-adjoint
 \iff
 $\sigma(\linA) \subseteq \R$,
-and in this case we have for $\im \zeta \neq 0$ the resolvent estimation
+and in this case we have for $\im \zeta \neq 0$ the resolvent estimate
 \[
 \norm{R(\linA,\zeta)} \leq \frac{1}{\abs{\im \zeta} }.
 \]
@@ -7660,11 +7653,11 @@ We compute for $y \xeof \kernel{\linA^* - \overline{\zeta}}$
 \im \scalar{\linA y}{y} \eq 0,
 \]
 since $\scalar{\linA y}{y}$ is real.
-To the end,
+Finally,
 remember
 that $\linA-\zeta$ has closed range for $\im \zeta \neq 0$,
 which implies the assertion.
-The resolvent estimation is a consequence of the inequality
+The resolvent estimate is a consequence of the inequality
 $\norm{R(\linA,\zeta)} \leq d(\zeta,\sigma(\linA))^{-1}$,
 where $d(\zeta,\sigma(\linA))$ denotes the positive distance between 
 the closed sets $\{\zeta\}$ and $\sigma(\linA)$.
@@ -7678,7 +7671,7 @@ $\mathbb{H}^+$ and $\mathbb{H}^-$ belong to the resolvent set of $\linA$,
 which is true \iff the range condition is fulfilled,
 that is, 
 the operators $\linA \pm i$ are both surjective.
-The resolvent estimation is a consequence of the inequality
+The resolvent estimate is a consequence of the inequality
 $\norm{R(\linA,\zeta)} \leq \delta(\zeta,\sigma(\linA))^{-1}$,
 where $\delta(\zeta,\sigma(\linA)$ denotes the positive distance between 
 $\zeta \xeof \rho(\linA)$ and the spectrum of $\linA$.
@@ -7766,7 +7759,7 @@ the \textit{purely continuous spectrum} is defined to be the set
 We alternatively introduce the \textit{continuous spectrum}
 according to
 $\sigma_c(\linA) := \sigma_{pec}(\linA) \, {\sqcup} \, \sigma_{pc}(\linA)$,
-which of course is nothing but 
+which of course is precisely
 \[
 \{ \lambda \in \C:
 \range{\linA - \lambda} \, \neq \, \overline{\range{\linA - \lambda} } \}.
@@ -7825,7 +7818,7 @@ We shall call $\compA$ \textit{compact-symmetric} in this case.
 Of course,
 if $\compA$ is compact-symmetric,
 then the properties of compact and and symmetric operators complement,
-so we may quote
+so we may assert
 that the spectrum $\sigma(\compA)$ consists
 of a sequence $\{\lambda_n\}_{n \in \N}$
 of \textit{real} eigenvalues of $\compA$,
@@ -7840,7 +7833,7 @@ and consequently forms an \textit{orthonormal basis} in $\hilH$.
 \paragraph{} %- discrete spectral theorem
 The \textit{Hilbert-Schmidt spectral theorem},
 also often called the \textit{discrete spectral theorem},
-claims that
+states that
 a compact-symmetric operator $\compA$
 acting in a separable Hilbert space $\hilH$
 can be represented as an at most \textit{countable} sum
@@ -7958,7 +7951,7 @@ by means of a set of base vectors $e_1,\ldots,e_n$ in $\setA$, namely
 Finally,
 let $\mathscr{P}(\hilH)$ be the set of projections in $\hilH$,
 then there is a partial order relation $\geq$ on $\mathscr{P}(\hilH)$,
-defined by means of inclusion between the related closed subspaces:
+defined using inclusion between the related closed subspaces:
 \[
 \pi_{\setA_1} \geq \pi_{\setA_2} \quad
 : \Longleftrightarrow \quad \setA_2 \subseteq \setA_1.
@@ -8107,7 +8100,7 @@ hence $I_P(f_n)$ is Cauchy in $\hilH$,
 where $I_P$ is the previously defined operator acting on the space $B(\R)$.
 
 \item[5.]
-To the end,
+Finally,
 for a fixed measurable function $f$
 we may define an operator $S(\linP,f)$,
 called the \textit{spectral operator} {\wrt} $\linP$,
@@ -8133,7 +8126,7 @@ the self-adjoint operator $\linS_P := \linS(\linP,\1)$ is defined by
 %------------------------------------------------------------------------------%
 The spectral theorem is definitely the most important assertion
 {\wrt} self-adjoint operators.
-Another way to claim this theorem reads as follows:
+Another way to state this theorem reads as follows:
 each self-adjoint linear operator $\linA$ is a \textit{spectral operator},
 whose underlying \textit{projection-valued measure} $\linP$
 can be retrieved from $\linA$.
@@ -8177,7 +8170,7 @@ of the operators $\linM_m$ and $\linM_m^*$ coincide,
 each multiplication operator with real-valued generator is self-adjoint.
 
 \paragraph{}
-The \textit{spectral theorem} claims that the reverse assertion is also true:
+The \textit{spectral theorem} states that the converse assertion is also true:
 
 \begin{theorem1}\label{SPECTRAL_THEOREM_VERSION_1}
 To each self-adjoint operator
@@ -8216,7 +8209,7 @@ where $X$ is the base set of a suitable chosen measure space $(X,\salgB,\mu)$.
 
 \paragraph{} %- projection measure variant of the spectral theorem
 Using the notion of projection-valued measure,
-we are now able to quote a further variant of
+we are now able to present a further variant of
 the \textit{spectral theorem for self-adjoint operators}:
 
 \begin{theorem1}\label{SPECTRAL_THEOREM_VERSION_2}
@@ -8240,7 +8233,7 @@ Indeed,
 passing from a self-adjoint linear operator
 to its family of projection-valued measures
 and then to the spectral operators defined by \eqref{IX_FUNCTIONAL_CALCULUS}
-is nothing but a \textit{functional calculus}
+is simply a \textit{functional calculus}
 for the class of self-adjoint operators.
 For example, 
 if $\linA$ is self-adjoint and \textit{positive} at once,
@@ -8255,12 +8248,12 @@ $\sin(\linA)$,
 $\cos(\linA)$ and others.
 
 \paragraph{} %- spectral resolutions
-It is also possible to formulate the spectral theorem by means of so-called
+It is also possible to formulate the spectral theorem using so-called
 \textit{spectral resolutions} instead of projection-valued measures.
-Preliminary,
+First,
 to each projection-valued measure $\linP$ in Hilbert space $\hilH$
 there is related the concept of \textit{spectral resolution},
-which is nothing but a one-parameter family
+which is precisely a one-parameter family
 $\{\linP_{\lambda}\}_{\lambda \xeof \R}$
 of linear operators $\linP_{\lambda}\:\hilH \xto \hilH$
 such that
@@ -8293,7 +8286,7 @@ $\setA_{\mu} \ominus \setA_{\lambda}$.
 \paragraph{}
 Now,
 using spectral resolutions instead of projection-valued measures,
-the spectral theorem claims
+the spectral theorem states
 that each self-adjoint operator $\linA$
 owns a spectral resolution $\{\linP_{\lambda}\}_{\lambda \in \R}$
 such that
@@ -8314,7 +8307,7 @@ The latter formula is often written down in the symbolic form
 \]
 
 \paragraph{} %- relationship between spectrum and spectral resolution
-To the end of this paragraph
+Finally of this paragraph
 we want to investigate the relationship between the shape of the spectrum
 and the spectral resolution of a self-adjoint operator.
 
@@ -8357,7 +8350,7 @@ and $\linP_{\mu}$ is constant in $(\alpha,\beta)$.
 \paragraph{} %- representation of the resolvent
 Especially the resolvents $R(\linA,\zeta)$ for $\zeta \xeof \rho(\linA)$ 
 of a self-adjoint linear operator $\linA$
-can be represented by means of the spectral resolution:
+can be represented using the spectral resolution:
 \[
 R(\linA,\zeta) \, x \= \int_{-\infty}^{\infty}
 \frac{1}{\lambda-\zeta} \, dP_{\lambda} x,
@@ -8368,7 +8361,7 @@ R(\linA,\zeta) \, x \= \int_{-\infty}^{\infty}
 On the other hand,
 \textsc{Stone}\textit{'s formula} provides a constructive method
 to describe the spectral resolution of $\linA$ in an interval $[a,b]$
-by means of the resolvents $R(\linA,\zeta)$.
+using the resolvents $R(\linA,\zeta)$.
 Let $x \xeof \hilH$ be arbitrary, then
 \[
 \frac{1}{2} \{P[a,b] + P(a,b)\} \, x
@@ -8385,21 +8378,21 @@ Let $x \xeof \hilH$ be arbitrary, then
 The presented functional calculus provides applications
 to initial value problems for evolution equations
 governed by self-adjoint and positive linear operators.
-In the rest of this section we shall elaborate the usage of this method.
+In the rest of this section we shall elaborate the use of this method.
 
 \subparagraph{} %- differentiable vector-valued functions
 First of all let us clarify
 what is meant by a differentiable vector-valued function.
 If $\banX$ is an arbitrary Banach space and $[a,b] \xsubset \R$,
 then a vector-valued function $x \: [a,b] \xto \banX$
-is said to be \textit{classical differentiable} in $t_0 \xeof (a,b)$,
+is said to be \textit{classically differentiable} in $t_0 \xeof (a,b)$,
 if there is an element $\dot{x}(t_0) \xeof \banX$ such that
 \[
 \lim_{\,t \xto t_0} \,
 \norm{ \, \frac{x(t)-x(t_0)}{t-t_0}\, - \dot{x}(t_0) \, } \= 0.
 \]
 Moreover,
-the function $x$ is called {classical differentiable in} $(a,b)$,
+the function $x$ is called {classically differentiable in} $(a,b)$,
 if $x$ is so in each $t \xeof (a,b)$.
 The linear space consisting of functions having \textit{continuous}
 classical derivatives in $(a,b)$ is denoted $C^1(a,b;\banX)$.
@@ -8499,7 +8492,7 @@ and the initial conditions are satisfied.
 \paragraph{} %- functional calculus approach for the second-order Cauchy problem
 The functional calculus for self-adjoint linear operators
 may also be applied to this problem.
-Preliminary,
+First,
 each solution $x$ of \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_II} satisfies
 the \textit{energy conservation law}
 \[
@@ -8512,7 +8505,7 @@ which implies that the problem has at most one solution.
 Let $\{\linP_{\lambda}\}_{\lambda \xeof \R}$ be
 the spectral resolution of $\linA$.
 Then we define a function $x \: [0,\T) \xto \hilH$
-by means of the spectral operator $\linL_t$,
+using the spectral operator $\linL_t$,
 which itself is induced by the functions
 $t \mapsto \cos(t)$ and $t \mapsto \sin(t)$.
 
@@ -8592,7 +8585,7 @@ and $\linL_{-t} \eq {\linL_t}^{-1}$ holds for $t \xeof \R$.
 
 \paragraph{} %- existence theorem for the abstract Schrödinger equation
 The solutions of problem \eqref{ABSTRACT_SCHROEDINGER_EQUATION}
-can now be obtained by means of the operator family $\{L_t\}_{t \in \R}$:
+can now be obtained using the operator family $\{L_t\}_{t \in \R}$:
 
 \begin{theorem}\label{EXISTENCE_THEOREM_FOR_ABSTRACT_SCHROEDINGER_EQUATION}
 The mapping $t \xeof \R \mapsto \linL_t(x_0)$ is the unique solution
@@ -8635,8 +8628,8 @@ Later some applications to partial differential equations were detected,
 but the first systematic and comprehensive treatement of semigroup theory
 was published in the pioneering monograph \cite{X_HP}
 by \textsc{E.\,Hille} and \textsc{R.\,Phillips}.
-Nowadays semigroup theory forms a powerful method
-in solving linear evolution problems
+Nowadays,
+semigroup theory forms a powerful method to solve linear evolution problems
 with a multiplicity of applications to partial differential equations
 governed by linear-elliptic operators.
 
@@ -8665,7 +8658,7 @@ which distinguishes by the conditions
 
 \subparagraph{} %- continuity from the right
 It follows from (G-2),
-which is nothing but strong continuity from the right in $t \eq 0$,
+which is simply strong continuity from the right in $t \eq 0$,
 that $\linS(0)$ is the identity map $\1_{\banX}$.
 The conditions (G-1) and (G-2) together
 imply strong continuity from the right of the semigroup
@@ -8783,7 +8776,7 @@ for $\zeta < 0$ and $x \xeof \domain{\linA}$ and also equivalent to
 for $\zeta < 0$ and $x \xeof \domain{\linA}$.
 But this means that the operators $\linA {-} \zeta$ are bounded from below,
 that is, 
-they are injective and own closed ranges in case of $\linA$ being closed.
+they are injective and have closed ranges in the case of $\linA$ being closed.
 
 \subparagraph{} %- m-accretive operators
 In addition,
@@ -8812,14 +8805,14 @@ that if such a number $\zeta_0$ exists,
 then $\linA {-} \zeta$ is surjective even for every $\zeta \xeof (-\infty,0)$,
 so $\zeta_0$ may be replaced by any other number $\zeta < 0$.
 
-\subparagraph{} %- dense definiteness and closeness of m-accretive operators
+\subparagraph{} %- dense definiteness and closedness of m-accretive operators
 As the following theorem shows,
 m-accretive operators fit into the class of densely defined and
 closed linear operators:
 
 \begin{theorem}\label{M_ACCRETIVITY_IMPLIES_CLOSENESS}
 Each m-accretive operator $\linA$ is densely defined and closed,
-and the Hilbert adjoint $\linA^*$ is m-accretive,
+and the Hilbert space adjoint $\linA^*$ is m-accretive,
 too.
 \end{theorem}
 
@@ -8879,7 +8872,7 @@ The following statements are equivalent:
 \end{theorem}
 
 \paragraph{} %-- Lumer-Phillips theorem
-The usage of m-accretivity is illustrated by the next theorem.
+The use of m-accretivity is illustrated by the next theorem.
 By means of this concept,
 the celebrated \textit{Lumer-Phillips} \textit{theorem}
 classifies those linear operators,
@@ -8896,11 +8889,11 @@ The proof of this theorem relies on the classical Hille-Yosida theorem
 for C$_0$-semigroups of type $(0,1)$.
 Indeed, $\linA$ is m-accretive,
 then $\linA$ is densely defined, closed
-and $-\linA$ fullfills the estimate \eqref{ACCRETIVE_PROPERTY},
+and $-\linA$ satisfies the estimate \eqref{ACCRETIVE_PROPERTY},
 hence $-\linA$ is the generator of a contractive C$_0$-semigroup.
 
 \subparagraph{}
-Reversely,
+Conversely,
 if $-\linA$ is the infinitesimal generator of a C$_0$-semigroup of contractions,
 then we have $(0,\infty) \xsubset \rho(\linA)$
 and therefore $\range{\linA {-} \zeta} \eq \hilH$ for all $\zeta > 0$.
@@ -8915,7 +8908,7 @@ and
 Dividing this line by $t > 0$ and letting $t \downarrow 0$ yields
 $\re \scalar{\linA x}{x} \leq 0$,
 which shows that $-\linA$ is accretive,
-hence in summary the operator $\linA$ even proves to be m-accretive.
+hence in summary the operator $\linA$ even is m-accretive.
 
 \section{Skew-Adjoint Operators and Unitary groups}
 %------------------------------------------------------------------------------%
@@ -8938,7 +8931,7 @@ which fulfills the group property
 \]
 
 \subparagraph{} %- Stone's theorem
-\textsc{Stone}'s theorem claims
+\textsc{Stone}'s theorem states
 that the infinitesimal generator of a unitary group is skew-adjoint:
 
 \begin{theorem}\label{STONE_THEOREM_FOR_UNITARY_GROUPS}
@@ -8948,7 +8941,7 @@ where $\linA$ is self-adjoint.
 \end{theorem}
 
 \subparagraph{}
-It should be mentioned that
+Notice that
 if a self-adjoint linear operator $\linA$ is given,
 then the unitary group $(\linU_t)_{t \in \R}$ can be constructed
 by means of the spectral decomposition of $\linA$ and the functional calculus
@@ -9019,7 +9012,7 @@ $\linA$ is a \textit{positive} and
 
 \section{Sectorial Operators and Analytic Semigroups}
 %------------------------------------------------------------------------------%
-The notation of sectorialness is helpful to study semigroups,
+The notion of sectoriality is helpful to study semigroups,
 which are \textit{analytic} in some sense
 and provide the infinitely differentiable solutions
 of so-called \textit{parabolic} evolution equations.
@@ -9049,7 +9042,7 @@ $\Lambda_{\,\pi-\psi,\omega} :=
 \item[(S-2)]
 given the angle $\phi < \pi$,
 for every $\psi {\,<\,} \phi$
-the following resolvent estimation holds:
+the following resolvent estimate holds:
 \begin{equation}\label{RESOLVENT_ESTIMATE_II}
 M \eqdef
 \sup \;
@@ -9068,14 +9061,14 @@ if $\linA$ is sectorial of the angle $\psi$,
 then there is $0 {\,<\,} \epsilon {\,<\,} \psi$
 such that $\linA$ is also sectorial of the smaller angle $\psi - \epsilon$.
 The infimum $\psi_0$ of all these angles is called
-the \textit{angle of sectorialness} of $\linA$.
+the \textit{angle of sectoriality} of $\linA$.
 
 \subparagraph{}
 It should be clear that each sectorial operator is quasi-m-accretive
 if the resolvent estimate \eqref{RESOLVENT_ESTIMATE_II} holds with $M \leq 1$.
 
-\paragraph{} %- criterion for sectorialness
-The following theorem is useful to ensure sectorialness:
+\paragraph{} %- criterion for sectoriality
+The following theorem is useful to ensure sectoriality:
 
 \begin{theorem}\label{CRITERION_FOR_SECTORIALNESS}
 Let $\linA$ be a regular linear operator in $\banX$
@@ -9096,11 +9089,11 @@ $\norm{\zeta \, R(\linA,\zeta)} \, \leq \, M$ for all $\zeta \xeof \C_{\omega}$.
 Then $\linA$ is sectorial with vertex $\omega$.
 \end{theorem}
 
-\subparagraph{} %- proof of the criterion for sectorialness.
+\subparagraph{} %- proof of the criterion for sectoriality.
 The proof of this theorem can be found in \cite{X_Lu}, p.\,43.
 
 \paragraph{} %- properties of sectorial operators in Hilbert spaces
-We next quote two properties of a sectorial linear operator $\linA$,
+We next state two properties of a sectorial linear operator $\linA$,
 when acting in a Hilbert space $\hilH$:
 
 \begin{itemize}[leftmargin=30pt,itemsep=2pt]
@@ -9123,7 +9116,7 @@ a family of bounded linear operators $\{e^{-t \linA}\}_{t \geq 0}$.
 More precisely,
 if $\linA$ is sectorial,
 then the mapping $t \mapsto e^{-t \linA}$ is defined
-by means of %the contour integrals
+by means of
 \begin{equation}\label{CONTOUR_INTEGRAL}
 e^{-t \linA} x \eqdef
 \frac{1}{2 \pi i}
@@ -9132,7 +9125,7 @@ e^{-t \linA} x \eqdef
 \end{equation}
 which generalizes the \textit{Riesz-Dunford} \textit{formula}
 \eqref{RIESZ-DUNFORD_FORMULA}.
-Here by the symbol $\gamma$ is meant a rectificable path in the complex plane
+Here by the symbol $\gamma$ is meant a rectifiable path in the complex plane
 that drifts in the sector $S_{\phi,\omega}$
 and includes the spectrum of $\linA$.
 
@@ -9185,7 +9178,7 @@ then $\linA x \xeof \domain{\linA}$ for each $x \xeof \domain{\linA}$.
 
 \item[2.]
 The orbits $\eta_x$ $(x \xeof \banX)$ of an analytic semigroup
-are indefinitely differentiable.
+are infinitely differentiable.
 \end{itemize}
 
 \subparagraph{} %- properties of analytic semigroups
@@ -9260,7 +9253,7 @@ $\re \sql(u,u) \geq \theta \norm{u}_V^2$,
 and let $\lambda \xeof \C$ such that $\re \lambda \geq 0$.
 Then the form $\sql(u,v) + \lambda \scalar{u}{v}$ is also coercive,
 and the associated operator $\linA {+} \lambda \: \domain{\linA} \xto \hilH$
-proves to be bijective.
+is bijective.
 This implies that for $f \xeof \hilH$ there is $u \xeof \domain{\linA}$
 such that $\linA u + \lambda u \eq f$ and
 \[
@@ -9273,11 +9266,11 @@ Letting $v=u$, we especially have
 \= \sql(u,u) + \lambda \norm{u}_{\hilH}^2
 \= \scalar{f}{u}_{\hilH}.
 \]
-A first estimation gives
+A first estimate gives
 \[
 \abs{\lambda} \norm{u}_H^2 \leq \Theta \norm{u}_V^2 + \norm{f}_H \norm{u}_H,
 \]
-while a second one, using the coercivity estimation, yields
+while a second one, using the coercivity estimate, yields
 \[
 \theta \norm{u}_V^2 \leq \sql(u,u) \= \scalar{f}{u}_H - \lambda \norm{u}_H^2
 \leq \norm{f}_H \norm{u}_H.
@@ -9294,8 +9287,8 @@ hence
 \]
 and $\norm{\lambda(\linA+\lambda)^{-1}} \leq M := 1 + \Theta/\theta$
 for all $\lambda \xeof \C$ with $\re \lambda \geq 0$.
-This shows that the suffcient criterion for sectorialness of $\linA$
-as quoted in theorem \ref{CRITERION_FOR_SECTORIALNESS} is fulfilled.
+This shows that the suffcient criterion for sectoriality of $\linA$
+as given in theorem \ref{CRITERION_FOR_SECTORIALNESS} is fulfilled.
 
 % BIBLIOGRAPHY
 %------------------------------------------------------------------------------%
@@ -9340,13 +9333,13 @@ Applied Mathematical Sciences Vol.\,44, Springer, 1983.
 This part deals with the general theory of coercive sesquilinear forms
 and its applications to stationary and evolutional linear equations.
 Sesquilinear forms are mostly efficient
-when studying abstract problems in the Hilbert space setting.
+when studying abstract problems in the Hilbert space context.
 
 A further goal is to indicate the correspondence of
 sesquilinear forms and linear operators.
 In fact,
-each sesquilinear form gives rise to a couple of linear operators,
-and reversely,
+each sesquilinear form gives rise to several linear operators,
+and conversely,
 by taking the inner products $\scalar{\linA x}{y}$,
 every linear operator $\linA$ defines a sesquilinear form
 on its domain of definition $\domain{\linA}$.
@@ -9403,11 +9396,11 @@ Then the mapping
 \quad \repA \, x := f_x \quad (x \xeof \vecV)
 \end{cases}
 \]
-proves to be linear and is said to be the \textit{form operator}
+is linear and is said to be the \textit{form operator}
 or the \textit{representation operator} associated with $\sql$.
 
 \subparagraph{}
-Reversely,
+Conversely,
 for any linear operator $\cal{A} \: \vecV \xto \vecV_a^{\#}$,
 there is a sesqui\-linear form $\sql \: \vecV \xtimes \vecV \xto \F$
 such that $\sql(x,y) \eq (\cal{A} \, x) y$ for $x,y \xeof \vecV$.
@@ -9474,7 +9467,7 @@ is called the \textit{Riesz map} of $\vecV$.
 It is linear on $\vecV$,
 and since inner products are positive definite,
 it is even injective.
-\textsc{Riesz}\textit{'s representation theorem} claims
+\textsc{Riesz}\textit{'s representation theorem} states
 that $\Phi$ is even surjective,
 so there exists a canonical correspondence
 between the elements of $\vecV$ and those of the conjugate space $\vecV_a^*$:
@@ -9680,7 +9673,7 @@ where $\norm{\linA^{-1}} \leq \theta^{-1}$ holds.
 \section{Triples of Hilbert Spaces}
 %------------------------------------------------------------------------------%
 It is often indicated to study abstract linear problems
-in the setting of so-called \textit{pairs} $(\vecV,\hilH)$ of Hilbert spaces,
+in the context of so-called \textit{pairs} $(\vecV,\hilH)$ of Hilbert spaces,
 where the space $\vecV$ is continuously and densely embedded
 into a second space $\hilH$.
 More precisely,
@@ -9719,7 +9712,7 @@ The center space $\hilH$ is denoted
 the \textit{pivot space} of \eqref{GELFAND_TRIPLE}.
 
 \subparagraph{}
-Gelfand triples own a remarkable property.
+Gelfand triples have a remarkable property.
 Let $(\,\cdot\,,\,\cdot\,)$ and $\scalar{\,\cdot\,}{\,\cdot\,}$
 be the inner products in $\vecV$ and $\hilH$,
 respectively,
@@ -9737,7 +9730,7 @@ Hence it is quite natural to examine sesquilinear forms
 also {\wrt} pairs $(\vecV,\hilH)$ of Hilbert spaces.
 In applications it is often the case
 that sesquilinear forms are merely continuous but not coercive.
-In the setting of a Hilbert pair $(\vecV,\hilH)$,
+In the contex of a Hilbert pair $(\vecV,\hilH)$,
 however,
 we try to make a form $\sql$ coercive
 by adding an additional term,
@@ -9797,7 +9790,7 @@ briefly denoted
 \subparagraph{}
 Clearly,
 the set $\domain{\linA_{\sql}}$ can be regarded as a linear subspace
-of $\hilH$ by means of the embedding $\iota_1$.
+of $\hilH$ using the embedding $\iota_1$.
 Then for $u \xeof \domain{A}$ there exists an element $y \xeof \hilH$
 such that $\iota_2 y \eq \repA \, u$.
 We set $x := \iota_1 u$ and $\linA_{\sql} x := y$
@@ -9908,7 +9901,7 @@ then $\iota_1 \circ (\linA_{\sql}+ \lambda)^{-1} \: \hilH \xto \hilH$
 is compact,
 too,
 since the composition of a compact linear operator
-and a continuous linear operator proves to be compact.
+and a continuous linear operator is compact.
 \qed
 
 \paragraph{} %- operators associated with adjoint and symmetric forms
@@ -9973,7 +9966,7 @@ there is $v_y \xeof \vecV$ such that
 \]
 We therefore obtain a mapping $\linB \: \hilH \xto \vecV$,
 by $\linB y := v_y$ for $y \xeof \hilH$,
-which proves to be linear and continuous,
+which is linear and continuous,
 and the inner product in $\hilH$ is obtained from that in $\vecV$ by
 \[
 \scalar{\iota x}{y}_{\hilH} \= \scalar{x}{\linB y}_{\,\vecV}
@@ -10058,7 +10051,7 @@ then the estimates
 \]
 hold for all $x \xeof \domain{\sql}$.
 
-\paragraph{} %- closeness of sectorial forms
+\paragraph{} %- closedness of sectorial forms
 Let $\re \sql := (\sql + \sql^*)/2$ be the \textit{real part} of $\sql$.
 Then for every $\alpha > 0$ the slightly modified form
 $[\cdot,\cdot]_{\alpha} := \re \sql - \omega + \alpha$
@@ -10095,7 +10088,7 @@ Notice that the norm $\abs{\,\cdot\,} _1$ on $\hilH_{\sql}$
 is stronger than the norm $\norm{\,\cdot\,}$ in $\hilH$
 restricted to $\hilH_{\sql}$,
 so the natural inclusion mapping $\iota \: \hilH_{\sql} \xto \hilH$
-proves to be continuous.
+is continuous.
 
 \item[2.]
 The normed linear space $(\domain{\sql},\abs{\,\cdot\,} _1)$
@@ -10142,8 +10135,8 @@ that there exists a closed form,
 namely $\sql$ itself in the first and $\overline{\sql}$ in the second case,
 together with a continuous embedding of $\hilH_{\sql}$ into $\hilH$.
 
-\paragraph{} %- sectorialness
-Let us continue with the concept of \textit{sectorialness}
+\paragraph{} %- sectoriality
+Let us continue with the concept of \textit{sectoriality}
 of a closed linear operator in a complex Banach or Hilbert space.
 This class of operators has been introduced and first studied
 by \textsc{T.\,Kato}.
@@ -10189,7 +10182,7 @@ then the sesquilinear form
 is sectorial and closed.
 
 \subparagraph{}
-Reversely,
+Conversely,
 let $\sql_0$ be a closable sectorial form in $\hilH$
 with domain $\domain{\sql}$.
 We consider the (also closed) completion $\sql$ on the space $\hilH_{\sql}$.
@@ -10200,7 +10193,7 @@ the set $D$ is a core of $\sql$,
 if $\sql$ is the closure of the restriction of $\sql$ to $D$.
 
 \subparagraph{}
-\textsc{Kato}\textit{'s first representation theorem} claims that
+\textsc{Kato}\textit{'s first representation theorem} states that
 a densely defined and closed sectorial form gives rise
 to a m-sectorial linear operator:
 
@@ -10324,7 +10317,7 @@ $\re \sql(u,u) \geq \theta \norm{u}_V^2$,
 and let $\lambda \xeof \C$ such that $\re \lambda \geq 0$.
 Then the form $\sql(u,v) + \lambda \scalar{u}{v}$ is also coercive,
 and the associated operator $\linA {+} \lambda \: \domain{\linA} \xto \hilH$
-proves to be bijective.
+is bijective.
 This implies that for $f \xeof \hilH$ there is $u \xeof \domain{\linA}$
 such that $\linA u + \lambda u \eq f$ and
 \[
@@ -10337,11 +10330,11 @@ Letting $v=u$, we especially have
 \= \sql(u,u) + \lambda \norm{u}_{\hilH}^2
 \= \scalar{f}{u}_{\hilH}.
 \]
-A first estimation gives
+A first estimate gives
 \[
 \abs{\lambda} \norm{u}_H^2 \leq \Theta \norm{u}_V^2 + \norm{f}_H \norm{u}_H,
 \]
-while a second one, using the coercivity estimation, yields
+while a second one, using the coercivity estimate, yields
 \[
 \theta \norm{u}_V^2 \leq \sql(u,u) \= \scalar{f}{u}_H - \lambda \norm{u}_H^2
 \leq \norm{f}_H \norm{u}_H.
@@ -10358,8 +10351,8 @@ hence
 \]
 and $\norm{\lambda(\linA+\lambda)^{-1}} \leq M := 1 + \Theta/\theta$
 for all $\lambda \xeof \C$ with $\re \lambda \geq 0$.
-This shows that the suffcient criterion for sectorialness of $\linA$
-as quoted in theorem \ref{CRITERION_FOR_SECTORIALNESS} is fulfilled.
+This shows that the suffcient criterion for sectoriality of $\linA$
+as given in theorem \ref{CRITERION_FOR_SECTORIALNESS} is fulfilled.
 
 \section{Variational Evolution Equations}                                      %
 %------------------------------------------------------------------------------%
@@ -10458,7 +10451,7 @@ where $\scalar{\cdot}{\cdot}$ is the inner product in $\hilH$.
 \paragraph{}
 The next theorem shows that
 problem \ref{ABSTRACT_HYPERBOLIC_VARIATIONAL_PROBLEM}
-is \textit{weakly solvable} under a couple of conditions
+is \textit{weakly solvable} under some conditions
 on the involved bilinear forms:
 
 \begin{theorem}\label{LIONS_THEOREM_II}
@@ -10545,7 +10538,7 @@ associated with this kind of mapping.
 
 \paragraph{} %-- linear partial differential operators
 %------------------------------------------------------------------------------%
-By the usage of multi-indices,
+By the use of multi-indices,
 a \textit{linear partial differential operator} $\A$ of even order $2m$
 is defined by
 \begin{equation}\label{EVEN_ORDER_LPDO}
@@ -10555,7 +10548,7 @@ is defined by
 for $x \xeof \clG$,
 the topological closure of a \textit{domain} $\G$,
 that is,
-an open and connected subset of an Euclidean space $\Rd$.
+an open and connected subset of a Euclidean space $\Rd$.
 This domain may be bounded, unbounded or even the whole of $\Rd$.
 
 \subparagraph{} %- essentially real differential operators
@@ -10605,7 +10598,7 @@ each of them given by the expression
 To introduce the boundary operators $\BDO_k$,
 it is sufficent that the real or complex-valued functions $b_{k,\alpha}$
 are defined in a neighbourhood of the boundary $\bndG$ only.
-Then each operator $\BDO_k$ is a linear differential operator in its own right
+Then each operator $\BDO_k$ is also a linear differential operator
 that maps any sufficiently differentiable function $u \: \clG \xto \C$
 to a function $\BDO_k u \: \bndG \xto \C$
 belonging to a so-called \textit{boundary space} $B_k(\bndG)$.
@@ -10652,7 +10645,7 @@ then we denote any solution $u \: \clG \xto \C$ \textit{classical},
 if
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $u \xeof C^{2m}(\G) \, \cap \, C^{m-1}(\clG)$,
-\item[(b)] $u$ fullfills $\A(x,u) \eq f(x)$ in each $x \xeof G$ and
+\item[(b)] $u$ satisfies $\A(x,u) \eq f(x)$ in each $x \xeof G$ and
 \item[(c)] the $m{-}1$ equations $\BDO_k(x,u) \eq g_k(x)$ hold
            in every $x \xeof \bndG$.
 \end{itemize}
@@ -10669,7 +10662,7 @@ hence problem \eqref{LEBVP} becomes into
 \end{equation}
 
 \paragraph{} %- enumeration of boundary conditions for second-order problems
-In mathematical physics and engineering science
+In mathematical physics and engineering,
 the boundary value problems of the form \eqref{SECOND_ORDER_BOUNDARY_VALUE_PROBLEM}
 and governed by a linear partial differential operator $\A$ of second order
 are obtained by various boundary operators $\BDO_0$.
@@ -10818,7 +10811,7 @@ a certain set of boundary conditions in every $x \xeof \bndG$,
 where we especially have in mind the homogeneous Dirichlet boundary conditions
 \eqref{HOMOGENEOUS_DIRICHLET_SYSTEM}.
 However,
-in case of $\G \eq \Rd$,
+when $\G \eq \Rd$,
 we obtain free space problems or pure initial value problems
 for the differential operators under consideration.
 
@@ -10848,7 +10841,7 @@ The first condition means that
 $\domain{\linA}$ contains functions $u \: \G \xto \C$
 being sufficiently often differentiable in some sense.
 Sspecially the members of the space $\TF$ of test functions\footnote{
-\,The space $\TF$ consists of indefinitely differentiable functions
+\,The space $\TF$ consists of infinitely differentiable functions
 $\phi \: \G \xto \C$ having \textit{compact} support
 \[
 \supp{\,\phi} \eqdef \overline{ \{x \xeof \G \: \phi(x) \neq 0\} },
@@ -10857,7 +10850,7 @@ usually denoted the \textit{space of test functions}.
 This space plays an outstanding role in analysis,
 since it lies dense in a multiplicity of other functional spaces.}
 should be densely contained in $\domain{\linA}$.
-But $\TF$ should also be dense in the entire domain space $\mathbb{E}(\G)$
+But $\TF$ should also be dense in the whole domain space $\mathbb{E}(\G)$
 to make $\linA$ into a densely defined operator.
 One often choses $\mathbb{F}(\G) \eq \mathbb{E}(\G)$
 to let $\linA$ purely acting in $\mathbb{E}(\G)$,
@@ -10937,8 +10930,8 @@ of the homogeneous Dirichlet system \eqref{HOMOGENEOUS_DIRICHLET_SYSTEM}.
 By this reason it is natural to denote this realization $\linA_D$
 a \textit{Dirichlet operator}.
 
-\paragraph{} %- closeness of strongly elliptic differential operators
-We turn to the question of closeness of the operator $\linA_D$.
+\paragraph{} %- closedness of strongly elliptic differential operators
+We turn to the question of closedness of the operator $\linA_D$.
 Let the domain $\G$ and the expression $\A$ fulfill the following conditions:
 
 \begin{itemize}[leftmargin=9mm,itemsep=2pt]
@@ -11052,7 +11045,7 @@ Then $\linA$ is closable.
 Notice that the domain of definition $\domain{\linA}$
 of the linear operator $\linA$ considered in theorem \ref{L2_CLOSABILITY_THEOREM}
 is not restricted to any boundary conditions.
-It should also be mentioned that
+Also notice that
 rather the closability of the differential operator $\linA$
 with domain of definition $\domain{\linA}$
 like in theorem \ref{L2_CLOSABILITY_THEOREM} is ensured,
@@ -11080,13 +11073,13 @@ and often any operator $\linA$ fulfilling
 \linA_{min} \prec \linA \prec \linA_{max}
 \]
 is called a \textit{realization} of $\A$,
-in opposite to our previously given definition of this concept.
+in contrast to our previously given definition of this concept.
 Using this definition,
 we consider the linear operators $\linA_{min}$ and $\linA_{max}$
 also as realizations of $\A$.
 
 \paragraph{} %- adjointness theorems
-To the end,
+Finally,
 the question arises whether any realization
 of the formally adjoint expression $\A^{\dag}$ is in relationship
 with the adjoint of some realization of $\A$.
@@ -11111,14 +11104,14 @@ and domains of definition
 \[
 \domain{\linA} \= \domain{{\linA}^{\dag}} \eqdef H^{2m}(\G) \cap \HN{m}{\G},
 \]
-then $\linA^{\dag}$ proves to be the Hilbert adjoint of ${\linA}$,
+then $\linA^{\dag}$ is the Hilbert space adjoint of ${\linA}$,
 that is,
 ${\linA}^* \eq \linA^{\dag}$.
 \end{theorem}
 
 \subparagraph{} %- adjointness theorem in L^p
-A similar result holds in the setting of the spaces $\Lp$ for $1 < p < \infty$.
-As is quoted in \cite{XII_Pa} by lemma 7.3.4,
+A similar result holds in the context of the spaces $\Lp$ for $1 < p < \infty$.
+As is asserted in \cite{XII_Pa} by lemma 7.3.4,
 we have 
 ${\linA_p}^* \eq {{\linA}^{\dag}}_q$,
 where $q \eq p/(p-1)$ respectively $\frac{1}{p} + \frac{1}{q} \eq 1$
@@ -11142,14 +11135,14 @@ are densely defined and closed.
 
 \section{{\GARDING}'s Inequality and Quasi-Coercive Forms}
 %------------------------------------------------------------------------------%
-We next want to illustrate the usage of abstract sesquilinear
+We next want to illustrate the use of abstract sesquilinear
 forms for the analysis of equations of the form $\A \, u \eq f$,
 where $\A$ is a linear partial differential operator of order $2m$
 and $u,f$ are real or complex-valued mappings
 defined on a domain $\G \xsubset \Rd$.
 
 \subparagraph{} %- differential expressions in divergence form
-Preliminary,
+As a preliminary step,
 a linear differential expression $\A$ of order $2m$
 is said to be in \textit{divergence form},
 if there are functions $a_{\alpha \beta} \xeof C^{\abs{\alpha} }(\G)$
@@ -11167,10 +11160,10 @@ we denote an arbitary differential expression
 \eqref{ANY_ORDER_LPDO} to be \textit{in non-divergence form}.
 
 \subparagraph{} %- relationship between divergence and non-divergence forms
-It is a matter of fact
-that every expression $\A$ in divergence form
+In fact,
+every expression $\A$ in divergence form
 can be transformed into an expression $\A'$ in \textit{non-divergence form}.
-Reversely,
+Conversely,
 a non-divergence form expression $\A'$ % given by \eqref{ANY_ORDER_LPDO}
 can be transformed into an expression $\A$ in divergence form %\eqref{LPDO_DIV},
 if $c_{\alpha} \xeof C^{2m - \abs{\alpha} }(\G)$ for all $\abs{\alpha} \leq 2m$,
@@ -11250,7 +11243,7 @@ our operator $\A$ is of the form
 \+
 c(x),
 \end{equation}
-which is nothing but \eqref{LPDO_DIV} for $m \eq 1$,
+which is precisely \eqref{LPDO_DIV} for $m \eq 1$,
 and the Dirichlet form $\DF_{\A}$ belonging to $\A$ is the sesquilinear form
 \[
 \DF_{\A}(u,v) \= \int_{\,\G} 
@@ -11266,7 +11259,7 @@ that if the function $c$ is large enough in comparison
 with the sum of partial derivatives of the functions $b_j$,
 then $\DF_{\A}$ is coercive.
 More precisely,
-$\DF_{\A}$ proves to be coercive if
+$\DF_{\A}$ is coercive if
 \begin{equation}\label{COERCIVITY_CONDITION}
 c(x) \, \geq \,
 \frac{1}{2} \, \sum_{k=1}^d \, \frac{\partial b_k}{\partial x_k}(x)
@@ -11284,9 +11277,9 @@ Furthermore,
 if $A(x)$ is positive definite in all $x \xeof \G$
 and condition \eqref{COERCIVITY_CONDITION} does not hold.
 then the functions $b_j$ disturb the coercivity of the form $\DF_{\A}$.
-But after all,
+Nevertheless,
 the form $\DF_{\A}$ proves at least to be quasi-coercive in this case,
-which is nothing but the assertion of \textsc{\GARDING}'s inequality
+which is simply the assertion of \textsc{\GARDING}'s inequality
 for this specific class of operators.
 
 \subparagraph{} %- Garding's inequality for expressions of second order
@@ -11477,7 +11470,7 @@ fulfill certain boundary conditions
 
 \subparagraph{} %- Rellich's embedding theorem
 We first present \textsc{Rellich}\textit{'s embedding theorem}
-in the setting of Sobolev spaces with underlying \textit{bounded} domain.
+in the context of Sobolev spaces with underlying \textit{bounded} domain.
 It is one of the key theorems
 in the analysis of elliptic boundary problems:
 
@@ -11508,7 +11501,7 @@ Because the perturbation $u \mapsto -\zeta u$ has values in $H^{2m}(\G)$
 for $u \xeof H^{2m}(\G)$
 and the embedding $H^{2m}(\G)$ into $\Lh$ is compact,
 the perturbation itself appears as a compact operator acting in $\Lh$.
-Hence $\linA$ proves to be Fredholm as well with index $\chi(\linA) \eq 0$.
+Hence $\linA$ is Fredholm as well with index $\chi(\linA) \eq 0$.
 A similar argumentation can be done {\wrt} all lower order terms
 of the expression $\A$.
 
@@ -11520,8 +11513,8 @@ not only for continuously differentiable functions
 in {\HOELDER} spaces $C^{k,\alpha}(\bndG)$,
 but also for functions belonging to the spaces $\SobW$.
 In fact,
-in the setting of Sobolev spaces
-these values are well-defined by means of so-called \textit{trace operators}.
+in the context of Sobolev spaces
+these values are well-defined using so-called \textit{trace operators}.
 
 \subparagraph{}
 We first consider the case $k \eq 0$,
@@ -11544,8 +11537,8 @@ that $u$ forms a \textit{lift} of $\overline{u}$.
 \subparagraph{} %- the trace operator gamma_0
 Let us first discuss the definition of the trace operator
 for the Sobolev space $W^{1,p}(\G)$, ($1<p<\infty$).
-Preliminary,
-let the bounded domain $\G$ own the \textit{$1$-th extension property},
+First,
+let the bounded domain $\G$ has the \textit{$1$-th extension property},
 that is, 
 the space $R_0(\G)$ consisting of those functions $u \xeof W^{1,p}(\G)$,
 which are restrictions of functions $\phi \xeof C_c^{\infty}(\Rd)$ to $\G$,
@@ -11564,7 +11557,7 @@ By the B.\,L.\,T. theorem (see section 2),
 and since $R_0(\G)$ is asssumed to be dense in $W^{1,p}(\G)$,
 the mapping $T$ can be extended to a mapping
 $\gamma_0$ defined on the whole of $W^{1,p}(\G)$,
-so to the end we obtain a linear and continuous mapping
+so we finally obtain a linear and continuous mapping
 \[
 \quad
 \gamma_0: \;
@@ -11576,7 +11569,7 @@ so to the end we obtain a linear and continuous mapping
 called the \textit{trace operator} for $W^{1,p}(\G)$.
 We shall denote $B_{\gamma_0}(\bndG)$ a \textit{boundary space} as well,
 and it is a technically challenging task to show that
-$B_{\gamma_0}(\bndG)$ is nothing but the Sobolev space $W^{1-1/p,p}(\bndG)$.
+$B_{\gamma_0}(\bndG)$ is precisely the Sobolev space $W^{1-1/p,p}(\bndG)$.
 
 \subparagraph{} %- trace operators of higher order
 In the same way we introduce trace values
@@ -11674,7 +11667,7 @@ where the numbers $\tau_k^+(x,\zeta,\eta)$ are the roots
 of the polynomial $P_{\A}(x,\zeta+\tau \eta)$ with positive imaginary part.
 
 \paragraph{} %- regular boundary value problems
-To define the notation of \textit{regularity}
+To define the notion of \textit{regularity}
 of an elliptic boundary value problem,
 recall what is meant by a normal set $\{B_0,\ldots,B_{m-1}\}$
 of boundary conditions.
@@ -11740,8 +11733,8 @@ $\sigma(\linA_D) \xsubset \{ \zeta \xeof \C: \re \zeta < \lambda_0\}$.
 Since $\G$ is bounded,
 the operator $\linA_D$ has pure point spectrum.
 
-\paragraph{} %- sectorialness of the Dirichlet operator
-We can also make assertions on accretivity and sectorialness
+\paragraph{} %- sectoriality of the Dirichlet operator
+We can also make assertions on accretivity and sectoriality
 of the operator $\linA_D$.
 As theorem \eqref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS}
 (d),\,(e) shows,
@@ -11756,7 +11749,7 @@ governed by the operator $\linA_D$ itself.
 
 \paragraph{} %- Gauss-Weierstrass semigroup
 Let us finally consider the heat equation
-governed by the negative Laplacian $-\Delta_D$ in the entire space $\Rd$,
+governed by the negative Laplacian $-\Delta_D$ in the whole space $\Rd$,
 which of course is a free space problem.
 Theorem \ref{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC} ensures
 that the realization $-\Delta_D$ in Hilbert space $L^2(\Rd)$
@@ -11802,7 +11795,7 @@ $c_{\alpha} \xeof \R$ for $\abs{\alpha} $ even
 and $c_{\alpha} \xeof i \, \R$ for $\abs{\alpha} $ odd.
 
 \subparagraph{} %- Fourier-Plancherel transformation
-Preliminary,
+First,
 we introduce the \textit{Fourier-Plancherel transformation}
 in the space $C_c^{\infty}(\Rd)$ of test functions by 
 \[
@@ -11829,7 +11822,7 @@ by the \textit{Plancherel formula}
 $\scalar{u}{v} \eq \scalar{ \hat{u} }{\hat{v} }$.
 
 \paragraph{} %- examples of formally self-adjoint differential expressions
-In the following we collect a couple of
+In the following we collect several
 formally self-adjoint linear differential expressions
 and determine self-adjoint extensions of them:
 
@@ -11851,7 +11844,7 @@ Notice that this operator is indeed elliptic,
 but neither properly elliptic nor strongly elliptic.
 In advance,
 the momentum operator defined on domains with homogeneous boundary conditions
-proves to be formally self-adjoint,
+is formally self-adjoint,
 but no half-bounded,
 so we cannot apply \textsc{Friedrichs}'s extension theory
 to obtain self-adjoint extensions.
@@ -11951,7 +11944,7 @@ iff
 $v$ is the solution of the differential equation $iv' \eq -iv$.
 But since its solution $v(t) \eq e^{-t}$ is $L^2$-integrable,
 if follows that
-$D_-$ is a non-trivial subspace of $L^2(\J)$ and $n_- \eq 1$.
+$D_-$ is a nontrivial subspace of $L^2(\J)$ and $n_- \eq 1$.
 In summary,
 the deficiency indices of the operator $\overline{\linA}$ are $(0,1)$,
 thus there is no self-adjoint extension of $\overline{\linA}$.
@@ -12029,7 +12022,7 @@ has domain of definition
 \]
 This operator has pure point spectrum,
 since the interval $(a,b)$ is bounded.
-Especially in case of $p(x) \eq 1$ and $q(x) \eq 0$ for $x \xeof [a,b]$, 
+Especially in the case of $p(x) \eq 1$ and $q(x) \eq 0$ for $x \xeof [a,b]$, 
 the eigen\-values and eigen\-functions
 of the negative Laplacian $u \mapsto -u''$ can exactly be determined.
 In fact,
@@ -12084,7 +12077,7 @@ we obtain for $\phi \xeof \TF$ the inequality
 hence $\linA_{-\Delta,0}$ is half-bounded with lower bound $0$
 and fulfills the prerequisites
 to apply \textsc{Friedrichs}' extension method.
-Hence we may quote
+Hence we may state
 that the operator $\linA_{-\Delta,0}$ has at least one self-adjoint extension,
 and this assertion is true actually for arbitrary domains $\G \xsubset \Rd$.
 
@@ -12096,9 +12089,9 @@ all of them being extensions of the operator $\linA_{-\Delta,0}$:
 \begin{itemize}[leftmargin=5mm]
 \item[(i)]
 \textit{(Negative) Laplacian in $\Rd$}.
-The analysis of the operator $-\Delta$ in the entire Euclidean space $\Rd$
+The analysis of the operator $-\Delta$ in the whole Euclidean space $\Rd$
 is easy,
-since the differential operator proves to be unitarily equivalent to
+since the differential operator is unitarily equivalent to
 the multiplication operator $\linA_m$ generated by the function
 \[
 m \: (x_1,\ldots,x_n) \mapsto (x_1^2 + \ldots + x_n^2) \= \abs{x} ^2
@@ -12116,7 +12109,7 @@ that is,
 it is purely continuous and $\sigma_c(\linA_{sa}) \eq [0,\infty)$.
 Moreover,
 since $\linA_{sa}$ is the closure of the operator $\linA_{-\Delta,0}$,
-the latter proves to be essentially self-adjoint.
+the latter is essentially self-adjoint.
 
 \item[(ii)]
 \textit{Dirichlet-Laplacian}.
@@ -12154,7 +12147,7 @@ We obviously have
 $\HN{1}{\G} \cap H^2(\G) \xsubset \domain{\linA_D}$,
 and one can prove that
 if $\G$ is bounded and has a $C^2$-boundary or $\G \eq \R_+^n$,
-then the reversed inclusion also holds,
+then the conversed inclusion also holds,
 hence $\domain{\linA_D} \eq \HN{1}{\G} \cap H^2(\G)$.
 This equality is even true in the case,
 where $\G$ is bounded and convex.
@@ -12166,7 +12159,7 @@ then the space $\HN{1}{\G}$ is compactly embedded into the space $\Lh$
 and $\linA_D$ is an operator with pure point spectrum.
 In this case it is an important property of the Dirichlet-Laplacian
 that the number $0$ does \textit{not} belong to the spectrum $\sigma(\linA_D)$,
-so $\linA_D$ is invertible and the operator $\linA_D^{-1}$ proves to be bounded.
+so $\linA_D$ is invertible and the operator $\linA_D^{-1}$ is bounded.
 
 \item[(iii)]
 \textit{Neumann-Laplacian}.
@@ -12194,7 +12187,7 @@ These are linear differential expressions of type
 \[
 \HAM_q(u,x) \eqdef (-\Delta u)(x) \+ q(x),
 \]
-defined in the entire Euclidean space $\Rd$.
+defined in the whole Euclidean space $\Rd$.
 In the special case $q \eq 0$,
 self-adjointness of the operator $-\Delta$ acting in $L^2(\Rd)$
 and with domain of definition $H^2(\Rd)$ is well-known.
@@ -12239,7 +12232,7 @@ of the {\SCHROEDINGER} equation leads to the eigenvalue problem
 \HAM_q u \eqdef -\Delta u + M_q u \= \lambda u,
 \end{equation}
 which means to find those real numbers $\lambda$,
-for which there are non-trivial solutions
+for which there are nontrivial solutions
 of \eqref{SCHROEDINGER_EIGENVALUE_PROBLEM}.
 The discrete spectrum $\sigma_d(\HAM_q)$ of the operator $\HAM_q$
 is in fact of great interest,
@@ -12248,7 +12241,7 @@ describe the stationary states of a quantum mechanical system.
 
 \subparagraph{} %- spectrum of Schroedinger operators
 Choices of the potential function $q$
-can fairly change the spectrum of a {\SCHROEDINGER} operator,
+can substantially change the spectrum of a {\SCHROEDINGER} operator,
 as the example of the \textit{harmonic oscillator} shows:
 the spectrum of the negative Laplacian is the connected set $[0,\infty)$,
 but the spectrum of the operator $-\Delta {\,+\,} M_q$ 
@@ -12269,7 +12262,7 @@ the \textit{Lieb-Cwikel-Rozenblum} \textit{bound} and
 \item[1.]
 The \textit{Birman-Schwinger} \textit{bound.}
 This assertion presents an upper bound for the set $\sigma_d(\HAM_q)$,
-which is valid for certain potentials $q$ in case of $d \eq 3$.
+which is valid for certain potentials $q$ in the case of $d \eq 3$.
 Let $q \xeof L^{\infty}(\R^3)$ and 
 \[
 B_q \eqdef
@@ -12302,7 +12295,7 @@ if $q \xeof L_{loc}^{\infty}(\Rd)$ and
 \[
 \lim_{\abs{x} \to \infty} \, \abs{x} \, q(x) \= 0,
 \]
-then the operator $\HAM_q$ does not own any positive eigen\-value.
+then the operator $\HAM_q$ does not have a positive eigen\-value.
 \end{itemize}
 \end{itemize}
 
@@ -12445,7 +12438,7 @@ as defined in \eqref{REGULAR_DISTRIBUTION},
 then $\PA_{\D} F_f \eq F_{\PA f}$ holds.
 
 \subparagraph{}
-The mapping $\disF \mapsto \PA_{\D} \disF$ proves to be continuous
+The mapping $\disF \mapsto \PA_{\D} \disF$ is continuous
 on the space $\D'(\G)$.
 We also have the following compatibility rules
 between convolutions and tensor products:
@@ -12481,13 +12474,13 @@ of a linear partial differential operator
 \DO(x,u) \eqdef \sum_{\abs{\alpha} \leq 2m} c_{\alpha}(x) \; \PA u(x)
 \]
 having smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
-which of course is especially true in case of $\G \eq \Rd$.
+which of course is especially true when $\G \eq \Rd$.
 
 \paragraph{} %-- definition of fundamental solution
 In the following we introduce the concept of \textit{fundamental solution}
 for a linear partial differential operators $\DO$
 having smooth coefficients $c_{\alpha}$.
-It is nothing but a distribution $\Phi_{\DO} \xeof \D'(\Rd)$
+It is simply a distribution $\Phi_{\DO} \xeof \D'(\Rd)$
 that forms a solution of the differential equation
 $\DO \Phi_{\DO} \eq \delta_0$,
 where $\delta_0$ is the Dirac distribution {\wrt} the origin $x \eq 0$.
@@ -12533,8 +12526,7 @@ has a fundamental solution in the distributional space $\D'(\Rd)$.
 \end{theorem}
 
 \subparagraph{}
-It should be mentioned 
-that there are counterexamples which demonstrate
+Notice that there are counterexamples which demonstrate
 that this theorem is not valid for differential operators
 whose coefficients are non-constant.
 
@@ -12583,7 +12575,7 @@ by the so-called \textit{heat kernel} function
 \end{cases}
 \]
 Each other fundamental solution of the heat operator
-adopts the form $\Phi_d + c$ ($c \xeof \C$),
+takes the form $\Phi_d + c$ ($c \xeof \C$),
 so the kernel of the heat operator 
 purely consists of constant distributions.
 
@@ -12637,12 +12629,12 @@ if {\wrt} the linear differential equation $\DO u \eq f$
 the condition $f \xeof \SF$ implies $u \xeof \SF$.
 Restricting to differential operators with constant coefficients,
 hypoellipticity can be characterized
-by means of a feature of the fundamental solution $\Phi_{\DO_c}$:
+using a feature of the fundamental solution $\Phi_{\DO_c}$:
 $\DO_c$ is hypoelliptic
 \iff
 $\Phi_{\DO_c} \eq \disF_f$,
 where $\disF_f$ is a regular distribution 
-with generating function $f$ being indefinitely differentiable
+with generating function $f$ being infinitely differentiable
 in every $x \neq 0$.
 
 \subparagraph{}
@@ -12676,7 +12668,7 @@ related to the Laplacian, the heat and the wave operator.
 
 \begin{itemize}
 \item[1.]
-The \textit{Poisson equation} in the entire space $\Rd$ is given by
+The \textit{Poisson equation} in the whole space $\Rd$ is given by
 \begin{equation}\label{CLASSICAL_POISSON_EQUATION}
 \Delta \, u \= - 4\pi \,f, \quad f \xeof C(\Rd).
 \end{equation}
@@ -12791,7 +12783,7 @@ As for the heat equation,
 we define for \eqref{CLASSICAL_WAVE_EQUATION}
 the concept of distributional solution,
 where again both initial value conditions are transformed
-into inhomogeneous parts of the equation by means of tensor products.
+into inhomogeneous parts of the equation using tensor products.
 
 \subparagraph{}
 Let $\disU_0 \xeof \D'(\Rd)$, $\disU_1 \xeof \D'(\Rd)$
@@ -12829,7 +12821,7 @@ which in fact solves the distributional differential equation
 Each classical solution of \eqref{CLASSICAL_WAVE_EQUATION}
 is also a distributional solution.
 However,
-the reverse statement only holds under the conditions 
+the converse statement only holds under the conditions 
 
 \begin{itemize}
 \item[a.]
@@ -12872,7 +12864,7 @@ and symbol $S_{\DO_c}$ we accordingly obtain
 (\DO_c \, \phi)(x) \, \overset{\FT}{\longmapsto} \,
 S_{\DO_c}(i \xi) \cdot \hat{\phi}(\xi).
 \]
-This is nothing but the fact
+This is precisely the fact
 that all the differential operators $\DO_c$ are Fourier multipliers.
 They operate on functions $\phi \xeof \SRd$ like multi\-plications
 with the symbols $S_{\DO_c}$ on the Fourier trans\-form $\FT \phi$.
@@ -12885,7 +12877,7 @@ is conjugated to its symbol function $S_{\DO_c}$ in the sense of
 \qfa \phi \xeof \SRd.
 \]
 
-\paragraph{} %-- the general usage of the Fourier transform in PDE theory
+\paragraph{} %-- the general use of the Fourier transform in PDE theory
 We want incident
 how Fourier transformation can be used
 to solve linear differential equations in the whole space $\Rd$
@@ -12983,7 +12975,7 @@ leads to the solution of the original problem.
 In the following we sketch
 how {partial Fourier transformation} is useful to solve
 the initial-value problem of the heat and wave equation
-in the entire space $\Rd$.
+in the whole space $\Rd$.
 
 \begin{itemize}
 \item[1.]
@@ -13018,7 +13010,7 @@ the integration constant for each fixed point $\xi$.
 The second equation in \eqref{PARTIAL_FOURIER_TRANSFORMATION_I}
 implies $\phi(\xi) \eq \hat{f}(\xi)$,
 hence the Fourier trans\-formed solution $\hat{u}$ 
-of the initial-value problem is nothing but
+of the initial-value problem is precisely
 \begin{equation}\label{PARTIAL_FOURIER_TRANSFORMATION_II}
 \hat{u}(t,\xi) \eq \hat{f}(\xi) \cdot e^{- \abs{\xi} ^2 t}.
 \end{equation}

@@ -88,8 +88,7 @@ Basically,
 the scalar field $\F$ of the linear spaces under consideration
 will either be the field $\R$ of real numbers
 or the field $\C$ of complex numbers.
-Notice that these fields are furnished
-with the so-called {standard topology},
+Notice that these fields are endowed with the so-called {standard topology},
 whose subbase is given by the totality of open intervals in the real line
 and by the totality of open disks in the complex plane,
 respectively.
@@ -104,7 +103,7 @@ over a topological field $\F$ (usually that of real or complex numbers),
 together with a topology $\topT_{\,\vecV}$ 
 such that addition $(x,y) \mapsto x\,{+}\,y$
 and outer multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
-Hence a multiplicity of topological concepts,
+Hence a multiplicity of concepts,
 like
 the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
@@ -113,26 +112,26 @@ the \textit{continuity} of a mapping and others
 are meaningful in the context of topological linear spaces.
 
 \paragraph{} %- Hausdorff's separation axiom
-Let us continue with the introduction of a basic property
-that our topological linear spaces under consideration have to own:
+Let us continue with a basic property
+that our topological linear spaces under consideration satisfy:
 all singletons $\{x\}$ with $x \in \vecV$ are closed sets,
-which is equivalent to say
-that the topology $\topT_{\,\vecV}$
-fulfills \textsc{Hausdorff}'s separation axiom.
-In other words,
-each pair of points $x,y \in \banX$ can be separated
-by open sets $\openO_x, \openO_y$,
+or equivalently,
+the topology $\topT_{\,\vecV}$ satisfies \textsc{Hausdorff}'s separation axiom.
+This means
+that each pair of points $x,y \in \banX$
+can be separated by open sets $\openO_x, \openO_y$,
 that is,
 there are $\openO_x \subset \vecV$ and $\openO_y \subset \vecV$ with
 $x \in \openO_x$,
-$y \in \openO_y$ and
-$\openO_x \cap \openO_y \eq \emptyset$.
-The validness of this separation axiom,
-in general topology also called the \textit{T2-separation axiom},
+$y \in \openO_y$
+and $\openO_x \cap \openO_y \eq \emptyset$.
+In fact,
+the validness of the separation axiom,
+also denoted the \textit{T2-separation axiom},
 implies not only
 that every singleton $\{x\}$ is closed,
 but also
-that the limit of a convergent sequence of elements in $\vecV$ is unique.
+that the limits of convergent sequences in $\vecV$ are unique.
 
 \paragraph{}
 Among a lot of properties,
@@ -145,7 +144,7 @@ that are of importance for our purposes:
 A topological linear space $\vecV$ is said to be \textit{metrizable},
 if there is a function
 $\d\:\vecV \times \vecV \xto [0,\infty)$
-fulfilling the properties of a \textit{metric}\footnote{
+satisfying the properties of a \textit{metric}\footnote{
 \,Given a non-empty set $\metrS$,
 a mapping $\d\:\cross{\metrS}{\metrS} \xto \R$ is called a \textit{metric}
 on $\metrS$
@@ -167,7 +166,7 @@ $B_r(x) \eqdef \{y \in \metrS: \d(x,y) < r\}$
 with center $x \in \metrS$ and radius $r > 0$.
 }
 such that the metric topology associated with $\d$
-resembles the given topology $\topT_{\,\vecV}$.
+coincides with the given topology $\topT_{\,\vecV}$.
 
 \item[2.]
 A sequence $\{x_n\}_{n \in \N}$ with values
@@ -177,9 +176,9 @@ there is an integer $N_{\U}$
 such that $x_n - x_m \in \U$ for all $m,n > N_{\U}$.
 Then $\vecV$ is called \textit{sequentially complete},
 if every Cauchy sequence converges to a unique element $x \in \vecV$.
-In the setting of metric spaces,
+In the context of metric spaces,
 however,
-the definition of Cauchy sequence may be simplified by means of the metric:
+the definition of Cauchy sequence may be simplified using the metric:
 $\{x_n\}_{n \in \N}$ is Cauchy,
 if for each $\epsilon > 0$ there is an integer $N_{\epsilon}$ 
 such that
@@ -191,18 +190,18 @@ is the open ball with radius $\epsilon$ and center $\0 \in \vecV$.
 \subparagraph{}
 For a topological linear space being metrizable and sequentially complete
 at the same time,
-both concepts of completeness are compatible to each other,
+both concepts of completeness are consistent to each other,
 that is,
 such a space is complete as a metric space
 \iff
 it is sequentially complete as a topological linear space.
-This equivalence is founded by the fact
-that a metric space fulfills the \textit{first countability axiom}.
+This equivalence is based on the fact
+that a metric space satisfies the \textit{first countability axiom}.
 
 \subparagraph{} %- continuous embeddings
 In the sequel we also use the notion of \textit{continuous embedding}
 of a topological linear space $\banX$ into a topological linear space $\banY$,
-which is nothing but a continuous and \textit{injective} linear mapping
+which is simply a continuous and \textit{injective} linear mapping
 $\iota\:\banX \xto \banY$.
 The linearity of $\iota$ means that 
 $\iota(\alpha x + \beta y) \eq \alpha \iota(x) + \beta \iota(y)$ holds
@@ -227,7 +226,7 @@ consisting of \textit{convex}, \textit{balanced} and \textit{absorbing} sets.
 
 \subparagraph{} %- seminorms
 It turns out
-that each such pair $(\vecV,\topT_{\,\vecV})$ gives rise to
+that each such pair $(\vecV,\topT_{\,\vecV})$ defines
 a family of \textit{seminorms} on the space $\vecV$.
 By the concept of seminorm
 we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
@@ -254,7 +253,7 @@ then the \textit{Minkowski functional}
 \mbox{inf} \, \set{\lambda \geq 0}{ x \in \lambda \, \U} \\
 \end{cases}
 \]
-fulfills all the properties of a seminorm.
+satisfies all the properties of a seminorm.
 On the other hand,
 a family $\famF$ of seminorms defined on a linear space $\vecV$
 leads in a natural way to a locally convex topology $\topT_{\,\vecV}$:
@@ -312,10 +311,9 @@ whose infinite sum converges.
 
 \paragraph{} %- continuous linear functionals and adjoint spaces
 Given a topological $\F$-linear space $\banX$,
-let $\banX^*$ be the set of all continuous linear mappings
+let $\banX^*$ be the linear space of all continuous linear mappings
 $\phi\:\banX \xto \F$,
-called the \textit{adjoint space} $\banX^*$ of $\banX$,
-which forms a linear space again.
+called the \textit{adjoint space} $\banX^*$ of $\banX$.
 If the topology of $\banX$ is at least locally convex,
 then a specific version of the celebrated \textsc{Hahn-Banach} \textit{theorem}
 ensures that
@@ -331,7 +329,7 @@ as a linear subspace of its (algebraic) bi-adjoint space
 $\vecV^{\#\#} \eqdef (\vecV^{\#})^{\#}$,
 where $\vecV^{\#}$ is the space of linear functionals $\phi\:\vecV \xto \F$.
 More precisely,
-every element $x \in \vecV$ gives rise to a linear functional
+every element $x \in \vecV$ defines a linear functional
 $F_x\:\vecV^{\#} \xto \F$ according to
 $F_x(\phi) \eqdef \phi(x)$ for all $\phi \in \vecV^{\#}$.
 The natural mapping $\iota\:\vecV \xto \vecV^{\#\#}$,
@@ -346,9 +344,7 @@ it is the smallest topology in $\banX^*$
 such that
 for each $x \in \banX$ the linear functional $F_x$ remains continuous.
 
-%------------------------------------------------------------------------------%
-\section{Continuous Linear Operators}                                          %
-%------------------------------------------------------------------------------%
+\paragraph{} %-- continuous linear operators
 The notion of \textit{continuity} is of fundamental interest
 for linear operators acting between topological linear spaces.
 In the following let $\vecV$ and $\vecW$ be topological linear spaces
@@ -365,7 +361,7 @@ if there is an injective and continuous linear operator
 $\iota \: \vecV \xto \vecW$.
 In addition,
 if this mapping is surjective and both spaces are {\FRECHET},
-then the \textit{open mapping theorem} claims that $\iota^{-1}$ is continuous,
+then the \textit{open mapping theorem} states that $\iota^{-1}$ is continuous,
 too,
 hence both mappings $\iota$ and $\iota^{-1}$ are \textit{linear homeomorphisms}
 between these spaces (notation: $\vecV \cong \vecW$).
@@ -377,7 +373,7 @@ to the very extensive spaces of distributions.
 Let $\vecV$ and $\vecW$ be locally convex and $\vecV^*, \vecW^*$
 be the dual spaces of them.
 Given a continuous linear operator $\linA \: \vecV \xto \vecW$,
-each linear functional $f \xeof \vecW^*$ gives rise to
+each linear functional $f \xeof \vecW^*$ defines
 a linear functional $g \xeof \vecV^*$ by the composition $g := f \circ \linA$.
 The assignment $f \mapsto g$ induces a continuous mapping
 $\linA^* \, \: \vecW^* \xto \vecV^*$,
@@ -424,7 +420,7 @@ $\TF$ into a F-space.
 But it is still possible to define a locally convex topology $\topT$ on $\TF$
 such that this space is complete in the sense of a topological linear space.
 Instead of saying how the open sets of this topology $\topT$ look like,
-we define $\topT$ by means of a suitable concept of convergence,
+we define $\topT$ using a suitable concept of convergence,
 known as $\D$-convergence in $\TF$.
 
 \subparagraph{}
@@ -482,12 +478,11 @@ Let us denote each continuous linear functional $\disF \: \D(\G) \xto \C$
 a \textit{Schwartz distribution}.
 We call $\D'(\G)$ the dual space of $\D(\G)$,
 so $\D'(\G)$ is the linear space of Schwartz distributions on the domain $\G$.
-One may also define Schwartz distributions {\wrt} $\D$-convergence,
-when applied to test functions:
+One may also define Schwartz distributions by the use of $\D$-convergence:
 a linear functional $\disF$ on the space $\TF$
-is denoted a Schwartz distribution,
-if $\disF(\phi_n) \xto 0$ for any $\D$-convergent sequence $(\phi_n)$
-converges to the zero function.
+is called a Schwartz distribution,
+if $\disF(\phi_n) \xto 0$
+for any $\D$-convergent sequence $(\phi_n) \xto 0$ of test functions.
 
 \subparagraph{}
 As already mentioned,
@@ -496,9 +491,8 @@ and Radon measures are continuous and therefore Schwartz distributions.
 Indeed,
 the space $\D'(\G)$ is extremely extensive
 and contains nearly all functions being important in applications,
-amongst others the functions
-belonging to the well-known spaces $\Lp$, $\Li$, $C(\G)$,
-$C(\clG)$ and $C_0(\G)$.
+amongst others the functions belonging to the well-known spaces
+$\Lp$, $\Li$, $C(\G)$, $C(\clG)$ and $C_0(\G)$.
 
 \subparagraph{}
 A distribution is said to be \textit{regular},
@@ -533,7 +527,7 @@ K_1 \xsubset K_2 \ldots \xsubset \G,
 \]
 each element $\disF \xeof \E'(\G)$ is called
 a \textit{distribution with compact support}.
-This notion is founded by the fact
+This notion is based on the fact
 that for such $\disF$ there is a compact set $K_F \xsubset \G$,
 called the \textit{support} of $\disF$
 such that
@@ -547,7 +541,7 @@ then the function $f \xeof \Lc$ related to $\disF_f$
 has compact support, too.
 On the other hand,
 each measurable function $f$ with compact support of course
-gives rise to a compactly supported distribution $\disF_f \xeof \E'(\G)$.
+defines a compactly supported distribution $\disF_f \xeof \E'(\G)$.
 Since it is always possible to increase a dual space
 by decreasing the underlying linear space,
 there is a continuous inclusion $\E'(\G) \, \hookrightarrow \, \D'(\G)$,
@@ -559,7 +553,7 @@ each compactly supported distribution as a Schwartz distribution.
 %------------------------------------------------------------------------------%
 \section{Convolution and Tensor Products}                                      %
 %------------------------------------------------------------------------------%
-The usage of distributions for the solution theory of linear partial
+The use of distributions for the solution theory of linear partial
 differential equations can only be exhausted in full strength
 if the notion of \textit{convolution} between elements
 of the spaces $\D'(\Rd)$ and $\E'(\Rd)$ has been introduced
@@ -572,8 +566,8 @@ is defined by
 (\phi \ast \psi) (x) \eqdef \int_{\,\Rd} \phi(y) \, \psi(x-y) \, dy
 \]
 and always exists,
-hence the space of Schwartz functions forms an algebra
-{\wrt} convolution as multiplicative operation.
+hence the space of Schwartz functions forms an algebra,
+when using convolution as the multiplicative operation.
 Furthermore,
 convolution between a regular distribution
 $\disF_f \xeof \D'(\Rd)$ and a test function $\phi \xeof \D(\Rd)$
@@ -586,7 +580,7 @@ is similarly defined:
 More general,
 the convolution $\disF * \disG$ of distributions
 $\disF, \disG \xeof \D'(\Rd)$ exists,
-if the \textit{support condition} is fulfilled,
+if the \textit{support condition} is satisfied,
 meaning that for each compact subset $K \xsubset \Rd$ the set
 \[
 K_{\disF,\disG} :=
@@ -604,11 +598,11 @@ The support condition is sufficient
 but not necessary for the existence of the convolutional distribution
 $\disF \ast \disG$.
 Nevertheless,
-the condition is always fulfilled
+the condition always holds
 if at least one of the distributions $\disF, \disG$
 is compactly supported.
-Notice also that
-convolution on the space $\D'(\Rd)$ is commutative, if exists.
+Note also that
+convolution on the space $\D'(\Rd)$ is commutative.
 
 \subparagraph{}
 Especially the convolution between $\disF \xeof \D'(\G)$
@@ -645,7 +639,7 @@ $
 for $\disF \xeof \D'(\R^{d_1})$ and $\disG \xeof \D'(\R^{d_2})$,
 which for all test functions
 $\phi \xeof \D(\R^{d_1})$ and $\psi \xeof \D(\R^{d_2})$
-fulfills the property
+satisfies the property
 \[
 \disF \otimes \disG \, (\phi \otimes \psi)
 \= \disF(\phi) \cdot \disG(\psi)\,,
@@ -660,7 +654,9 @@ that is
  \disF \otimes (\disG \otimes \disH).
 \]
 
-\subparagraph{}
+%------------------------------------------------------------------------------%
+\section{Distributional Derivatives}                                           %
+%------------------------------------------------------------------------------%
 Let $\PA$ be the elementary differential expression
 given by the multi-index $\alpha$.
 Then $\PA$ is a continuous linear operator $\PA \:\D(\G) \xto \D(\G)$,
@@ -691,7 +687,7 @@ as defined in \eqref{REGULAR_DISTRIBUTION},
 then $\PA_{\D} F_f \eq F_{\PA f}$ holds.
 
 \subparagraph{}
-The mapping $\disF \mapsto \PA_{\D} \disF$ proves to be continuous
+The mapping $\disF \mapsto \PA_{\D} \disF$ is continuous
 on the space $\D'(\G)$.
 We also have the following compatibility rules
 between convolutions and tensor products:
@@ -706,7 +702,9 @@ between convolutions and tensor products:
  \disF \otimes (\PA_{\D} \disG).
 \]
 
-\paragraph{} %-- Schwartz space
+%------------------------------------------------------------------------------%
+\section{The Space of Tempered Distributions}                                  %
+%------------------------------------------------------------------------------%
 We continue with the introduction of the \textit{Schwartz space} $\SRd$,
 the linear space of all smooth functions $\phi \xeof C^{\infty}(\Rd)$
 having the additional property
@@ -741,10 +739,10 @@ iff $p_{\alpha,\beta}(\phi) < \infty$
 holds for all multi-indices $\alpha, \beta$.
 The collection of mappings $p_{\alpha,\beta} \:\SRd \xto \R$
 defines a countable family of seminorms,
-which gives rise to a locally convex topology $\topT_{\mathscr{S}}$ on $\SRd$.
+which defines a locally convex topology $\topT_{\mathscr{S}}$ on $\SRd$.
 Moreover,
 since the Schwartz space is complete {\wrt} $\topT_{\mathscr{S}}$,
-it actually forms a \textit{{\FRECHET} space}.
+it is a \textit{{\FRECHET} space}.
 
 \subparagraph{}
 Comparing the Schwartz space $\SRd$ with the function spaces
@@ -755,9 +753,9 @@ it is easy to see that there is the chain of inclusions
 \]
 Moreover,
 by comparing the locally convex topologies of these spaces,
-it turns out that these inclusions are actually continuous.
+it turns out that these inclusions are even continuous.
 
-\paragraph{} %-- space of tempered distributions
+\paragraph{} %-- tempered distributions
 Similar to the spaces $\D(\G)$,
 we introduce the concept of \textit{tempered distribution}
 as a continuous linear functional $T \:\SRd \xto \C$.
@@ -790,8 +788,7 @@ which is dual to that of the base spaces:
 Endowing each of these spaces with the so-called \textit{weak*-topology},
 these embeddings are continuous.
 Hence a distribution having compact support can also be regarded
-as a tempered distribution,
-which in turn gives rise to a Schwartz distribution.
+as a tempered distribution.
 
 %------------------------------------------------------------------------------%
 \section{Fourier Transforms in Distributional Spaces}                          %
@@ -817,7 +814,7 @@ $\hat{\phi} \xeof \SRd$ according to the well-known formula
 \end{equation}
 
 \subparagraph{}
-The extraordinary meaning of Schwartz functions is founded by the fact that
+The extraordinary meaning of Schwartz functions is based on the fact that
 the Fourier transformation has excellent properties on the space $\SRd$.
 More precisely,
 besides the well-known features of Fourier transformation in $L^1(\Rd,+,\ast)$,
@@ -857,7 +854,7 @@ $\delta_0 \xeof \cal{S}'(\R)$ is the continuous linear functional
 \frac{1}{\sqrt{2\pi}} \, \int_{\,\R} \phi(x) \, dx
 \]
 with $\phi \xeof \SR1$,
-so $\FT(\delta_0)$ is nothing but the distribution induced by
+so $\FT(\delta_0)$ is precisely the distribution induced by
 the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
 
 %------------------------------------------------------------------------------%
@@ -883,16 +880,16 @@ of a linear partial differential operator
 \DO(x,u) \eqdef \sum_{\abs{\alpha} \leq 2m} c_{\alpha}(x) \; \PA u(x)
 \]
 having smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
-which of course is especially true in case of $\G \eq \Rd$.
+which of course is especially true when $\G \eq \Rd$.
 
 \paragraph{} %-- definition of fundamental solution
 In the following we introduce the concept of \textit{fundamental solution}
 for a linear partial differential operators $\DO$
 having smooth coefficients $c_{\alpha}$.
-It is nothing but a distribution $\Phi_{\DO} \xeof \D'(\Rd)$
+It is simply a distribution $\Phi_{\DO} \xeof \D'(\Rd)$
 that forms a solution of the differential equation
 $\DO \Phi_{\DO} \eq \delta_0$,
-where $\delta_0$ is the Dirac distribution {\wrt} the origin $x \eq 0$.
+where $\delta_0$ is the Dirac distribution associated with the origin $x \eq 0$.
 
 \subparagraph{}
 It is useful to know a fundamental solution of $\DO$
@@ -937,8 +934,7 @@ has a fundamental solution in the distributional space $\D'(\Rd)$.
 %\input{PROOF_MALGRANGE-EHRENPREIS_THEOREM}
 
 \subparagraph{}
-It should be mentioned 
-that there are counterexamples which demonstrate
+Note that there are counterexamples which demonstrate
 that this theorem is not valid for differential operators
 whose coefficients are non-constant.
 
@@ -987,7 +983,7 @@ by the so-called \textit{heat kernel} function
 \end{cases}
 \]
 Each other fundamental solution of the heat operator
-adopts the form $\Phi_d + c$ ($c \xeof \C$),
+takes the form $\Phi_d + c$ ($c \xeof \C$),
 so the kernel of the heat operator 
 purely consists of constant distributions.
 
@@ -1041,13 +1037,12 @@ if {\wrt} the linear differential equation $\DO u \eq f$
 the condition $f \xeof \SF$ implies $u \xeof \SF$.
 Restricting to differential operators with constant coefficients,
 hypoellipticity can be characterized
-by means of a feature of the fundamental solution $\Phi_{\DO_c}$:
+using a feature of the fundamental solution $\Phi_{\DO_c}$:
 $\DO_c$ is hypoelliptic
 \iff
 $\Phi_{\DO_c} \eq \disF_f$,
-where $\disF_f$ is a regular distribution 
-with generating function $f$ being indefinitely differentiable
-in every $x \neq 0$.
+where $\disF_f$ is a regular distribution with generating function $f$
+being infinitely differentiable in every $x \neq 0$.
 
 \subparagraph{}
 We next introduce the concept of \textit{singular support} $\Sigma(\disF)$
@@ -1082,7 +1077,7 @@ related to the Laplacian, the heat and the wave operator.
 
 \begin{itemize}
 \item[1.]
-The \textit{Poisson equation} in the entire space $\Rd$ is given by
+The \textit{Poisson equation} in the whole space $\Rd$ is given by
 \begin{equation}\label{CLASSICAL_POISSON_EQUATION}
 \Delta \, u \= - 4\pi \,f, \quad f \xeof C(\Rd).
 \end{equation}
@@ -1091,7 +1086,7 @@ The \textit{Poisson equation} in the entire space $\Rd$ is given by
 A function $u \:\Rd \xto \R$ is called a \textit{classical solution}
 of \eqref{CLASSICAL_POISSON_EQUATION},
 if it is twice continuously differentiable
-and fulfills the differential equation in each $x \xeof \Rd$.
+and satisfies the differential equation in each $x \xeof \Rd$.
 However,
 $\disU \xeof \D'(\Rd)$ is said to be a \textit{distributional solution}
 of the Poisson equation,
@@ -1197,7 +1192,7 @@ As for the heat equation,
 we define for \eqref{CLASSICAL_WAVE_EQUATION}
 the concept of distributional solution,
 where again both initial value conditions are transformed
-into inhomogeneous parts of the equation by means of tensor products.
+into inhomogeneous parts of the equation using tensor products.
 
 \subparagraph{}
 Let $\disU_0 \xeof \D'(\Rd)$, $\disU_1 \xeof \D'(\Rd)$
@@ -1235,7 +1230,7 @@ which in fact solves the distributional differential equation
 Each classical solution of \eqref{CLASSICAL_WAVE_EQUATION}
 is also a distributional solution.
 However,
-the reverse statement only holds under the conditions 
+the converse statement only holds under the conditions 
 
 \begin{itemize}
 \item[a.]
@@ -1279,7 +1274,7 @@ and symbol $S_{\DO_c}$ we accordingly obtain
 (\DO_c \, \phi)(x) \, \overset{\FT}{\longmapsto} \,
 S_{\DO_c}(i \xi) \cdot \hat{\phi}(\xi).
 \]
-This is nothing but the fact
+This is simply the fact
 that all the differential operators $\DO_c$ are Fourier multipliers.
 They operate on functions $\phi \xeof \SRd$ like multi\-plications
 with the symbols $S_{\DO_c}$ on the Fourier trans\-form $\FT \phi$.
@@ -1292,8 +1287,8 @@ is conjugated to its symbol function $S_{\DO_c}$ in the sense of
 \qfa \phi \xeof \SRd.
 \]
 
-\paragraph{} %-- the general usage of the Fourier transform in PDE theory
-We want incident
+\paragraph{} %-- the general use of the Fourier transform in PDE theory
+We next outline,
 how Fourier transformation can be used
 to solve linear differential equations in the whole space $\Rd$
 and governed by the Laplacian.
@@ -1310,7 +1305,7 @@ In the first one,
 the bijectivity of Fourier transformation on the Schwartz space
 is used to solve a specific differential equation,
 while in the second one the simplified computation of convolution
-products after performing Fourier transformation is helpful
+products after performing Fourier transformation is useful
 to find fundamental solutions of the underlying differential operators.
 
 \begin{itemize}
@@ -1381,8 +1376,7 @@ u(x) \=
 Partial Fourier transformation is a method
 where the operator $\FT$ is applied only to the spatial variables
 of the partial differential equation.
-The result is an ordinary differential equation
-{\wrt} the time variable $t$.
+The result is an ordinary differential equation {\wrt} the time variable $t$.
 Then solving this equation and applying inverse Fourier transformation
 leads to the solution of the original problem.
 
@@ -1390,7 +1384,7 @@ leads to the solution of the original problem.
 In the following we sketch
 how {partial Fourier transformation} is useful to solve
 the initial-value problem of the heat and wave equation
-in the entire space $\Rd$.
+in the whole space $\Rd$.
 
 \begin{itemize}
 \item[1.]
@@ -1425,7 +1419,7 @@ the integration constant for each fixed point $\xi$.
 The second equation in \eqref{PARTIAL_FOURIER_TRANSFORMATION_I}
 implies $\phi(\xi) \eq \hat{f}(\xi)$,
 hence the Fourier trans\-formed solution $\hat{u}$ 
-of the initial-value problem is nothing but
+of the initial-value problem is precisely
 \begin{equation}\label{PARTIAL_FOURIER_TRANSFORMATION_II}
 \hat{u}(t,\xi) \eq \hat{f}(\xi) \cdot e^{- \abs{\xi} ^2 t}.
 \end{equation}

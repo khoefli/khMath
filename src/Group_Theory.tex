@@ -137,7 +137,7 @@ it is usual to write $\setM \neq \setN$.
 \item[c.] \textit{The empty set.}
 The \textit{empty set} (notation: $\emptyset$) is that set,
 which does not contain any element. 
-Since two sets are only equal if they own the same elements,
+Since two sets are only equal if they possess the same elements,
 there is only one empty set,
 which can be regarded as a subset of any other set.
 
@@ -168,10 +168,10 @@ the set $\cross{\setM}{\setN}$ is called the \textit{cartesian product}
 of $\setM$ and $\setN$.
 It contains all \textit{ordered pairs} $(x,y)$ of elements $x \xeof \setM$
 and $y \xeof \setN$.
-Notice
-that for $\setM \neq \setN$ the cartesian product $\cross{\setM}{\setN}$ differs
-from the cartesian product $\cross{\setN}{\setM}$.
-The $n$-fold kartesian product of a set $\setM$ with itself is denoted $\setM^n$.
+Note
+that for $\setM \neq \setN$ the cartesian product $\cross{\setM}{\setN}$
+is different from the cartesian product $\cross{\setN}{\setM}$.
+The $n$-fold cartesian product of a set $\setM$ with itself is denoted $\setM^n$.
 \end{itemize}
 
 \section{Collections of Sets}
@@ -271,7 +271,7 @@ Each element of an equivalence class $[x]$ is called
 a \textit{representative} of $[x]$.
 
 \subparagraph{}
-Reversely,
+Conversely,
 every disjoint decomposition of a set $\setM$ into a family $\cal{F}$
 of subsets corresponds to an equivalence relation on $\setM$,
 hence $\cal{F} \eq \setM/\sim$.
@@ -297,7 +297,7 @@ $(x,y) \xeof R$ and $(y,z) \xeof R$ implies $(x,z) \xeof R$
 \subparagraph{}
 For example,
 the natural order on the set $\Z$ of unsigned integers
-fulfills all the properties of an order relation.
+satisfies all the properties of an order relation.
 
 \subparagraph{}
 An order relation $R$ on $\setM$ is usually denoted $(\setM,\leq)$,
@@ -344,7 +344,7 @@ Then there is a maximal element in $\setM$.
 \subparagraph{}
 \textsc{Ernst Zermelo} formulated in 1904
 the so-called \textit{axiom of choice},
-which proves to be equivalent to Zorn's lemma:
+which is equivalent to \textsc{Zorn}'s lemma:
 
 \begin{theorem}
 Let $\cal{F}$ be a disjoint collection of sets
@@ -442,10 +442,10 @@ of at least one element $x \xeof \setM$.
 A mapping $f \: \setM \xto \setN$
 is called \textit{bijective} rsp. a \textit{bijection}, 
 if $f$ is injective and surjective at the same time.
-Then there is an \textit{inverse mapping}
-$f^{-1} \: \setN \xto \setM$ with $f^{-1}(y) := x$ in case of $y \eq f(x)$. 
+Then there is an \textit{inverse map}
+$f^{-1} \: \setN \xto \setM$ with $f^{-1}(y) := x$ in the case of $y \eq f(x)$. 
 The mapping $f^{-1}$ is bijective as well,
-and its inverse mapping is $f$,
+and its inverse is equal to $f$,
 hence $(f^{-1})^{-1} \eq f$.
 
 \item[4.] \textit{Embedding.}
@@ -493,8 +493,8 @@ where $n$ is either even or odd.
 This enables to introduce the definition of a mapping
 $\pi \mapsto \operatorname{sgn}(\pi) \xeof \{-1,1\}$,
 called the \textit{signature} of the permutation.
-Let $\operatorname{sgn}(\pi) := 1$, if $n$ is even,
-and $\operatorname{sgn}(\pi) := -1$, if $n$ is odd.
+Let $\operatorname{sgn}(\pi) :=  1$ for $n$ even
+and $\operatorname{sgn}(\pi) := -1$ for $n$ odd.
 
 \subparagraph{}
 In case of $\setM \eq \N$ each mapping $f \: \N \xto \setN$
@@ -524,23 +524,22 @@ which is denoted the \textit{fiber} for $z \xeof \setN$ of the mapping $f$
 (notation $f^{-1}(z)$).
 Hence the fibers are the preimages of the singletons of $\setN$ by $f$,
 and for a mapping $f \: \setM \xto \setN$
-the set $\setM$ is nothing but the union of fibers.
+the set $\setM$ is simply the union of fibers.
 The mapping $f$ can be considered as a \textit{fiber bundle} $(\setM,f,\setN)$.
 
 \subparagraph{}
 A \textit{cut} into a fiber bundle $(\setM,f,\setN)$ is a mapping
 $s \: \setN \xto \setM$ having the property $f \circ s \eq Id$.
-To each bijective mapping $f \: \setM \xto  \setN$ there is exactly
-one cut into the corresponding fiber bundle
-given the inverse mapping $f^{-1}$.
+To each bijective mapping $f \: \setM \xto  \setN$
+there exists exactly one cut into the corresponding fiber bundle
+given the inverse map $f^{-1}$.
 
 \subparagraph{}
-By a fiber bundle with \textit{typical} fiber $F$ is meant
+A fiber bundle with \textit{typical} fiber $F$ is
 a projection mapping $f \: \cross{\setM}{F} \xto \setM$ with $f(x,y) \eq x$,
-where mapping $f$ is the projection on the first factor
-of the cartesian product,
-and for the fibers of $y \xeof \setM$ the equality
-$f^{-1}(y) \eq \cross{y}{F}$, $y \xeof \setM$ holds.
+where $f$ is the projection onto the first factor of the cartesian product,
+and the equality $f^{-1}(y) \eq \cross{y}{F}$, $y \xeof \setM$
+holds for the fibers of $y \xeof \setM$.
 \end{itemize}
 
 \section{Cardinality of Sets}
@@ -614,7 +613,7 @@ algebraical structures like rings, moduls, algebras and so on.
 If $\grpH$ is a non-empty set,
 then each mapping $\circ \: \cross{\grpH}{\grpH} \xto \grpH$ is called
 an \textit{inner operation}.
-It is  called \textit{associative}, if
+It is  called \textit{associative} if
 \[
 (x \circ y) \circ z \= x \circ (y \circ z) \quad \mbox{for all }
 \, x,y,z \in \grpH.
@@ -818,7 +817,8 @@ then $\abs{\grpU} \cdot [G:\grpU] \eq \abs{\grpG} $.
 As already mentioned,
 arbitrary intersections of subgroups of a group $\grpG$ are 
 subgroups of $\grpG$.
-Now, if a subset $S$ of a group $\grpG$ is given,
+Now,
+if a subset $S$ of a group $\grpG$ is given,
 then it is possible to build the smallest subgroup $[S]$ in $\grpG$,
 which still contains $S$.
 
@@ -1005,7 +1005,7 @@ then the conjugation classs of $\grpG$ are the singletons of $\grpG$.
 \end{itemize}
 
 \subparagraph{}
-The notation of conjugation can be extended to subgroups:
+The notion of conjugation can be extended to subgroups:
 indeed,
 two subgroups $\grpU_1,\grpU_2$ of $\grpG$ are called \textit{conjugated},
 if there is $g \xeof \grpG$ such that
@@ -1017,7 +1017,7 @@ N_{\grpU} \eqdef \set{g \in \grpG}{g \circ \grpU \circ g^{-1} \eq \grpU}
 be set of all elements of $\grpG$,
 which map $\grpU$ by conjugation to itself.
 This set is called the \textit{normalizer} of $\grpU$ and forms a subgroup
-of $\grpG$ in its own right,
+of $\grpG$,
 which contains $\grpU$ as a further subgroup.
 Hence we always have $\grpU \subseteq N_{\grpU} \subseteq \grpG$.
 
@@ -1060,9 +1060,9 @@ The group $(\grpG / \grpU,\bullet)$ is called the \textit{factor group}
 of $\grpG$ by $\grpU$.
 
 \subparagraph{}
-The procedure how to build the factor group for a group $\grpG$
-and a normal subgroup $\grpU$ is denoted a \textit{factorization}.
-We enumerate a couple of factor groups:
+The method to build the factor group for a group $\grpG$
+by a normal subgroup $\grpU$ is called a \textit{factorization}.
+We enumerate some examples of factor groups:
 
 \begin{itemize}[leftmargin=15pt,itemsep=2pt]
 \item[1.]
@@ -1076,7 +1076,7 @@ Each subgroup $\grpU \subset \grpG$ is a normal subgroup in $N_{\grpU}$.
 For $m > 1$ the subsets
 $m \, \Z := \{z \xeof Z \: z \eq mx, \, x\xeof \Z \}$ normal subgroup in $\Z$.
 The related factor groups $\Z_m := \Z / m \, \Z$ are finite
-and own the order $\abs{\Z_m} \eq m$.
+and have order $\abs{\Z_m} \eq m$.
 
 \item[4.]
 Each subgroup $\grpU$ of a finite group $\grpG$ with $[G:\grpU] \eq 2$
@@ -1139,7 +1139,7 @@ $(x_1,\1_2) \bullet (\1_1,x_2) \eq (x_1,x_2) \xeof \grpG_1 \bigoplus \grpG_2$.
 \part{Group Homomorphisms}                                                     %
 %------------------------------------------------------------------------------%
 Group homomorphisms are mappings between groups,
-which are compatible with the group operation in each group.
+which are consistent with the group operation in each group.
 They constitute an important tool for classifying groups.
 
 \subparagraph{}
@@ -1205,7 +1205,7 @@ are homomorphisms,
 then the mapping $\phi_2 \circ \phi_1 \: \grpG_1 \xto \grpG_3$
 is a homomorphism, too,
 and with each isomorphism $\phi       \: \grpG_1 \xto \grpG_2$
-the inverse mapping        $\phi^{-1} \: \grpG_2 \xto \grpG_1$
+the inverse map            $\phi^{-1} \: \grpG_2 \xto \grpG_1$
 is an isomorphism as well.
 Groups together with their homomorphisms form a \textit{category},
 which is usually denote with \textit{(gr)}.
@@ -1268,7 +1268,8 @@ $\pi_{\alpha}\:\prod_{\alpha \in I} \grpG_{\alpha} \xto \grpG_{\alpha}$).
 
 \section{Automorphism Groups}
 %-------------------------------------------------------------------------------
-Especially in case of $\grpG \eq \grpG_1 \eq \grpG_2$ each group homomorphism
+Especially in the case of $\grpG \eq \grpG_1 \eq \grpG_2$,
+each group homomorphism
 $\phi\:\grpG \xto \grpG$ is called an \textit{endomorphism}.
 Any subgroup $\grpU \subset G$ is called $\phi$-invariant
 rsp. a \textit{characteristic subgroup} of $\grpG$ {\wrt} $\phi$,
@@ -1276,7 +1277,7 @@ if $\phi(\grpU) \subseteq \grpU$.
 Furthermore,
 if $\phi$ is bijective,
 then $\phi$ is called an \textit{automorphism} on $\grpG$,
-and the inverse mapping $\phi^{-1}$ is also an automorphism on $\grpG$.
+and the inverse map $\phi^{-1}$ is also an automorphism on $\grpG$.
 
 \subparagraph{}
 The automorphism $\phi \: \grpG \xto \grpG$ of a group $\grpG$
@@ -1359,7 +1360,7 @@ x^0 := e, \quad
 -m \cdot x := - (m \cdot x)
 \]
 for all $m \xeof \N$.
-This multiplication is compatible with the group addition in the sense
+This multiplication is consistent with the group addition in the sense
 that the distributive laws are valid.
 
 \subparagraph{}
@@ -1381,7 +1382,7 @@ then the mapping
 is also a group homomorphism.
 The set $\operatorname{Hom}(\grpA,\grpA')$ of homomorphisms
 from $\grpA$ to $\grpA'$ forms a commutativee semigroup,
-which in case of $\grpA \eq \grpA'$ actually is a commutative monoid.
+which in the case of $\grpA \eq \grpA'$ actually is a commutative monoid.
 
 \subparagraph{}
 If $(\grpA,+)$ is a commutative semigroup and $S \subset \grpA$ is a subset,
@@ -1449,7 +1450,7 @@ and the number $m$ is called the \textit{rank} of the Abelian group.
 \subparagraph{}
 This theorem even remains valid for arbitrary $R$-moduls
 over a principal ideal domain $R$,
-and the quoted theorem proves to be the special case for $R \eq \Z$.
+and the presented theorem is the special case for $R \eq \Z$.
 An important consequence from this structure theorem is given by the fact
 that each cyclic group is isomorphic to one of the groups
 $\Z$ and $\Z_m$ ($m > 1$).
@@ -1478,7 +1479,7 @@ such that $\phi \circ \iota \eq f$.
 In general, an Abelian group $\grpA$ is called \textit{free-Abelian},
 if there is a subset $\setM$ of $\grpA$
 such that the homomorphism $\phi \: \cal{F}(\setM) \xto \grpA$
-belonging to the inclusion $\setM \xto \grpA$ forms an \textit{isomorphism}.
+associated with the inclusion $\setM \xto \grpA$ forms an \textit{isomorphism}.
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
@@ -1513,9 +1514,9 @@ k \xeof \grpG,
 \mbox{ such that }
 k + x_1 + y_2 \eq k + x_2 + y_1.
 \]
-Then the group operation on $\grpG$ gives rise to an associative and
-commutative operation on the set $\cross{\grpG}{\grpG} / \sim$
-of equivalence classed,
+Then the group operation on $\grpG$
+defines an associative and commutative operation
+on the set $\cross{\grpG}{\grpG} / \sim$ of equivalence classed,
 which is independent of their represents,
 that is,
 \[
@@ -1526,7 +1527,7 @@ and its inverse element is given by the class $[(y,x)]$.
 Hence the set $A(\grpG) := \cross{\grpG}{\grpG} / \sim$
 becomes into an Abelian group.
 The monoid $\grpG$ can be embedded into the group $\cross{\grpG}{\grpG} / \sim$
-by means of the mapping $x \mapsto [(x,\1)]$.
+using the mapping $x \mapsto [(x,\1)]$.
 The group $A(\grpG)$ itself is called \textit{associated with} $\grpG$.
 
 \subparagraph{}
@@ -1552,7 +1553,7 @@ generated by the elements
 \]
 for $a,a_1,a_2 \xeof \grpA$ and $b,b_1,b_2 \xeof \grpB$.
 Then the tensor product of $\grpA,\grpB$
-is nothing but the factor group
+is precisely the factor group
 $\grpA \times \grpB := F(\grpA,\grpB) / U(\grpA,\grpB)$.
 
 \subparagraph{}
@@ -1570,7 +1571,7 @@ the isomorphism
 $\Hom{\grpA \otimes \grpB,\grpC} \cong \Hom{\grpA, \Hom{\grpB,\grpC}}$
 holds for any other Abelian group $\grpC$.
 Now,
-performing the tensor product is compatible with taking the direct sums,
+performing the tensor product is consistent with taking the direct sums,
 that is,
 \[
 \bigoplus_{i \in I} \, (\grpA_i \otimes \grpB)
@@ -1615,7 +1616,7 @@ is exact, too.
 \part{Finite Groups}                                                           %
 %------------------------------------------------------------------------------%
 The group operation of a finite group $\grpG$ can be represented by means of
-a \textit{operation table}:
+an \textit{operation table}:
 
 \paragraph{}
 \centerline{
@@ -1736,12 +1737,12 @@ the alternating group $A_4$ and the so-called $T$-group.
 A group $\grpG$ is called \textit{simple},
 if besides $\{ \1 \}$ and $\grpG$ itself
 there is no further normal subgroup of $\grpG$.
-Nowadays one can claim that all finite simple groups can be catalogized
-by five classes:
+Nowadays,
+one can assert that all finite simple groups can be catalogized by five classes:
 
 \begin{theorem}
-Each finite simple group is isomorphic to a group belonging to one of
-the following classes:
+Each finite simple group is isomorphic to a group belonging to
+one of the following classes:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
@@ -1766,7 +1767,7 @@ $26$ so-called \textit{sporadic} groups.
 %------------------------------------------------------------------------------%
 \part{Group Actions on Sets}                                                   %
 %------------------------------------------------------------------------------%
-The theory of group operations on sets requires the usage of permutation groups,
+The theory of group operations on sets requires the use of permutation groups,
 so we shall start with this important class of groups.
 
 \section{Permutation Groups}
@@ -1782,9 +1783,9 @@ It is called the \textit{permutation group} $\cal{P}(\setM)$ of $\setM$,
 an its elements are denoted \textit{permutations}.
 
 \subparagraph{}
-Now \textsc{Caley}'s \textit{representation theorem} claims
+Now \textsc{Caley}'s \textit{representation theorem} states
 that each group $\grpG$ is isomorphic to a subgroup of a permutation group.
-This isomorphism is constructed by means of
+This isomorphism is constructed using
 left translations $L_g \xeof S(\grpG)$ for $g \xeof \grpG$.
 In fact,
 the mapping $g \mapsto L_g$ is an injective group homomorphism,
@@ -1925,13 +1926,13 @@ for all $g,h \xeof \grpG$ and all $x \xeof \setM$.
 
 \subparagraph{}
 The mapping $T$ is called an \textit{action} of $\grpG$ on $\setM$.
-If the operation forms a mapping $T \: \cross{\setM}{\grpG} \xto \setM$,
+If the operation defines a mapping $T \: \cross{\setM}{\grpG} \xto \setM$,
 then $T$ is called to be \textit{acting from the right} on $\setM$.
 
 \subparagraph{}
 For any element $T(g,x)$ we briefly write $g \, x$.
 For each fixed element $g \xeof \grpG$ the action of $\grpG$ on $\setM$
-gives rise to a mapping $f_g \: \setM \xto \setM$.
+defines a mapping $f_g \: \setM \xto \setM$.
 The mapping $f_g$ is even bijective,
 since
 \[
@@ -1996,7 +1997,7 @@ A group action $T$ is called \textit{transitive},
 if any pair of elements $x,y \xeof \setM$ can be transmitted into one another
 by an element $g \xeof \grpG$:
 $y \eq g\,x$.
-Hence transitive actions own exactly one orbit in $\setM$.
+Hence transitive actions have exactly one orbit in $\setM$.
 The action is called \textit{simply transitive},
 if for each pair $x,y \xeof \setM$
 there is exactly \textit{one} element $g \xeof \grpG$ such that $g\,x \eq y$.
@@ -2022,14 +2023,14 @@ if $g \, x \eq x$ for all $g \xeof \grpG$
 
 \item[3.]
 The action $T$ is called \textit{free},
-if it does not own any fixpoint.
+if it does not have any fixpoint.
 \end{itemize}
 
 \subparagraph{}
 If two elements $x,y \xeof \setM$ belong to one and the same orbit,
 then the related isotropy groups $\grpG_x,\grpG_y$
 are conjugated to one another,
-where each $g \xeof \grpG$ fulfilling $g\,x \eq y$
+where each $g \xeof \grpG$ satisfying $g\,x \eq y$
 forms a conjugating element.
 
 \subparagraph{}
@@ -2056,7 +2057,7 @@ for $x \neq \0$ and $\grpG_x \eq \grpG$ for $x \eq \0$.
 
 \item[2.]
 If the action is restricted to the set $\setM \setminus \{\0\}$,
-then it does not own fixpoints and therefore is free.
+then it does not have fixpoints and therefore is free.
 
 \item[3.]
 The restriction of the action to the unit circle $\T$

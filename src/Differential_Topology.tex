@@ -267,7 +267,7 @@ $\kappa \: \OffO_p \xto \Off' \subseteq \Rd$,
 where the dimension $n \eq n(p)$ may depend from the point $p$.
 
 \subparagraph{} %- topological manifolds
-One is led to the notation of \textit{topological manifold}
+One is led to the notion of \textit{topological manifold}
 by requiring additional topological features for the space $\topM$.
 More precisely,
 a topological space $\topM$ is said to be a \textit{topological manifold}
@@ -285,10 +285,10 @@ Notice that the Hausdorff property is not a consequence of local euclidicity,
 but must be explicitly required.
 
 \subparagraph{}
-It is often the case in monographs that a manifold does not have to fulfill
+It is often the case in monographs that a manifold does not have to satisfy
 the second countability axiom.
 However,
-all manifolds of interest own this property,
+all manifolds of interest have this property,
 hence it makes sense to incorporate it into the definition of this concept.
 
 \paragraph{} %- charts
@@ -310,12 +310,12 @@ that the dimensions of two finite-dimensional linear spaces
 being homeomorphic to each other are identical.
 Hence the mapping $p \mapsto n(p)$ is constant on each connected component
 of a topological manifold.
-If all connected components of $\topM$ own one and the same dimension $d$,
+If all connected components of $\topM$ have one and the same dimension $d$,
 then $d$ is called the \textit{dimension} of $\topM$.
 
 \subparagraph{}
 If the whole manifold $\topM$ is mapped by \textit{one} chart $\kappa$
-to the an Euclidean space $\Rd$,
+to a Euclidean space $\Rd$,
 then $(M,\kappa)$ is called a \textit{global chart} for $\topM$.
 A collection of $d$-dimensional charts,
 whose domains cover the manifold $\topM$,
@@ -345,7 +345,7 @@ that the manifold owns a \textit{universal covering}.
 Every topological manifold $\topM$ is \textit{locally compact}.
 Since a locally compact Hausdorff space forms the union
 of at most countable many compact subspaces, 
-the set $\topM$ itself proves to be \textit{paracompact}.
+the set $\topM$ itself is \textit{paracompact}.
 
 \section{Differentiable Manifolds}
 %------------------------------------------------------------------------------%
@@ -370,17 +370,17 @@ Since $\kappa_1$ and $\kappa_2$ are homeomorphisms,
 the mapping $\tau$ is a homeomorphism,
 too.
 The charts $\kappa_1$ and $\kappa_2$ are called
-\textit{differentiable compatible},
+\textit{differentiable consistent},
 if $\tau$ is a diffeomorphism (of class $C^k, k \xeof \N$)
 between $\kappa_1(\Off_1 \cap \Off_2)$ and $\kappa_2(\Off_1 \cap \Off_2)$.
 Moreover, 
-two charts are said to be compatible,
+two charts are said to be consistent,
 if their domains are disjoint.
-The totality of all differentiable compatible charts
+The totality of all differentiable consistent charts
 is distinguished as follows:
 an atlas $\cal{A}$ for a topological manifold $\topM$
 is called \textit{differentiable},
-if each two charts in $\cal{A}$ are differentiable compatible.
+if each two charts in $\cal{A}$ are differentiable consistent.
 
 \subparagraph{}
 Two differentiable atlases ${\cal{A}}_1$, ${\cal{A}}_2$ for $\topM$
@@ -391,7 +391,7 @@ the totality of all charts of ${\cal{A}}_1$ and ${\cal{A}}_2$
 is a differentiable atlas,
 too.
 This is the case
-iff each chart of the first atlas is differentiable compatible
+iff each chart of the first atlas is differentiable consistent
 with all charts of the second atlas and vice versa.
 Obviously we have an equivalence relation on the set
 of all differentiable atlases of the manifold,
@@ -408,7 +408,7 @@ by putting together all atlases of the equivalence class,
 \]
 A complete differentiable atlas $\cal{A}_{max}$ has the property,
 that each chart for $\topM$
-that is differentiable compatible with all other charts of $\cal{A}_{max}$,
+that is differentiable consistent with all other charts of $\cal{A}_{max}$,
 is contained in the atlas itself.
 If a differentiable atlas is complete,
 then it is denoted a \textit{differentiable structure} on $\topM$.
@@ -515,19 +515,19 @@ are examples of $2$-dimensional product manifolds.
 \subparagraph{}
 The quotient of a differentiable manifold by a given equivalence relation,
 however,
-does not own a differentiable structure any more.
+does not have a differentiable structure any more.
 In fact,
 in most cases the quotient topology is not Hausdorff any more.
 
 \section{Smooth Mappings}
 %------------------------------------------------------------------------------%
 Countinuous functions between topological spaces are mappings,
-which are compatible with the topological structures of the spaces.
+which are consistent with the topological structures of the spaces.
 Rather similar,
 we are looking for mappings between differentiable manifolds,
-that are compatible with their differentiable structures.
+that are consistent with their differentiable structures.
 The concept of differentiability of mappings between such manifolds
-is obtained by pulling back the images and preimages by means of charts
+is obtained by pulling back the images and preimages
 to subsets of the Euclidean space $\Rd$.
 
 \begin{definition}
@@ -729,7 +729,7 @@ that is,
 
 \paragraph{}
 Sets of \textit{measure zero} on a manifold can be defined 
-by means of those in the manifold $\Rd$.
+using those in the manifold $\Rd$.
 
 \begin{definition}
 Let $\difM$ be a $d$-dimensional differentiable manifold
@@ -834,7 +834,7 @@ such that
 $\kappa(\difM \cap \openO) \eq \R^s \cap \kappa(\openO)$.
 Hence the subset $f^{-1}(q) \xsubset \difM$ lies {\wrt} a suitable chart
 in $\difM$ like the subset $\R^s$ in the manifold $\R^{d+s}$.
-This gives rise to the following definition:
+This motivates the following definition:
 
 \begin{definition}
 Let $\difM$ be a $d$-dimensional differentiable manifold.
@@ -932,7 +932,7 @@ the mapping $f \: S^1 \xto \R^2$ defined by $t \mapsto (\cos(t), \sin(t))$
 is an embedding of $S^1$ into $\R^2$.
 
 \paragraph{}
-\textsc{Whitney}\textit{'s embedding theorem} claims
+\textsc{Whitney}\textit{'s embedding theorem} states
 that each differentiable manifold can be embedded
 into the Euclidean space $\Rd$,
 supppsed the dimension is chosen high enough:
@@ -989,13 +989,13 @@ is an algebra derivative $v \: F_p(M)/{\sim} \xto \R$.
 
 \subparagraph{}
 A \textit{geometric} definition of the tangent vector can be done
-by means of differentiable curves.
+using differentiable curves.
 A \textit{differentiable curve} $\gamma\:I \subseteq \R \xto \difM$ is a mapping
 such that
 for all charts $(U,\kappa) \xeof \cal{A}$
 the mappings $\kappa \circ \gamma \: I \xto \R$ are differentiable.
 A \textit{tangent vector} in $p \xeof \difM$ is an equivalence class
-of differentiable curves $\gamma:(-\epsilon,\epsilon) \xto \difM$ fulfilling
+of differentiable curves $\gamma:(-\epsilon,\epsilon) \xto \difM$ satisfying
 $\gamma(0) \eq p$,
 where
 \[
@@ -1098,12 +1098,12 @@ the \textit{tangent bundle} of $\difM$.
 
 \subparagraph{}
 A topology $\topT$ on the tangent bundle is constructed
-by means of the initial topology.
+using the initial topology.
 This is the coarsest topology on $T\,\difM$
 such that the projection $\pi$ is still continuous.
 Endowed with this topology,
 $T\,\difM$ is locally Euclidean to the space $\R^{2d}$,
-fullfills {Hausdorff}'s separation axiom
+satisfies {Hausdorff}'s separation axiom
 and the second countability axiom.
 Eeach tangent bundle is in a natural way
 a $2d$-dimensional topological manifold.
@@ -1254,7 +1254,7 @@ Especially for $r \eq s \eq 0$ let $T_{0,0}(V) := \R$.
 The sets $T_{r,s}(V)$ constitute finite-dimensional vector spaces,
 too,
 having the dimensions $n^{r+s}$.
-The subsequent definitions are fundamental:
+The following definitions are fundamental:
 
 \begin{definition}
 Let $r,s \xeof \N$ and $V$ be an $n$-dimensional real vector space.
@@ -1281,7 +1281,7 @@ there is an isomorphism
 V_1^\* \otimes \ldots V_n^\*.
 \]
 This isomorphism yields for the spaces $T_{r,s}(V)$
-by usage of $V \cong V^{\*\*}$ and 
+by means of $V \cong V^{\*\*}$ and 
 $Hom_{\R}(\tensor{V_1}{V_2},\R) \cong Hom_{\R}(V_1 \times V_2,\R)$
 the isomorphism
 \[
@@ -1339,7 +1339,7 @@ The associated operator $A_{\bracket{,}}$ is the identity mapping on $V$.
 
 \item[4.]
 $(r \eq 0, s \eq 2)$.\\
-A two-fold covariant tensor on $V$ is nothing but a bilinear form on $V$. 
+A two-fold covariant tensor on $V$ is simply a bilinear form on $V$. 
 \end{itemize}
 
 \paragraph{}
@@ -1472,7 +1472,7 @@ f_i \eq g_{ik} \, v^k, \qquad (i=1,\ldots,n).
 Since an inner product $g$ is regular,
 the matrix $(g_{ik})$ is invertible with inverse matrix
 $g^{ik} := (g_{ik})^{-1}$,
-and reversely
+and conversely
 \[
 v^k \eq g^{kj} f_j, \qquad (k=1,\ldots,n)
 \]
@@ -1505,7 +1505,7 @@ such that
 \[
 f(w) \eq v(\iota w), \qquad w \xeof V.
 \]
-Reversely,
+Conversely,
 to each contravariant tensor $v \xeof V^{\*\*}$ 
 there is a covariant tensor $f \xeof V^\*$
 such that
@@ -1533,11 +1533,11 @@ tensors on a finite-dimensional $\R$-vector space is of special interest.
 Let $V$ be a finite-dimensional $\R$-vector space and
 $T \xeof T_{r,s}(v)$ with $r \geq 2$ or $s \geq 2$. 
 The tensor $T$ is called \textit{anti-symmetric} rsp. \textit{alternating},
-if in case of $s \geq 2$ for any vectors $v_1,v_2 \xeof V$
+if in the case of $s \geq 2$ for any vectors $v_1,v_2 \xeof V$
 \[
 T(\ldots,v_1,\ldots,v_2,\ldots) \eq - \, T(\ldots,v_2,\ldots,v_1,\ldots)
 \]
-and in case of Falle $r \geq 2$ for any covectors $f_1, f_2 \xeof V^\*$
+and in the case of Falle $r \geq 2$ for any covectors $f_1, f_2 \xeof V^\*$
 \[
 T(\ldots,f_1,\ldots,f_2,\ldots) \eq - \, T(\ldots,f_2,\ldots,f_1,\ldots).
 \]
@@ -1596,7 +1596,7 @@ the column vectors of $A$ are linear dependent.
 A determinant function is called \textit{trivial}
 if it adopts the value $0$ for arguments $e_1,\ldots,e_n$
 forming a basis of $V$.
-Two non-trivial determinant functions $\delta_1, \delta_2$
+Two nontrivial determinant functions $\delta_1, \delta_2$
 differ in their values {\wrt} the arguments 
 $v_1,\ldots,v_n$ by a \textit{constant} factor only, 
 which depends on $\delta_1$ and $\delta_2$ only.
@@ -1609,13 +1609,13 @@ such that
 for all $v_1,v_2,\ldots,v_d \xeof V$.
 
 \begin{definition}
-Two non-trivial determinant functions $\delta_1,\delta_2 \Lambda^d$
+Two nontrivial determinant functions $\delta_1,\delta_2 \Lambda^d$
 are called \textit{equivalent},
 if $\lambda(\delta_1,\delta_2) > 0$.
 \end{definition}
 
 \subparagraph{}
-Hence the set of all non-trivial determinant functions 
+Hence the set of all nontrivial determinant functions 
 splits into two equivalence classes,
 which both are denoted an \textit{orientation} of the underlying vector space.
 
@@ -1639,7 +1639,7 @@ the product of pure covariant tensors $f_1,f_2 \xeof V^\*$ is
 \[
 (f_1 \otimes f_2) (u,v) \eq f_1(u) \cdot f_2(v), \qquad u,v \xeof V,
 \]
-so it fulfills the symmetry condition
+so it satisfies the symmetry condition
 $(f_1 \otimes f_2) (u,v) \eq (f_1 \otimes f_2) (v,u)$
 and is consequently not anti-symmetric.
 Thus for purely covariant anti-symmetric tensors
@@ -1652,7 +1652,7 @@ if one defines for $f_1, f_2 \xeof V^\*$
 \[
 (f_1 \wedge f_2) (u,v) := f_1(u) \cdot f_2(v) - f_1(v) \cdot f_2(u),
 \]
-then $f_1 \wedge f_2$ is a two-fold covariant tensor fulfilling
+then $f_1 \wedge f_2$ is a two-fold covariant tensor satisfying
 \[
 (f_1 \otimes f_2)(u,v) \eq - (f_1 \otimes f_2)(v,u).
 \]
@@ -1684,7 +1684,7 @@ in a similar way.
 \subparagraph{}
 Taking the exterior product of two covariant tensors is consequently a mapping 
 $\wedge \: \cross{\Lambda^{s_1} V}{\Lambda^{s_2} V} \xto \Lambda^{s_1+s_2} V$. 
-Since in case of $s_1 + s_2 > d$ the $d$ arguments of the exterior product
+Since in the case of $s_1 + s_2 > d$ the $d$ arguments of the exterior product
 are linearly dependent,
 we have $T_1 \wedge T_2 \eq 0$
 for each $s_1$-fold covariant tensor $T_1$
@@ -1747,7 +1747,7 @@ e_{l_1} \wedge e_{l_2} \ldots \wedge e_{l_r},
 where the vectors $e_1,\ldots,e_d$ form a basis of $V$.
 Since it is possible to elect from a set of $n$ elements exactly $\binom{n}{s}$ 
 ordered $s$-tuples,
-the spaces $\Lambda^s\,V$ and $\Lambda^r\,V^\*$ own the dimensions
+the spaces $\Lambda^s\,V$ and $\Lambda^r\,V^\*$ have the dimensions
 \[
 dim \, \Lambda^s\,V    \, \eq \, \binom{n}{s}, \qquad
 dim \, \Lambda^r\,V^\* \, \eq \, \binom{n}{r}.
@@ -1790,8 +1790,8 @@ If $\phi \xeof (\Lambda^s\,V)^\*$, then
 \qquad f_i \xeof V^{\*}.
 \]
 The mapping $\iota$ is injective and linear.
-Since both spaces own one and the same dimension,
-$\iota$ actually proves to be surjective.
+Since both spaces have one and the same dimension,
+$\iota$ actually is surjective.
 
 \paragraph{}
 In the following
@@ -1809,7 +1809,7 @@ $f_1,f_2 \xeof \Lambda^s\,V$ according to
 \[
 \bracket{f_1,f_2} := (\iota^{-1}(f_1))(f_2) \eq (\iota^{-1}(f_2))(f_1).
 \]
-To the end,
+Finally,
 the bilinear form $\bracket{f_1,f_2}$ is symmetric and regular and constitutes
 an inner product on the space $\Lambda^s\,V$.
 
@@ -1842,7 +1842,7 @@ f \wedge h^\* \eq g(f,h) \cdot \epsilon.
 \end{theorem}
 
 \paragraph{}
-This theorem gives rise to the following definition:
+This theorem motivates the following definition:
 
 \begin{definition}
 Let $(V,b)$ be a $d$-dimensional, oriented and Euclidean vector space.
@@ -2042,23 +2042,23 @@ Let $L$ be a Lie algebra.
 A \textit{representation} of $L$ on the $\F$-vector space $V$
 is a
 group homomorphism $\phi \: L \xto Hom_{\F}(V,V)$,
-which is compatible with the commutator map in $L$ in the sense of
+which is consistent with the commutator map in $L$ in the sense of
 \[
 \phi([x,y]) \= \phi(x) \circ \phi(y) - \phi(y) \circ \phi(x) \quad (x,y \in L).
 \]
 \end{definition}
 
 \subparagraph{}
-A representation $\phi$ is called \textit{faithful}, if $\phi$ is injective.
+A representation $\phi$ is called \textit{faithful} if $\phi$ is injective.
 If the vector space $V$ owns dimension $n \xeof \N$,
 then $n$ is denoted the \textit{dimension} of the representation.
 
 \subparagraph{}
 Let $\phi \: L \xto Hom_{\F}(V,V)$ be a representation of $L$ on $V$.
 Then each linear operator $\phi(x) \in Hom_{\F}(V,V)$
-gives rise to a representation
+defines a representation
 $\phi^T:L \to Hom_{\F}(V^{\*},V^{\*})$ von $L$ on the dual space $V^{\*}$
-by means of the dual operator $\phi^{\*}(x) \in Hom_{\F}(V^{\*},V^{\*})$,
+using the dual operator $\phi^{\*}(x) \in Hom_{\F}(V^{\*},V^{\*})$,
 where $\phi^T$ is defined by $x \mapsto -\phi^{\*}(x)$.
 
 \begin{definition}
@@ -2097,10 +2097,10 @@ called the \textit{Killing form} of $L$.
 \part{Tensor Fields and Differential Forms}                                    %
 %------------------------------------------------------------------------------%
 Continuous mappings between topological spaces are mappings,
-which are compatible with the topological structures of the spaces.
+which are consistent with the topological structures of the spaces.
 In the same way one is searching for differentiable manifolds and mappings,
-which are compatible with their differentiable structures.
-To the end we obtain the concept of differentiability
+which are consistent with their differentiable structures.
+We finally obtain the concept of differentiability
 for mappings between manifolds.
 
 \section{Vector Fields}
@@ -2123,7 +2123,7 @@ called the \textit{pullback} of $\phi$ under $f$.
 The assignment
 $\phi \xeof C^{\infty}(\difN,\R) \mapsto
  \phi \circ f \xeof C^{\infty}(\difM,\R)$
-is compatible with the inner operations of these algebras
+is consistent with the inner operations of these algebras
 and thus forms an algebra homomorphism.
 This construction provides a contravariant functor of the
 category of differentiable manifolds to the category of algebras.
@@ -2196,12 +2196,12 @@ Hence the mapping $p \xeof \difM \mapsto Y(f_X) \xeof \R$ is
 the composition $(\vecY \circ \vecX)$
 and assigns the scalar field $f$ to a further scalar field.
 But $(\vecY \circ \vecX)$ is in general not a vector field,
-because the mapping does not fulfill the required product rule
+because the mapping does not satisfy the required product rule
 for tangent vectors (and hence is no derivative any more).
 However,
 the difference after changing the order
 $(\vecY \circ \vecX)(f) - (\vecX \circ \vecY)(f)$
-fulfills all properties of a tangent vector.
+satisfies all properties of a tangent vector.
 
 \begin{definition}
 The \textit{Lie product} of two vector fields $\vecX,\vecY$
@@ -2427,9 +2427,9 @@ is ensured by the operator
 dx^i \wedge dx^j \wedge \ldots \wedge dx^s,
 \quad \omega \xeof \Omega^s \difM,
 \]
-since if fulfills all the required properties for $\operatorname{d}$.
+since if satisfies all the required properties for $\operatorname{d}$.
 Moreover,
-this is the only mapping fullfilling the just mentioned properties,
+this is the only mapping satisfying the just mentioned properties,
 leading to the following definition:
 
 \begin{definition}
@@ -2443,7 +2443,7 @@ is called the \textit{exterior derivative} rsp. das
 
 \subparagraph{}
 A representation of the exterior derivative of $\omega$
-without using coordinates can be obtained by means of the Lie product:
+without using coordinates can be obtained using the Lie product:
 \[
 \operatorname{d} \omega(u,v) \= u(\omega(v)) - v(\omega(u)) - \omega([u,v]),
 \qquad u,v \xeof T_p(\difM).
@@ -2554,7 +2554,7 @@ for which an integration theory on orientierten differentiable
 manifolds can be developed.
 
 \subparagraph{}
-Certain charts of an atlas are compatible to each other in some way:
+Certain charts of an atlas are consistent to each other in some way:
 
 \begin{definition}
 Let $\difM$ be a differentiable manifold.
@@ -2565,7 +2565,7 @@ For two charts $(\Off_1,\kappa_1),(\Off_2,\kappa_2) \xeof \cal{A}(\difM)$
 the change  Kartenwechsel $\tau \eq \kappa_2 \circ \kappa_1^{-1}$ of charts
 is called \textit{preserving the orientation},
 if for all points $p \xeof \kappa_1(\Off_1) \cap \kappa_2(\Off_2)$ the
-Jacobi matrices $J_p \tau$ fulfill $\operatorname{det} J_p \tau > 0$.
+Jacobi matrices $J_p \tau$ satisfy $\operatorname{det} J_p \tau > 0$.
 
 \item[2.]
 An atlas $\cal{A}$ on $\difM$ is called \textit{orienting},
@@ -2586,8 +2586,7 @@ if its differentiable structure contains at least one oriented atlas.
 
 \subparagraph{}
 Alternatively,
-the concept of oriented manifold can be introduced
-by means of differential forms.
+the concept of oriented manifold can be introduced using differential forms.
 
 \subparagraph{}
 A \textit{volume form} on a $d$-dimensional manifold $\difM$
@@ -2645,7 +2644,7 @@ Let the Euclidean half-space be defined according to
 $\R^d_+ := \{x \xeof \R^d \: x_d \geq 0\}$.
 
 \begin{definition}
-A $d$-dimensional differentiable manifold is said to own a \textit{boundary},
+A $d$-dimensional differentiable manifold is said to have a \textit{boundary},
 if the domains of defintion of all charts in the differentiable structure
 are homeomorphic to open subsets of $\R^d_+$.
 \end{definition}
@@ -2826,7 +2825,7 @@ If $\difM$ is even connected,
 then $H^0(\difM,\R)$ is isomorphic to the real line $\R$.
 
 \subparagraph{}
-Remember that each differentiable mapping $f \: \difM \xto \difN$
+Recall that each differentiable mapping $f \: \difM \xto \difN$
 between $d$-dimensional manifolds induces a sequence of pullbacks
 \[
 f^\*_k \: \Omega^k \difN \xto \Omega^k \difM \, (k=1,\ldots,n)
@@ -3046,7 +3045,7 @@ For the dimension of the Lie algebra we have
 \begin{definition}
 Let $\lieG$ be a Lie group.
 Then the Lie-algebra $\g$ of left-invariant vector fields is denoted
-the the Lie-algebra belonging to $\lieG$.
+the the Lie-algebra associated with $\lieG$.
 \end{definition}
 
 \subparagraph{}
@@ -3219,8 +3218,7 @@ Let $(\lieG,T,\difM)$ be a transformation group,
 where $\lieG$ is operating \textit{transitively} on $\difM$,
 that is,
 there is exactly one orbit of the operation $T$.
-Hence two points $p,q \xeof \difM$ own alsways
-conjugated isotropy groups
+Hence two points $p,q \xeof \difM$ always have conjugated isotropy groups
 such that
 the homogenneous spaces $\lieG/\lieG_p$ and $\lieG/\lieG_q$
 have identical elements.
@@ -3455,7 +3453,7 @@ the first and second partial derivatives of $f$ and are called the
 
 \subparagraph{}
 In this example is the comparison of two tangent vectors in benachbarten
-tangential spaces geometrically motivated and to the end
+tangential spaces geometrically motivated and is finally
 given by the partial derivatives of the function $f$.
 \end{example}
 
@@ -3515,13 +3513,13 @@ of a $(r,s)$-tensor field provides a tensor field of the type $(r,s+1)$.
 
 \begin{theorem}
 Let $(M,\nabla)$ be a connected manifold.
-Then the covariant derivative $\nabla$ for vector fields can uniquely be
-extended to a covariant derivate for tensor fields
-{\wrt} the just mentioned conditions.
+Regarding the just mentioned conditions,
+the covariant derivative $\nabla$ for vector fields can uniquely be extended
+to a covariant derivate for tensor fields
 \end{theorem}
 
 In fact,
-the mapping $\nabla: \cross{T\,\difM}{T^r_s \difM} \xto T^r_s \difM$ fulfilling
+the mapping $\nabla: \cross{T\,\difM}{T^r_s \difM} \xto T^r_s \difM$ satisfying
 \[
 \nabla(u,T)(\alpha_1,\ldots,v_n) := (\nabla_u T)(\alpha_1,\ldots,v_n) =
 \]
@@ -3841,7 +3839,7 @@ they are scalar fields on $\difM$.
 \end{definition}
 
 \subparagraph{}
-Remember that each differentiable manifold is locally compact
+Recall that each differentiable manifold is locally compact
 and also paracompact.
 Hence there is a partition of unity on $\difM$,
 which can even be chosen 'differentiable':
@@ -3895,13 +3893,13 @@ with the measurement of lengths and angles in tangential spaces,
 as lengths and angles under parallel transport of vectors along a curve
 are not changed.
 To emphasize this fact,
-a linear connection is denoted \textit{compatible} with the metric tensor,
+a linear connection is denoted \textit{consistent} with the metric tensor,
 if the lengths of vectors and the angles between vectors are unchanged
 under parallel transport.
 
 \begin{definition}
 Let $(\difM,\nabla)$ be a linear connected manifold.
-A metric $g$ is called compatible with the connection $\nabla$,
+A metric $g$ is called consistent with the connection $\nabla$,
 if for each differentiable curve $\gamma$
 and for all parallel vector fields $X,Y$ we have
 $\bracket{X,Y}(p) \eq \mbox{constant}$
@@ -3920,7 +3918,7 @@ compatibility of a linear connection with a Riemannian metric.
 
 \begin{theorem}
 Let $\difM$ be a Riemannian manifold.
-A connection $\nabla$ is compatible with the metric of $\difM$
+A connection $\nabla$ is consistent with the metric of $\difM$
 \iff for three arbitrary vector fields $X,Y,Z$:
 \[
 Z(g(X,Y)) \= g(\nabla_Z X,Y) + g(X,\nabla_Z Y).
@@ -3933,7 +3931,7 @@ The following assertion is denoted the
 
 \begin{theorem}
 On a Riemannian manifold there is exactly one torsion-free
-linear connection being compatible with the metric.
+linear connection being consistent with the metric.
 \end{theorem}
 
 \begin{definition}
@@ -3973,7 +3971,7 @@ according to
 \Gamma_{ijk} \= g_{il} \, \Gamma^l_{jk}.
 \]
 Since a Riemannian connection is torsion-free,
-the related Christoffel symbols own the following symmetry properties:
+the related Christoffel symbols have the following symmetry properties:
 \[
 \Gamma_{ijk}  \= \Gamma_{ikj} \quad \mbox{ rsp. }
 \Gamma^i_{jk} \= \Gamma^i_{kj}.
@@ -4014,7 +4012,7 @@ parallelity of vector fields, parallelity of vector fields
 along curves and geodetic curves can be introduced.
 
 \begin{definition}
-Two vector fields $X,Y$ are called \textit{parallel}, if $\nabla_X Y \eq 0$.
+Two vector fields $X,Y$ are called \textit{parallel} if $\nabla_X Y \eq 0$.
 A vector field $Y$ is called \textit{parallel} or \textit{constant} on $\difM$,
 if $\nabla_X Y \eq 0$ for each vector field $X$.
 \end{definition}
@@ -4062,7 +4060,7 @@ from the governing curve,
 that is,
 it leads to different results for two curves,
 which connect one and the same points in a different way.
-Reversely,
+Conversely,
 the task to construct a vector field being parallel along a curve $c$
 by moving
 a vector $v(p_0)$ along the curve $c$ including the point
@@ -4086,7 +4084,7 @@ if there is a scalar-valued function $\lambda:[a,b] \xto \R$ with
 
 \subparagraph{}
 Equivalently,
-the curve $\gamma$ fulfills the equation $\nabla_{\gamma'} \gamma' \eq 0$,
+the curve $\gamma$ satisfies the equation $\nabla_{\gamma'} \gamma' \eq 0$,
 if $\gamma$ can be parametrized {\wrt} the arc length.
 
 \subparagraph{}
@@ -4119,7 +4117,7 @@ of all piecewise differentiable curves between $p$ and $q$.
 \end{definition}
 
 \subparagraph{}
-$(M,d)$ is a metric space with this notation of distance.
+$(M,d)$ is a metric space with this concept of distance.
 The induced topology coincides with the topology of $\difM$
 as a differentiable manifold.
 
@@ -4208,7 +4206,7 @@ $\Delta := \delta \circ d + d \circ \delta :\Omega^s \difM \xto \Omega^s \difM$
 is called der \textit{Laplace-Beltrami-operator} on the space $\Omega^s \difM$.
 \end{definition}
 
-The differential forms $\omega$ fulfilling $\Delta \omega \eq 0$
+The differential forms $\omega$ satisfying $\Delta \omega \eq 0$
 are of special interest:
 
 \begin{definition}
@@ -4498,7 +4496,7 @@ The projection mapping is defined according to $\pi^{\*}((x,e)) := x$.
 
 If $\chi_1 \eq (E_1,\pi_1,B_1)$ and $\chi_2 \eq (E_2,\pi_2,B_2)$
 are vector bundles,
-then the cartesian product $\cross{\chi_1}{\chi_2}$ is nothing but 
+then the cartesian product $\cross{\chi_1}{\chi_2}$ is precisely
 the vector bundle
 $(\cross{E_1}{E_2}, \pi, \cross{B_1}{B_2})$
 with $\pi(e_1,e_2) := (\pi_1(e_1),
@@ -4575,7 +4573,7 @@ and $B$ a \textit{Riemannian manifold}.
 
 \subparagraph{}
 If the base space is \textit{paracompact},
-then to each vector bundle over $B$ an Euclidean metric can be constructed.
+then to each vector bundle over $B$ a Euclidean metric can be constructed.
 
 \subparagraph{}
 If a vector bundle $\chi$ is Euclidean and trivial,
@@ -4654,7 +4652,7 @@ The structure group is acting from the right on $E$.
 The characteristic classes of a vector bundle
 over a differentiable manifold $\difM$ are elements of the cohomology algebra
 of $\difM$.
-They measure the non-triviality of the bundles.
+They measure the nontriviality of the bundles.
 Their existence form obstacles for the presence of linear
 independent cuts in the vector bundle.
 The most important characteristic classes are \textit{Chern} classes,
@@ -4739,7 +4737,7 @@ while Whitney studied the sphere bundle over a simplicial complex.
 
 \subparagraph{}
 The properties of Stiefel-Whitney classes imply
-that isomorphic vector bundles own identical Stiefel-Whitney classes.
+that isomorphic vector bundles have the same Stiefel-Whitney classes.
 Moreover,
 if $\epsilon$ is a trivial bundle over $B$,
 then $w_i(\chi) \eq 0$ for $i > 0$ holds.

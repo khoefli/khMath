@@ -134,7 +134,7 @@ which satisfies for all $x,y \xeof \banX$ and $\lambda \xeof \F$
 \end{itemize}
 
 \paragraph{} %- norm topology
-Linear spaces may of course be furnished with different norms.
+Linear spaces may of course be equipped with different norms.
 We call two norms
 $\norm{\,\cdot\,}_{\alpha}$ and $\norm{\,\cdot\,}_{\beta}$
 on a linear space $\banX$ \textit{equivalent},
@@ -146,7 +146,7 @@ c_2 \norm{x}_{\alpha}$
 for all $x \xeof \banX$.
 
 \subparagraph{}
-Each normed linear space $\banX$ is furnished with a natural topology $\topT$,
+Each normed linear space $\banX$ is endowed with a natural topology $\topT$,
 called the \textit{norm topology} on $\banX$.
 This can be defined either as the smallest topology
 $\topT := \topT_{\norm{\cdot}}$ on $\banX$
@@ -223,30 +223,34 @@ Then an embedding $\iota$ is defined as a continuous and injective mapping
 from a normed linear space $\banX$ into another normed linear space $\banY$,
 which is \textit{linear},
 that is,
-\[
-\iota(x + y) = \iota x + \iota y \;\and\; \iota(\lambda x) = \lambda \iota x
-\]
+$\iota(x + y) \eq \iota x + \iota y$
+and
+$\iota(\lambda x) \eq \lambda \, \iota x$
 for $x,y \xeof \banX$ and $\lambda \xeof \F$
 (notation: $\banX {\hookrightarrow} \banY$).
-If an embedding $\iota$ is also surjective,
-then it is said to be a \textit{linear isomorphism}
-between $\banX$ and\,$\banY$.
-If in addition $\banX$ and $\banY$ are complete,
+
+\subparagraph{} %- norm-isomorphisms
+If an embedding $\Phi \: \banX \xto \banY$ is surjective,
+then it is said to be a \textit{isomorphism} between $\banX$ and\,$\banY$.
+Moreover,
+if $\banX$ and $\banY$ are complete,
 then \textsc{Banach}\textit{'s isomorphism theorem} states that
-the inverse map $\iota^{-1}$ is also an embedding,
-so $\iota$ and $\iota^{-1}$ both constitute linear homeo\-morphisms
-between these spaces.
+the inverse map $\Phi^{-1}$ is continuous,
+so both $\Phi$ and $\Phi^{-1}$ constitute isomorphisms between these spaces.
+One also says in this case
+that $\Phi$ and $\Phi^{-1}$ are \textit{linear homeomorphisms}
+between $\banX$ and\,$\banY$.
 
 \subparagraph{} %- norm-isomorphisms
 Finally,
-an embedding $\iota$ is called a \textit{norm-isomorphism},
-if it is surjective and $\norm{\iota x} \eq \norm{x}$ holds
-for all $x \xeof \banX$ (notation:\,$\banX {\cong} \banY$).
+an isomorphism $\Phi \: \banX \xto \banY$ is called a \textit{norm-isomorphism}
+if $\norm{\Phi x} \eq \norm{x}$ for all $x \xeof \banX$
+(notation:\,$\banX \cong \banY$).
 It should be clear that
-in this case the inverse map $\iota^{-1}$ is a norm-isomorphism,
+in this case the inverse map $\Phi^{-1}$ is a norm-isomorphism,
 too.
 
-\subsection{} %-- inner products
+\subsection{} %-- inner product spaces
 %------------------------------------------------------------------------------%
 A complex (real) \textit{Hilbert space} differs
 from an arbitrary Banach space by the presence of an \textit{inner product},
@@ -283,18 +287,16 @@ $\scalar{x}{x} \geq 0$ for all $x \xeof \hilH$,
 $\scalar{x}{x} \eq 0$ implies $x \eq 0$.
 \end{itemize}
 
-\subparagraph{} %- norm, Cauchy-Schwarz inequality and parallelogram equation
 Property (I-3) is known as the \textit{Hermitean symmetry}
 of $\scalar{\,\cdot\,}{\,\cdot\,}$,
 while (I-4) and (I-5) together imply \textit{positive definiteness}.
-Moreover,
-the presence of the inner product enables us to define a norm in $\hilH$
-according to
+
+\subparagraph{} %- norm, Cauchy-Schwarz inequality and parallelogram equation
+The inner product enables us to define a norm in $\hilH$ according to
 \begin{equation}\label{DERIVED_NORM}
 \norm{x} \eqdef \scalar{x}{x} ^{1/2} \quad \quad (x \xeof \hilH),
 \end{equation}
-so each linear space endowed with an inner product is normed
-in a natural manner.
+so each linear space endowed with an inner product is normed in a natural way.
 The inner product and the norm are coupled by
 the \textit{Cauchy-Schwarz} \textit{inequality}
 \[
@@ -304,7 +306,7 @@ the \textit{Cauchy-Schwarz} \textit{inequality}
 which implies that the mapping
 $\scalar{\,\cdot\,}{\,\cdot\,}\:\hilH \xtimes \hilH \xto \F$ is continuous.
 An inner product space $\hilH$ is called a \textit{Hilbert space}
-or simply \textit{Hilbertian},
+or briefly \textit{Hilbertian},
 if it is complete {\wrt} the norm defined by \eqref{DERIVED_NORM}.
 
 \subparagraph{} %- parallelogram equation and polarization formula
@@ -337,7 +339,18 @@ the polarization formula simplifies to
 \frac{1}{4} \, (\, \norm{x + y}^2 - \norm{x-y}^2 \,).
 \]
 
-\subsection{} %-- the geometry of Hilbert spaces
+\paragraph{} %- isometric isomorphisms between Hilbert spaces
+The notion of norm-isomorphisms as define for normed linear space is not
+sufficient for inner product spaces.
+Hence we call a linear map $\Phi:\hilH_1 \xto \hilH_2$
+\textit{isometrically isomorphic} to each other
+if it is linear, bijective and \textit{isometric},
+that is,
+$\scalar{\Phi x}{\Phi y} \eq \scalar{x}{y}$ for all $x,y \xeof \hilH_1$.
+This implies $\norm{\Phi x} \eq \norm{x}$ for $x \xeof \hilH_1$,
+so $\Phi$ is also a norm-isomorphisms between these two spaces.
+
+\subsection{} %-- the inner geometry of Hilbert spaces
 %------------------------------------------------------------------------------%
 In the following we want to point out that
 Hilbert spaces differ from general Banach spaces by some desirable properties:
@@ -361,11 +374,10 @@ such that
 \[
 \norm{ x - x_0 } \= \inf \, \{ \, \norm {x-y} \: y \in \setA \,\}.
 \]
-The element $x_0$ is the unique element of $\setA$ closest to $x$
-and is called the \textit{projection} of $x$ onto $\setA$.
-The associated linear mapping
-$\pi_{\setA} \: x \xeof \hilH \mapsto x_0 \xeof \setA$
-is also called the \textit{projection} of $\hilH$ onto $\setA$.
+The element $x_0$ is the unique element of $\setA$ closest to $x$,
+hence it is called the \textit{projection} of $x$ onto $\setA$.
+The map $\pi_{\setA} \: x \xeof \hilH \mapsto x_0 \xeof \setA$
+is linear and also denoted the \textit{projection} of $\hilH$ onto $\setA$.
 
 \item[3.] \textit{Decomposition Theorem}.
 Using the notation of orthogonal complement $\setA^{\bot}$,
@@ -483,8 +495,11 @@ $\abs{ \hilH} \leq \abs{\N} $.
 Indeed,
 in this case
 every orthonormal basis is finite or at most countable,
-and in the latter case
-the space $\hilH$ is norm-isomorphic to the Hilbert space $\ell^2$
+and in the first case
+the space $\hilH$ is isometrically isomorphic to the Hilbert space $\F^k$
+for some integer $k$,
+whereas in the second case
+the space $\hilH$ is isometrically isomorphic to the Hilbert space $\ell^2$
 of square-summable sequences $f \: \N \xto \F$.
 \end{itemize}
 
@@ -993,7 +1008,7 @@ $x \xeof D$ and $\overline{\linA} x \eq y$.
 \end{comment}
 \end{itemize}
 
-\subsection{} %-- comparison of continuous and closed linear operators
+\subsection{} %-- closed graph and bounded inverse theorem
 %------------------------------------------------------------------------------%
 Let us emphasize that 
 closedness and continuity are, in general, independent properties.
@@ -1216,8 +1231,8 @@ real and complex Hilbert spaces are reflexive.
 In operator theory it is often advantageous to combine
 the study of a densely defined linear operator
 with that of its \textit{adjoint}.
-The rest of this section provides a brief review
-of important concepts {\wrt} adjoint operators.
+The rest of this section provides a brief review of some concepts
+associated with adjoint operators.
 
 \subparagraph{} %- definition of the adjoint operator
 Let $\banX,\banY$ be arbitrary Banach spaces and
@@ -1352,9 +1367,9 @@ which means nothing but $(z,0) \xeof (\Gamma_{\linA^*})^{\bot}$.
 But then the set $ \Psi \, (\Gamma_{\linA^*}^{\bot})$
 contains $(0,z)$ and cannot be the graph of an operator.
 If $\linA$ is closable,
-we necessarily would have
+we necessarily have
 $\Gamma_{\overline{\linA}} \eq \Psi \, (\Gamma_{\linA^*})^{\bot}$
-in opposite to the conclusion above.
+in contrast to the conclusion above.
 Hence $\linA^*$ must be densely defined.
 \qed
 \end{comment}
@@ -1565,9 +1580,8 @@ will be discussed in greater detail in the sections 6 and 7.
 %--  4. RESOLVENT AND SPECTRUM
 %--     ----------------------
 \textit{Spectral theory} is a branch in functional analysis
-that is useful in the study of abstract linear equations
-of the form $\linA x \eq y$
-as well as of eigen\-value equations of type $\linA x {-} \lambda x \eq y$.
+that is useful in the study of linear equations of the form $\linA x \eq y$
+and of eigen\-value equations of the form $\linA x {-} \lambda x \eq y$.
 
 \subparagraph{} %- complexification of a real Banach space
 In spectral theory one is working with complex Banach spaces.
@@ -1605,7 +1619,7 @@ $\linA {-} \zeta := \linA {-} \zeta \, \1_{\banX} \: \domain{\linA} \xto \banX$
 is bijective,
 
 \item[(R-2)]
-the inverse mapping $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
+the inverse map $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
 is continuous,
 \end{itemize}
 
@@ -1911,9 +1925,10 @@ for \textit{every} closed curve $\gamma$ we have
 \int_{\,\gamma} \, f(\zeta) \, d\zeta \= 0.
 \]
 Furthermore,
-\textsc{Cauchy}\textit{'s integral formula} says
-that for each $z_0 \xeof \G$ belonging to the interior
-of a closed curve $\gamma$ the value $f$ at $z_0$ is given by
+\textsc{Cauchy}\textit{'s integral formula} states
+that for each $z_0 \xeof \G$,
+lying in the interior of a closed curve $\gamma$,
+the value $f$ at $z_0$ is given by
 \begin{equation}\label{CAUCHY_INTEGRAL_FORMULA_1}
 f(z_0) \= \frac{1}{2 \pi i} \int_{\,\gamma} \, \frac{f(z)}{z-z_0} \, dz,
 \end{equation}
@@ -1921,11 +1936,9 @@ where the \textit{winding number} of $\gamma$ has value $1$.
 This representation of $f(z_0)$ does not depend on the shape of $\gamma$.
 
 \subparagraph{}
-If we consider $z_0 \xeof \C$ as an operator
-$Z_0 \: \C \xto \C \xeof \BO{\C}$
-defined by
-$Z_0 \,\zeta := z_0 \cdot \zeta$
-for $\zeta \xeof \C$,
+If we consider $z_0 \xeof \C$ as a linear operator
+$Z_0 \: \C \xto \C \xeof \BO{\C}$,
+defined by $Z_0 \,\zeta := z_0 \cdot \zeta$ for $\zeta \xeof \C$,
 then the spectrum of $\Z_0$ consists of the single point $z_0$
 and the resolvent adopts the form
 $R(z_0,\zeta) \eq (z_0-\zeta)^{-1}$.
@@ -2014,7 +2027,7 @@ Then for $x \xeof \banX$ the contour integral
 \]
 defines a linear operator $\pi_{\lambda}$,
 called the \textsc{Riesz} \textit{projection} of $\linA$
-{\wrt} the spectral value $\lambda$.
+associated with $\lambda$.
 
 \paragraph{} %- properties of the Riesz projection
 In conclusion,
@@ -2133,9 +2146,9 @@ see \cite{Br1}, theorem\,1.1 and theorem\,1.2.
 %------------------------------------------------------------------------------%
 It is natural to search for conditions
 that imply normal solvability of operators and can be verified easily.
-The first of them is what is usually called the \textit{bounded-below theorem}.
+The first of them is what is usually called the \textit{bounded below theorem}.
 
-\subparagraph{} %- bounded-below property
+\subparagraph{} %- bounded below property
 Let $\banX$ and $\banY$ be Banach spaces.
 A linear operator $\linA$
 with domain of definition $\domain{\linA} \xsubset \banX$
@@ -2146,7 +2159,7 @@ if there is $\theta {\,>\,} 0$ such that
 \end{equation}
 
 \paragraph{} %- bounded below theorem
-The \textit{bounded-below theorem} is a fundamental result in operator theory
+The \textit{bounded below theorem} is a fundamental result in operator theory
 and provides a useful criterion for the closedness of $\range{\linA}$:
 
 \begin{theorem}\label{BOUNDED_BELOW_THEOREM}
@@ -2159,7 +2172,7 @@ if $\linA$ is closed,
 then $\range{\linA}$ is a closed set in $\banY$.
 \end{theorem}
 
-\subparagraph{} %- proof of the bounded-below theorem
+\subparagraph{} %- proof of the bounded below theorem
 Indeed,
 injectivity of the operator $\linA$ can easily be proved,
 assuming that \eqref{BOUNDED_BELOW_CONDITION} holds,
@@ -2775,7 +2788,7 @@ Then any value $\lambda$ belongs to $\sigma_{ess}(\linA)$,
 if there exists a sequence $\{x_n\}_{n \in \N}$
 of orthonormal elements in $\hilH$
 such that $\norm{\linA x_n - \lambda x_n} \xto 0$ for $n \xto \infty$,
-which is denoted a \textit{Weyl} \textit{sequence} {\wrt} $\lambda$.
+which is denoted a \textit{Weyl} \textit{sequence} associated with $\lambda$.
 On the other hand,
 the discrete spectrum
 $\sigma_d(\linA) := \sigma(\linA) \setminus \sigma_{ess}(\linA)$
@@ -2804,7 +2817,7 @@ which in particular is true if $\linA$ is semibounded.
 \paragraph{} %- essentially self-adjointness
 A symmetric, but not necessarily closed linear operator
 is called \textit{essentially self-adjoint},
-if its closure proves to be self-adjoint.
+if its closure is self-adjoint.
 A similar criterion is available for essentially self-adjointness:
 
 \begin{theorem}\label{RANGE_CONDITION_2}
@@ -3201,7 +3214,7 @@ This means that the residual spectrum $\sigma_r(\linA)$ is empty.
 
 \subsection{} %-- spectral resolutions
 %------------------------------------------------------------------------------%
-The most important theorem {\wrt} self-adjoint linear operators,
+The most important theorem in the setting of self-adjoint operators,
 however,
 is the celebrated \textit{spectral theorem}.
 
@@ -3960,7 +3973,7 @@ if $\overline{\range{\linA}} \eq \range{\linA}$;
 if $\linA$ is bounded below;
 
 \item[(d)]
-\textit{semi-solvable} (\cite{Br1}), if $\linA$ is Fredholm;
+\textit{semi-solvable} (\cite{Br1}) if $\linA$ is Fredholm;
 
 \item[(e)]
 \textit{almost solvable} or \textit{regularly solvable} (\cite{Br1}),
@@ -4175,7 +4188,7 @@ that is,
 \[
 \int_{\,0}^t \linA \, x(s) \, ds  \= \linA \, \int_{\,0}^t x(s) \, ds,
 \]
-and to the end we obtain the equation
+and we finally obtain the equation
 \[
 x(t) \= x(0) - \linA \, \int_{\,0}^t x(s) \,ds
 \quad \quad (t \xeof (0,\T)).
@@ -4552,7 +4565,7 @@ The proof of this theorem relies on the classical Hille-Yosida theorem
 for C$_0$-semigroups of type $(0,1)$.
 Indeed, $\linA$ is m-accretive,
 then $\linA$ is densely defined, closed
-and $-\linA$ fulfills the estimate \eqref{ACCRETIVE_PROPERTY},
+and $-\linA$ satisfies the estimate \eqref{ACCRETIVE_PROPERTY},
 hence $-\linA$ is the generator of a contractive C$_0$-semigroup.
 
 \subparagraph{}
@@ -4561,7 +4574,8 @@ if ${-}\linA$ is the generator
 of a C$_0$-semigroup of contractions,
 $(0,\infty) \xsubset \rho(\linA)$ holds
 and therefore $\range{\linA {-} \zeta} \eq \hilH$ for all $\zeta > 0$.
-In addition, if $x \xeof \domain{\linA}$, then
+In addition,
+if $x \xeof \domain{\linA}$, then
 \[
 \abs{ \scalar{S(t) x}{x}} \,\leq\, \norm{S(t)x} \norm{x} \,\leq\, \norm{x}^2
 \]
@@ -4683,7 +4697,7 @@ Its domain of definition $\domain{\cal{C}}$ is given by
 \]
 where $\domain{\sqrt{\linA} }_{\norm{\cdot}_{\linA}}$
 is the Hilbert space $\domain{\sqrt{\linA} }$
-furnished with the graph norm.
+endowed with the graph norm.
 
 \paragraph{} %- Lumer-Phillips theorem for second order problems
 The following theorem is for example proved in \cite{Go}, p.\,111:
@@ -4935,9 +4949,7 @@ To conclude,
 if $\iota_1 \: \vecV \xto \hilH$ is compact,
 then $\iota_1 \circ (\linA_{\sql}+ \lambda)^{-1} \: \hilH \xto \hilH$
 is compact,
-too,
-since the composition of a compact linear operator
-and a continuous linear operator proves to be compact.
+because so is the composition of a compact and a continuous linear operator.
 \qed.
 \end{comment}
 
@@ -5238,21 +5250,26 @@ associated with this kind of mapping.
 
 \subsection{} %-- linear partial differential operators
 %------------------------------------------------------------------------------%
-First, recall the notion of a \textit{multi-index},
-which is precisely a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
+First, recall the notion of \textit{multi-index},
+which is nothing but a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
 with values $\alpha_i \xeof \N_0$
-and with modulus $\abs{\alpha} := \alpha_1 + \ldots + \alpha_d$.
-Multi-indices are used to shorten multiple partial derivatives
-$
+and modulus
+\[
+\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d.
+\]
+Multi-indices are often used to shorten multiple partial derivatives
+\[
 \PA f \eqdef \partial_1^{\alpha_1}
              \partial_2^{\alpha_2} \ldots
              \partial_d^{\alpha_d} f
-$
-of a sufficiently differentiable and complex-valued function $f$,
-but also to denote the multiple powers
-$\xi^{\alpha} := \xi_1^{\alpha_1}
-\cdot \xi_2^{\alpha_2} \cdot \ldots \cdot \xi_d^{\alpha_d}$
-of a vector $\,\xi \eq (\xi_1,\xi_2,\ldots,\xi_d) \xeof \C^d$.
+\]
+of a sufficiently differentiable scalar-valued function $f$,
+but also to denote multiple powers
+\[
+\xi^{\alpha} \eqdef \xi_1^{\alpha_1}
+\cdot \xi_2^{\alpha_2} \cdot \ldots \cdot \xi_d^{\alpha_d}
+\]
+for a vector $\xi := (\xi_1,\xi_2,\ldots,\xi_d) \xeof \C^d$.
 
 \subparagraph{} %- linear differential operators
 Using multi-index notation,
@@ -5266,45 +5283,47 @@ for $x \xeof \clG$,
 where $\G$ is a \textit{domain},
 that is,
 an open and connected subset of a Euclidean space $\Rd$,
-and $\G$ denotes its closure.
-that is,
-The domain may be bounded, unbounded or even the whole of $\Rd$.
+and $\G$ is its closure.
+The domain $\G$ may be bounded, unbounded or even the whole of $\Rd$.
 
 \subparagraph{} %- essentially real differential operators
-We call the differential operator $\A$ \textit{essentially real},
+We call the operator $\A$ \textit{essentially real},
 if the coefficients $c_{\alpha}$ of highest order $\abs{\alpha} \eq 2m$
 in \eqref{EVEN_ORDER_LPDO} are real-valued.
 Moreover,
-the expression $\A$ is said to be
-an \textit{operator with constant coefficients},
+$\A$ is said to be an \textit{operator with constant coefficients},
 if all functions $c_{\alpha}$ are constant in $\clG$.
 
 \subsection{} %-- free space and boundary value problems
 %------------------------------------------------------------------------------%
-In case of $\G \eq \Rd$ respectively $\bndG \eq \emptyset$,
-where $\bndG := \overline{\G} \setminus \interior{\G}$ is the boundary of $\G$,
+In case of $\G \eq \Rd$ rsp. $\bndG \eq \emptyset$,
+where
+$\bndG := \overline{\G} \setminus \interior{\G}$
+is the \textit{boundary} of $\G$,
 we denote the linear partial differential equation $\A \, u \eq f$
 with $\A$ given by \eqref{EVEN_ORDER_LPDO} a \textit{free space problem}.
 On the other hand,
-partial differential equations considered in domains
-with non-empty boundary are usually furnished with \textit{boundary conditions},
-which prescribe the admissible boundary values and normal derivatives
-of possible solutions.
+partial differential equations
+considered in domains with non-empty boundary $\bndG$
+are usually endowed with \textit{boundary conditions}.
+They prescribe the admissible function values and normal derivatives
+of possible solutions in $\bndG$.
 Thus,
-when having in mind linear equations of the form $\A\,u \eq f$
-with imposed boundary conditions,
-we shall speak of \textit{linear boundary value problems}.
+when having in mind equations of the form
+$\A\,u \eq f$ with imposed boundary conditions,
+we shall speak of so-called \textit{boundary value problems}.
 
 \subparagraph{} %- general form of boundary value problems
-The most general form of a boundary value problem
-posed in a domain $\G \subsetneq \Rd$ is of the form
+The most general form of a linear boundary value problem,
+posed in a domain $\G \subsetneq \Rd$,
+is of the form
 \begin{equation}\label{LEBVP}
 \begin{cases}[1.2]
 \quad \A(x,u)     \= f(x)   & (x \xeof \G),\\
 \quad \BDO_k(x,u) \= g_k(x) & (x \xeof \bndG \and k \eq 0,\ldots,m{-}1),\\
 \end{cases}
 \end{equation}
-where $\A$ is a {linear} differential operator of order $2m$
+where $\A$ is a linear differential operator of order $2m$
 and $\BDO_0,\ldots,\BDO_{m-1}$ are \textit{boundary operators}
 of order $m_k \leq 2m{-}1$,
 each of them given by the expression
@@ -5398,7 +5417,7 @@ We denote
 \item[(BC-3)]
 \;$\BDO_0(x,u) \eq \alpha(x)u(x)+\beta(x) u_{\nu}(x) \eq g(x)$
 for $x \xeof \bndG$ a \textit{Robin condition},
-where the functions $\alpha, \beta$ must fulfill 
+where the functions $\alpha, \beta$ must satisfy 
 \[
 \alpha(x)^2 + \beta(x)^2 \neq 0 \quad \quad (x \in \bndG).
 \]
@@ -5409,17 +5428,20 @@ For physical reasons,
 one often has to split the boundary set $\bndG$
 into disjoint subsets $\Gamma_1,\Gamma_2,\Gamma_3$,
 on which (BC-1), (BC-2) and (BC-3) are prescribed.
-In this case we refer to these as \textit{mixed} boundary value problems.
+In this case we refer to \eqref{LEBVP},
+endowed with this kind of boundary conditions,
+as a \textit{mixed} boundary value problem.
 
 \subsection{} %-- operators of elliptic, parabolic and hyperbolic type
 %------------------------------------------------------------------------------%
 The concept of \textit{ellipticity} is useful for classifying
 linear partial differential expressions by a simple algebraic criterion.
 Let $\A$ be a linear partial differential operator of order $2m$
-given by \eqref{EVEN_ORDER_LPDO} and let
+given by \eqref{EVEN_ORDER_LPDO} and
 \[
 p(x,\xi) \eqdef \sum_{\abs{\alpha} = 2m} c_{\alpha}(x) \, \xi^{\alpha}
-\quad \for \xi = (\xi_1,\ldots,\xi_d) \in \Rd
+\quad \for
+\xi = (\xi_1,\ldots,\xi_d) \in \Rd
 \]
 be the \textit{characteristic function}, or \textit{principal symbol} of $\A$,
 which consists of the highest-order terms in \eqref{EVEN_ORDER_LPDO}.
@@ -5440,7 +5462,7 @@ if the operator $\A$ is so.
 $\A$ is called \textit{properly elliptic} in $\clG$,
 if it is elliptic and 
 if for each fixed $x \xeof \bndG$ and all linearly independent vectors
-$\xi, \eta \xeof \Rd$ the main symbol $P_{\A}(x, \xi + \tau \eta)$ has,
+$\xi, \eta \xeof \Rd$ the principal symbol $P_{\A}(x, \xi + \tau \eta)$ has,
 as a polynomial in $\tau$,
 exactly $m$ roots with positive imaginary part and
 exactly $m$ roots with negative imaginary part.
@@ -5613,7 +5635,7 @@ strongly elliptic differential expressions exist and are unique;
 
 \item[-] 
 the realization of a strongly elliptic expression $\A$
-in Hilbert space $\Lh$ fulfilling homogeneous Dirichlet conditions is Fredholm,
+in Hilbert space $\Lh$ satisfying homogeneous Dirichlet conditions is Fredholm,
 so \textit{Fredholm}'s alternative theorem \eqref{FREDHOLM_ALTERNATIVE_THEOREM}
 can be applied to Dirichlet's boundary value problem $\A \, u \eq f$;
 
@@ -5771,16 +5793,16 @@ in this case.
 The function $u$ is said to be \textit{$k$-times weakly differentiable},
 if $u$ has $\alpha$-weak derivatives
 for every index $\alpha$ with $\abs{\alpha} \,{\leq}\, k$.
-Taking weak derivatives of locally integrable functions {\wrt} the multi-index
-$\alpha$ arises as a linear mapping
+Then taking weak derivatives of locally integrable functions
+for a multi-index $\alpha$ arises as a linear mapping
 \[
 \PA \: D_{\alpha} \subset \Lc \to \Lc,
 \]
-where $D_{\alpha}$ forms a linear subspace of $\Lc$.
+where $D_{\alpha}$ is a linear subspace of $\Lc$.
 Let us also notice that
 the concept of a weak derivative is consistent
 with that of the classical derivative:
-if a function $u$ is classical differentiable in $\G$
+if a function $u$ is classically differentiable in $\G$
 with classical derivative $\PA u$,
 then $u$ is also weakly differentiable,
 and its weak derivative is equal to $\PA u$.
@@ -5822,7 +5844,7 @@ that is,
 each $\phi_n$ belongs to the space $\TF$ and $\abs{u - \phi_n} _{k,p} \xto 0$. 
 Since $\WN{k,p}{\G}$ is a closed subspace of $W^{k,p}(\G)$,
 it is a Banach space.
-Functions belonging to $\WN{k,p}{\G}$ fulfill the $k$ boundary conditions
+Functions belonging to $\WN{k,p}{\G}$ satisfy the $k$ boundary conditions
 of a homogeneous Dirichlet system.
 
 \subparagraph{} Sobolev space for p=2
@@ -5840,7 +5862,7 @@ in Lebesgue space $\Lp$ is defined as a linear mapping
 \linA \: \domain{\linA} \subset \Lp \to \Lp,
 \]
 for which $\domain{\linA}$ is the linear subspace of the Sobolev $W^{k,p}(\G)$
-obtained by restriction to functions fulfilling certain boundary conditions
+obtained by restriction to functions satisfying certain boundary conditions
 (for example homogeneous Dirichlet conditions).
 \end{itemize}
 
@@ -6146,8 +6168,8 @@ from the theory of linear-elliptic differential operators
 to abstract functional analysis:
 
 \begin{theorem}\label{GARDING_INEQUALITY_THEOREM}
-Let the domain $\G$ fulfill (I),\,(I') 
-and let the linear differential expression $\A$ of order $2m$ fulfill
+Let the domain $\G$ satisfy (I),\,(I') 
+and let the linear differential expression $\A$ of order $2m$ satisfy
 (II),\,\,(III),\,(III').
 Then there is $\lambda_0 \xeof \R$ and $a_0 {\,>\,} 0$ such that
 for all $u \xeof \HN{m}{\G}$
@@ -6185,12 +6207,12 @@ and the Dirichlet form $\DF_{\A}$ associated with $\A$ is
 \]
 
 \subparagraph{} %- coerciveness of the Dirichlet form of second-order operators
-If the function $c$ is sufficiently large compared
-with the sum of partial derivatives of the functions $b_j$,
+If the function $c$ is sufficiently large
+compared with the sum of partial derivatives of the functions $b_j$,
 then a straightforward calculation shows
 that the form $\DF_{\A}$ is coercive.
 More precisely,
-$\DF_{\A}$ proves to be coercive if
+$\DF_{\A}$ is coercive if
 \begin{equation}\label{COERCIVITY_CONDITION}
 c(x) \, \geq \,
 \frac{1}{2} \, \sum_{k=1}^d \, \frac{\partial b_k}{\partial x_k}(x)
@@ -6221,9 +6243,9 @@ for the Dirichlet forms of second-order differential operators,
 if the basic assumptions (I)' and (III') are omitted:
 
 \begin{theorem}\label{GARDING_INEQUALITY_THEOREM_II}
-Let $\G \xsubset \Rd$ fulfill (I) and
+Let $\G \xsubset \Rd$ satisfy (I) and
 the differential operator $\A$ of second order and given in divergence form
-fulfill (II) and (III).
+satisfy (II) and (III).
 Then there is $\lambda_0 \xeof \R$ and $a_0 {\,>\,} 0$ such that
 \[
 \DF_{\A}(u,u) + \lambda \norm{u}^2
@@ -6412,12 +6434,12 @@ for all $t > 0$ and $x \xeof \Rd$
 %-- the Fredholm property of strongly elliptic operators
 %------------------------------------------------------------------------------%
 \subsubsection{VI. \TITLEG}
-This statement does not hold in general,
+The statement given in the title does not hold in general,
 but is surely true 
-if the underlying domain of strongly elliptic operators acting
+if the domain $\G$ of a strongly elliptic operator acting
 in the space $\Lh$ is \textit{bounded}
-and the operators themselves are in divergence form and 
-fulfill certain boundary conditions
+and the operator is in divergence form and 
+satisfies certain boundary conditions
 (for example those given by the homogeneous Dirichlet system).
 
 \paragraph{} %- Rellich's embedding theorem
@@ -6453,7 +6475,7 @@ Because the perturbation $u \mapsto -\zeta u$ has values in $H^{2m}(\G)$
 for $u \xeof H^{2m}(\G)$
 and the embedding $H^{2m}(\G)$ into $\Lh$ is compact,
 the perturbation itself appears as a compact operator acting in $\Lh$.
-Hence $\linA$ proves to be Fredholm as well with index $\chi(\linA) \eq 0$.
+Hence $\linA$ is also Fredholm with index $\chi(\linA) \eq 0$.
 A similar argumentation can be done {\wrt} all lower order terms
 of the expression $\A$.
 
@@ -6584,7 +6606,7 @@ In order to obtain the Fredholm property for the realization in the space $\Lh$
 of a properly elliptic differential operator $\A$
 with \textit{inhomogeneous} boundary conditions,
 let us announce in advance
-that $\A$ must fulfill a compatibility condition
+that $\A$ must satisfy a compatibility condition
 with the set of boundary operators $B_0,\ldots,B_{m-1}$,
 usually denoted the \textit{covering condition} or
 the \textit{Shapiro-Lopatinskij} \textit{condition}.
@@ -7029,7 +7051,7 @@ Clearly,
 $\HN{1}{\G} \cap H^2(\G) \xsubset \domain{\linA_D}$,
 and one can show that
 if $\G$ is bounded and has a $C^2$-boundary or $\G \eq \R_+^n$,
-then the reverse inclusion also holds,
+then the converse inclusion also holds,
 hence $\domain{\linA_D} \eq \HN{1}{\G} \cap H^2(\G)$.
 This equality also holds,
 when $\G$ is bounded and convex.
@@ -7294,8 +7316,8 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
     normed linear spaces
     sequentially complete normed spaces, Banach spaces
     embeddings and norm-isomorphisms
-    inner products
-    the geometry of Hilbert spaces
+    inner product spaces
+    the inner geometry of Hilbert spaces
 
  2. BASIC THEORY OF LINEAR OPERATORS
     --------------------------------
@@ -7304,8 +7326,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
       - continuous operators
       - compact operators
       - closed operators
-    comparison of continuous and closed linear operators
-    the bounded inverse theorem
+    closed graph and bounded inverse theorem
 
  3. ADJOINT SPACES AND OPERATORS
     ----------------------------
