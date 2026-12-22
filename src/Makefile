@@ -13,7 +13,7 @@ TARGET  = ../../khMath/assets/documents
 all:	kh fred weid
 	@echo "target 'all' done."
 
-kh:	gt la top dtop atop mit ca aha faaa nfa lost loe sao spaces dis vec forms hy st test
+kh:	gt la top dtop atop mit ca aha faaa nfa lost loe sao spaces dis forms hy st test
 	@echo "target 'kh' done."
 
 gt:	Group_Theory.tex $(SOURCES)
@@ -76,10 +76,6 @@ dis:	Distribution_Theory.tex $(SOURCES)
 	$(LUATEX) Distribution_Theory
 	@echo "target 'dis' done."
 
-vec:	Calculus_of_Vector-Valued_Functions.tex $(SOURCES)
-	$(LUATEX) Calculus_of_Vector-Valued_Functions
-	@echo "target 'vec' done."
-
 forms:	Coercive_Sesquilinear_Forms.tex $(SOURCES)
 	$(LUATEX) Coercive_Sesquilinear_Forms
 	@echo "target 'forms' done."
@@ -126,7 +122,6 @@ deploy:
 	cp -p ../target/Topological_and_Normed_Linear_Spaces.pdf $(TARGET)
 	cp -p ../target/Coercive_Sesquilinear_Forms.pdf $(TARGET)
 	cp -p ../target/Distribution_Theory.pdf $(TARGET)
-	cp -p ../target/Calculus_of_Vector-Valued_Functions.pdf $(TARGET)
 	cp -p ../target/Self-Adjoint_Operators.pdf $(TARGET)
 	cp -p ../target/Hille_Yosida.pdf $(TARGET)
 #	cp -p ../target/Nonlinear_Functional_Analysis.pdf $(TARGET)
