@@ -949,6 +949,31 @@ that is,
 $\domain{\linA}$ endowed with norm $\norm{\,\cdot\,}_{\linA}$ is Banach.
 \end{itemize}
 
+\subparagraph{}
+The following statement states
+that
+the action of closed linear operators is commutable 
+with Riemann integration of vector-valued functions:
+
+\begin{theorem}
+Let $\linA \: \domain{\linA} \xto \banX$ be a closed linear operator
+acting in a Banach space $\banX$
+and $f \: [a,b) \xto \banX$ ($a < b \leq \infty$) be continuous.
+Suppose that
+
+\begin{itemize}[leftmargin=22pt]
+\item[1.] $f(t) \xeof \domain{\linA}$ for all $t \xeof [a,b]$,
+\item[2.] the mapping $t \mapsto \linA f(t)$ is continuous in $[a,b)$,
+\item[3.] the possibly improper integral values $x$ and $y$ exist, where
+\[
+x \eqdef \int_a^b f(t) \, dt
+\quad \and \quad
+y \eqdef \int_a^b \linA f(t) \, dt.
+\]
+\end{itemize} 
+Then $x \xeof \domain{\linA}$ and $\linA x \eq y$.
+\end{theorem}
+
 \paragraph{} % closable operators
 It may happen that a linear operator $\linA$ fails to be closed.
 However,

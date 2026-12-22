@@ -78,25 +78,23 @@ especially the class of {normed linear spaces} and related subclasses,
 where we want to emphasize
 {Banach} and {Hilbert spaces}.
 
-%------------------------------------------------------------------------------%
-\section{Topological Linear Spaces}                                            %
+\section{Generalities on Topological Linear Spaces}
 %------------------------------------------------------------------------------%
 Basically,
-the scalar field $\F$ of a linear space under consideration is either
-the field $\R$ of real numbers or
-the field $\C$ of complex numbers.
-Note
-that both fields can be endowed with the so-called {standard topology},
-whose subbase is given
-by the open intervals in the real line and
-by the open disks in the complex plane,
+the scalar field $\F$ of the linear spaces under consideration in this text
+will either be the field $\R$ of real numbers
+or the field $\C$ of complex numbers.
+Notice that these fields are furnished
+with the so-called {standard topology},
+whose subbase is given by the totality of open intervals in the real line
+and by the totality of open disks in the complex plane,
 respectively.
 In general,
 if results on topological or normed linear spaces
-are independent of the choice of the scalar field,
+prove to be independent of the choice of the scalar field,
 we shall use the symbol $\F$ instead of $\R$ or $\C$. 
 
-\subparagraph{}
+\subparagraph{} %- topological linear spaces
 By a \textit{topological linear space} is meant an ordinary vector space $\vecV$
 over a topological field $\F$ (usually that of real or complex numbers),
 together with a topology $\topT_{\,\vecV}$ 
@@ -111,43 +109,42 @@ the \textit{continuity} of a mapping and others
 are meaningful in the context of topological linear spaces.
 
 \paragraph{} %- Hausdorff's separation axiom
-Let us continue with the introduction of a basic property
+We continue with the introduction of a basic property
 that our topological linear spaces under consideration have to own:
-all singletons $\{x\}$ with $x \in \vecV$ are closed sets,
+all singletons $\{x\}$ with $x \xeof \vecV$ are closed sets,
 which is equivalent to say
 that the topology $\topT_{\,\vecV}$
-satisfies \textsc{Hausdorff}'s separation axiom.
+fulfills \textsc{Hausdorff}'s separation axiom.
 In other words,
-each pair of points $x,y \in \banX$ can be separated
+each pair of points $x,y \xeof \banX$ can be separated
 by open sets $\openO_x, \openO_y$,
 that is,
 there are $\openO_x \subset \vecV$ and $\openO_y \subset \vecV$ with
-$x \in \openO_x$,
-$y \in \openO_y$ and
+$x \xeof \openO_x$,
+$y \xeof \openO_y$ and
 $\openO_x \cap \openO_y \eq \emptyset$.
-The validness of this separation axiom,
-in general topology also called the \textit{T2-separation axiom},
-implies not only
+The validness of this separation axiom implies not only
 that every singleton $\{x\}$ is closed,
 but also
 that the limit of a convergent sequence of elements in $\vecV$ is unique.
 
-\paragraph{}
+\paragraph{} %- metrizable linear spaces
 Among a lot of properties,
 a topological linear space may have,
 there are two special ones
 that are of importance for our purposes:
 
-\begin{itemize}[leftmargin=15pt,itemsep=3pt]
+\begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.]
 A topological linear space $\vecV$ is said to be \textit{metrizable},
 if there is a function
-$\d\:\vecV \times \vecV \xto [0,\infty)$
-satisfying the properties of a \textit{metric}\footnote{
+$\d\:\vecV \xtimes \vecV \xto [0,\infty)$
+fulfilling the properties of a \textit{metric}\footnote{
 \,Given a non-empty set $\metrS$,
 a mapping $\d\:\cross{\metrS}{\metrS} \xto \R$ is called a \textit{metric}
 on $\metrS$
 iff the following four conditions hold for all $x,y,z \in \metrS$:
+
 \begin{itemize}[leftmargin=40pt,itemsep=0pt]
 \item[(M-1)]
 $d(x,y) \geq 0$,
@@ -158,32 +155,33 @@ $d(x,y) \eq d(y,x)$;
 \item[(M-4)]
 $d(x,z) \leq d(x,y) + d(y,z)$ \hspace{3mm}(\textit{triangle inequality}).
 \end{itemize}
-Such a function $\d$ defines a topology in $\metrS$,
+
+Such a function $\d$ gives rise to a topology in $\metrS$,
 called the \textit{metric topology} associated with $\d$,
 and a subbase is given by all open balls
-$B_r(x) \eqdef \{y \in \metrS: \d(x,y) < r\}$
-with center $x \in \metrS$ and radius $r > 0$.
+$B_r(x) \eqdef \{y \xeof \metrS: \d(x,y) < r\}$
+with center $x \xeof \metrS$ and radius $r > 0$.
 }
 such that the metric topology associated with $\d$
-coinclides with the original topology $\topT_{\,\vecV}$.
+coincides with the given topology $\topT_{\,\vecV}$.
 
 \item[2.]
 A sequence $\{x_n\}_{n \in \N}$ with values
 in a topological linear space $\vecV$ is said to be Cauchy
-if for each neighbourhood $\U$ of $\0 \in \vecV$
+if for each neighbourhood $\U$ of $\0 \xeof \vecV$
 there is an integer $N_{\U}$
 such that $x_n - x_m \in \U$ for all $m,n > N_{\U}$.
 Then $\vecV$ is called \textit{sequentially complete},
-if every Cauchy sequence converges to a unique element $x \in \vecV$.
+if every Cauchy sequence converges to a unique element $x \xeof \vecV$.
 In the context of metric spaces,
 however,
 the definition of Cauchy sequence may be simplified using the metric:
 $\{x_n\}_{n \in \N}$ is Cauchy,
 if for each $\epsilon > 0$ there is an integer $N_{\epsilon}$ 
 such that
-$x_m - x_n \in B_{\epsilon}(\0)$ for all $m,n > N_{\epsilon}$,
-where $B_{\epsilon}(\0) \eqdef \{x \in \vecV: \d(x,0) < \epsilon\}$
-is the open ball with radius $\epsilon$ and center $\0 \in \vecV$.
+$x_m - x_n \xeof B_{\epsilon}(\0)$ for all $m,n > N_{\epsilon}$,
+where $B_{\epsilon}(\0) \eqdef \{x \xeof \vecV: \d(x,\0) < \epsilon\}$
+is the open ball with radius $\epsilon$ and center $\0 \xeof \vecV$.
 \end{itemize}
 
 \subparagraph{}
@@ -195,66 +193,68 @@ such a space is complete as a metric space
 \iff
 it is sequentially complete as a topological linear space.
 This equivalence is based on the fact
-that a metric space satisfies the \textit{first countability axiom}.
+that a metric space fulfills the \textit{first countability axiom}.
 
-\subparagraph{} %- continuous embeddings
-In the sequel we also use the notion of \textit{continuous embedding}
+\paragraph{} %- continuous embeddings
+We also use the notion of \textit{continuous embedding}
 of a topological linear space $\banX$ into a topological linear space $\banY$,
-which is simply a continuous and \textit{injective} linear mapping
-$\iota\:\banX \xto \banY$.
-The linearity of $\iota$ means that 
+which is a continuous and \textit{injective} linear mapping
+$\iota \: \banX \xto \banY$\footnote{
+\,The linearity of $\iota$ means that
 $\iota(\alpha x + \beta y) \eq \alpha \iota(x) + \beta \iota(y)$ holds
-for all $\alpha, \beta \in \F$ and $x,y \in \banX$.
+for all $\alpha, \beta \xeof \F$ and $x,y \xeof \banX$.}
+(notation: $\banX {\hookrightarrow} \banY$).
 
 \subparagraph{} %- linear homeomorphisms
-In addition,
-if $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
+If $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
 then both mappings are called \textit{linear homeomorphisms}
 between $\banX$ and $\banY$.
-By $\banX \cong \banY$ we mean
-that $\banX$ and $\banY$ are linear-homeomorphic to one another.
+By $\banX \cong \banY$ we indicate
+$\banX$ and $\banY$ to be linear-homeomorphic to each other.
 
+\section{Seminorms and Locally Convex Spaces}
 %------------------------------------------------------------------------------%
-\section{Families of Seminorms}                                                %
-%------------------------------------------------------------------------------%
-\textit{Locally convex spaces} can be seen as the most important class
-within all kinds of topological linear spaces.
-The topology $\topT_{\,\vecV}$ of a locally convex topological linear space
-distinguishes by the fact
-that the origin $\0$ in $\vecV$
-(and thus any other element) owns a neighbourhood basis
+The class of \textit{locally convex spaces} can be seen as
+the most important one of all kinds of topological linear spaces.
+The topology $\topT_{\,\vecV}$ of a locally convex space $\vecV$ distinguishes
+by the fact
+that its origin $\0$
+(and thus any other element in $\vecV$) has a neighbourhood basis
 consisting of \textit{convex}, \textit{balanced} and \textit{absorbing} sets.
 
 \subparagraph{} %- seminorms
 It turns out
-that each such pair $(\vecV,\topT_{\,\vecV})$ defines
-a family of \textit{seminorms} on the space $\vecV$.
+that each such pair $(\vecV,\topT_{\,\vecV})$ gives rise
+to a family of \textit{seminorms} on the space $\vecV$.
 By the concept of seminorm
 we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
+
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(SN-1)] \quad
-$\abs{\lambda x} \= \abs{\lambda} \cdot \abs{x} \for \lambda \in \F$
+$\abs{\lambda x} \eq \abs{\lambda} \cdot \abs{x} \for \lambda \xeof \F$
 \textit{(homogeneity)},
+
 \item[(SN-2)] \quad
-$\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \in \vecV$
+$\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \xeof \vecV$
 \textit{(subadditivity)},
 \end{itemize}
-which especially implies $\abs{x} \leq 0$ for $x \in \vecV$
+
+which especially implies $\abs{x} \leq 0$ for $x \xeof \vecV$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
 Moreover,
-if $\U \subset \vecV$ forms a convex, balanced and absorbing neighbourhood
+if $\U \xsubset \vecV$ forms a convex, balanced and absorbing neighbourhood
 of the origin $\0$,
 then the \textit{Minkowski functional}
 \[
 \begin{cases}[1.3]
 \quad \abs{\,\cdot\,} _{\,\U}\:\vecV \xto \R_0^+,\\
 \quad x \mapsto \abs{x} _{\,\U} \, \eqdef \,
-\mbox{inf} \, \set{\lambda \geq 0}{ x \in \lambda \, \U} \\
+\mbox{inf} \, \{\lambda \geq 0: x \in \lambda \, \U\} \\
 \end{cases}
 \]
-satisfies all the properties of a seminorm.
+fulfills all the properties of a seminorm.
 On the other hand,
 a family $\famF$ of seminorms defined on a linear space $\vecV$
 leads in a natural way to a locally convex topology $\topT_{\,\vecV}$:
@@ -266,7 +266,7 @@ In summary,
 there is a one-to-one correspondence
 between linear spaces endowed with locally convex topologies
 and those endowed with families of seminorms.
-Note that a locally convex topology is Hausdorff
+Notice that a locally convex topology is Hausdorff
 iff
 the family of seminorms is \textit{separating},
 {\ie} for each element $x \neq 0$
@@ -275,9 +275,9 @@ such that $\abs{x} _{\alpha} \neq 0$.
 
 \paragraph{} %- F-spaces and Frechet spaces
 There are a two subclasses of locally convex spaces,
-which in the following we want to review:
+we want to review in the following:
 
-\begin{itemize}[leftmargin=15pt]
+\begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.]
 A topological linear space $\vecV$ is called \textit{F-space},
 if it is also a \textit{complete} metric space with translation-invariant
@@ -288,7 +288,6 @@ metric $\d$,
 \]
 and the metric topology coincides with the given topology on $\vecV$.
 
-%\subparagraph{} %- Frechet space
 \item[2.]
 If the topology of the F-space $\vecV$ is locally convex,
 then $\vecV$ is said to be a \textit{{\FRECHET} space}\footnote{
@@ -310,54 +309,11 @@ where $\{p_n\}_{n=1}^{\infty}$ is any sequence of positive real numbers,
 whose infinite sum converges.
 \end{itemize}
 
-\paragraph{} %- adjoint spaces
+\section{Normed Linear Spaces}
 %------------------------------------------------------------------------------%
-Given a topological $\F$-linear space $\banX$,
-let $\banX^*$ be the set of all continuous linear mappings
-$\phi \: \banX \xto \F$,
-called the \textit{adjoint space} $\banX^*$ of $\banX$,
-which also constitutes a linear space.
-The elements of the space $\banX^*$
-are called \textit{continuous linear functionals}.
-
-\subparagraph{} %- Hahn-Banach theorem
-If the topology of $\banX$ is at least locally convex,
-then a specific version of the celebrated \textsc{Hahn-Banach} \textit{theorem}
-ensures that
-there are nontrivial continuous linear functionals on $\banX$,
-thus we may assume $\banX^* \neq \{\0\}$.
-We denote the elements of the adjoint space $\banX^*$ as
-\textit{continuous linear functionals}.
-
-\subparagraph{} %- biadjoint spaces
-It is known from linear algebra
-that an ordinary $\F$-linear space $\vecV$ may be regarded
-as a linear subspace of its (algebraic) biadjoint space
-$\vecV^{\#\#} \eqdef (\vecV^{\#})^{\#}$,
-where $\vecV^{\#}$ is the space of linear functionals $\phi \: \vecV \xto \F$.
-More precisely,
-every element $x \in \vecV$ defines a linear functional
-$F_x \: \vecV^{\#} \xto \F$ according to
-$F_x(\phi) \eqdef \phi(x)$ for $\phi \in \vecV^{\#}$.
-The natural mapping $\iota \: \vecV \xto \vecV^{\#\#}$,
-defined by $\iota(x) \eqdef F_x$ for $x \in \vecV$,
-is linear and injective,
-but in general not surjective.
-
-\subparagraph{} %- weak*-topologies
-Having these facts in mind,
-we may introduce the \textit{weak*}-topology on the adjoint $\banX^*$
-of a locally convex space $\banX$:
-it is the coarsest topology in $\banX^*$
-for which
-the linear functionals $F_x$ ($x \in \banX$) remain continuous.
-
-%------------------------------------------------------------------------------%
-\section{Normed Linear Spaces}                                                 %
-%------------------------------------------------------------------------------%
-Based on the results obtained in the last section,
-a normed linear space is precisely a pre-{\FRECHET} space,
-whose family of separating seminorms consits of only one element
+Based on the preceded results,
+a normed linear space is simply a pre-{\FRECHET} space,
+whose family of separating seminorms consists of only one element
 $\norm{\,\cdot\,} \eqdef \abs{\,\cdot\,} _0$,
 which of course must be a separating one,
 that is,
@@ -373,7 +329,7 @@ a \textit{normed space} $\banX$ is a $\F$-linear space
 that distinguishes from other abstract linear spaces
 by the presence of a particular mapping $\norm{\,\cdot\,}: \banX \xto \R$,
 denoted the \textit{norm} on $\banX$,
-which satisfies for all $x,y \in \banX$ and $\lambda \in \F$
+which fulfills for all $x,y \xeof \banX$ and $\lambda \xeof \F$
 
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(N-1)] \quad
@@ -388,7 +344,7 @@ $\norm{x} \geq 0$ and $\norm{x} \eq 0 \Leftrightarrow x \eq \0$.
 \end{itemize}
 
 \paragraph{}
-Linear spaces can be equipped with different norms.
+Linear spaces can be furnished with different norms.
 Then two arbitrary norms $\norm{\,\cdot\,}_{\alpha}$
 and $\norm{\,\cdot\,}_{\beta}$ defined on a linear space $\banX$
 are called \textit{equivalent} to one another,
@@ -396,7 +352,7 @@ if there are constants $c_1,c_2 > 0$ such that
 $
 c_1 \norm{x}_{\alpha} \leq \norm{x}_{\beta}  \leq c_2 \norm{x}_{\alpha} 
 $
-for all $x \in \banX$.
+for all $x \xeof \banX$.
 
 \subparagraph{} %- norm topologies
 Each normed linear space $\banX$ can be equipped
@@ -407,7 +363,7 @@ that $\topT \eqdef \topT_{\norm{\cdot}}$ is the smallest topology on $\banX$
 such that the norm mapping remains continuous,
 or it is defined to be the metric topology $\topT_d$,
 when $\banX$ is considered as a metric space with metric function
-$\d(x,y) \eqdef \norm{x-y}$ for all $x,y \in \banX$.
+$\d(x,y) \eqdef \norm{x-y}$ for all $x,y \xeof \banX$.
 In fact,
 both definitions lead to the same collection of open subsets in $\banX$,
 so $\topT \eqdef \topT_{\norm{\cdot}} \eq \topT_d$,
@@ -419,116 +375,48 @@ if $\banX$ is a finite-dimensional linear space,
 then all norms on $\banX$ are equivalent and each of them
 generates the so-called \textit{standard topology} on $\banX$.
 
+\paragraph{} %- Riesz's lemma
+The following assertion,
+known as \textit{Riesz's lemma},
+states
+that if $\banX$ is a normed space
+and $U \subsetneq \banX$ is a proper closed subspace,
+then for every $0 < \alpha < 1$ there is a unit vector $v \xeof \banX$
+such that $\norm{v{-}u} \geq \alpha$ for all $u \xeof U$.
+This is a useful tool,
+which can help to prove some other theorems in functional analysis.
+
 \subparagraph{} %- norm-isomorphisms
 if $\banX$ and $\banY$ are normed linear spaces
 and $\iota$ is a \textit{norm-preserving} linear homeomorphism
 between $\banX$ and $\banY$,
 that is,
-$\norm{\iota x}_{\banY} \eq \norm{x}_{\banX}$ for all $x \in \banX$,
+$\norm{\iota x}_{\banY} \eq \norm{x}_{\banX}$ for all $x \xeof \banX$,
 we denote this mapping a \textit{norm-isomorphism} between $\banX$ and $\banY$,
 and in this case both spaces are called \textit{norm-isomorphic} to each other
 (we again use the notion $\banX \cong \banY$ in this case).
 
-\subparagraph{} %- sequentially complete normed spaces, Banach spaces
-A normed linear space $\banX$ is said to be \textit{sequentially complete}
-(or briefly \textit{complete}),
-if for any Cauchy sequence $\{x_n\}_{n \in \N}$ in $\banX$
-there is $x \in \banX$
-such that $\lim_{\,n \xto \infty} \norm{x_n-x} \eq 0$.
-Equivalently,
-the space $\banX$ is complete
-\iff
-for every absolutely convergent series
-$\sum_{n=1}^{\infty} \norm{x_n} < \infty$ there is $x \in \banX$
-such that $\norm{x-x_n} \xto 0$ for $n \xto \infty$.
-Each complete normed space is denoted a \textit{Banach space}.
-Like in the non-complete case,
-a Banach space $\banX$ with norm $\norm{\,\cdot\,}$
-is simply a {\FRECHET} space,
-whose separating family of seminorms contains only this norm.
-
-\subparagraph{}
-Note that if the space $\banX$ is normed,
-then $\banX^* \eq \BO{\banX,\F}$ is also normed,
-where the norm $\norm{\phi}$ of a functional $\phi \in \banX^*$ is defined by
-\[
-\norm{\phi} \, \eqdef \, \sup_{x \in \banX,\,\norm{x} \leq 1} \, \abs{\phi(x)} .
-\]
-Since the fields $\R$ and $\C$ are complete normed spaces as well,
-the {adjoint space} of a normed linear space is also complete.
-This follows from a basic theorem in functional analysis,
-stating
-that the space $\BO{\banX,\banY}$ of continuous linear mappings
-$\phi\:\banX \xto \banY$ endowed with the \textit{operator norm}
-is complete \iff $\banY$ is complete.
+\subparagraph{} %- separable spaces
+A normed linear space $\banX$ is called \textit{separable}
+if there is an at most countable subset lying dense in $\banX$.
 
 \paragraph{} %- norm convergence
-In the following we want to introduce concepts of convergence
+We finally introduce the concept of convergence
 for sequences in a \textit{normed} linear space $\banX$.
-First of all,
-a sequence $\{x_n\}_{n \in \N}$ in $\banX$
+Any sequence $\{x_n\}_{n \in \N}$ in $\banX$
 is called \textit{strongly convergent}
-or simply \textit{norm convergent} to $x \in \banX$,
+or simply \textit{norm convergent} to $x \xeof \banX$,
 if it converges to $x$ {\wrt} the norm topology,
 that is,
 if $\lim_{\,n \xto \infty} \norm{x_n-x} \eq 0$.
 
-\subparagraph{} %- weak topologies
-But there is a second useful topology on $\banX$,
-called the \textit{weak topology} $\topT_w$.
-It is the coarsest topology on $\banX$
-such that all continuous linear functionals
-$\phi \in \banX^*$ remain continuous.
-The notion of convergence {\wrt} this topology
-is known as \textit{weak convergence}.
-More precisely,
-a sequence $\{x_n\}_{n \in \N}$ of elements in $\banX$
-is called \textit{weakly convergent} to $x \in \banX$
-(notation: $x_n \rightharpoonup x$),
-if $\lim_{n \xto \infty} \phi(x_n) \eq \phi(x)$ for each $\phi \in \banX^*$.
-
-\subparagraph{} %- properties of the weak topology
-The weak topology is also Hausdorff.
-But it does not contain more open sets than the norm topology,
-so $\topT_w$ is weaker than $\topT_{\norm{\cdot}}$.
-In other words,
-norm convergence of any sequence in $\banX$ implies weak convergence.
-If $\banX$ is finite-dimensional,
-however,
-both topologies coincide,
-but this is in general not true in arbitrary normed linear spaces.
-
+\section{Strictly and Uniformly Convex Spaces}
 %------------------------------------------------------------------------------%
-\section{Special Properties of Banach Spaces}                                  %
-%------------------------------------------------------------------------------%
-In this section we briefly review two fundamental properties,
-a Banach space $\banX$ may or may not have.
-The first topic is \textit{uniform} and \textit{strict convexity}
-of real Banach spaces,
-wheras the second one is \textit{reflexivity}.
+In this paragraph we consider certain normed linear spaces,
+in which the best approximation of arbitrary elements
+by other elements contained in a convex subset is always possible.
 
-\subsection{} %-- strictly and uniformly convex spaces
-%------------------------------------------------------------------------------%
-In this section we briefly review two fundamental properties,
-a Banach space $\banX$ may or may not have.
-The first topic is \textit{uniform} and \textit{strict convexity}
-of real Banach spaces,
-while the second one is \textit{reflexivity}.
-
-\subparagraph{} %- strictly convex spaces
-A real normed space $\banX$ is called \textit{strictly convex},
-if the conditions
-$\norm{x} \leq 1$, $\norm{y} \leq 1$ and $x \neq y$
-imply
-$\norm{x+y}/2< 1$.
-This means,
-that the \textit{inner} line segment $(x,y)$
-between $x,y \in S_1(\0)$ lies completely in the interior of $B_1(\0)$,
-that is
-$\norm{\,\alpha x + (1-\alpha)\,y\,} < 1$ for $0 < \alpha < 1$.
-Each linear subspace of a uniformly convex Banach space owns this feature.
-
-\subparagraph{} %- uniformly convex spaces
+\paragraph{} %- uniformly convex spaces
 A \textit{uniformly convex space} is a \textit{real} normed linear space $\banX$
 having the following property:
 for every $\epsilon > 0$ there is $\delta > 0$ 
@@ -544,102 +432,73 @@ then the $x$ and $y$ tend together.
 This property is possibly lost
 when switching to another but equivalent norm on $\banX$.
 
-\subparagraph{}
+\subparagraph{} %- strictly convex spaces
+A normed linear space $\banX$ is called \textit{strictly convex},
+if the conditions
+$\norm{x} \leq 1$, $\norm{y} \leq 1$ and $x \neq y$
+imply
+$\norm{x+y}/2< 1$.
+This means,
+that the \textit{inner} line segment $(x,y)$
+between $x,y \xeof S_1(\0)$ lies completely in the interior of $B_1(\0)$,
+that is
+$\norm{\,\alpha x + (1-\alpha)\,y\,} < 1$ for $0 < \alpha < 1$.
+Each linear subspace of a uniformly convex Banach space has this feature.
 In the light of the forthcoming theorem \ref{APPROXIMATION_THEOREM},
 it is an important fact
 that uniformly convex spaces are also strictly convex.
 
-\paragraph{} %- the approximation theorem
+\paragraph{} %- approximation theorem
 Recall that a subset $\convC$ of a linear space is called \textit{convex},
-if the line segment $[x,y]$ of any pair of points $x,y \in \convC$
-belongs to $\convC$.
+if the line segment $[x,y]$ of any pair of points $x,y \xeof \convC$
+belongs to $\convC$ again.
 Then many approximation problems may be formulated as follows:
 it is to find an element $y_0$ in a convex set $\convC \subset \banX$
 such that $y_0$ has minimal distance to a given element $y \notin \convC$.
-
-\subparagraph{}
 The following statement,
 known as the \textit{approximation theorem},
 provides sufficient conditions regarding existence and uniqueness
 of a solution for that problem:
 
-\begin{theorem}\label{APPROXIMATION_THEOREM}
+\begin{theorem1}\label{APPROXIMATION_THEOREM}
 Let $(\banX,\norm{\,\cdot\,})$ be a real normed linear space,
-let $y \in \banX$ and
+let $y \xeof \banX$ and
 $\convC \subset \banX$ be a \textit{closed} and \textit{convex} subset.
 Then we have:
 
-\begin{itemize}[leftmargin=25pt,itemsep=2pt]
+\begin{itemize}[leftmargin=17pt,itemsep=5pt]
 \item[(a)] \textit{Uniqueness}:
 if $\banX$ is \textit{strictly convex},
-then there is at most one element $y_0 \in \convC$
-such that $\norm{y_0-y} \eq \inf_{x \in \convC} \norm{y-x}$.
+then there is at most one element $y_0 \xeof \convC$
+such that $\norm{y_0-y} \eq \inf_{x \xeof \convC} \norm{y-x}$.
 
 \item[(b)] \textit{Existence}:
 if $\banX$ is a \textit{uniformly convex Banach space}
-then there is a unique element $y_0 \in \vecV$
-such that $\norm{y_0-y} \eq \inf_{x \in \convC} \norm{y-x}$.
+then there is a unique element $y_0 \xeof \vecV$
+such that $\norm{y_0-y} \eq \inf_{x \xeof \convC} \norm{y-x}$.
 \end{itemize}
-\end{theorem}
+\end{theorem1}
 
-\subsection{} %-- reflexive spaces
+\section{Banach and Hilbert Spaces}
 %------------------------------------------------------------------------------%
-We next introduce the notion of reflexivity of Banach spaces.
-It may happen
-that for a given normed linear space $\banX$
-the natural embedding $\iota \: \banX \hookrightarrow \banX^{**}$
-of $\banX$ inot its bidual space $\banX^{**}$ is surjective,
-and in this case
-$\iota$ constitutes a norm-isomorphism between these spaces.
-Many normed linear spaces considered in functional analysis
-have this remarkable property,
-which is indicated by the concept of \textit{reflexivity}:
-the space $\banX$ is called \textit{reflexive},
-if $\iota$ is onto and consequently $\banX \cong \banX^{**}$.
+A normed linear space $\banX$ is said to be \textit{sequentially complete}
+(or briefly \textit{complete}),
+if for any Cauchy sequence $\{x_n\}_{n \in \N}$ in $\banX$
+there is $x \xeof \banX$
+such that $\lim_{\,n \xto \infty} \norm{x_n-x} \eq 0$.
+Equivalently,
+the space $\banX$ is complete
+\iff
+for every absolutely convergent series
+$\sum_{n=1}^{\infty} \norm{x_n} < \infty$ there is $x \xeof \banX$
+such that $\norm{x-x_n} \xto 0$ for $n \xto \infty$.
+Each complete normed linear space is denoted a \textit{Banach space}.
+Like in the non-complete case,
+a Banach space $\banX$ with norm $\norm{\,\cdot\,}$
+is precisely a {\FRECHET} space,
+whose separating family of seminorms contains only this norm.
 
-\paragraph{} %- properties of reflexive spaces
-We collect some propositions of normed linear spaces concerning reflexivity:
-
-\begin{itemize}[leftmargin=35pt]
-\item[1.]
-Since adjoint spaces of normed spaces are throughout Banach spaces,
-every reflexive space must be complete.
-
-\item[2.]
-If a Banach space $\banX$ is norm-isomorphic to a reflexive space,
-then $\banX$ must be reflexive, too.
-
-\item[3.]
-All closed linear subspaces $\clU$ of a reflexive Banach space $\banX$
-and their quotient spaces $\banX / \clU$ are reflexive.
-
-\item[4.]
-Dual spaces of reflexive spaces are reflexive.
-
-\item[5.]
-Reflexivity of a Banach space $\banX$ is strongly related to reflexivity
-of \textit{all} its adjoint spaces,
-that is,
-$\banX$ is reflexive
-iff
-one of the spaces
-$
-\banX^{*}, \banX^{**}, \banX^{***}, \ldots
-$
-is reflexive.
-On the other hand,
-if $\banX$ is not reflexive,
-then all these spaces are unisomorphic to one onother.
-\end{itemize}
-
-\subparagraph{} %- Milman-Pettis theorem
-Important examples of reflexive Banach spaces are established
-by the \textit{Milman-Pettis theorem}:
-each \textit{uniformly convex Banach space} is reflexive.
-
-%------------------------------------------------------------------------------%
-\section{Hilbert Spaces}                                                       %
-%------------------------------------------------------------------------------%
+\paragraph{} %-- inner product spaces and Hilbert spaces
 A complex (real) \textit{Hilbert space} differs
 from an arbitrary Banach space by the presence of an \textit{inner product},
 which is simply a positive-definite sesquilinear (bilinear) form
@@ -892,14 +751,17 @@ the space $\hilH$ is isometrically isomorphic to the Hilbert space $\ell^2$
 of square-summable sequences $f \: \N \xto \F$.
 \end{itemize}
 
-\subsubsection{} %- hierarchy of topological linear spaces
+\section{Hierarchy of Topological and Normed Linear Spaces}
+%------------------------------------------------------------------------------%
+\paragraph{} %- hierarchy of spaces
 The following figure shows the inheritance tree
 of topological and normed linear spaces,
 where Banach and Hilbert spaces are positioned at the very end
-of this hierarchy:
+of this tree.
+%For the notion of \textit{reflexive space} we refer to section III.
 
 \begin{center}
-\scalebox{0.69}{
+\scalebox{0.67}{ % optimum = 0.69
 
 \begin{tikzpicture}[node distance=4.0cm,auto]
 
@@ -934,7 +796,7 @@ of this hierarchy:
 {\;\textbf{Banach space}\; \\$(\banX,\norm{\cdot})$};
 
 \node[align=center,thick,rectangle,draw](RBS) at (5,-12.0)
-{\;\textbf{reflexive Banach space}\; \\$(\banX,\norm{\cdot})$};
+{\;\textbf{reflexive space}\; \\$(\banX,\norm{\cdot})$};
 
 \node[align=center,thick,rectangle,draw](UCS) at (5,-13.5)
 {\;\textbf{uniformly convex space}\; \\$(\banX,\norm{\cdot})$};
@@ -969,71 +831,159 @@ of this hierarchy:
 \draw[dashed,thick]        (-7.8, -9.5) rectangle (8.0,-16.0);
 \end{tikzpicture}
 }
-\end{center}
 
-\begin{center}
 \footnotesize{Figure \thesection.1:
               The hierarchy of metric and topological linear spaces}
 \end{center}
 
+\section{Spaces of Scalar-Valued Functions and Measures}
 %------------------------------------------------------------------------------%
-\section{Applications to Scalar-Valued Functions}                              %
-%------------------------------------------------------------------------------%
-In this section let $\G$ be a \textit{domain} in $\Rd$,
+This paragraph forms an enumeration of well-known and important
+topological linear spaces of functions or measures.
+It is assumed that the involved functions are either real or complex-valued.
+
+\begin{itemize}[leftmargin=12pt,itemsep=3pt]
+\item[1.] \textit{Spaces of continuous functions.}\\
+For any topological space $\topX$
+the function spaces $C_b(\topX)$ and $C_0(\topX)$,
+both endowed with the \textit{supremum norm}
+\[
+\norm{f} \eqdef \sup_x \, \abs{f(x)} ,
+\]
+where $x$ runs through the elements of $\topX$.
+If space $\topX$ is compact,
+then every continuous function $f \: \topX \xto \C$ is bounded,
 that is,
-an open and connected set in Euclidean space $\Rd$,
-which may be bounded, unbounded or even the space $\Rd$ itself.
-The application part of this section consists of an enumeration
-of function spaces being meaningful in PDE theory
-and some examples of orthonormal bases in Hilbert spaces $L^2(\J)$,
-where $\J \xsubset \R$ are intervals.
+the space $C(\banX)$ of continuous functions on $\banX$
+is identical with the space $C_b(\topX)$.
 
-\subparagraph{} %- multi-indices
-First,
-recall the notion of \textit{multi-index},
-which is nothing but a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
-with values $\alpha_i \xeof \N_0$
-and modulus
-\[
-\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d.
-\]
-Multi-indices are often used to shorten multiple partial derivatives
-\[
-\PA f \eqdef \partial_1^{\alpha_1}
-             \partial_2^{\alpha_2} \ldots
-             \partial_d^{\alpha_d} f
-\]
-of a sufficiently differentiable scalar-valued function $f$,
-but also to denote multiple powers
-\[
-\xi^{\alpha} \eqdef \xi_1^{\alpha_1}
-\cdot \xi_2^{\alpha_2} \cdot \ldots \cdot \xi_d^{\alpha_d}
-\]
-for a vector $\xi := (\xi_1,\xi_2,\ldots,\xi_d) \xeof \C^d$.
-
-\begin{itemize}[leftmargin=15pt,itemsep=6pt]
-\item[1.] \textit{Spaces of continuous functions}.
-The space $C(\clG)$ consists of functions $f \:\G \xto \F$,
-which are restrictions of continuous functions $\tilde{f} \: \G' \xto \F$,
-where $\G'$ is an open superset of $\G$
-such that $\clG \xsubset \G'$
-(notation: $\G \Subset \G'$).
-It is well-known that
-$C(\clG)$ is complete {\wrt} the \textit{supremum norm}
-\[
-\norm{f}_{\infty} \, \eqdef \, \sup_{x \in \G} \abs{f(x)} .
-\]
-This property also holds for the linear subspace $C_0(\clG) \xsubset C(\clG)$,
-consisting of functions that are vanishing at infinity,
+\subparagraph{}
+The space $C_0(\topX) \xsubset C(\topX)$,
+consists of functions \textit{vanishing at infinity},
 that is,
 for each $\epsilon > 0$
-there is a compact set $C_{f,\epsilon} \subset \G$
+there is a compact set $C_{f,\epsilon} \xsubset \topX$
 such that
 $\abs{f(x)} < \epsilon$
-for all points $x \in \G \setminus C_{f,\epsilon}$.
-The space $C(\clG)$ is not reflexive.
+for all points $x \xeof \topX \setminus C_{f,\epsilon}$.
 
-\item[2.] \textit{Spaces of continuously differentiable functions}.
+\subparagraph{}
+Both spaces are complete and hence examples of Banach spaces.
+
+\item[2.] \textit{The space $\MS{X}$.}\\
+Recall from measure theory
+that a \textit{signed measure},
+defined on a measurable space $(X,\salgB)$,
+is a $\sigma$-\textit{additive} set function
+\[
+\mu: \salgB \to (-\infty,+ \infty] \quad \mbox{ or } \quad
+\mu: \salgB \to [-\infty,+ \infty).
+\]
+If $\mu$ is a \textit{finite signed measure}
+(the values $+\infty$ und $-\infty$ are excluded in this case),
+it can be represented as the difference of positive measures $\mu_+$
+(\textit{Hahn-Jordan decomposition theorem}).
+In this case
+the positive measure $\abs{\mu} := \mu_+ + \mu_-$
+is called the \textit{variation}\ of $\mu$,
+and the mapping $\norm{\mu} := \abs{\mu} (X)$
+is said to be the \textit{total variation} of $\mu$.
+
+\subparagraph{}
+Let $\MS{X}$ be the linear space of finite signed measures.
+It can be shown 
+that the total variation constitutes a norm space $\MS{X}$,
+in which this space is complete and hence is Banach.
+
+\item[3.] \textit{The space $\MC{X}$.}\\
+Similarly to a finite signed measure,
+a \textit{complex measure} on a measurable space $(X,\salgB)$
+is a $\sigma$-additive set function $\mu:\salgB \to \C$.
+The set $\MC{X}$ of complex measures on $(X,\salgB)$
+actually forms a $\C$-linear space.
+It is possible to associate with each complex measure $\mu$
+an arbitrary positive measure $\abs{\mu} $,
+called the \textit{total variation} of $\mu$.
+It is the mapping
+$\abs{\mu} \: \salgB \xto [0,\infty]$,
+which assigns to each measurable set $A \xeof \salgB$ the value
+\[
+\abs{\mu} (A)
+\eqdef
+\sup \, \sum_{n=1}^{\infty} \, \norm{\,\mu(A_n)},
+\]
+where $(A_n)$ may be any at most countable and disjoint decomposition
+of $A$ into measurable subsets of $A$.
+Indeed,
+the mapping $\abs{\mu} $ is a positive measure,
+and a complex measure $\mu$ is called of \textit{bounded variation},
+if $\abs{\mu} (X) < \infty$.
+The mapping 
+\[
+\mu \mapsto \norm{\mu} \, = : \, \abs{\mu} (X)
+\]
+satisfies all properties of a norm,
+hence $(\MC{X} ,\norm{\cdot})$ is a normed linear space.
+Like the space $\MS{X}$ of finite signed measures,
+the space $\MC{X}$ is complete and thus a Banach space.
+
+\item[4.] \textit{The spaces $BV[a,b]$ and $AC[a,b]$.}\\
+Let $[a,b]$ be a finite interval
+and $BV[a,b]$ the set of functions of bounded variation.
+It is a linear space and can be endowed with the norm
+\[
+\norm{f}_{bv} \eqdef
+\abs{ f(a) } \+
+\sup_{P} \sum_{i=0}^{n_P-1} \abs{f(x_{i+1}-f(x_i)} ,
+\]
+where the supremum is taken over all finite partitions of $[a,b]$.
+The space $BV(a,b)$ is complete {\wrt} this norm.
+
+\subparagraph{} %- absolutely continuous functions
+A measurable function $f \: [a,b] \xto \R$
+is called \textit{absolutely continuous},
+if for each $\epsilon > 0$ there is $\delta > 0$ 
+such that for a finite decomposition
+\[
+x_0 \eq a < x_1 < \ldots < x_n \eq b \mbox{ with }
+\sum_{k=1}^n \abs{x_k-x_{k-1}} < \delta
+\]
+of the interval $[a,b]$
+the condition $\sum_{k=1}^n \abs{f(x_k)-f(x_{k-1})} < \delta$ holds.
+Each absolutely continuous function is of bounded variation.
+
+\subparagraph{} %- the space AC[a,b]
+The space $AC[a,b]$ of absolutely continuous functions on $[a,b]$
+endowed with the norm $\norm{\,\cdot\,}_{BV}$
+forms a closed linear subspace of $BV[a,b]$,
+thus it is complete. 
+\end{itemize}
+
+\paragraph{} %- spaces of functions defined on a domain G
+We continue with the consideration of function spaces,
+whose underling set $\G$ is a \textit{domain} in $\Rd$,
+that is,
+an open and connected set in Euclidean space $\Rd$.
+This set $\G$ may be bounded, unbounded or even the whole space $\Rd$.
+
+\subparagraph{} %- multi-indices
+In the sequel
+we will also work with \textit{multi-indices},
+which are simply $d$-tuples
+$\alpha \eq (\alpha_1,\ldots,\alpha_d)$
+with values $\alpha_i \xeof \N_0$
+and modulus $\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d$.
+They are used to shorten multiple partial derivatives
+$
+\PA f \eqdef \partial_1^{\alpha_1}
+         \partial_2^{\alpha_2} \ldots
+         \partial_d^{\alpha_d} f
+$
+of a differentiable function $f$.
+
+\subparagraph{}
+\begin{itemize}[leftmargin=12pt,itemsep=3pt]
+\item[5.] \textit{Spaces of continuously differentiable functions}.\\
 For $k \xeof \N$,
 the linear subspace $C^k(\clG) \xsubset C(\clG)$
 consists of those continuously differentiable functions $f \: \G \xto \F$,
@@ -1049,7 +999,7 @@ when endowed with the norm
 \]
 The spaces $C^k(\clG)$ are not reflexive.
 
-\item[3.] \textit{{\HOELDER} spaces}.
+\item[6.] \textit{{\HOELDER} spaces}.\\
 It has been shown in the study of partial differential equations
 that the spaces $C^k(\clG)$ are not very convenient in contrast
 to the so-called \textit{{\HOELDER} spaces} $C^{k,\gamma}(\clG)$.
@@ -1085,24 +1035,27 @@ For $k \eq 0$ and $\gamma \eq 1$ we obtain the space
 $C^{0,1}(\clG)$ of \textit{Lipschitz-continuous} functions.
 
 \subparagraph{}
-If $\G$ is a bounded domain,
-then we have for $0 < \alpha < \beta \leq 1$ the inclusions
+If the domain $\G$ is bounded,
+then there are inclusions
 \[
 C^1(\clG)          \subsetneq
 C^{0,\beta}(\clG)  \subsetneq
 C^{0,\alpha}(\clG) \subsetneq
 C(\clG).
 \]
+for all exponents $\alpha, \beta$ satisfying $0 < \alpha < \beta \leq 1$.
 
-\item[4.] \textit{Spaces of smooth functions}.
+\item[7.] \textit{Spaces of smooth functions}.\\
+%------------------------------------------------------------------------------%
 In the following we consider three function spaces
 consisting of infinitely differentiable functions $f \: \G \xto \F$
 that frequently occure in applied analysis
 and constitute {\FRECHET} spaces rsp. complete locally convex spaces.
 
-\begin{itemize}[leftmargin=20pt]
+\begin{itemize}[leftmargin=16pt,itemsep=2pt]
 \item[(a)]
-The space $\SF$ of infinitely differentiable functions $f \: \G \xto \F$.
+The space $\SF$,
+which consists of infinitely differentiable functions $f \: \G \xto \F$.
 Unfortunately,
 there is no norm that makes $\SF$ into a complete normed space,
 but after all
@@ -1138,7 +1091,7 @@ having \textit{compact} support
 \supp{\,\phi} \eqdef \overline{\{x \xeof \G \: \phi(x) \neq 0 \}},
 \]
 usually denoted the \textit{space of test functions}.
-This function space plays an outstanding role in analysis,
+This function space plays an outstanding role in mathematical analysis,
 since it lies dense in a multiplicity of other function spaces.
 
 \subparagraph{}
@@ -1190,7 +1143,7 @@ is the \textit{Hermite function}
 Rather similar to the space $\SF$,
 it is possible to find a family of seminorms for the Schwartz space $\SRd$:
 define for $\phi \xeof C^{\infty}(\Rd)$ and multi-indices $\alpha, \beta$
-\begin{equation}\label{I_SRN_FAMILY_OF_SEMINORMS}
+\begin{equation}\label{SRN_FAMILY_OF_SEMINORMS}
 p_{\alpha,\beta}(\phi)
 \eqdef
 \sup_{x \xeof \Rd} \abs{ \, x^{\alpha} (D^{\beta} \phi) (x) \, } .
@@ -1217,7 +1170,7 @@ these inclusions are continuous,
 which can be shown by comparing the locally convex topologies of these spaces.
 \end{itemize}
 
-\item[5.] \textit{Lebesgue spaces}.
+\item[8.] \textit{Lebesgue spaces}.\\
 To introduce the spaces $L^p(\G)$ for $p \xeof [1,\infty)$,
 let $\cal{L}^p(\G)$ be the $\F$-linear space of measurable functions
 $f \: \G \xto \F$
@@ -1270,7 +1223,7 @@ Similar to the case $p < \infty$,
 $\Li$ is complete {\wrt} \eqref{SUPREMUM_NORM_II},
 but it is not reflexive.
 
-\item[6.] \textit{Sobolev spaces}.
+\item[9.] \textit{Sobolev spaces}.\\
 A function $f \: \G \xto \C$ is said to belong to the space $\Lc$,
 if $f$ is Lebesgue-integrable on each compact subset of $\G$.
 This space is useful to define the concept of \textit{weak differentiability}:
@@ -1420,414 +1373,6 @@ If $\G \xsubset \Rd$ has Lipschitz-continuous boundary,
 $s,s' \xeof \N$ and $1 < s < s' < \infty$,
 then $W^{s',p}(\G) \hookrightarrow W^{s,p}(\G)$.
 \end{theorem}
-
-\item[7.] \textit{Hilbert-Sobolev spaces}.
-Let us consider in the family $\SobW$ of Sobolev spaces
-the case $p \eq 2$ more specifically and denote the space
-$H^k(\G) \eqdef W^{k,2}(\G)$ for $k \xeof \N_0$,
-often called a \textit{Hilbert-Sobolev space}.
-
-\subparagraph{} %- inner product and norm of Hilbert-Sobolev spaces
-Each space $H^k(\G)$ can be endowed with the inner product
-\[
-\scalar{f}{g}_k
-\eqdef
-\sum_{\abs{\alpha} \leq k} \int_{\,\G} \;
-\PA f \; \PA \overline{g} \, dx,
-\quad \quad f,g \in H^k(\G)
-\]
-and with norm
-$\abs{f} _k \eq \scalar{f}{f}^{1/2}$ for $f \xeof H^k(\G)$,
-so $H^k(\G)$ constitutes a Hilbert space.
-
-\item[8.]
-\textit{Sobolev spaces of functions having homogeneous boundary values}.
-The space $\TF$ of test functions can be endowed
-with any norm $\abs{\cdot} _{k,p}$,
-but this attempt leads to uncomplete normed spaces.
-Hence it is considerable to introduce the spaces $\WN{k,p}{\G}$ for $k \xeof \N$
-by completing the space $\TF$ {\wrt} the Sobolev norms:
-\[
-\WN{k,p}{\G} \eqdef \overline{\TF_{\abs{\cdot} _{k,p}}}.
-\]
-The elements of these spaces can be identified with functions in $\SobW$.
-Furthermore,
-the spaces $\WN{k,p}{\G}$ are closed linear subspaces of $\SobW$.
-Clearly,
-the spaces $\HN{k}{\G} := W^{k,2}{\G}$ are Hilbert spaces
-with inner products and norms as defined in $H^k(\G)$.
-\end{itemize}
-
-\subsubsection{} %- examples of adjoint spaces
-In the following enumeration we describe the adjoint spaces
-of some topological linear spaces $\banX$
-by quoting a linear homeomorphism $\banX^* \cong \banY$
-with approbiately chosen space $\banY$.
-
-\begin{itemize}[leftmargin=15pt,itemsep=6pt]
-\item[1.] \textit{The adjoint space of $L^p(\G)$}.
-Let the two real numbers $p,q >1$ be coupled
-by the relation $p^{-1} \,{+}\, q^{-1} \eq 1$.
-Then the duality statement $L^p(\G)^* \cong L^q(\G)$ for $1 < p < \infty$
-is a consequence of the \textit{{\HOELDER} inequality},
-which states
-that for $f \xeof L^p(\G)$ and $g \xeof L^q(\G)$
-the product $f \cdot g$ is Lebesgue-integrable and satisfies the estimate
-\[
-\norm{f \cdot g}_1 \, \leq \, \norm{f}_p \cdot \norm{g}_q.
-\]
-Thus,
-each function $f \xeof L^q(\G)$ defines a continuous linear functional
-$\phi_f$ on the space $L^p(\G)$ by the mapping
-\begin{equation}\label{LINEAR_FUNCTIONAL_ON_LP}
-\phi_f(g) \eqdef \int_{\,\G} fg \, d\mu, \quad g \xeof L^p(\G).
-\end{equation}
-On the other hand,
-there are no more continuous linear functionals on $L^p(\G)$
-besides those defined in \eqref{LINEAR_FUNCTIONAL_ON_LP}.
-
-\subparagraph{} %- adjoint space of L1
-In the special case $p \eq 1$ we obtain $L^1(\G)^* \cong L^{\infty}(\G)$.
-
-\item[2.] \textit{The adjoint space of $C_c(\G)$.}
-It is well-known from measure theory
-that each continuous function $f \: \G \xto \R$ is measurable,
-but $f$ is in general not Lebesgue-integrable.
-If $f \xeof C_c(\G)$,
-however,
-then $f$ is bounded and this implies Lebesgue-integrability.
-
-\subparagraph{} %- Radon measures
-A \textit{Radon measure},
-defined on the Borel subsets of a domain $\G \xsubset \Rd$, 
-is a positive Borel measure
-which takes finite values on compact subsets of $\G$.
-Letting $\mu$ be a Radon measure on $\G$,
-the mapping $\phi_{\mu} \: C_c(\G) \xto \R$ defined by
-\[
-\phi_{\mu}(f) \eqdef \int_{\,\G} f \, d\mu
-\]
-forms a continuous linear functional,
-since
-\[
-\int_{\,\G} f \, d\mu \, \leq \,
-\norm{f}_{\infty} \, \cdot \, \mu(\supp{f}).
-\]
-In addition,
-$\phi_{\mu}(f) \geq 0$ holds for all $f \xeof C_c(\G)$ with $f \geq 0$,
-and a linear functional satisfying this property is called \textit{positive}.
-Thus every Borel measure $\mu$ defines
-a positive and continuous linear functional $\phi_{\mu}$ on $C_c(\G)$.
-
-\subparagraph{} %- Riesz-Markov theorem I
-Conversely,
-the question arises
-whether each continuous linear functional $\phi \xeof C_c(\G)^*$
-appears in this way.
-The answer is given by the \textit{Riesz-Markov theorem},
-stating
-that the representation of positive linear functionals on $\G$
-can just be done by the Radon measures on $\G$:
-
-\begin{theorem}\label{RIESZ-MARKOV_THEOREM}
-Let $\phi$ be a positive and continuous linear functional
-on the normed space $C_c(\G)$.
-Then there is exactly one Radon measure
-$\mu\:\Borel{\G} \xto [0,\infty]$ such that
-\[
-\phi(f) \eqdef \int_{\,\G} f \, d\mu, \quad \quad f \xeof C_c(\G).
-\]
-\end{theorem}
-
-\item[3.] \textit{The adjoint space of $C_0(\G)$.}
-A \textit{complex} measure $\mu \: \Borel{\G} \xto \C$
-is said to be \textit{Radon},
-if the so-called \textit{variation} $\abs{\mu} $
-is Radon in the sense of a positive measure on $\G$.
-Note that $\abs{\mu} $ is always finite.
-The space of complex Radon measures $\MCR{\G}$
-is complete {\wrt} the norm $\norm{\mu} := \abs{\mu} $ for $\mu \xeof \MCR{\G}$.
-
-\paragraph{} %- Riez-Markov theorem II
-The following theorem of \textsc{Riesz-Markov} type
-describes the adjoint space of $C_0(\G)$:
-
-\begin{theorem}\label{RIESZ_MARKOV_THEOREM_II}
-Let $\phi$ be a complex-valued and continuous linear functional
-defined on the space $C_0(\G)$.
-Then there is exactly one complex Radon measure $\mu$ such that
-\[
-\phi(f) \eqdef \int_{\,\G} f \, d\mu, \quad \quad f \xeof C_0(\G).
-\]
-\end{theorem}
-In conclusion,
-$C_0(\G)^* \cong \MCR{\G}$,
-hence $C_0(\G)^*$ is norm-isomorphic to
-the Banach space $\MCR{\G}$ of complex Radon measures.
-
-\item[4.] \textit{The adjoint space of $C[a,b]$.}
-We consider a second variant of the \textsc{Riesz-Markov} theorem
-for a compact set $[a,b]$ in the real line.
-Due to the properties of the Riemann-Stieltjes integral,
-each function $g$ \textit{of bounded variation} on $[a,b]$,
-defines a continuous linear functional $F$ on the space $C[a,b]$
-according to
-\[
-G(f) \, \eqdef \, \int_a^b f \, dg, \quad \quad (f \xeof C[a,b]).
-\]
-Let $BV(a,b)$ denote the linear space of all functions of bounded variation.
-This space can be equipped with the norm
-\[
-\norm{f}_{bv} \eqdef
-\abs{ f(a) } \+
-\sup_{P} \sum_{i=0}^{n_P-1} \abs{f(x_{i+1}-f(x_i)} ,
-\]
-where the supremum is taken over all finite partitions of $[a,b]$.
-The space $BV(a,b)$ is actually a Banach space in this norm,
-which is even norm-isomorphic to the space $\MCR{a,b}$
-of Radon measures on $[a,b]$.
-
-\subparagraph{}
-Now the \textsc{Riesz-Markov} theorem states that
-\textit{every} continuous linear functional $G$ on $C[a,b]$
-arises as a Riemann-Stieltjes integral
-{\wrt} a certain function $g$ of bounded variation,
-that is,
-we have $C[a,b]^* \cong BV(a,b)$.
-
-\item[5.] \textit{The adjoint space of $\D(\G)$.}
-The notion of \textit{distribution} forms a generalization
-of an ordinary function $f\:\G \xto \F$.
-The corresponding subject in functional analysis,
-called the \textit{theory of distributions},
-was developed by \textsc{L.\,Schwartz} in the midth of the 20th century
-to describe ideas and concepts of theoretical physics
-by an exact mathematical formalism.
-Distribution theory can be seen as a direct application
-of the abstract theory of locally convex linear spaces
-and their continuous linear functionals.
-
-\subparagraph{}
-Recall the space $\D(\G)$ consisting of test functions
-and endowed with a locally convex topology,
-in which this space is complete but not metrizable.
-Then every continuous linear functional $\disF\:\D(\G) \xto \C$ 
-is called a \textit{Schwartz distribution}.
-We denote $\D'(\G) \eqdef \D(\G)^*$ the adjoint space of $\D(\G)$
-respectively the space of Schwartz distributions on $\G$.
-It is also possible to characterize a Schwartz distribution
-{\wrt} $\D$-convergence,
-when applied to test functions:
-a linear functional $\disF\:\TF \xto \C$
-is a Schwartz distribution
-iff $\disF(\phi_n) \xto 0$ for any $\D$-convergent sequence $(\phi_n)$
-converges to the zero function.
-
-\subparagraph{} %- regular distributions
-Note that the linear functional $\disF_f$
-derived from a locally integrable function $f$ by
-\[
-\disF_f(\phi) \, \eqdef \, \int_{\,\G} f \, \phi \, dx,
-\quad \quad \phi \xeof \TF
-\]
-is continuous,
-and this is also true for the linear functional
-induced by the Radon measure $\mu$ according to
-\[
-\disF_{\mu}(\phi) \, \eqdef \, \int_{\,\G} \phi \, d\mu,
-\quad \quad \, \phi \xeof \TF.
-\]
-Thus locally integrable functions as well as Radon measures
-may be regarded as Schwartz distributions.
-Note that the space $\D'(\G)$ is extremely extensive
-and contains nearly all functions being important in applications,
-amongst others the functions belonging to the well-known spaces
-$\Lp$, $\Li$, $C(\G)$, $C(\clG)$ and $C_0(\G)$,
-but also measures on $\G$,
-which are regular enough in some sense.
-
-\subparagraph{}
-A Schwartz distribution is said to be a \textit{regular distribution},
-if it is the continuous linear functional $\disF_f$
-induced by a locally integrable function $f \xeof \Lc$,
-otherwise it is called \textit{singular}.
-Well-known examples of singular distributions are
-the \textit{Dirac distributions}
-\[
-\delta_a(\phi) \, \eqdef \, \phi(a)
-\qfa \phi \xeof \TF
-\quad \quad  (a \xeof \G).
-\]
-
-\item[6.] \textit{The adjoint space of $\E(\G)$.}
-Regarding the {\FRECHET} space $\E(\G)$,
-each element $\disF \xeof \E'(\G) \eqdef \E(\G)^*$ is called
-a \textit{distribution with compact support}.
-This notion is based on the fact
-that for such $\disF$ there is a compact set $K_{\disF} \subset \G$,
-called the \textit{support} of $\disF$
-such that
-$\disF \phi \eq 0$ for all $\phi \xeof \E(\G)$
-having support in $\G \setminus K_{\disF}$.
-On the other hand,
-each measurable function $f$ with compact support of course
-defines a compactly supported distribution $\disF_f \xeof \E'(\G)$.
-
-\subparagraph{}
-Since it is always possible to increase an adjoint space
-by decreasing the underlying base space,
-there is a continuous inclusion $\E'(\G) \, \hookrightarrow \, \D'(\G)$,
-which is dual to embedding
-$\D(\G) \, \hookrightarrow \, \E(\G)$.
-So we basically may regard
-each compactly supported distribution as a Schwartz distribution.
-
-\item[7.] \textit{The adjoint space of $\SRd$.}
-Similar to the spaces $\D(\G)$,
-we introduce the notion of \textit{tempered distribution}
-as a continuous linear functional $\disT\:\SRd \xto \C$,
-which generalizes that of bounded and slow-growing locally integrable functions.
-The space of tempered distributions is usually denoted $\TD$.
-
-\begin{comment}
-\subparagraph{}
-The following criterion determines
-under which conditions a linear functional $f$ on $\SRd$
-forms a tempered distribution:
-this is the case 
-\iff
-there is a constant $C > 0$ and integers $m,l \xeof \N$ such that
-\[
-\abs{ f(\phi) } \, \leq \,
-C \cdot \sum_{\abs{\alpha} \leq l, \abs{\beta} \leq m} \, p_{\alpha,\beta}(\phi)
-\qfa \phi \xeof \SRd\,,
-\]
-where the functions $p_{\alpha,\beta}$ are the seminorms
-defined by \eqref{I_SRN_FAMILY_OF_SEMINORMS}.
-\end{comment}
-
-\subparagraph{} %- comparison of distributional spaces
-Comparing the known kinds of distributional spaces,
-we obtain a chain of inclusions,
-which is dual to that of the base spaces:
-\[
-\cal{E}'(\Rd) \, \subset \, \TD \, \subset \, \D'(\Rd).
-\]
-IF we endow each of these spaces with the \textit{weak*-topology},
-then these embeddings are continuous.
-Hence a compactly supported distribution can also be regarded
-as a tempered distribution.
-
-\item[8.] \textit{The adjoint space of $\HN{k}{\G}$}.
-The Sobolev space \textit{with negative index} $H^{-k}(\G)$
-is defined as the adjoint space
-$H^{-k}(\G) \, \eqdef \, \HN{k}{\G}^*$.
-
-\subparagraph{}
-Note that not all elements of $H^{-k}(\G)$ can be represented
-by regular functions $f\:\G \xto \F$,
-but all belong to the space $\D'(\G)$ of Schwartz distributions.
-In case of $k \eq 1$,
-each $f \xeof H^{-1}(\G)$ is of the form
-\[
-f \= f_0 + \partial_1 f_1 + \ldots + \partial_d f_d,
-\]
-where $f_0,f_1,\ldots,f_d \xeof \Lh$.
-There are similar representations for $k > 1$.
-\end{itemize}
-
-%------------------------------------------------------------------------------%
-\section{Examples of Orthonormal Bases}                                        %
-%------------------------------------------------------------------------------%
-Recall that
-the Lebesgue spaces $L^2(X)$ are prototypes of separable Hilbert spaces,
-where $X$ forms the base set of a certain measure space $(X,\Borel{X},\mu)$.
-Our last subject is to enumerate orthonormal bases in $L^2(X)$,
-where $X \eq (a,b) \subset \R$ is a finite or infinite open interval.
-
-\begin{itemize}[leftmargin=15pt,itemsep=3pt]
-\item[1.]
-If $(a,b) \eq (-\pi,\pi)$,
-the \textit{trigonometrical functions} given by the functions
-\[
-\frac{1}{\sqrt{2\pi}},         \;\,
-\frac{1}{\sqrt{\pi}} \sin(x),  \;\,
-\frac{1}{\sqrt{\pi}} \cos(x),  \;\,
-\frac{1}{\sqrt{\pi}} \sin(2x), \;\,
-\frac{1}{\sqrt{\pi}} \cos(2x), \;\, \dots
-\]
-form an orthonormal basis in the Hilbert space $L^2((-\pi,\pi))$.
-
-\item[2.]
-In case of $(a,b) \eq (-1,1)$,
-an orthonormal basis, founded on polynomials,
-is given by the so-called \textit{Legendre polynomials}
-\[
-P_n(x)
-\, \eqdef \,
-\frac{1}{2^n n!} \, \frac{d^n}{dx^n} (x^2-1)^n,
-\quad n \xeof \N,
-\]
-together with the constant function $P_0(x) := 1$.
-These functions form the only orthogonal system in $L^2(-1,1)$
-that contains polynomials of any order.
-
-\item[3.]
-Let $(a,b)$ be the half-line $(0,\infty)$.
-Then the sequence of functions
-\[
-L_n^{\alpha}(x)
-\eqdef
-x^{\alpha/2} e^{-x/2}
-\cdot
-\cal{L}_n^{\alpha}(x),
-\quad n \xeof \N
-\]
-forms an orthonormal basis in the space $L^2(0,\infty)$,
-where $\cal{L}_n^{\alpha}$ are called the \textit{Laguerre polynomials},
-defined by the equations
-\[
-\cal{L}_n^{\alpha}(x)
-\eqdef
-\frac{x^{-\alpha}e^x}{n!} \, \frac{d^n}{dx^n} (e^{-x}x^{n+\alpha}),
-\quad n \xeof \N.
-\]
-
-\item[4.]
-If $(a,b)$ is the real line $\R$,
-an orthonormal basis of $L^2(\R)$ is given by the sequence
-of \textit{Hermite functions}
-\[
-\cal{H}_n(x) \, \eqdef \, e^{-\frac{x^2}{2}} H_n(x),
-\quad n \xeof \N,
-\]
-where $H_n$ are the \textit{Hermite polynomials}
-\[
-{H}_n(x)
-\eqdef
-(-1)^n \sum_{k_1+2k_2=n}
-\frac{n!}{k_1! \, k_2!}
-\,
-(-1)^{k_1+k_2} \, (2x)^{k_1},
-\quad n \xeof \N.
-\]
-
-\begin{comment}
-\subparagraph{} %- Hermite functions are eigenfunctions of the Plancherel oerator
-The functions $\cal{H}_n$ belong
-to the linear subspace $C^{\infty}(\R) \subset L^2(\R)$
-and are the eigenfunctions of the Fourier-Plancherel operator $\FT_P$
-associated with the eigenvalues \-werte $+1,+i,-1,-i$,
-distributed according to
-\[
-\begin{cases}[1.2]
-\quad +1 &: \quad \cal{H}_0, \, \cal{H}_4, \, \cal{H}_8,    \; \, \ldots \\
-\quad +i &: \quad \cal{H}_1, \, \cal{H}_5, \, \cal{H}_9,    \; \, \ldots \\
-\quad -1 &: \quad \cal{H}_2, \, \cal{H}_6, \, \cal{H}_{10},    \, \ldots \\
-\quad -i &: \quad \cal{H}_3, \, \cal{H}_7, \, \cal{H}_{11},    \, \ldots \\
-\end{cases}
-\]
-\end{comment}
 \end{itemize}
 
 %------------------------------------------------------------------------------%
@@ -1843,11 +1388,11 @@ distributed according to
 
 \begin{thebibliography}{99}
 \begin{small}
-\bibitem{I_AF} R.\,Adams, J.\,Fournier:
+\bibitem{AF} R.\,Adams, J.\,Fournier:
 \textit{Sobolev Spaces}, Academic Press Inc., 2003.
-\bibitem{I_RS1} M.\,Reed, B.\,Simon:
+\bibitem{RS1} M.\,Reed, B.\,Simon:
 \textit{Modern Methods of Mathematical Physics I: {\FA}}, Academic Press Inc., 1980.
-\bibitem{I_Yo}  K.\,Yosida:
+\bibitem{Yo}  K.\,Yosida:
 \textit{{\FA}}, 5.\,Edition, Springer Verlag, 1976.
 \end{small}
 \end{thebibliography}

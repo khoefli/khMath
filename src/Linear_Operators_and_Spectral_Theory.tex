@@ -906,6 +906,31 @@ $y \eq \linA_0 x_0$ and
 $y$ is also the limit of the sequence $(\linA x_n)_{n \in \N}$ in $\banY$,
 hence $\linA$ is closed.
 
+\subparagraph{}
+The following statement states
+that
+the action of closed linear operators is commutable 
+with Riemann integration of vector-valued functions:
+
+\begin{theorem}
+Let $\linA \: \domain{\linA} \xto \banX$ be a closed linear operator
+acting in a Banach space $\banX$
+and $f \: [a,b) \xto \banX$ ($a < b \leq \infty$) be continuous.
+Suppose that
+
+\begin{itemize}[leftmargin=22pt]
+\item[1.] $f(t) \xeof \domain{\linA}$ for all $t \xeof [a,b]$,
+\item[2.] the mapping $t \mapsto \linA f(t)$ is continuous in $[a,b)$,
+\item[3.] the possibly improper integral values $x$ and $y$ exist, where
+\[
+x \eqdef \int_a^b f(t) \, dt
+\quad \and \quad
+y \eqdef \int_a^b \linA f(t) \, dt.
+\]
+\end{itemize} 
+Then $x \xeof \domain{\linA}$ and $\linA x \eq y$.
+\end{theorem}
+
 \item[4.] %- pre-closed operators
 %------------------------------------------------------------------------------%
 Many linear operators acting between Banach or Hilbert spaces are not closed
@@ -5294,7 +5319,7 @@ Moreover,
 $\A$ is said to be an \textit{operator with constant coefficients},
 if all functions $c_{\alpha}$ are constant in $\clG$.
 
-\subsection{} %-- free space and boundary value problems
+\subsection{} %-- boundary value problems
 %------------------------------------------------------------------------------%
 In case of $\G \eq \Rd$ rsp. $\bndG \eq \emptyset$,
 where
@@ -7404,7 +7429,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
 12. APPLICATIONS TO LINEAR DIFFERENTIAL OPERATORS
     ---------------------------------------------
     linear partial differential operators
-    free space and boundary value problems
+    boundary value problems
     differential operators of elliptic, parabolic and hyperbolic type
     applications of operator theory and spectral theory
        I. realizations in the spaces C^{k,\gamma}(G) and L^p(G)
