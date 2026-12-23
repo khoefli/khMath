@@ -88,7 +88,7 @@ Basically,
 the scalar field $\F$ of the linear spaces under consideration
 will either be the field $\R$ of real numbers
 or the field $\C$ of complex numbers.
-Notice that these fields are endowed with the so-called {standard topology},
+Note that these fields are endowed with the so-called {standard topology},
 whose subbase is given by the totality of open intervals in the real line
 and by the totality of open disks in the complex plane,
 respectively.
@@ -142,7 +142,7 @@ that are of importance for our purposes:
 \begin{itemize}[leftmargin=15pt,itemsep=3pt]
 \item[1.]
 A topological linear space $\vecV$ is said to be \textit{metrizable},
-if there is a function
+if there exists a function
 $\d\:\vecV \times \vecV \xto [0,\infty)$
 satisfying the properties of a \textit{metric}\footnote{
 \,Given a non-empty set $\metrS$,
@@ -238,7 +238,7 @@ $\abs{\lambda x} \= \abs{\lambda} \cdot \abs{x} \for \lambda \in \F$
 $\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \in \vecV$
 \textit{(subadditivity)},
 \end{itemize}
-which especially implies $\abs{x} \leq 0$ for $x \in \vecV$
+which in particular implies $\abs{x} \leq 0$ for $x \in \vecV$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
@@ -265,8 +265,8 @@ In summary,
 there is a one-to-one correspondence
 between linear spaces endowed with locally convex topologies
 and those endowed with families of seminorms.
-Notice that a locally convex topology is Hausdorff
-iff
+Note that a locally convex topology is Hausdorff
+\iff
 the family of seminorms is \textit{separating},
 {\ie} for each element $x \neq 0$
 there is at least one seminorm $\abs{\,\cdot\,} _{\alpha}$
@@ -366,7 +366,7 @@ too,
 hence both mappings $\iota$ and $\iota^{-1}$ are \textit{linear homeomorphisms}
 between these spaces (notation: $\vecV \cong \vecW$).
 
-\subparagraph{} %-- adjoint operators in topological linear spaces
+\paragraph{} %-- adjoint operators in topological linear spaces
 The concept of \textit{adjoint operator} is useful to generalize the domains
 of linear partial differential operators and Fourier transformation
 to the very extensive spaces of distributions.
@@ -407,17 +407,20 @@ $\linA^*$ is injective and $\range{\linA^*} $ is closed in $\vecV^*$.
 %------------------------------------------------------------------------------%
 The space $\TF$ of \textit{test functions} is of fundamental meaning
 in distribution theory.
-Recall that this space forms a linear subspace of $\SF$
-consisting of smooth functions with \textit{compact} support
+Recall that this space,
+consisting of smooth complex-valued functions with \textit{compact} support
 \[
 \supp{\,\phi} \eqdef \overline{\{x \xeof \G: \phi(x) \neq 0\,\} }.
 \]
-There is neither a countable family of seminorms
-making $\TF$ into a {\FRECHET} space nor there is a metric making 
-$\TF$ into a F-space.
+forms a linear subspace of $\SF$, the space of smooth functions
+$f :\ \G \xto \C$.
 
 \subparagraph{}
-But it is still possible to define a locally convex topology $\topT$ on $\TF$
+But there is
+neither a countable family of seminorms making $\TF$ into a {\FRECHET} space
+nor there is a metric making $\TF$ into a F-space.
+Nevertheless,
+it is still possible to define a locally convex topology $\topT$ on $\TF$
 such that this space is complete in the sense of a topological linear space.
 Instead of saying how the open sets of this topology $\topT$ look like,
 we define $\topT$ using a suitable concept of convergence,
@@ -466,7 +469,7 @@ the integral
 \begin{equation}\label{RADON_DISTRIBUTION}
 \disF_{\mu}(\phi) \eqdef \int_{\,\G} \phi \, d\mu, \quad \, \phi \xeof \TF
 \end{equation}
-especially makes sense for all the Radon measures $\mu$ on $\G$,
+particularly makes sense for all the Radon measures $\mu$ on $\G$,
 since such measures are finite on compact sets by definition.
 Both mappings $\phi \mapsto \disF_f$ and $\phi \mapsto \disF_{\mu}$
 as defined in \eqref{REGULAR_DISTRIBUTION} and \eqref{RADON_DISTRIBUTION}
@@ -880,7 +883,7 @@ of a linear partial differential operator
 \DO(x,u) \eqdef \sum_{\abs{\alpha} \leq 2m} c_{\alpha}(x) \; \PA u(x)
 \]
 having smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
-which of course is especially true when $\G \eq \Rd$.
+which of course holds for $\G \eq \Rd$.
 
 \paragraph{} %-- definition of fundamental solution
 In the following we introduce the concept of \textit{fundamental solution}
@@ -906,9 +909,9 @@ then the equalities
 are valid,
 so the convolutional product $\Phi_{\DO} \ast \disF$
 solves the distributional differential equation $\DO \, \disU \eq \disF$. 
-Notice that
-there is a distributional solution $\disU$ of this equation
-especially for all distributions $\disF$ having compact support.
+Note that
+there exists a distributional solution $\disU$ of this equation
+in particular for all compactly supported distributions $\disF$.
 
 \subparagraph{}
 The fundamental solution of a linear differential operator
@@ -1099,7 +1102,7 @@ holds in the sense of distributions.
 \subparagraph{}
 Let $\Phi_{\Delta}$ be the fundamental solution of the Laplacian.
 If the convolutional product $\Phi_{\Delta} \ast \disF$ exists,
-which is especially true for each regular distribution $\disF_f$
+which is in particular true for each regular distribution $\disF_f$
 with generating function $f \xeof C_c(\Rd)$,
 then the solution of \eqref{DISTRIBUTIONAL_POISSON_EQUATION}
 is obtained by convolution,
@@ -1381,9 +1384,9 @@ Then solving this equation and applying inverse Fourier transformation
 leads to the solution of the original problem.
 
 \subparagraph{} %-- examples of partial Fourier tranformation
-In the following we sketch
-how {partial Fourier transformation} is useful to solve
-the initial-value problem of the heat and wave equation
+In the following we outline 
+how {partial Fourier transformation} can be used
+to solve the initial-value problem of the heat and wave equation
 in the whole space $\Rd$.
 
 \begin{itemize}

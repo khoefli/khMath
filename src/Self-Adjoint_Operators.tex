@@ -317,7 +317,7 @@ like the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
 the \textit{convergence} of a series and many others are meaningful
 in the context of normed spaces.
-Notice
+Note
 that equivalent norms on $\banX$ are creating one and the same topology.
 For example,
 if $\banX$ is a finite-dimensional linear space,
@@ -627,7 +627,7 @@ x \= \sum_{e_{\alpha} \xeof \orthO} \, \scalar{x}{e_{\alpha}} \, e_{\alpha}.
 \end{equation}
 The values $\scalar{x}{e_{\alpha}}$ are called
 the \textit{Fourier coefficients} of $x$ associated with $\orthO$.
-Notice that for each $x \xeof \hilH$
+Note that for each $x \xeof \hilH$
 the right hand side of \eqref{FOURIER_COEFFICIENTS}
 consists of at most countable many non-zero summands and the series is invariant
 by rearrangements of the elements $e_{\alpha} \xeof \orthO$.
@@ -696,7 +696,7 @@ and $\hilH$ is norm-isomorphic to the space $\ell^2$
 of square-summable sequences $f\:\N \xto \C$.
 
 \item[5.] \textsc{Riesz}\textit{'s Representation Theorem}.
-Remember that the \textit{conjugate space} $\banX^*$
+Recall that the \textit{conjugate space} $\banX^*$
 of a normed $\F$-linear space $\banX$
 consists of all \textit{continuous} (anti)linear functionals $f\:\banX \xto \F$,
 depending whether $\F \eq \C$ or $\F \eq \R$.
@@ -726,7 +726,7 @@ it is even injective.
 
 \subparagraph{}
 \textsc{Riesz}\textit{'s representation theorem} states
-that this map is actually surjective,
+that this map is even surjective,
 so there is a canonical correspondence
 between the elements of $\hilH$ and those of the conjugate space $\hilH^*$:
 
@@ -902,7 +902,7 @@ which is an abbreviation for "Bounded Linear Transformation theorem"
 \paragraph{} % closed operators
 Unfortunately,
 many linear operators occuring in applications
-and especially the partial differential operators
+and particularly the partial differential operators
 in mathematical physics are often uncontinuous.
 But the concept of \textit{closed operator} stands for
 a certain compensation for the missing property of continuity.
@@ -917,7 +917,8 @@ if the linear subspace
 denoted the \textit{graph} of $\linA$,
 is closed {\wrt} the product topology $\topT_{\banX \xtimes \banY}$
 in $\banX \xtimes \banY$,
-which especially implies that the kernel of $\linA$ is a closed set in $\banX$.
+which in particular implies
+that the kernel of $\linA$ is a closed set in $\banX$.
 
 \subparagraph{}
 The closedness of an operator can be characterized as follows:
@@ -1047,10 +1048,8 @@ $\linA \: \domain{\linA} \xsubset \banX \xto \banY$ is closed,
 then $\linA$ is continuous.
 \end{theorem}
 
-%\input{PROOF_CLOSED_GRAPH_THEOREM}
-
 \paragraph{}
-This theorem especially implies
+This theorem in particular implies
 that if $\linA$ is everywhere defined (so $\domain{\linA} \eq \banX$),
 then closedness and continuity of $\linA$ are equivalent to each other.
 
@@ -1068,7 +1067,7 @@ or by theorem \ref{CLOSED_GRAPH_THEOREM}.
 \begin{theorem}\label{UNIFORM_BOUNDEDNESS_PRINCIPLE}
 Let $\banX$ be a Banach space and $\banY$ be a normed space.
 Then a family $\famF$ of pointwise bounded linear operators
-$\linA_{\alpha}:\banX \xto \banY$ is actually \textit{uniformly bounded},
+$\linA_{\alpha}:\banX \xto \banY$ is even \textit{uniformly bounded},
 that is,
 there is a constant $c > 0$
 such that $\norm{\linA}_{\alpha}\leq c$ for each $\linA_{\alpha}\xeof \famF$.
@@ -1174,7 +1173,7 @@ and by \textsc{Riesz}'s representation theorem
 such that $f_y(x) \eq \scalar{x}{y^*}$ for all $x \xeof \hilH$.
 
 \subparagraph{}
-We especially have
+We particularly have
 $(\linA - \lambda \1)^* \eq \linA^* - \overline{\lambda} \1$
 for $\lambda \xeof \C$,
 where $\1_H$ is the identity operator in $\hilH$.
@@ -1444,7 +1443,7 @@ and $\chi(\linB) \eq \chi(\linA)$.
 %-------------------------------
 Throughout this section let $\banX$ be a \textit{complex} Banach space 
 and $\1_X$ the identity operator in $\banX$.
-Notice that each real Banach space $\banX$ can be made
+Note that each real Banach space $\banX$ can be made
 into a complex Banach space $\banX_{\C}$,
 and the method for this is denoted the \textit{complexification} of $\banX$.
 It can be done as follows:
@@ -1905,7 +1904,7 @@ $R(\compA,\, \cdot\, ):\rho(\compA) \xto \BO{\banX}$.
 
 \section{Coercive Sesquilinear Forms}
 %------------------------------------
-Remember that a \textit{sesquilinear form} (\textit{bilinear form})
+Recall that a \textit{sesquilinear form} (\textit{bilinear form})
 in a complex Hilbert space $\vecV$ is a mapping
 $\sql \: \vecV \xtimes \vecV \xto \C$
 which is linear in the first and antilinear in the second argument.
@@ -1942,7 +1941,7 @@ if there is $\theta > 0$ such that
 \[
 \re \sql(x,x) \, \geq \, \theta \norm{x}^2 \quad \quad (x \xeof \vecV).
 \]
-This property especially implies
+This property particularly implies
 \[
 \norm{B x}\norm{x} \geq
 \abs{\scalar{B x}{x}} =
@@ -2309,7 +2308,7 @@ and we finally obtain the equation
 u(t) \= u(0) \+ \linA \, \int_{\,0}^t u(s) \,ds
 \quad \quad (t \xeof (0,\T]).
 \]
-Notice that each classical solution is a mild solution,
+Note that each classical solution is a mild solution,
 and conversely a mild solution $u$ is classical
 \iff
 $u$ is continuously differentiable in $(0,\T]$,
@@ -2383,7 +2382,7 @@ $\lim_{\,t \downarrow 0} \, \linS(t)\,x \eq x$ for all $x \xeof X$.
 It follows from (G-2),
 which is simply strong continuity from the right-hand side in $t \eq 0$,
 that $\linS(0)$ is the identity mapping in $\banX$.
-Notice also
+Note also
 that the conditions (G-1) and (G-2) together
 imply continuity from the right of the semigroup even in every $t > 0$.
 In case of $\banX \eq \R$,
@@ -2655,7 +2654,7 @@ if
 \]
 This definition of course implies the identity
 of the sets $\domain{\linA}$ and $\domain{\linA^*}$.
-Notice that a normal operator is closed (since $\linA^*$ is so).
+Note that a normal operator is closed (since $\linA^*$ is so).
 The normed space $(\domain{\linA^*},\norm{\,\cdot\,}_{\linA^*}$ is complete
 and the norm $\norm{\,\cdot\,}_{\linA}$ is equivalent
  to the norm $\norm{\,\cdot\,}_{\linA^*}$.
@@ -2774,8 +2773,8 @@ that is, this expression is real-valued.
 
 Conversely,
 if $\linA$ is densely defined in $\hilH$ and
-$\scalar{\linA x}{x} \in \R$ for all $x \in \domain{\linA}$ is true,
-then $\linA$ must be symmetric.
+$\scalar{\linA x}{x} \xeof \R$ for all $x \in \domain{\linA}$ holds,
+then $\linA$ is symmetric.
 This can be shown as follows: let $x,y \in \domain{\linA}$,
 then
 \[
@@ -2896,7 +2895,7 @@ of the form $\linA - \lambda$,
 where $\linA$ is closed, densely defined and symmetric.
 
 \subparagraph{} %- \linA-\lambda is semi-Fredholm 
-Remember that a number $\lambda \xeof \C$ with $\im \lambda \neq 0$
+Recall that a number $\lambda \xeof \C$ with $\im \lambda \neq 0$
 does not belong to the numerical range $\Theta(\linA)$ of $\linA$,
 hence $\lambda$ is contained in the field $\Delta(\linA)$
 of semi-Fredholm regularity.
@@ -3001,7 +3000,7 @@ To motivate the definition of this concept,
 let $\linA$ be a symmetric linear operator in Hilbert space $\hilH$.
 Then every other symmetric linear operator $\linS$ with $\linA \prec \linS$
 is called a \textit{symmetric extension} of $\linA$.
-Notice 
+Note 
 that $\linA \prec \linS$ implies $\linS^* \prec \linA^*$,
 which is even true if $\linA$ and $\linS$ are non-symmetric.
 Furthermore,
@@ -3166,7 +3165,7 @@ Furthermore,
 the uniqueness of such an extension is of interest.
 
 \subparagraph{}
-Remember again
+Recall again
 that for a densely defined and closed symmetric operator $\linA$
 the relation $\domain{\linA} \xsubset \domain{\linA^*}$ holds.
 But even more is valid,
@@ -3195,7 +3194,7 @@ that $\linA$ is already self-adjoint iff $n_+ \eq n_- \eq 0$ holds.
 To extend
 the symmetric linear operator $\linA$ to a self-adjoint one
 in the case of $n_+ \eq n_-$
-it suffices to provide a isometric and linear mapping
+it suffices to provide an isometric and linear mapping
 \begin{equation}\label{ISOMETRIC_EXTENSION}
 \linU \: \kernel{\linA^*+i} \to \kernel{\linA^*-i}.
 \end{equation}
@@ -3428,7 +3427,7 @@ so $\linA + \linB$ is well defined with domain of definition $\domain{\linA}$.
 It is the aim to decide
 under which conditions on the operator $\linB$
 the sum $\linA+\linB$ is self-adjoint.
-This question is especially of interest for applications in quantum mechanics.
+This question is in particular of interest for applications in quantum mechanics.
 
 \paragraph{} % A-boundedness
 Let $\hilH$ be a complex Hilbert space and the operator
@@ -3451,7 +3450,7 @@ whose closure coincides with $\linA$).
 
 \subparagraph{}
 The number $\theta$ is called the $\linA$\textit{-bound} of $\linB$.
-Notice that if $\linB$ is a bounded operator,
+Note that if $\linB$ is a bounded operator,
 then it is $\linA$-bounded with $a<1$ for any $\linA$.
 In addition,
 the validness of the estimate
@@ -3572,10 +3571,10 @@ and in this case we have for $\im \zeta \neq 0$ the resolvent estimate
 \subparagraph{}
 Indeed,
 $\sigma(\linA)$ being a subset of the real line means that
-$\mathbb{H}^+$ and $\mathbb{H}^-$ belong to the resolvent set of $\linA$,
-which is true if and only if the range condition is satisfied,
-that is, 
-$\linA \pm i$ are both surjective.
+$\mathbb{H}^+$ and $\mathbb{H}^-$ belong to the resolvent set of $\linA$
+and $\linA \pm i$ are both surjective,
+respectively,
+which is the assertion of the range condition.
 The resolvent estimate is a consequence of the inequality
 \[
 \norm{R(\linA,\zeta)} \leq \delta(\zeta,\sigma(\linA))^{-1},
@@ -3584,7 +3583,7 @@ where $\delta(\zeta,\sigma(\linA))$ denotes the positive distance between
 $\zeta \xeof \rho(\linA)$ and the spectrum of $\linA$.
 
 \paragraph{} % residual spectrum of self-adjoint operators
-Remember the subsets of the spectrum $\sigma(\linA)$
+Recall the subsets of the spectrum $\sigma(\linA)$
 of a linear operator $\linA$ defined in section 7.
 They have been introduced by the criterion
 how the perturbed operator $\linA - \lambda$ fails to be bijective.
@@ -3815,7 +3814,7 @@ in the sense of the strong operator topology in $\BO{\hilH}$.
 \subparagraph{}
 The projection-valued measure $\linP$ is also called
 a \textit{spectral measure} or a \textit{resolution of the identity}.
-Notice that
+Note that
 intervals of the form $(-\infty,\lambda]$ are Borel-measurable,
 so each projection $\linP((-\infty,\lambda])$ is well-defined.
 In fact,
@@ -3963,7 +3962,7 @@ acting in abstract Hilbert space,
 leads to the so-called \textit{spectral theorem}.
 
 \paragraph{} % multiplication operators
-Remember from integration theory
+Recall from integration theory
 that for a given measure space $(X,\salgB,\mu)$
 the linear space $L^2(X)$ of measurable and square-integrable functions
 $f \: X \xto \C$ forms a Hilbert space with inner product
@@ -4376,7 +4375,7 @@ how one can solve the homogeneous Cauchy problem \textit{of first order}
 where $\linA$ is self-adjoint and positive.
 
 \subparagraph{}
-Remember that a linear operator $\linA$ acting in a Hilbert space
+Recall that a linear operator $\linA$ acting in a Hilbert space
 is called \textit{positive},
 if $\linA$ is symmetric and $\scalar{\linA x}{x} \geq 0$
 for all $x \xeof \domain{\linA}$.
@@ -4395,7 +4394,7 @@ and causes the solution of the problem to be unique.
 To verify the existence of a solution for \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_1},
 let $(P_{\lambda})_{\lambda \xeof \R}$ be the spectral resolution
 of the self-adjoint operator $\linA$.
-Notice that $P_{\lambda} \eq \0$ for $\lambda < 0$,
+Note that $P_{\lambda} \eq \0$ for $\lambda < 0$,
 since $\linA$ is positive.
 Then the functional calculus for the continuous function $t \mapsto e^{-t}$
 defines the spectral operator
@@ -4437,7 +4436,7 @@ We also apply this method to the homogeneous Cauchy problem
 \end{cases}
 \end{equation}
 where again the operator $\linA$ is assumed to be self-adjoint and positive.
-Notice that under this condition
+Note that under this condition
 the square root operator $\sqrt{\linA}$ is well-defined.
 
 \subparagraph{}
@@ -4480,13 +4479,13 @@ u(t)
 \paragraph{}
 When defining the family of linear operators $\{\linL_t(u_0,u_1)\}$ this way,
 we obtain the following existence and uniqueness theorem
-for second order problems:
+for second-order problems:
 
 \begin{theorem}\label{EXISTENCE_THEOREM_FOR_ABSTRACT_WAVE_EQUATION}
-The mapping $t \mapsto \linL_t(u_0,u_1)$ is continuous in $[0,\infty)$
+The mapping $u \: t \mapsto \linL_t(u_0,u_1)$ is continuous in $[0,\infty)$
 and twice continuously differentiable in $(0,\infty)$.
 Furthermore,
-it solves problem \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_2} in a unique manner.
+$u$ is the unique solution of problem \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_2}.
 \end{theorem}
 
 %\input{PROOF_EXISTENCE_THEOREM_FOR_ABSTRACT_WAVE_EQUATION}
@@ -4728,9 +4727,8 @@ where $H_n$ are the \textit{Hermite polynomials}
 The mapping known as \textit{Fourier transformation}
 is an important tool in advanced analysis
 and has many applications,
-especially to the investigation of
-linear differential operators with constant coefficients
-considered in one of the Euclidean spaces $\Rd$.
+especially to the study of linear differential operators
+with constant coefficients considered in Euclidean space $\Rd$.
 
 \paragraph{}
 Rather Fourier transformation can be defined in various linear spaces,
@@ -4907,7 +4905,7 @@ the set
 \[\supp{\phi} \eqdef \overline{\{\,x \xeof \G \: \phi(x) \neq 0\,\} }\]
 is bounded in $\Rd$,
 so the distance between $\supp{\phi}$ and $\bndG$ is strictly positive.
-Notice that $\TF$ is a dense linear subspace in Hilbert space $\Lh$.
+Note that $\TF$ is a dense linear subspace in Hilbert space $\Lh$.
 
 \subparagraph{}
 A function $f \xeof \Lc$ is called \textit{weakly differentiable}
@@ -4967,7 +4965,7 @@ let the mapping $f \mapsto \abs{f} _k$ be defined by
 \big) ^{1/2}.
 \end{equation}
 It satisfies all the properties of a norm,
-thus the space $H^k(\G)$ is actually a normed space,
+thus the space $H^k(\G)$ is even a normed space,
 and the norm defined by \eqref{SOBOLEV_NORM}
 is usually called a \textit{Sobolev norm}.
 Regarding completeness,
@@ -4980,7 +4978,7 @@ But they also can be endowed with an inner product according to
 \partial^{\alpha} f \; \partial^{\alpha} g \, dx\,,
 \quad \quad f,g \xeof H^k(\G),
 \]
-so $H^k(\G)$ actually forms a Hilbert space.
+so $H^k(\G)$ constitutes a Hilbert space.
 
 \paragraph{}
 There is still another way to define Sobolev spaces.
@@ -5056,7 +5054,7 @@ that all Hilbert-Sobolev spaces $\HN{k}{\G}$ are compactly embedded
 into the space $\Lh$.
 Hence each bounded sequence in $\HN{k}{\G}$ owns a convergent subsequence
 {\wrt} the norm $\norm{\,\cdot\,}_2$ of $\Lh$.
-Notice that in theorem \ref{RELLICH_EMBEDDING_THEOREM}
+Note that in theorem \ref{RELLICH_EMBEDDING_THEOREM}
 there are no restrictions regarding the smoothness
 or other properties of the boundary $\bndG$.
 
@@ -5101,7 +5099,7 @@ the set $\cal{D}$ is at least a dense subspace of $\domain{\linA}$,
 the expression $\DO u$ has a meaning either in the classical
 or in the weak sense.
 \end{itemize}
-Both conditions are especially true for the choice $\cal{D} \eq \TF$,
+Both conditions in particular hold for the choice $\cal{D} \eq \TF$,
 so the space of test functions forms a \textit{core} of any
 realization of $\DO$.
 
@@ -5167,7 +5165,7 @@ we have $f \eq 0$.
 \qed
 
 \paragraph{}
-This theorem is especially true
+This theorem particularly holds
 if $\DO \eq \DO_c$ has constant coefficients.
 In this case it is possible to determine
 the domain of definition of the minimal operator $(\DO_c)_{min}$.
@@ -5236,7 +5234,7 @@ a simple computation yields
 ${\partial_j}^{\dag} \eq - \partial_j$ for $j=1,\ldots,d$.
 
 \subparagraph{}
-Notice that formula \eqref{GREEN_1} holds
+Note that formula \eqref{GREEN_1} holds
 since at least one of the functions $\phi,\psi$ belongs to the space $\TF$. 
 If we replace the test functions $\phi,\psi \xeof \TF$
 by more general functions $u,v \xeof C^m(\clG)$,
@@ -5285,7 +5283,7 @@ consisting of continuously differentiable complex-valued functions.
 \subparagraph{}
 The momentum operator is the simplest differential operator one can imagine,
 so it is natural to study this operator first.
-Notice that this operator is indeed elliptic,
+Note that this operator is indeed elliptic,
 but neither properly elliptic nor strongly elliptic.
 In advance,
 the momentum operator defined on domains with homogeneous boundary conditions
@@ -5506,7 +5504,7 @@ we firstly have to find a suitable dense subspace
 of the Hilbert space $L^2(\G)$,
 on which $\Delta$ can be defined and satisfies the symmetry property.
 This will be the space $C_c^{\infty}(\G)$ of test functions.
-Notice
+Note
 that the Laplacian is an unclosed operator on this domain.
 
 \subparagraph{}
@@ -5871,7 +5869,7 @@ The expression $\DO$ can be written in \textit{divergence form}
 \]
 where $a_{\alpha \beta} \eq \overline{a_{\beta \alpha}}$
 for all $\alpha$ and $\beta$.
-Notice that every linear differential operator with sufficiently smooth
+Note that every linear differential operator with sufficiently smooth
 coefficient functions can be written in divergence form.
 \end{itemize}
 

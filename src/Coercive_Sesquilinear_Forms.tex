@@ -100,7 +100,7 @@ so it becomes into a \textit{bilinear form} in this case.
 \subparagraph{} %- quadratic form
 The mapping $x \xeof \vecV \mapsto \sql[x] := \sql(x,x) \xeof \C$ is called
 the \textit{quadratic form} of $\sql$.
-Notice that all values $\sql(x,y)$ can be recovered
+Note that all values $\sql(x,y)$ can be recovered
 from the values $\sql[x]$ and $\sql[y]$
 by so-called \textit{polarization formulas}.
 
@@ -223,7 +223,7 @@ Proof of theorem \ref{RIESZ_REPRESENTATION_THEOREM}:
 To prove the uniqueness of $x_f$,
 let $x'_f$ be a further element satisfying \eqref{RIESZ_EQUATION}.
 Then $\scalar{x_f - x'_f}{y} \eq 0$ for all $y \xeof \vecV$
-and especially for $y \eq x_f - x'_f$,
+and in particular for $y \eq x_f - x'_f$,
 which implies $\lVert x_f - x'_f \rVert \eq 0$ and consequently $x'_f \eq x_f$.
 
 To show the existence of an element $x_f$,
@@ -303,7 +303,7 @@ if there is $\theta > 0$ such that
 \re \, \sql(x,x) \, \geq \theta \norm{x}^2
 \qfa x \xeof \vecV.
 \end{equation}
-The estimate \eqref{COERCIVITY_PROPERTY} especially implies the validness of
+The estimate \eqref{COERCIVITY_PROPERTY} particularly implies the validness of
 \[
 \norm{\linB_{\sql} x}\norm{x}    \, \geq \,
 \abs{\scalar{\linB_{\sql} x}{x}} \, \eq  \,
@@ -640,7 +640,7 @@ of a given sesquilinear form $\sql$ defined by
 \sql^* (u,v) \eqdef \overline{\sql(v,u)}
 \quad \quad (u,v \xeof \vecV).
 \]
-Notice that if $\sql$ is continuous,
+Note that if $\sql$ is continuous,
 then $\sql^*$ is so.
 Moreover,
 the form $\sql$ is called \textit{symmetric},
@@ -668,7 +668,7 @@ Given a Hilbert pair $(\vecV,\hilH)$,
 the theorem \ref{QUASI-COERCIVE_FORMS_AND_ASSOCIATED_OPERATORS_II}
 is useful to construct self-adjoint linear operators in $\hilH$
 by starting with symmetric forms in $\vecV$.
-This approach can especially be performed,
+This approach can in particular be applied,
 if the form is the inner product in $\vecV$.
 The operator $\linA$ associated with the inner product
 $\scalar{\,\cdot\,}{\,\cdot\,}_{\,\vecV}$,
@@ -755,7 +755,7 @@ that is,
 \end{equation}
 where $\omega \xeof \R$ is the vertex
 and $0 \leq \psi < \pi/2$ the semi-angle of the sector.
-Notice that sectors are symmetric {\wrt} the real line.
+Note that sectors are symmetric {\wrt} the real line.
 Especially for $\psi \eq 0$ let $\Sigma_{\,0,\omega} := (\omega,\infty)$,
 and for $\psi \eq \pi/2$ we have $\Sigma_{\,\pi/2,0} \eq \C_+$.
 We also say that $\linA$ is $(\psi,\omega)$-sectorial,
@@ -790,7 +790,7 @@ It turns out
 that the norms $\abs{\cdot} _{\alpha}$
 derived from these inner products $[\cdot,\cdot]_{\alpha}$
 are equivalent to each other.
-We especially take $\alpha \eq 1$,
+We particularly take $\alpha \eq 1$,
 pay attention to the inner product
 \[
 [x,y]_1 \= \re \sql(x,y) - \omega \scalar{x}{y} + \scalar{x}{y},
@@ -814,7 +814,7 @@ is \textit{complete}.\\
 We denote the form $\sql$ \textit{closed} in this case,
 and $\domain{\sql}$ becomes into a Hilbert space in its own right,
 hence we may define $\hilH_{\sql} := \domain{\sql}$ in this case. 
-Notice that the norm $\abs{\,\cdot\,} _1$ on $\hilH_{\sql}$
+Note that the norm $\abs{\,\cdot\,} _1$ on $\hilH_{\sql}$
 is stronger than the norm $\norm{\,\cdot\,}$ in $\hilH$
 restricted to $\hilH_{\sql}$,
 so the natural inclusion mapping $\iota \: \hilH_{\sql} \xto \hilH$ is continuous.
@@ -857,7 +857,7 @@ but which in the second case is not necessarily continuous.
 Regarding the second case,
 the form $\sql$ is said to be \textit{closable},
 if the mapping $\iota$ is continuous.
-This definition especially means that every closed form is closable.
+This definition means in particular that every closed form is closable.
 If $\sql$ is closable,
 then the final result in both cases will be
 that there exists a closed form,
@@ -1462,7 +1462,7 @@ the form $\DF_{\A}$ is at least quasi-coercive,
 which is precisely the assertion of \textsc{\GARDING}'s inequality.
 
 \paragraph{} %- Gardings inequality for the Laplacian
-Let us especially consider the Dirichlet form $B_{-\Delta}$
+Let us in particular consider the Dirichlet form $B_{-\Delta}$
 associated with the negative Laplacian $-\Delta$,
 which adopts the simple form
 \begin{equation}\label{LAPLACE_DIRICHLET_FORM}
@@ -1658,7 +1658,7 @@ where the constant $C$ only depends on $\G'$, $\G$
 and the coefficients of the operator $\A_2$.
 \end{itemize}
 
-Notice that
+Note that
 there are no assumptions on smoothness of the boundary $\bndG$ required.
 
 \paragraph{} %- higher inner regularity
@@ -1716,8 +1716,9 @@ of the homogeneous Dirichlet problem is infinitely differentiable
 Besides the Dirichlet value problem,
 the \textit{Neumann problem} is the second important boundary value problem
 for elliptic differential operators of second order
-and especially for the negative Laplacian,
-which in the following we shall sketch in the context of Hilbert-Sobolev spaces.
+and particularly for the negative Laplacian.
+In the following we shall outline the Neumann problem
+in the setting of Hilbert spaces.
 
 \subparagraph{} %- Neumann problem for the negative Laplacian
 Let $\G \subset \Rd$ be a bounded domain with $C^1$-boundary,
@@ -1731,7 +1732,7 @@ find a function $u \xeof C^2(\G) \cap C^1(\overline{\G})$ such that
 \end{cases}
 \end{equation}
 for given $f \xeof C(\G)$.
-Notice that with each solution $u$ of this problem
+Note that with each solution $u$ of this problem
 the function $u_c := u+c$ ($c \xeof \R$) is a solution,
 too.
 
@@ -1794,7 +1795,7 @@ the \textit{parabolic} initial-value problem
 This problem owns a uniquely defined weak solution
 in the space $H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 which satisfies the variational equation $\lambda$-nearly everywhere in $[0,\T)$.
-Notice that this assertion is especially true if $\A \eq -\Delta$.
+Note that this assertion in particular holds for $\A \eq -\Delta$.
 
 \subparagraph{} %- variational approach to the hyperbolic problem
 Again,

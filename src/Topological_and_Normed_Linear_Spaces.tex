@@ -59,7 +59,7 @@
 \vspace{10pt}
 
 \input{footnote}
-\myfootnote{MSC-2020 keywords: 46-XX\,Functional analysis, especially 46[A-E]xx}
+\myfootnote{MSC-2020 keywords: 46-XX\,Functional analysis, particularly 46[A-E]xx}
 
 \fancyhead[C] {\small{\textsc{\Title}}}
 \fancyhead[OL]{\small{\thepage}}
@@ -74,7 +74,7 @@ in which the analysis of so-called "linear operators" is usually done.
 These spaces include,
 besides some generic classes like
 {locally convex spaces} and {completely metrizable spaces},
-especially the class of {normed linear spaces} and related subclasses,
+particularly the class of {normed linear spaces} and related subclasses,
 where we want to emphasize
 {Banach} and {Hilbert spaces}.
 
@@ -84,14 +84,13 @@ Basically,
 the scalar field $\F$ of the linear spaces under consideration in this text
 will either be the field $\R$ of real numbers
 or the field $\C$ of complex numbers.
-Notice that these fields are furnished
-with the so-called {standard topology},
+Note that these fields are endowed with the so-called {standard topology},
 whose subbase is given by the totality of open intervals in the real line
 and by the totality of open disks in the complex plane,
 respectively.
 In general,
-if results on topological or normed linear spaces
-prove to be independent of the choice of the scalar field,
+if a result on topological linear spaces
+holds independently of the underlying field,
 we shall use the symbol $\F$ instead of $\R$ or $\C$. 
 
 \subparagraph{} %- topological linear spaces
@@ -136,7 +135,7 @@ that are of importance for our purposes:
 
 \begin{itemize}[leftmargin=12pt,itemsep=5pt]
 \item[1.]
-A topological linear space $\vecV$ is said to be \textit{metrizable},
+A topological linear space $\vecV$ is called \textit{metrizable},
 if there is a function
 $\d\:\vecV \xtimes \vecV \xto [0,\infty)$
 fulfilling the properties of a \textit{metric}\footnote{
@@ -206,7 +205,7 @@ for all $\alpha, \beta \xeof \F$ and $x,y \xeof \banX$.}
 (notation: $\banX {\hookrightarrow} \banY$).
 
 \subparagraph{} %- linear homeomorphisms
-If $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
+If $\iota$ is surjective and $\iota^{-1}$ is continuous,
 then both mappings are called \textit{linear homeomorphisms}
 between $\banX$ and $\banY$.
 By $\banX \cong \banY$ we indicate
@@ -239,7 +238,7 @@ $\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \xeof \vecV$
 \textit{(subadditivity)},
 \end{itemize}
 
-which especially implies $\abs{x} \leq 0$ for $x \xeof \vecV$
+which in particular implies $\abs{x} \leq 0$ for $x \xeof \vecV$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
@@ -266,8 +265,8 @@ In summary,
 there is a one-to-one correspondence
 between linear spaces endowed with locally convex topologies
 and those endowed with families of seminorms.
-Notice that a locally convex topology is Hausdorff
-iff
+Note that a locally convex topology is Hausdorff
+\iff
 the family of seminorms is \textit{separating},
 {\ie} for each element $x \neq 0$
 there is at least one seminorm $\abs{\,\cdot\,} _{\alpha}$
@@ -359,7 +358,7 @@ Each normed linear space $\banX$ can be equipped
 with a very natural topology $\topT$,
 called the \textit{norm topology} on $\banX$.
 It can be defined either by the assertion
-that $\topT \eqdef \topT_{\norm{\cdot}}$ is the smallest topology on $\banX$
+that $\topT \eqdef \topT_{\norm{\cdot}}$ is the coarsest topology on $\banX$
 such that the norm mapping remains continuous,
 or it is defined to be the metric topology $\topT_d$,
 when $\banX$ is considered as a metric space with metric function
@@ -481,7 +480,7 @@ such that $\norm{y_0-y} \eq \inf_{x \xeof \convC} \norm{y-x}$.
 
 \section{Banach and Hilbert Spaces}
 %------------------------------------------------------------------------------%
-A normed linear space $\banX$ is said to be \textit{sequentially complete}
+A normed linear space $\banX$ is called \textit{sequentially complete}
 (or briefly \textit{complete}),
 if for any Cauchy sequence $\{x_n\}_{n \in \N}$ in $\banX$
 there is $x \xeof \banX$
@@ -604,10 +603,10 @@ Hilbert spaces differ from general Banach spaces by some desirable properties:
 
 \begin{itemize}[leftmargin=22pt,itemsep=6pt]
 \item[1.] \textit{Orthogonality}.
-Two elements $x,y \xeof \hilH$ are said to be \textit{orthogonal},
+Two elements $x,y \xeof \hilH$ are called \textit{orthogonal}
 if $\scalar{x}{y} \eq 0$ (notation: $x {\bot} y$).
 Any subset $\orthO \xsubset \hilH$ is said to be \textit{orthogonal}
-or an \textit{orthogonal system},
+or an \textit{orthogonal system}
 if every pair of distinct elements in $\orthO$ is orthogonal.
 The \textit{orthogonal complement} $\setA^{\bot}$
 of a subset $\setA \xsubset \hilH$ contains exactly the elements $y \xeof \hilH$,
@@ -642,9 +641,9 @@ This fact is known as the \textit{decomposition theorem}.
 
 \subparagraph{}
 A closed linear subspace $\setA$ of a Banach space $\banX$
-is said to be \textit{topologically complementable},
-if there is a closed subspace $\setB \xsubset \banX$
-such that $\setA \cap \setB \eq \{\0\}$,
+is called \textit{topologically complementable},
+if there exists a closed subspace $\setB \xsubset \banX$
+such that $\setA  \cap \setB  \eq \{\0\}$,
           $[\setA \cup \setB] \eq \banX$ and $\banX \cong \setA \oplus \setB$,
 that is,
 the space $\banX$ is linear-homeomorphic
@@ -683,7 +682,7 @@ x \= \sum_{e_{\alpha} \in \, \orthO} \, \scalar{x}{e_{\alpha}} \, e_{\alpha}.
 \end{equation}
 The values $\scalar{x}{e_{\alpha}}$ are called
 the \textit{Fourier coefficients} of $x$ {\wrt} $\orthO$.
-Notice that the right hand side of \eqref{FOURIER_COEFFICIENTS}
+Note that the right hand side of \eqref{FOURIER_COEFFICIENTS}
 consists of \textit{at most countably many} non-zero summands,
 and the series is uneffected by rearrangements
 of the elements $e_{\alpha} \xeof \orthO$.
@@ -886,21 +885,21 @@ it can be represented as the difference of positive measures $\mu_+$
 In this case
 the positive measure $\abs{\mu} := \mu_+ + \mu_-$
 is called the \textit{variation}\ of $\mu$,
-and the mapping $\norm{\mu} := \abs{\mu} (X)$
-is said to be the \textit{total variation} of $\mu$.
+whereas the mapping $\norm{\mu} := \abs{\mu} (X)$ is called
+the \textit{total variation} of $\mu$.
 
 \subparagraph{}
 Let $\MS{X}$ be the linear space of finite signed measures.
 It can be shown 
-that the total variation constitutes a norm space $\MS{X}$,
-in which this space is complete and hence is Banach.
+that the total variation constitutes a norm,
+hence $\MS{X}$ is a Banach space.
 
 \item[3.] \textit{The space $\MC{X}$.}\\
 Similarly to a finite signed measure,
 a \textit{complex measure} on a measurable space $(X,\salgB)$
 is a $\sigma$-additive set function $\mu:\salgB \to \C$.
 The set $\MC{X}$ of complex measures on $(X,\salgB)$
-actually forms a $\C$-linear space.
+even forms a $\C$-linear space.
 It is possible to associate with each complex measure $\mu$
 an arbitrary positive measure $\abs{\mu} $,
 called the \textit{total variation} of $\mu$.
@@ -1156,7 +1155,7 @@ defines a countable family of seminorms
 and therefore a locally convex topology $\topT_{\mathscr{S}}$ on $\SRd$.
 Moreover,
 since the Schwartz space is complete {\wrt} $\topT_{\mathscr{S}}$,
-it actually forms a \textit{{\FRECHET} space}.
+it is even a \textit{{\FRECHET} space}.
 
 \subparagraph{}
 Comparing the Schwartz space $\SRd$ with the function spaces
@@ -1266,7 +1265,7 @@ briefly written
 \{\,f \in \Lp: \PA f \in \Lp, \; \abs{\alpha} \leq k \, \}.
 \]
 Sobolev spaces are of course linear spaces,
-and especially for $k \eq 0$
+and in particular for $k \eq 0$
 the spaces $W^{0,p}(\G)$ are nothing but the Lebesgue spaces $\Lp$.
 
 \subparagraph{} %- Sobolev norms
@@ -1327,7 +1326,7 @@ when identifying functions in the spaces $\cal{W}^{k,p}(\G)$ and $\SobW$.
 One of the most important properties of Sobolev spaces is given by the fact
 that under certain hypotheses
 they can continuously be embedded into other spaces
-and especially into the space $C^k(\clG)$.
+and in particular into the space $C^k(\clG)$.
 Let us define for fixed $1 \leq p < \infty$
 the \textit{Sobolev numbers} $\theta_{\,k,d,p}$ according to
 \[

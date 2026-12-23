@@ -109,12 +109,13 @@ denoted as \textit{distributive laws}:
 \end{cases}
 \]
 for $a,b,x,y \xeof R$.
-The pair $(R,\circ)$ especially forms a semigroup,
-and the operation $\circ$ is usually called the \textit{ring multiplication} in $R$.
+The pair $(R,\circ)$ particularly forms a semigroup,
+and the operation $\circ$ is usually called
+the \textit{ring multiplication} in $R$.
 
 \subparagraph{}
 A ring $R$ is called \textit{unitary},
-if there is a element $\1 \xeof R$
+if there exists an element $\1 \xeof R$
 such that $x \circ \1 \eq \1 \circ x \eq x$ for all $x \xeof R$.
 Moreover,
 a ring is called \textit{commutative},
@@ -252,15 +253,16 @@ $I$ is called a \textit{maximal ideal},
 if it is not contained in a larger ideal besides $R$ itself.
 
 \item[2.]
-$I$ is called a \textit{primary ideal} if the following is true:
-If $x,y \xeof R \setminus I$, then $x \circ y \xeof R \setminus I$,
+$I$ is called a \textit{primary ideal} if the following statement holds:
+if $x,y \xeof R \setminus I$, then $x \circ y \xeof R \setminus I$,
 that is,
 the set $R \setminus I$ is closed {\wrt} multiplication.
 
 \item[3.]
 The set $\operatorname{Spec}(R)$ of all primary ideals in $R$
 is called the \textit{spectrum} of $R$.
-The set of all maximal ideals in $R$ is called the \textit{maximal spectrum} of $R$.
+The set of all maximal ideals in $R$ is called
+the \textit{maximal spectrum} of $R$.
 
 \item[4.]
 $I$ is called a \textit{principal ideal},
@@ -597,7 +599,8 @@ independent set by adding further vectors $\0 \neq v \notin \basH$.
 The question arises,
 whether each linear space has a Hamel basis.
 Indeed,
-this is true if the \textit{axiom of choice} in set theory is provided:
+this holds
+if the \textit{axiom of choice} in set theory is provided:
 \textit{assume the axiom of choice to be valid,
 then each linear space $\vecV \neq \{\0\}$ has a Hamel basis.}
 Induced by set inclusion,
@@ -654,7 +657,7 @@ if and only if
 $(x,y) \xsubset \convC$ for each pair of vectors $x,y \xeof \convC$.
 
 \subparagraph{}
-Notice
+Note
 that for a linear space $\vecV$ the empty set and the space itself
 are always convex.
 For example,
@@ -743,7 +746,7 @@ f(\lambda x + \mu y) \= \lambda f(x) + \mu f(y),
 The set $\vecV^* := \LO{\vecV,\F}$ consisting of all linear functionals
 on $\vecV$ is clearly a linear space,
 called the \textit{algebraic dual space} of $\vecV$.
-Notice
+Note
 that if $\vecU_1,\vecU_2$ are subspaces of $\vecV$ with
 $\vecU_1 \xsubset \vecU_2$,
 then each linear functional $f \xeof \vecU_2^*$ induces
@@ -771,7 +774,7 @@ from $\vecV$ into its bidual space $\vecV^{**}$.
 \subparagraph{}
 The embedding $\iota \:\vecV \xto \vecV^{**}$ is always injective.
 If the linear space $\vecV$ is finite-dimensional,
-then $\iota$ is actually surjective,
+then $\iota$ is even surjective,
 and in this case
 the spaces $\vecV$ and $\vecV^{**}$ are canonically isomorphic to each other.
 However,
@@ -971,7 +974,7 @@ endowed with algebra operations componentwise defined as follows:
 \end{cases}
 \]
 for all $x,y \xeof \algA$ and $\lambda,\mu \xeof \F$.
-Notice
+Note
 that he original algebra $\algA$ is a two-sided ideal
 in the extended algebra $\algB$,
 and the factor algebra $\algB/\algA$ is isomorphic to the field $\F$

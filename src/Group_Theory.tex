@@ -86,17 +86,15 @@ respective the \textit{positive integers}
 enumerated by $\N := \{1,2,3,\ldots\}$.
 
 \subparagraph{}
-Another possibility is 
-to describe the content of a set $\setM$ by means of a property $E(x)$,
-which is true exactly for all $x \xeof \setM$,
-where the symbol $x$ stands for the elements of a second set $\setN$
-being larger then $\setM$.
-In this case,
-the set $\setM$ is described as follows:
+Another possibility is to present the content of a set $\setM$
+by means of a property $E(x)$,
+which exactly holds for the elements $x \xeof \setM$,
+but where these elements are also the members of a larger set $\setN$.
+In this case the set $\setM$ is described by the expression
 $\setM := \{x \xeof N \: E(x)\}$.
-An example is given again by the set of natural numbers,
-but now characterized by a property of the \textit{integers} $\Z$,
-which forms a superset of the set $\N$.
+An example of this approach is again the set of natural numbers,
+but now characterized by a property of the \textit{unsigned integers} $\Z$,
+which are a superset of $\N$.
 In this case we obtain $\N \eq \{i \xeof \Z \: i > 0\}$. 
 
 \section{Set Operations}
@@ -247,7 +245,7 @@ an \textit{equivalence relation} on $\setM$ if
 \end{itemize}
 
 \subparagraph{}
-If $R$ is a equivalence relation on $\setM$ and $(x,y) \xeof R$,
+If $R$ is an equivalence relation on $\setM$ and $(x,y) \xeof R$,
 then we briefly write $x \sim y$,
 and the equivalence relation itself is denoted by $(M,\sim)$.
 In this case the element $x$ is said to be
@@ -305,7 +303,7 @@ and for two elements $x,y \xeof \setM$ with $(x,y) \xeof R$
 we usually write $x \leq y$.
 
 \subparagraph{}
-Let $\leq$ be a order relation on a given set $\setM$.
+Let $\leq$ be an order relation on a given set $\setM$.
 We introduce some more concepts as follows:
 
 \begin{itemize}[leftmargin=15pt]
@@ -1156,7 +1154,7 @@ By group homomorphisms the unit element of a group is mapped
 to the unit element again.
 Moreover,
 each subgroup of $\grpG_1$ is mapped to a subgroup of $\grpG_2$,
-especially the image $\phi(\grpG_1)$ forms a subgroup of $\grpG_2$.
+and in particular the range $\phi(\grpG_1)$ forms a subgroup of $\grpG_2$.
 
 \subparagraph{}
 A group homomorphism $\phi$ is called a \textit{monomorphism},
@@ -1382,7 +1380,7 @@ then the mapping
 is also a group homomorphism.
 The set $\operatorname{Hom}(\grpA,\grpA')$ of homomorphisms
 from $\grpA$ to $\grpA'$ forms a commutativee semigroup,
-which in the case of $\grpA \eq \grpA'$ actually is a commutative monoid.
+which in the case of $\grpA \eq \grpA'$ is even a commutative monoid.
 
 \subparagraph{}
 If $(\grpA,+)$ is a commutative semigroup and $S \subset \grpA$ is a subset,
@@ -1908,7 +1906,7 @@ if it is permuting the elements of $\setM$.
 In the same way a subgroup of $\operatorname{per}(\setM)$ is operating
 on the $\setM$.
 The concept of group action on sets can be formulated
-in an abstract manner as follows:
+in an abstract way:
 let $(\grpG,\circ)$ be a group and $\setM$ be a set.
 Then the group $\grpG$ is called \textit{acting on $\setM$
 (by left)},
