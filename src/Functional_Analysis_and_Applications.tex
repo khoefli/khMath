@@ -833,7 +833,8 @@ a Banach space $\banX$ with norm $\norm{\,\cdot\,}$
 is precisely a {\FRECHET} space,
 whose separating family of seminorms contains only this norm.
 
-\paragraph{} %-- inner product spaces and Hilbert spaces
+\subsection{} %-- inner products
+%------------------------------------------------------------------------------%
 A complex (real) \textit{Hilbert space} differs
 from an arbitrary Banach space by the presence of an \textit{inner product},
 which is simply a positive-definite sesquilinear (bilinear) form
@@ -874,7 +875,7 @@ of $\scalar{\,\cdot\,}{\,\cdot\,}$,
 while (I-4) and (I-5) together imply \textit{positive definiteness}.
 
 \subparagraph{} %- norm, Cauchy-Schwarz inequality and parallelogram equation
-the inner product enables us to define a norm in $\hilH$ according to
+The inner product enables us to define a norm in $\hilH$ according to
 \begin{equation}\label{DERIVED_NORM}
 \norm{x} \eqdef \scalar{x}{x} ^{1/2} \quad \quad (x \xeof \hilH),
 \end{equation}
@@ -888,7 +889,7 @@ the \textit{Cauchy-Schwarz} \textit{inequality}
 which implies that the mapping
 $\scalar{\,\cdot\,}{\,\cdot\,}\:\hilH \xtimes \hilH \xto \F$ is continuous.
 An inner product space $\hilH$ is called a \textit{Hilbert space}
-or briefly \textit{Hilbertian},
+or briefly \textit{Hilbertian}
 if it is complete {\wrt} the norm defined by \eqref{DERIVED_NORM}.
 
 \subparagraph{} %- parallelogram equation and polarization formula
@@ -921,8 +922,8 @@ the polarization formula simplifies to
 \frac{1}{4} \, (\, \norm{x + y}^2 - \norm{x-y}^2 \,).
 \]
 
-\paragraph{} %- isometric isomorphisms between inner product spaces
-The notion of norm-isomorphisms as define for normed linear space is not
+\paragraph{} %- isometric isomorphisms between Hilbert spaces
+The notion of norm-isomorphisms as defined for normed linear space is not
 sufficient for inner product spaces.
 Hence we call a linear map $\Phi:\hilH_1 \xto \hilH_2$
 \textit{isometrically isomorphic} to each other
@@ -932,8 +933,7 @@ $\scalar{\Phi x}{\Phi y} \eq \scalar{x}{y}$ for all $x,y \xeof \hilH_1$.
 This implies $\norm{\Phi x} \eq \norm{x}$ for $x \xeof \hilH_1$,
 so $\Phi$ is also a norm-isomorphisms between these two spaces.
 
-\subsection{} %-- Hilbert spaces
-%------------------------------------------------------------------------------%
+\subsection{} %-- the inner geometry of Hilbert spaces
 In the following we want to point out that
 Hilbert spaces differ from general Banach spaces by some desirable properties:
 
@@ -947,8 +947,8 @@ if every pair of distinct elements in $\orthO$ is orthogonal.
 The \textit{orthogonal complement} $\setA^{\bot}$
 of a subset $\setA \xsubset \hilH$
 contains exactly those elements $y \xeof \hilH$,
-which are orthogonal to all $x \xeof \setA$,
-and forms a closed linear subspace of $\hilH$.
+which are orthogonal to all $x \xeof \setA$.
+The set $\setA^{\bot}$ constitutes a closed linear subspace of $\hilH$.
 
 \item[2.] \textit{Projection Theorem}.
 Let $\setA \xsubset \hilH$ be a \textit{closed} linear subspace.
@@ -959,8 +959,7 @@ such that
 \]
 The element $x_0$ is the unique element of $\setA$ closest to $x$,
 hence it is called the \textit{projection} of $x$ onto $\setA$.
-The map 
-$\pi_{\setA} \: x \xeof \hilH \mapsto x_0 \xeof \setA$
+The map $\pi_{\setA} \: x \xeof \hilH \mapsto x_0 \xeof \setA$
 is linear and also denoted the \textit{projection} of $\hilH$ onto $\setA$.
 
 \item[3.] \textit{Decomposition Theorem}.
@@ -972,14 +971,14 @@ Hence each $x \xeof \hilH$ can uniquely be represented by the formula
 $x \eq x_0 {+} x^{\bot}$,
 where $x_0 \xeof \setA$ and $x^{\bot} \xeof \setA^{\bot}$,
 so the whole space $\hilH$ is isometrically isomorphic
-to the direct sum $\setA \, \oplus \, \setA^{\bot}$
-of the closed linear subspaces $\setA$ and $\setA^{\bot}$.
+to the direct sum $\setA \oplus \setA^{\bot}$
+of the closed subspaces $\setA$ and $\setA^{\bot}$.
 This fact is known as the \textit{decomposition theorem}.
 
 \subparagraph{}
 A closed linear subspace $\setA$ of a Banach space $\banX$
-is said to be \textit{topologically complementable},
-if there is a closed subspace $\setB \xsubset \banX$
+is said to be \textit{topologically complementable}
+if there exists a closed subspace $\setB \xsubset \banX$
 such that $\setA \cap \setB \eq \{\0\}$,
           $[\setA \cup \setB] \eq \banX$ and $\banX \cong \setA \oplus \setB$,
 that is,
@@ -990,48 +989,46 @@ the decomposition theorem states that in the Hilbert space context
 every closed subspace $\setA$ is topologically complemented
 by the space $\setA^{\bot}$.
 However,
-this assertion is not true for general Banach spaces.
+this assertion does not hold for general Banach spaces.
 
 \item[4.] \textit{Existence of Orthonormal Bases}.
 An orthogonal system $\orthO \xsubset \hilH$ is called
-an \textit{orthonormal system},
-if $\scalar{x}{x} \eq 1$ for all $x \xeof \orthO$.
-If $\orthO$ contains only \textit{finitely} many elements,
-then the span $[\orthO]$ forms a \textit{closed} subspace in $\hilH$,
-and the projection $\pi_{[\orthO]}$ of any element $x$ onto $[\orthO]$
-can be expressed by the formula
+an \textit{orthonormal system}
+if $\norm{x} \eq 1$ for all $x \xeof \orthO$.
+Assume that $\orthO$ contains only \textit{finitely} many elements,
+then the span $[\orthO]$ is a \textit{closed} subspace in $\hilH$,
+and the projection $\pi_{[\orthO]}$ of an element $x \xeof \hilH$
+onto $[\orthO]$ can be expressed by the formula
 \[
 \pi_{[\orthO]} \, x \= \sum_{i=1}^n \, \scalar{x}{e_i} \, e_i.
 \]
+The value $\scalar{x}{e_{\alpha}}$ is called
+the \textit{Fourier coefficient} of $x$ {\wrt} $e_{\alpha} \xeof \orthO$.
 But if $\orthO$ consists of infinitely many elements,
-then the inequality $\scalar{x}{e_{\alpha}} \neq 0$ can hold
-for at most countably many elements $e_{\alpha} \xeof \orthO$,
-which in conclusion allows us to sum the terms $\scalar{x}{e_{\alpha}}$
-over all elements of $\orthO$.
+then $\scalar{x}{e_{\alpha}} \neq 0$ can hold
+only for at most countably many elements $e_{\alpha}$,
+which in conclusion allows us to sum
+over all basis vectors $e_{\alpha} \xeof \orthO$.
 
 \subparagraph{} %- orthonormal bases
-An orthonormal system $\orthO$ is called an \textit{orthonormal basis},
+An orthonormal system $\orthO$ is called an \textit{orthonormal basis}
 if its span $[ \orthO ]$ is dense in $\hilH$.
 In this case it is possible to represent each element $x \xeof \hilH$
 by the formal sum
-\begin{equation}\label{FOURIER_COEFFICIENTS}
+\[
 x \= \sum_{e_{\alpha} \in \, \orthO} \, \scalar{x}{e_{\alpha}} \, e_{\alpha}.
-\end{equation}
-The values $\scalar{x}{e_{\alpha}}$ are called
-the \textit{Fourier coefficients} of $x$ {\wrt} $\orthO$.
-Note that the right hand side of \eqref{FOURIER_COEFFICIENTS}
-consists of \textit{at most countably many} non-zero summands,
-and the series is uneffected by rearrangements
-of the elements $e_{\alpha} \xeof \orthO$.
+\]
+The series on the right side of this representation
+is uneffected by rearrangements of the elements $e_{\alpha}$
+in the set $\orthO$.
 
-\subparagraph{}
-There is of course the need to determine,
-whether a given orthonormal system $\orthO$ forms an orthonormal basis.
-In fact,
-it can be shown that
-the following statements are equivalent:
+\paragraph{} %- characterization of orthonormal bases
+There is the need to determine,
+whether an orthonormal system $\orthO$ is even an orthonormal basis.
+Indeed,
+it can be shown that the following statements are equivalent:
 
-\begin{itemize}[leftmargin=9mm,itemsep=2pt]
+\begin{itemize}[leftmargin=7mm,itemsep=2pt]
 \item[(a)]
 $\orthO$ is an orthonormal basis in $\hilH$.
 
@@ -1043,10 +1040,10 @@ $\scalar{x}{e} \eq 0$ for all $e \xeof \orthO$ implies $x \eq \0$.
 \item[(c)]
 $\sum_{\, e_{\alpha} \xeof \orthO} \,
 \abs{ \scalar{x}{e_{\alpha}} } ^2 \eq \norm{x}^2$ for $x \xeof \hilH$
-(\textit{Parseval} \textit{equation}).
+(\textit{Parseval's equation}).
 \end{itemize}
 
-\paragraph{} %- existence of orthonormal bases
+\paragraph{} %- existence of an orthonormal basis
 It is also natural to ask for the existence of orthonormal bases.
 First of all,
 the collection of all orthonormal systems in a Hilbert space $\hilH$
@@ -1072,7 +1069,7 @@ which is precisely the cardinality of any orthonormal basis in $\hilH$.
 
 \subparagraph{} %- separable Hilbert spaces
 A Hilbert space $\hilH$ is called \textit{separable}
-if there is a finite or at most countable dense subset in $\hilH$.
+if there exists a finite or at most countable dense subset in $\hilH$.
 It turns out that $\hilH$ is separable
 \iff
 $\abs{ \hilH} \leq \abs{\N} $.
@@ -1890,7 +1887,7 @@ where the function $\overline{f}$ belongs to the closed convex hull
 of the set $\{\,f(t): t \xeof [a,b]\,\}$.
 
 \subparagraph{}
-As in the scalar-valued case,
+Like in the scalar-valued case,
 in order to commute integration and taking the limit of a sequence
 $\{f_n\}_{n \in \N}$ of continuous vector-valued functions
 $f_n \: [a,b] \xto \banX$,
@@ -2085,7 +2082,7 @@ as follows:
 $x$ is holomorphic \iff
 the functions $f \circ x \: \openO \xto \C$ are holomorphic
 considered as complex-valued functions for each $f \xeof \banX^*$.
-As in complex analysis,
+Like in complex analysis,
 a holomorphic function $x\:\openO \xto \banX$ can be locally represented
 by a power series with coefficients in $\banX$.
 Also notice that
@@ -2250,44 +2247,45 @@ This ultimately leads to the concepts of \textit{continuous}, \textit{compact},
 
 \section{Continuous Linear Operators}
 %------------------------------------------------------------------------------%
-Recall that a linear operator
-$\linA \: \domain{\linA} \xsubset \banX \xto \banY$
-is \textit{continuous},
-if the pre-image $\linA^{-1}(\openO)$ of each open set $\openO \xsubset \banY$
-is open in the domain space $\banX$.
-In the context of normed linear spaces,
+Like for general topological spaces,
+a linear operator
+$\linA \: \domain{\linA} \xsubset \banX \xto \banY$ is \textit{continuous}
+if the preimage $\linA^{-1}(\openO)$ of each open set $\openO \xsubset \banY$
+is open in $\banX$.
+In the setting of normed spaces,
 however,
-we can replace continuity by \textit{sequential continuity}.
-This means that $\linA$ is continuous in $x \xeof \banX$
-if
+we may replace continuity by \textit{sequential continuity},
+which means
 $\lim_{n \to \infty} \linA x_n  \eq \linA x$
-for each convergent series $(x_n)$ with limit element $x \xeof \banX$
+for every sequence $(x_n)$ converging to $x \xeof \domain{\linA}$.
 
 \subparagraph{} %- bounded linear operators and operator norm
 Moreover,
 a linear operator $\linA$ between normed linear spaces $\banX$
-and\,$\banY$ is said to be \textit{norm-bounded} or simply \textit{bounded},
+and\,$\banY$ is called \textit{norm-bounded} or simply \textit{bounded},
 if there exists $c \geq 0$
 such that $\norm{\linA x} \leq c \cdot \norm{x}$
-for each $x \xeof \domain{\linA}$.
+for all $x \xeof \domain{\linA}$.
 It is readily verified that $\linA$ is continuous iff $\linA$ is bounded,
 hence these concepts are equivalent.
-In this case the \textit{operator norm} of $\linA$ is well-defined according to
+In this case the \textit{operator norm} of $\linA$ is well-defined
+according to
 \begin{equation}\label{OPERATOR_NORM}
 \norm{\linA} \eqdef \sup_{x \in \domain{\linA}, \norm{x}=1} \norm{\linA x}.
 \end{equation}
 
 \paragraph{} %- the B.L.T. theorem
-If a linear operator $\linA$ is continuous and 
-$\domain{\linA}$ is a dense subset of the domain space $\banX$,
-then $\linA$ can uniquely be extended to a linear mapping
-defined on the closure $\overline{\domain{\linA}} \eq \banX$,
-which is continuous as well.
-This is the assertion of the \textit{B.L.T.\,theorem}
-(short for the \textit{bounded linear transformation theorem},
-see \cite{III_RS1}, page 6).
-Due to the fact that
-any continuous linear operator $\linA$ is even \textit{uniformly} continuous,
+If a linear operator $\linA$ is continuous, 
+$\domain{\linA}$ is a dense subset of the domain space $\banX$
+and the range space $\banY$ is complete,
+then $\linA$ can uniquely be extended to a continuous linear operator
+defined on the closure $\overline{\domain{\linA}} \eq \banX$.
+This is the claim of the so-called
+\textit{bounded linear trans\-formation theorem} or
+briefly \textit{B.L.T.\,theorem}
+(see \cite{RS1}, page 6).
+It relies on the fact that
+a continuous linear operator $\linA$ is even \textit{uniformly} continuous,
 that is,
 for each $\epsilon > 0$ there exists $\delta > 0$,
 such that
@@ -2295,47 +2293,22 @@ such that
 \norm{x-y}_{\banX} < \delta
 \; \mbox{implies} \;
 \norm{\linA x - \linA y}_{\banY} < \epsilon
+\for x,y \xeof \domain{\linA},
 \]
-for $x,y \xeof \domain{\linA}$,
-the value $\delta$ can be chosen independently of $x,y$.
+hence $\delta$ can be chosen independently of the elements $x,y$.
 Thus we may basically assume
-that if $\linA$ is continuous,
-then $\domain{\linA} \eq \banX$ by applying this canonical extension,
-and the operator $\linA$ finally appears as a mapping
-$\linA \: \banX \xto \banY$.
-
-\subparagraph{} %- the linear space B(X,Y)
-Let $\BO{\banX,\banY}$ be the set
-of \textit{bounded} linear operators $\linA \: \banX \xto \banY$.
-Endowed with addition $\linA{+}\linB$
-and scalar multiplication $\lambda \linA$,
-the set $\BO{\banX,\banY}$ forms a linear space,
-and furnished with the norm given by \eqref{OPERATOR_NORM}
-it is even a normed linear space.
-This space is complete,
-if $\banY$ is so,
-and in this case $\BO{\banX,\banY}$ forms a Banach space.
-
-\subparagraph{} %- the operator algebra B(X)
-If $\banY \eq \banX$,
-the set $\BO{\banX} := \BO{\banX,\banX}$ constitutes a \textit{normed algebra}
-with composition $(\linA_1,\linA_2) \mapsto \linA_2 \circ \linA_1$
-as its multiplicative operation
-and has the property
-\[
-\norm{\linA_1 \circ \linA_2} \, \leq \, \norm{\linA_1} \cdot \norm{\linA_2}.
-\]
-It is called the \textit{operator algebra} associated with $\banX$
-and forms even a Banach algebra if $\banX$ is complete.
+that if $\linA$ is continuous and densely defined,
+then $\domain{\linA} \eq \banX$ by this canonical extension,
+and our operator finally appears as a mapping $\linA \: \banX \xto \banY$.
 
 \paragraph{} %- main theorem on continuous linear operators
-Let us collect the obtained results 
-to the following main theorem on continuous linear operators,
-where $\banX$ and\,$\banY$ are assumed to be normed linear spaces:
+We collect these results 
+in the following main theorem on continuous linear operators:
 
 \begin{theorem}\label{CONTINUITY_THEOREM}
-For $\linA \: \banX \xto \banY$ being a linear operator,
-the following assertions are equivalent to each other:
+Let $\banX$ and\,$\banY$ be normed linear spaces.
+If $\linA \: \banX \xto \banY$ is a linear operator,
+then the following assertions are equivalent:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $\linA$ is continuous;
@@ -2346,48 +2319,77 @@ the following assertions are equivalent to each other:
 \end{itemize}
 \end{theorem}
 
+\paragraph{} %- the linear space B(X,Y)
+Let $\BO{\banX{,}\banY}$ be the set
+of \textit{bounded} linear operators $\linA \: \banX \xto \banY$.
+Endowed with addition $\linA{+}\linB$
+and scalar multiplication $\lambda \linA$,
+the set $\BO{\banX{,}\banY}$ forms a linear space,
+and equipped with the norm given by \eqref{OPERATOR_NORM}
+it is a normed linear space
+and complete \iff $\banY$ is complete.
+
+\subparagraph{} %- the operator algebra B(X)
+If case of $\banY \eq \banX$,
+the space $\BO{\banX} := \BO{\banX,\banX}$
+is a \textit{normed algebra}
+with composition $(\linA_1,\linA_2) \mapsto \linA_2 {\circ} \linA_1$
+as the multiplicative operation,
+which satisfies
+$\norm{\linA_1 {\circ} \linA_2} \leq \norm{\linA_1} {\cdot} \norm{\linA_2}$.
+The algebra $\BO{\banX}$ is said to be the \textit{operator algebra}
+associated with $\banX$ and is a Banach algebra
+\iff
+$\banX$ is complete.
+
 \section{Compact Linear Operators}
 %------------------------------------------------------------------------------%
-A linear operator $\compA \: \banX \xto \banY$ between Banach spaces
-$\banX,\,\banY$ is called \textit{compact},
-if the image of every bounded set under $\compA$ is relatively compact,
-or equivalently,
-if $\{x_n\}_{n \in \N}$ is a bounded sequence in $\banX$,
-then the sequence $\{\compA \, x_n\}_{n \in \N}$ in $\banY$
-owns a convergent subsequence.
+A linear operator $\compA \: \banX \xto \banY$ between normed linear spaces
+$\banX,\,\banY$ is called \textit{compact}
+if the image of every bounded set under $\compA$ is relatively compact.
+Equivalently,
+the operator $\compA$ is compact
+if $\{\compA \, x_n\}_{n \in \N}$ in $\banY$ has a convergent subsequence
+for every bounded sequence $\{x_n\}_{n \in \N}$ in $\banX$.
 
 \subparagraph{}
 For example,
-a linear operator $\compA$ is compact,
+a linear operator $\compA$ is compact
 if at least one of the spaces $\banX$ and $\banY$ is finite-dimensional.
-In case of $\banY \eq \banX$,
-the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
+Moreover,
+if $\banY \eq \banX$,
+then the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
 iff $\banX$ is finite-dimensional.
 
 \paragraph{} %- properties of compact operators
-Compact operators have some useful properties:
+The following collection of statements can be regarded
+as the {main theorem on compact operators}:
 
+\begin{theorem}
+\,
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
-every compact linear operator is continuous;
+Every compact operator $\compA$ is continuous.
 
 \item[(b)]
-the composition $\linA_1 \circ \linA_2$ of bounded linear operators
+The composition $\linA_1 \circ \linA_2$ of bounded linear operators
 is compact,
-if one of them is so;
+if one of them is compact.
 
 \item[(c)]
-the first and second property together imply that
-the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
+The statements (a) and (b)  together imply that
+if $\banX$ is a Banach space,
+then the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
 is a \textit{closed} ideal in the operator algebra $\BO{\banX} $,
-hence it is complete and forms a Banach algebra;
+hence it is complete and forms a Banach algebra.
 
 \item[(d)]
-finite linear combinations of compact linear operators are compact, too;
+Finite linear combinations of compact linear operators are also compact;
 
 \item[(e)]
-the limit of a norm convergent sequence of compact operators is compact.
+The limit of a norm convergent sequence of compact linear operators is compact.
 \end{itemize}
+\end{theorem}
 
 \paragraph{} %- finite-rank operators
 A linear operator $\linFR \: \banX \xto \banY$ is said
@@ -2397,21 +2399,19 @@ It is obvious that $\linFR$ is compact.
 
 \subparagraph{}
 Suppose that $(\linFR_n)$ is a sequence of finite-rank operators
-converging to the operator $\linA$ {\wrt} the norm of $\BO{\banX,\banY}$.
-Then $\linA$ is compact
-and the set $\CO{\banX,\banY}$ of compact linear operators
-is a subset of the closure of the set $\FR{\banX,\banY}$
-of finite-rank operators,
-{\ie}
-$\CO{\banX,\banY} \xsubset \overline{\FR{\banX,\banY}}$.
+that converges to the operator $\linA$ {\wrt} the norm of $\BO{\banX{,}\banY}$.
+Then $\linA$ is compact,
+that is,
+the closure of the set $\FR{\banX{,}\banY}$ of finite-rank operators
+forms a subset of the set $\CO{\banX{,}\banY}$ of compact operators.
 
 \subparagraph{}
 Conversely,
-in the context of Hilbert spaces 
-each compact linear operator $\compA$ appears in this way,
+in the setting of Hilbert spaces 
+each compact linear operator $\compA$ can be obtained in this way,
 that is,
 $\compA$ is the norm-limit of a sequence of finite-rank operators
-(but this is not necessarily true in the general context of Banach spaces).
+(but this is not necessarily true in the setting of arbitrary Banach spaces).
 
 \paragraph{} %- Hilbert Schmidt operators
 Let $\basB \eq \{e_1,e_2,\ldots\}$ be any orthonormal basis
@@ -2430,7 +2430,7 @@ and the number
 \]
 is denoted the \textit{Hilbert-Schmidt} \textit{norm} of $\linA$,
 since the mapping $\linA \mapsto \norm{\linA}_{HS} $
-owns the properties of a norm.
+has the properties of a norm.
 
 \subparagraph{}
 The set $\HS{\hilH}$ of {Hilbert-Schmidt} operators in $\hilH$,
@@ -2438,7 +2438,8 @@ endowed with the operations $\linA_1 + \linA_2$ and $\lambda \linA$,
 and the norm $\norm{\,\cdot\,}_{HS}$ forms a Banach space.
 Since {Hilbert-Schmidt} operators are compact,
 $\HS{\hilH}$ constitutes a two-sided ideal
-in the spaces  $\CO{\hilH}$ and $\BO{\hilH}$.
+in the spaces $\CO{\hilH}$ and $\BO{\hilH}$,
+respectively.
 
 \section{Closed Linear Operators}
 %------------------------------------------------------------------------------%
@@ -2654,51 +2655,47 @@ $x \xeof D$ and $\overline{\linA} x \eq y$.
 
 \section{The Closed Graph Theorem}
 %------------------------------------------------------------------------------%
-Let us emphasize that in general 
-the concepts of closedness and continuity of a linear operator $\linA$
-are not comparable.
+After having introduced these main classes of linear operators,
+we want to establish some relationships between them.
+
+\subparagraph{}
+Let us first emphasize that 
+closedness and continuity are, in general,
+independent properties and cannot be compared.
 However,
-if $\banX$ and $\banY$ are Banach or Hilbert spaces
-and $\domain{\linA}$ is a \textit{closed} set in $\banX$,
-then closedness of $\linA$ is an easy consequence of continuity of $\linA$.
+if $\banX$ and $\banY$ are Banach spaces
+and $\domain{\linA}$ is \textit{closed} in the domain space $\banX$,
+then closedness of $\linA$ is a consequence of continuity of $\linA$.
 This is in particular true in the following situation:
 if $\linA$ is densely defined and continuous,
 then $\linA$ can be extended to a continuous linear operator
 $\linA_{ext} \: \banX \xto \banY$,
-and since $\banX$ itself is closed,
-the extension $\linA_{ext}$ is a closed operator.
+and since $\banX$ is closed,
+$\linA_{ext}$ is a closed operator.
 Hence continuous linear operators of the form $\linA \: \banX \xto \banY$
-fit in a natural way
-into the class of densely defined and closed linear operators.
+naturally fit in the class of densely defined and closed linear operators.
 
-\subparagraph{} %-- the closed graph theorem
-Conversely,
-the \textit{closed graph theorem} states that if $\domain{\linA}$ is closed,
-then closedness implies continuity,
-so both concepts are equivalent to each other
-under this restrictive condition.
+\paragraph{} %- the closed graph theorem
+The \textit{closed graph theorem} states that
+closedness implies continuity under a very restrictive condition:
 
-\paragraph{} %- bounded inverse theorem
-The following application of the closed graph theorem is of outstanding meaning:
-if a linear operator $\linA$ is closed and bijective,
-then its inverse $\linA^{-1}$ is also linear and closed,
-and since the domain of definition $\domain{\linA^{-1}}$
-is the whole space $\banY$,
-the closed graph theorem implies that $\linA^{-1} \: \banY \xto \banX$
-is continuous and bounded,
-respectively.
-This fact is known as the \textit{bounded inverse theorem}
-for closed linear operators.
-But notice that the quotation is also valid for continuous linear operators
-$\linA \: \banX \xto \banY$,
-which is an immediate consequence
-of \textsc{Banach}'s \textit{open mapping theorem}.
+\begin{theorem}
+If $\linA$ is a closed linear operator acting between Banach spaces
+and the domain of definition $\domain{\linA}$
+is \textit{closed} in the domain space $\banX$,
+then $\linA$ is continuous.
+\end{theorem}
 
-\paragraph{} %- summary on compact, continuous and closed linear operators
+This theorem implies,
+for example,
+that for linear operators $\linA \: \banX \xto \banY$
+both concepts are equivalent to each other.
+
+\subparagraph{} %- summary on continuous and closed linear operators
 In conclusion,
 if the domain of definition $\domain{\linA}$ of a linear operator $\linA$
 is a \textit{closed} subspace of the domain space $\banX$,
-then the following chain of implications is valid:
+then the following implications hold:
 \[
 \linA \mbox{ compact }    \Longrightarrow
 \linA \mbox{ bounded }    \Longleftrightarrow
@@ -2706,6 +2703,30 @@ then the following chain of implications is valid:
 \linA \mbox{ closed}. %  \Longrightarrow
 %\linA \mbox{ closable}.
 \]
+
+\paragraph{} %-- the bounded inverse theorem
+The following corollary of the closed graph theorem,
+known as the \textit{bounded inverse theorem},
+is important for applications:
+
+\begin{theorem}
+If $\banX,\,\banY$ are Banach spaces
+and a linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banY$
+is closed and bijective,
+then the inverse operator
+$\linA^{-1} \: \banY \xto \domain{\linA} \xsubset \banX$
+is even continuous rsp. bounded.
+\end{theorem}
+
+\subparagraph{}
+In fact,
+since the domain of definition $\domain{\linA^{-1}}$ is the whole space $\banY$,
+the closed graph theorem implies
+that $\linA^{-1} \: \banY \xto \banX$ is bounded.
+The bounded inverse theorem is also valid for continuous linear operators
+with $\domain{\linA} \eq \banX$,
+but this variant of the theorem is also a consequence
+of \textsc{Banach}'s \textit{open mapping theorem}.
 
 \section{Linear Evolution Equations}
 %------------------------------------------------------------------------------%
@@ -3891,7 +3912,7 @@ The domain of definition of the operator $(\linA - \lambda \1_H)^*$ is given by
 \item[(d)]
 $(\lambda \linA)^* \eq \overline{\lambda} \linA^*$
 for $\lambda \xeof \C \setminus \{0\}$ 
-(but this is not true when $\lambda \eq 0$).
+(but this does not hold for $\lambda \eq 0$).
 
 \item[(e)]
 If $\linA$ is closable with closure $\overline{\linA}$,
@@ -5460,7 +5481,7 @@ if
 \item[(A-3)]
 \;$x \circ y \eq y \circ x$ \; for all $x,y \xeof \banB$.
 \end{itemize}
-As for normed linear spaces,
+Like for normed linear spaces,
 completeness of normed algebras is of interest,
 thus a normed algebra is denoted a \textit{Banach algebra},
 if it is complete as a normed linear space.
@@ -7432,9 +7453,9 @@ then $\linA-\lambda$ is injective
 and consequently $\range{\linA-\lambda} \eq \hilH$.
 
 \paragraph{} %- pure point spectrum and pure continuous spectrum
-When dealing with a self-adjoint linear operator $\linA$,
-it is advantageous to breakup the set $\sigma(\linA)$
-into other subsets as for arbitrary linear operators.
+Like for arbitrary linear operators,
+it is advantageous to breakup the spectrum of a self-adjoint operator
+$\sigma(\linA)$ into several parts.
 
 \subparagraph{}
 First,
@@ -8531,8 +8552,8 @@ then $\linA {-} \zeta$ is surjective even for every $\zeta \xeof (-\infty,0)$,
 so $\zeta_0$ may be replaced by any other number $\zeta < 0$.
 
 \subparagraph{} %- dense definiteness and closedness of m-accretive operators
-As the following theorem shows,
-m-accretive operators fit into the class of densely defined and
+The following theorem shows
+that m-accretive operators fit in the class of densely defined and
 closed linear operators:
 
 \begin{theorem}\label{M_ACCRETIVITY_IMPLIES_CLOSENESS}
@@ -9450,7 +9471,7 @@ is represented by the inner product of $x$ and $v$ in $\hilH$,
 \section{Operators Associated with H-Elliptic Forms}                           %
 %------------------------------------------------------------------------------%
 The presented theory of coercive sesquilinear forms in a Hilbert space $\vecV$
-is often not sufficent for applications.
+is often insufficent for applications.
 Hence it is quite natural to examine sesquilinear forms
 also {\wrt} pairs $(\vecV,\hilH)$ of Hilbert spaces.
 In applications it is often the case
@@ -12617,7 +12638,7 @@ is given by
 \end{equation}
 
 \paragraph{} %-- wave equation
-As for the heat equation,
+Like for the heat equation,
 we define for \eqref{CLASSICAL_WAVE_EQUATION}
 the concept of distributional solution,
 where again both initial value conditions are transformed

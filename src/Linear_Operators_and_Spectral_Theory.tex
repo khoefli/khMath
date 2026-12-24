@@ -343,7 +343,7 @@ the polarization formula simplifies to
 \]
 
 \paragraph{} %- isometric isomorphisms between Hilbert spaces
-The notion of norm-isomorphisms as define for normed linear space is not
+The notion of norm-isomorphisms as defined for normed linear space is not
 sufficient for inner product spaces.
 Hence we call a linear map $\Phi:\hilH_1 \xto \hilH_2$
 \textit{isometrically isomorphic} to each other
@@ -628,28 +628,30 @@ This ultimately leads to the concepts of \textit{continuous}, \textit{compact},
 \begin{itemize}[leftmargin=12pt,itemsep=3pt]
 \item[1.] %-- continuous and bounded operators
 %------------------------------------------------------------------------------%
-Recall that a linear operator
-$\linA \: \domain{\linA} \xsubset \banX \xto \banY$ is \textit{continuous}
+Like for general topological spaces,
+a linear operator
+$\linA \: \domain{\linA} \xsubset \banX \xto \banY$
+is called \textit{continuous}
 if the preimage $\linA^{-1}(\openO)$ of each open set $\openO \xsubset \banY$
 is open in $\banX$.
-However,
-in the setting of normed linear spaces
-we may replace continuity by \textit{sequential continuity}.
-This means that $\linA$ is continuous in $x \xeof \domain{\linA}$,
-if
+In the setting of normed spaces,
+however,
+we may replace continuity by \textit{sequential continuity},
+which means
 $\lim_{n \to \infty} \linA x_n  \eq \linA x$
-for every convergent sequence $(x_n)$ with limit element $x$.
+for every sequence $(x_n)$ converging to $x \xeof \domain{\linA}$.
 
 \subparagraph{} %- bounded linear operators and operator norm
 Moreover,
 a linear operator $\linA$ between normed linear spaces $\banX$
-and\,$\banY$ is said to be \textit{norm-bounded} or simply \textit{bounded}
+and\,$\banY$ is called \textit{norm-bounded} or simply \textit{bounded},
 if there exists $c \geq 0$
 such that $\norm{\linA x} \leq c \cdot \norm{x}$
-for each $x \xeof \domain{\linA}$.
+for all $x \xeof \domain{\linA}$.
 It is readily verified that $\linA$ is continuous iff $\linA$ is bounded,
 hence these concepts are equivalent.
-In this case the \textit{operator norm} of $\linA$ is well-defined according to
+In this case the \textit{operator norm} of $\linA$ is well-defined
+according to
 \begin{equation}\label{OPERATOR_NORM}
 \norm{\linA} \eqdef \sup_{x \in \domain{\linA}, \norm{x}=1} \norm{\linA x}.
 \end{equation}
@@ -658,14 +660,14 @@ In this case the \textit{operator norm} of $\linA$ is well-defined according to
 If a linear operator $\linA$ is continuous, 
 $\domain{\linA}$ is a dense subset of the domain space $\banX$
 and the range space $\banY$ is complete,
-then $\linA$ can uniquely be extended to a linear mapping
-defined on the closure $\overline{\domain{\linA}} \eq \banX$,
-which is also continuous.
-This is the statement of the \textit{B.L.T.\,theorem}
-(short for the \textit{bounded linear transformation theorem},
-see \cite{RS1}, page 6).
-It is based on the fact that
-any continuous linear operator $\linA$ is even \textit{uniformly} continuous,
+then $\linA$ can uniquely be extended to a continuous linear operator
+defined on the closure $\overline{\domain{\linA}} \eq \banX$.
+This is the claim of the so-called
+\textit{bounded linear trans\-formation theorem} or
+briefly \textit{B.L.T.\,theorem}
+(see \cite{RS1}, page 6).
+It relies on the fact that
+a continuous linear operator $\linA$ is even \textit{uniformly} continuous,
 that is,
 for each $\epsilon > 0$ there exists $\delta > 0$,
 such that
@@ -673,35 +675,13 @@ such that
 \norm{x-y}_{\banX} < \delta
 \; \mbox{implies} \;
 \norm{\linA x - \linA y}_{\banY} < \epsilon
+\for x,y \xeof \domain{\linA},
 \]
-for $x,y \xeof \domain{\linA}$,
-hence $\delta$ can be chosen independently of $x,y$.
+hence $\delta$ can be chosen independently of the elements $x,y$.
 Thus we may basically assume
-that if $\linA$ is continuous,
-then $\domain{\linA} \eq \banX$ by applying this canonical extension,
-and the operator $\linA$ finally appears as a mapping
-$\linA \: \banX \xto \banY$.
-
-\subparagraph{} %- the linear space B(X,Y)
-Let $\BO{\banX{,}\banY}$ be the set
-of \textit{bounded} linear operators $\linA \: \banX \xto \banY$.
-Endowed with addition $\linA{+}\linB$
-and scalar multiplication $\lambda \linA$,
-the set $\BO{\banX{,}\banY}$ forms a linear space,
-and equipped with the norm given by \eqref{OPERATOR_NORM}
-it is even a normed linear space.
-This space is complete \iff $\banY$ is complete,
-
-\subparagraph{} %- the operator algebra B(X)
-If $\banY \eq \banX$,
-then the set $\BO{\banX} := \BO{\banX,\banX}$
-constitutes a \textit{normed algebra}
-with composition $(\linA_1,\linA_2) \mapsto \linA_2 {\circ} \linA_1$
-as the multiplicative operation,
-which has the property
-$\norm{\linA_1 {\circ} \linA_2} \leq \norm{\linA_1} {\cdot} \norm{\linA_2}$.
-It is called the \textit{operator algebra} associated with $\banX$
-and is a Banach algebra if $\banX$ is complete.
+that if $\linA$ is continuous and densely defined,
+then $\domain{\linA} \eq \banX$ by this canonical extension,
+and our operator finally appears as a mapping $\linA \: \banX \xto \banY$.
 
 \paragraph{} %- main theorem on continuous linear operators
 We collect these results 
@@ -710,7 +690,7 @@ in the following main theorem on continuous linear operators:
 \begin{theorem}\label{CONTINUITY_THEOREM}
 Let $\banX$ and\,$\banY$ be normed linear spaces.
 If $\linA \: \banX \xto \banY$ is a linear operator,
-then the following assertions are equivalent to one another:
+then the following assertions are equivalent:
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)] $\linA$ is continuous;
@@ -721,48 +701,77 @@ then the following assertions are equivalent to one another:
 \end{itemize}
 \end{theorem}
 
+\subparagraph{} %- the linear space B(X,Y)
+Let $\BO{\banX{,}\banY}$ be the set
+of \textit{bounded} linear operators $\linA \: \banX \xto \banY$.
+Endowed with addition $\linA{+}\linB$
+and scalar multiplication $\lambda \linA$,
+the set $\BO{\banX{,}\banY}$ forms a linear space,
+and equipped with the norm given by \eqref{OPERATOR_NORM}
+it is a normed linear space
+and complete \iff $\banY$ is complete.
+
+\subparagraph{} %- the operator algebra B(X)
+If case of $\banY \eq \banX$,
+the space $\BO{\banX} := \BO{\banX,\banX}$
+is a \textit{normed algebra}
+with composition $(\linA_1,\linA_2) \mapsto \linA_2 {\circ} \linA_1$
+as the multiplicative operation,
+which satisfies
+$\norm{\linA_1 {\circ} \linA_2} \leq \norm{\linA_1} {\cdot} \norm{\linA_2}$.
+The algebra $\BO{\banX}$ is said to be the \textit{operator algebra}
+associated with $\banX$ and is a Banach algebra
+\iff
+$\banX$ is complete.
+
 \item[2.] %-- compact operators
 %------------------------------------------------------------------------------%
-A linear operator $\compA \: \banX \xto \banY$ between Banach spaces
+A linear operator $\compA \: \banX \xto \banY$ between normed linear spaces
 $\banX,\,\banY$ is called \textit{compact}
-if the image of every bounded set under $\compA$ is relatively compact,
-or equivalently,
-if $\{x_n\}_{n \in \N}$ is a bounded sequence in $\banX$,
-then the sequence $\{\compA \, x_n\}_{n \in \N}$ in $\banY$
-possesses a convergent subsequence.
+if the image of every bounded set under $\compA$ is relatively compact.
+Equivalently,
+the operator $\compA$ is compact
+if $\{\compA \, x_n\}_{n \in \N}$ in $\banY$ has a convergent subsequence
+for every bounded sequence $\{x_n\}_{n \in \N}$ in $\banX$.
 
 \subparagraph{}
 For example,
 a linear operator $\compA$ is compact
 if at least one of the spaces $\banX$ and $\banY$ is finite-dimensional.
-If $\banY \eq \banX$,
-the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
+Moreover,
+if $\banY \eq \banX$,
+then the identity operator $\1_{\banX} \: \banX \xto \banX$ is compact
 iff $\banX$ is finite-dimensional.
 
 \paragraph{} %- properties of compact operators
-Compact operators have some useful properties:
+The following collection of statements can be regarded
+as the {main theorem on compact operators}:
 
+\begin{theorem}
+\,
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
-every compact linear operator is continuous;
+Every compact operator $\compA$ is continuous.
 
 \item[(b)]
-the composition $\linA_1 \circ \linA_2$ of bounded linear operators
+The composition $\linA_1 \circ \linA_2$ of bounded linear operators
 is compact,
-if one of them is so;
+if one of them is compact.
 
 \item[(c)]
-the first and second property together imply that
-the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
+The statements (a) and (b)  together imply that
+if $\banX$ is a Banach space,
+then the set $\CO{\banX}$ of compact linear operators $\compA\:\banX \xto \banX$
 is a \textit{closed} ideal in the operator algebra $\BO{\banX} $,
-hence it is complete and forms a Banach algebra;
+hence it is complete and forms a Banach algebra.
 
 \item[(d)]
-finite linear combinations of compact linear operators are also compact;
+Finite linear combinations of compact linear operators are also compact;
 
 \item[(e)]
-the limit of a norm convergent sequence of compact linear operators is compact.
+The limit of a norm convergent sequence of compact linear operators is compact.
 \end{itemize}
+\end{theorem}
 
 \paragraph{} %- finite-rank operators
 A linear operator $\linFR \: \banX \xto \banY$ is said
@@ -858,9 +867,9 @@ It is often helpful to equip the domain of definition $\domain{\linA}$
 of a linear operator $\linA$ with its own norm.
 This can be done by introducing the so-called \textit{graph norm}
 \[
-\norm{x}_{\linA} \eqdef \norm{x}_{\banX} \+ \norm{\linA x}_{\banY}
+\norm{x}_{\linA} \eqdef \norm{x}_{\banX} + \norm{\linA x}_{\banY}
+\; \for x \xeof \domain{\linA}.
 \]
-for $x \xeof \domain{\linA}$.
 In fact,
 the pair $(\domain{\linA},\norm{\,\cdot\,}_{\linA})$
 forms a normed linear space,
@@ -868,7 +877,7 @@ which constitutes a Banach space
 \iff 
 $\linA$ is sequentially closed.
 Hence this equivalence provides a further method
-to verify closedness of a given linear operator.
+to establish the closedness of a linear operator.
 
 \paragraph{} %- closedness of operators based on Schauder estimates
 The following theorem uses an abstract \textit{Schauder-type estimate}
@@ -1033,28 +1042,42 @@ $x \xeof D$ and $\overline{\linA} x \eq y$.
 
 \subsection{} %-- closed graph and bounded inverse theorem
 %------------------------------------------------------------------------------%
-Let us emphasize that 
-closedness and continuity are, in general, independent properties.
+After having introduced these main classes of linear operators,
+we want to establish some relationships between them.
+
+\subparagraph{}
+Let us first emphasize that 
+closedness and continuity are, in general,
+independent properties and cannot be compared.
 However,
-if $\banX$ and $\banY$ are Banach or Hilbert spaces
-and $\domain{\linA}$ is \textit{closed} in $\banX$,
-then closedness of $\linA$ is an easy consequence of continuity of $\linA$.
+if $\banX$ and $\banY$ are Banach spaces
+and $\domain{\linA}$ is \textit{closed} in the domain space $\banX$,
+then closedness of $\linA$ is a consequence of continuity of $\linA$.
 This is in particular true in the following situation:
 if $\linA$ is densely defined and continuous,
 then $\linA$ can be extended to a continuous linear operator
 $\linA_{ext} \: \banX \xto \banY$,
-and since $\banX$ itself is closed,
-the extension $\linA_{ext}$ is a closed operator.
+and since $\banX$ is closed,
+$\linA_{ext}$ is a closed operator.
 Hence continuous linear operators of the form $\linA \: \banX \xto \banY$
-fit in a natural way
-into the class of densely defined and closed linear operators.
+naturally fit in the class of densely defined and closed linear operators.
 
-\subparagraph{} %- the closed graph theorem
-Conversely,
-the \textit{closed graph theorem} states that if $\domain{\linA}$ is closed,
-then closedness implies continuity,
-so both concepts are equivalent to each other
-under this restrictive condition.
+\paragraph{} %- the closed graph theorem
+The \textit{closed graph theorem} states that
+closedness implies continuity under a very restrictive condition:
+
+\begin{theorem}
+If $\linA$ is a closed linear operator acting between Banach spaces
+and the domain of definition $\domain{\linA}$
+is \textit{closed} in the domain space $\banX$,
+then $\linA$ is continuous.
+\end{theorem}
+
+\subparagraph{}
+The closed graph theorem implies,
+for example,
+that for linear operators $\linA \: \banX \xto \banY$
+both concepts are equivalent to each other.
 
 \subparagraph{} %- summary on continuous and closed linear operators
 In conclusion,
@@ -1070,19 +1093,27 @@ then the following implications hold:
 \]
 
 \paragraph{} %-- the bounded inverse theorem
-The following application of the closed graph theorem is particularly important.
-Indeed,
-if a linear operator $\linA$ is closed and bijective,
-then the inverse $\linA^{-1}$ is also linear and closed,
-and since the domain of definition $\domain{\linA^{-1}}$
-is the whole space $\banY$,
+The following corollary of the closed graph theorem,
+known as the \textit{bounded inverse theorem},
+is important for applications:
+
+\begin{theorem}
+If $\banX,\,\banY$ are Banach spaces
+and a linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banY$
+is closed and bijective,
+then the inverse operator
+$\linA^{-1} \: \banY \xto \domain{\linA} \xsubset \banX$
+is even continuous rsp. bounded.
+\end{theorem}
+
+\subparagraph{}
+In fact,
+since the domain of definition $\domain{\linA^{-1}}$ is the whole space $\banY$,
 the closed graph theorem implies
-that $\linA^{-1} \: \banY \xto \banX$ is continuous and bounded,
-respectively.
-This result is known as the \textit{bounded inverse theorem}
-for closed linear operators.
-It is also valid for continuous linear operators $\linA \: \banX \xto \banY$,
-and this variant of the bounded inverse theorem is an immediate consequence
+that $\linA^{-1} \: \banY \xto \banX$ is bounded.
+The bounded inverse theorem is also valid for continuous linear operators
+with $\domain{\linA} \eq \banX$,
+but this variant of the theorem is also a consequence
 of \textsc{Banach}'s \textit{open mapping theorem}.
 
 %------------------------------------------------------------------------------%
@@ -1100,8 +1131,8 @@ is to consider specific choices of the range space.
 For example,
 one can choose
 
-\begin{itemize}[leftmargin=4mm]
-\item[1.]
+\begin{itemize}[leftmargin=4mm,itemsep=2pt]
+\item[1.] %-- linear operators acting in X
 $\banY \eq \banX$ to obtain operators of the form
 $\linA \: \domain{\linA} \xsubset \banX \xto \banX$,
 and in this case the operator $\linA$ is said to \textit{act in} $\banX$.
@@ -1121,22 +1152,26 @@ leading to \textit{linear functionals} $\linA \: \banX \xto \F$.
 The \textit{adjoint space} $\banX^*$ of a normed linear space $\banX$
 is defined as the linear space of continuous linear functionals
 $\phi \: \banX \xto \F$,
-which itself forms a Banach space with norm
+which itself forms a Banach space with the \textit{supremum norm}
 \begin{equation}\label{FUNCTIONAL_NORM}
-\norm{\phi} \eqdef \sup_{\norm{x}=1} \abs{\phi(x)} \,.
+\norm{\phi} \eqdef \sup_{\norm{x}=1} \abs{\phi(x)}.
 \end{equation}
+
+\subparagraph{} %- Hahn-Banach theorem
 The \textit{Hahn-Banach theorem} states $\banX^* \neq \{\0\}$,
-hence there are nontrivial continuous linear functionals on $\banX$.
+hence there exist nontrivial continuous linear functionals on $\banX$.
+
+\subparagraph{} %- reflexive spaces
 A Banach space $\banX$ is called \textit{reflexive}
-if the canonical embedding of $\banX$
+if the canonical embedding $\iota_0$ of $\banX$
 into its \textit{biadjoint space} $\banX^{**} := (\banX^*)^*$,
-defined by $x \mapsto \phi x $ for $\phi \xeof \banX^*$,
-is a norm-isomorphism.
+defined by $x \mapsto \phi \, x $ for $\phi \xeof \banX^*$,
+is surjective rsp. a norm-isomorphism.
 Note that $\banX$ is reflexive
 \iff
-\textsc{Riesz}'s lemma holds with $\alpha \eq 1$.
+\textsc{Riesz}'s lemma holds even with $\alpha \eq 1$.
 
-\item[3.] %-- adjoint spaces
+\item[3.] %-- operators with range space X*
 $\domain{\linA} \eq \banX$ and $\banY \eq \banX^*$,
 the \textit{adjoint space} of $\banX$,
 so the linear operator takes the form $\linA \: \banX \xto \banX^*$.
@@ -1155,10 +1190,9 @@ which are characterized by the property
 The linear space $\hilH_a^*$ is denoted the \textit{conjugate space}
 of $\hilH$ and,
 like an adjoint space,
-can be endowed with the norm given by \eqref{FUNCTIONAL_NORM}
-for its elements $\phi$.
+can be endowed with the norm given by \eqref{FUNCTIONAL_NORM}.
 
-\subparagraph{} %-- sesquilinear forms
+\paragraph{} %-- continuous sesquilinear forms
 For each operator $\linA \: \hilH \xto \hilH_a^*$
 we can associate a \textit{sesquilinear form}
 $\sql_{\linA} \: \hilH \xtimes \hilH \xto \C$ by
@@ -1173,16 +1207,16 @@ $\linA_{\sql} \: \hilH \xto \hilH_a^*$
 by the same formula \eqref{REPRESENTATION_OPERATOR},
 called the \textit{representation operator} of $\sql$.
 
-\paragraph{} %- main theorem on continuity of sesquilinear forms
+\paragraph{} %- main theorem on continuous sesquilinear forms
 Similar to theorem \ref{CONTINUITY_THEOREM},
-the following theorem characterizes continuity of sesquilinear forms
-by equivalent assertions:
+the following theorem characterizes continuous sesquilinear forms
+by other properties:
 
 \begin{theorem}
 Let $\sql \: \hilH \xtimes \hilH \xto \C$ be a sesquilinear form.
-Then:
+Then the following statements are equivalent:
 
-\begin{itemize}[leftmargin=9mm]
+\begin{itemize}[leftmargin=9mm,itemsep=1pt]
 \item[(a)]
 $\sql$ is continuous;
 \item[(b)]
@@ -1198,57 +1232,58 @@ The representation operator $\linA_{\sql}$ is continuous.
 \end{theorem}
 \end{itemize}
 
-\subsection{} %-- Riesz's representation theorem
+\subsection{} %-- the Riesz map of a Hilbert space
 %------------------------------------------------------------------------------%
-Let us in particular consider the case $\sql(x,y) \= \scalar{x}{y}$.
-In this case the representation operator $\Phi$
-of the inner product is called the \textit{Riesz map} of $\hilH$.
-Since inner products are positive definite by definition,
-the mapping $\Phi$ is injective.
-\textsc{Riesz}\textit{'s representation theorem} states
-that $\Phi$ is also surjective,
+Let us in particular consider the case $\sql(x,y) \eq \scalar{x}{y}$.
+Clearly,
+the inner product in a complex Hilbert space $\hilH$
+is a continuous sesquilinear form,
+whose representation operator $\Phi$ is denoted the \textit{Riesz map}
+of $\hilH$.
+Since inner products are basically positive definite,
+the operator $\Phi$ is injective.
+The Riesz map allows us to introduce an inner product
+on the conjugate space $\hilH_a^*$ according to
+\[
+\scalar{\phi}{\psi} \eqdef \scalar{\Phi^{-1}(\phi)}{\Phi^{-1}(\psi)}
+\quad \quad (\phi,\psi \xeof \hilH_a^*),
+\]
+which makes $\hilH_a^*$ also into a Hilbert space.
+
+\paragraph{} %- Riesz's representation theorem
+Now \textit{Riesz}\textit{'s representation theorem} states
+that the operator $\Phi$ is also surjective,
 so there is a canonical correspondence
 between the elements of $\hilH$ and $\hilH_a^*$:
 
 \begin{theorem}\label{RIESZ_REPRESENTATION_THEOREM}
 If $\hilH$ is a complex Hilbert space,
-then $\Phi\: \hilH \xto \hilH_a^*$ is bijective and 
-consequently a linear homeomorphism.
+then $\Phi\: \hilH \xto \hilH_a^*$
+is an isometric isomorphism between $\hilH$ and $\hilH_a^*$.
 \end{theorem}
 
-\subparagraph{}
-The proof of this theorem can be found in nearly every textbook
-on functional analysis.
+%\paragraph{}
+%The proof can be found in nearly every textbook on functional analysis.
 
-\paragraph{} %- inner product in the conjugate space
-Theorem \ref{RIESZ_REPRESENTATION_THEOREM} implies that
-for $\phi \xeof \hilH_a^*$ there is a unique element $x_{\phi} \xeof \hilH$,
-which satisfies the equation
-$\scalar{x_{\phi}}{y} \eq \phi(y)$ for every $y \xeof \hilH$.
-Moreover,
-the Riesz map allows us to introduce an inner product
-on the conjugate space $\hilH_a^*$ by
-\[
-\scalar{\phi}{\psi} \eqdef \scalar{\Phi^{-1}(\phi)}{\Phi^{-1}(\psi)}
-\]
-for all $\phi,\psi \xeof \hilH_a^*$,
-hence $\Phi$ is norm-preserving and hence \textit{isometric},
-that is,
-$\scalar{\Phi x}{\Phi y} \eq \scalar{x}{y}$ for $x,y \xeof \hilH$.
+\paragraph{}
+This theorem particularly implies
+that for each $\phi \xeof \hilH_a^*$
+there is a unique $x_{\phi} \xeof \hilH$ solving the equations
+$\scalar{x_{\phi}}{y} \eq \phi(y)$ for $y \xeof \hilH$.
 
 \subparagraph{} %- the Riesz map in real Hilbert spaces
-On the other hand,
+However,
 if $\hilH$ is a \textit{real} Hilbert space,
-we may replace $\hilH_a^*$ by $\hilH^*$ and verify
-that the Riesz map $\Phi$ again is a \textit{norm-isomorphism}
-between the spaces $\hilH$ and $\hilH^*$,
+we may replace the conjugate space $\hilH_a^*$ by the adjoint space $\hilH^*$
+and ensure
+that the operator $\Phi$ is an isometric isomorphism between $\hilH$ and $\hilH^*$,
 since in this case
-the inner products in $\hilH$ and $\hilH^*$
-are also linear in the second argument.
+the inner products in $\hilH$ and $\hilH^*$ are linear in the second argument.
 
 \subparagraph{}
-The representation theorem shows that
-real and complex Hilbert spaces are reflexive.
+Finally,
+the representation theorem implies
+that real and complex Hilbert spaces are reflexive.
 
 \subsection{} %-- adjoint operators
 %------------------------------------------------------------------------------%
@@ -1264,7 +1299,7 @@ $\banX^*,\banY^*$ be the adjoint spaces.
 If $\linA \: \domain{\linA} \xsubset \banX \xto \banY$
 is a linear operator with $\domain{\linA}$ dense in $\banX$,
 then the domain of definition $\domain{\linA^*}$
-of the {adjoint operator} $\linA^*$ is defined by
+of the \textit{adjoint operator} $\linA^*$ is defined by
 \[
 \domain{\linA^*} \eqdef
 \{\, \phi \xeof \banY^*:
@@ -1283,12 +1318,13 @@ on which $\linA^*$ is linear.
 \subparagraph{}
 We emphasize that
 $\linA$ is supposed to be densely defined in order to introduce its adjoint.
-But the adjoint $\linA^*$ is not necessarily densely defined.
+But notice
+that the adjoint $\linA^*$ is not necessarily densely defined.
 Indeed,
 it can even happen that $\domain{\linA^*} \eq \{ \0 \}$.
 The question,
 however,
-of whether $\domain{\linA^*}$ is dense in $\banX^*$,
+whether $\domain{\linA^*}$ is dense in $\banX^*$,
 depends essentially on the closability of the operator $\linA$,
 see assertion (d) in theorem \ref{MAIN_THEOREM_ON_ADJOINT_OPERATORS} below.
 
@@ -1320,8 +1356,9 @@ Checking the validity of the relations \eqref{ORTHOGONALITY_RELATIONS}
 is elementary,
 hence we will not elaborate further on this point.
 
-\paragraph{} %- properties of adjoint operators
-Adjoint operators have several important properties:
+\paragraph{} %- main theorem on adjoint operators
+Adjoint operators have several useful properties,
+which we collect in the following theorem:
 
 \begin{theorem}\label{MAIN_THEOREM_ON_ADJOINT_OPERATORS}
 Let $\banX{,}\banY$ be Banach spaces and
@@ -1432,11 +1469,12 @@ we mean any densely defined and closed linear operator $R$
 satisfying $\linA \prec R \prec \linB_r$.
 
 \paragraph{} %- compactness of the adjoint
-Recall that the adjoint $\linA^*$ of a linear operator $\linA$ forms
-a mapping from the adjoint space $\banY^*$ to the adjoint space $\banX^*$.
+%Recall that the adjoint $\linA^*$ of a linear operator $\linA$ forms
+%a mapping from the adjoint space $\banY^*$ to the adjoint space $\banX^*$.
 The following result,
 known as \textsc{Schauder}\textit{'s theorem},
-relates $\linA$ to its adjoint $\linA^*$:
+establishes a relationship between $\linA$ and its adjoint $\linA^*$:
+
 \begin{theorem}
 A continuous linear operator $\linA \: \banX \xto \banY$
 between Banach spaces $\banX$ and $\banY$ is compact
@@ -1447,24 +1485,22 @@ $\linA^*$ is compact.
 \subparagraph{}
 The proof of this theorem can be found,
 for example,
-in \cite{Yo}, pp. 282-283.
-
+in \textsc{Yosida} \cite{Yo}, pp. 282-283.
 
 \subsection{} %-- the Hilbert space adjoint
 %------------------------------------------------------------------------------%
-In the Hilbert space context,
-where $\banX \eq \banY \eq \hilH$ is assumed,
-the sets $M^{\bot}$ and $^{\bot}N$ are readily the orthogonal complements
+In the following setting
+we assume that $\banX \eq \hilH$ and $\banY \eq \hilH$,
+both being one and the same complex Hilbert space $\hilH$.
+Then the sets $M^{\bot}$ and $^{\bot}N$ are readily the orthogonal complements
 of $M$ and $N$,
-where $N^{\bot} \xsubset \hilH^*$ can be seen as a linear subspace of $\hilH$,
-which is a consequence of \textsc{Riesz}'s representation theorem
-(establishing a one-to-one correspondence
-between the spaces $\hilH$ and $\hilH^*$).
+where by the Riesz map
+the set $N^{\bot} \xsubset \hilH^*$ can be seen as a linear subspace of $\hilH$.
 
 \subparagraph{} %- definition of the Hilbert space adjoint
-Furthermore,
+In this case
 the adjoint $\linA^*$ of a densely defined linear operator $\linA$
-can be regarded as a mapping acting in $\hilH$.
+can be regarded as an operator acting in $\hilH$.
 In fact,
 if $\linA$ is linear and densely defined in $\hilH$,
 then the domain of definition $\domain{\linA^*}$
@@ -1473,22 +1509,17 @@ for which there is $y^* \xeof \hilH$ satisfying
 \[
 \scalar{\linA \,x}{y} \= \scalar{x}{y^*} \; \fa x \in \domain{\linA}.
 \]
-We then set $\linA^* y := y^*$ and call $\linA^*$
-the \textit{Hilbert space adjoint} of $\linA$.
+We then set $\linA^* y := y^*$
+and denote $\linA^*$ the \textit{Hilbert space adjoint} of $\linA$.
 
 \paragraph{} %- relations between A and A**
 Recall that if a linear operator is closable,
 then its adjoint operator is densely defined and the biadjoint is well-defined.
-In the Hilbert space context,
-however,
-we can say more about the biadjoint:
+In the Hilbert space setting we can say more about the biadjoint:
 
 \begin{theorem}
-If the linear operator $\linA$ is closable,
-then $\linA^{**} \eq \overline{\linA}$,
-which implies that
-if $\linA$ is closed,
-then $\linA^{**} \eq \linA$ holds.
+If a linear operator $\linA$ is closable, then $\linA^{**} \eq \overline{\linA}$.
+Thus if $\linA$ is closed, then $\linA^{**} \eq \linA$.
 \end{theorem}
 
 \begin{comment}
@@ -1556,16 +1587,16 @@ which implies $\overline{\linA} \eq \linA^{**}$.
 \qed
 \end{comment}
 
-\subsection{} %-- normal operators in Hilbert space
+\subsection{} %-- normal operators
 %------------------------------------------------------------------------------%
-The concept of adjoint operator allows us to introduce a feature 
-that a Hilbert space operator possibly has:
+The concept of adjoint operator allows us to introduce a property 
+that an operator acting in a Hilbert space possibly has:
 the densely defined linear operator
-$\linA \: \domain{\linA} \xsubset \hilH \xto \hilH$
-is called \textit{normal},
+$\linA \: \domain{\linA} \xsubset \hilH \xto \hilH$ is called \textit{normal},
 if $\linA \, \linA^* \eq \linA^* \, \linA$ in the sense of section 2.
-Regarding this concept,
-the following statements are equivalent:
+
+\paragraph{} %- characterizations for normal operators
+The following statements are equivalent:
 
 \begin{itemize}[leftmargin=9mm]
 \item[1.] $\linA$ is normal;
@@ -1576,8 +1607,8 @@ the following statements are equivalent:
 \end{itemize}
 
 \subparagraph{} %- examples of normal operators
-Let us consider some special cases of normal operators in Hilbert space,
-which are defined by means of the adjoint.
+Let us consider some classes of normal operators in Hilbert space,
+which are defined by specific properties of the adjoint.
 A densely defined linear operator $\linA$ acting in $\hilH$ is called
 
 \begin{itemize}[leftmargin=5mm]
@@ -1588,7 +1619,7 @@ A densely defined linear operator $\linA$ acting in $\hilH$ is called
 \item[3.]
 \textit{skew-adjoint} if $\linA \eq {-}\linA^*$;
 \item[4.]
-\textit{unitary},
+\textit{unitary}
 if $\domain{\linA} \eq \hilH$, $\linA$ is bijective
 and $\linA^{-1} \eq \linA^*$.
 \end{itemize}
@@ -1596,7 +1627,7 @@ and $\linA^{-1} \eq \linA^*$.
 \subparagraph{}
 Every self-adjoint or skew-adjoint or unitary operator is normal.
 Symmetric and self-adjoint operators and their spectral theory
-will be discussed in greater detail in the sections 6 and 7.
+will be discussed in greater detail in sections 6 and 7.
 
 %------------------------------------------------------------------------------%
 \section{Resolvent and Spectrum}                                               %
@@ -3008,7 +3039,7 @@ can be extended to a self-adjoint one using the form $\sql_{\linA}$.
 Let us first consider a symmetric form
 $\sql \: \domain{\sql} \xtimes \domain{\sql} \xto \C$,
 whose domain of definition $\domain{\sql}$ is a dense subspace in $\hilH$.
-As in the case of operators,
+Like in the case of operators,
 such a form is said to be \textit{semibounded} (or \textit{bounded below})
 if
 there is $\theta \xeof \R$ such that
@@ -4233,7 +4264,7 @@ It should also be mentioned
 that if a solution $x$ is classical,
 then $x(0) \eq x_0$ must belong to the domain of definition $\domain{\linA}$,
 whereas for a mild solution $x$
-the initial value $x_0$ may be an element in $\banX$.
+the initial value $x_0$ may be arbitrary in $\banX$.
 
 \paragraph{} %- correctly posed and well-posed problems
 The homogeneous Cauchy problem \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_IB}
@@ -4499,7 +4530,7 @@ where as usual $R(\linA,\zeta_0)$ denotes the resolvent of $\linA$
 for $\zeta_0 \xeof \rho(\linA)$.
 
 \paragraph{} %- range condition for m-dissipative operators
-As in the case of self-adjoint operators,
+Like in the case of self-adjoint operators,
 the requirement that there exists a number $\zeta_0 \xeof \C$
 such that $\linA {-} \zeta$ is surjective,
 is called the \textit{range condition} for m-accretivity.
@@ -4509,9 +4540,8 @@ then $\linA {-} \zeta$ is surjective for every $\zeta < 0$,
 so $\zeta_0$ may be replaced by any other negative number $\zeta$.
 
 \subparagraph{} %- dense definiteness and closedness of m-accretive operators
-As the following theorem shows,
-m-accretive operators belong to
-the class of densely defined and closed linear operators:
+The class of m-accretive operators belong to one of our base classes
+considered in the second section:
 
 \begin{theorem}\label{M_ACCRETIVITY_IMPLIES_CLOSENESS}
 Each m-accretive operator $\linA$ is densely defined and closed,
@@ -4673,7 +4703,7 @@ by means of the functional calculus for self-adjoint operators.
 
 \subsection{} %-- well-posedness of second-order Cauchy problems
 %------------------------------------------------------------------------------%
-As in the first-order Cauchy problem,
+Like in the first-order Cauchy problem,
 a function $x$ is called
 a {classical solution} of the \textit{second-order} homogeneous Cauchy problem
 \begin{equation}\label{HOMOGENEOUS_CAUCHY_PROBLEM_2}
@@ -6364,8 +6394,8 @@ be the linear operator associated with the Dirichlet form $\DF_{\A}$
 and acting in the pivot space $\Lh$ of this triple:
 
 \begin{theorem}
-For $\re \zeta \geq \lambda_0$,
-the equation $\linA u + \zeta \,u \eq f$ has for each $f \xeof \Lh$
+Given $\re \zeta \geq \lambda_0$,
+the equation $\linA u + \zeta \,u \eq f$ has for every $f \xeof \Lh$
 a unique solution $u$ in $\{ v \xeof \HN{m}{\G} \: \A u \xeof \Lh \}$
 (the domain of definition of $\linA$),
 which depends continuously on $f$.
@@ -7363,7 +7393,8 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
  3. ADJOINT SPACES AND OPERATORS
     ----------------------------
     classification of operators by choices of the range space
-    Riesz's representation theorem
+    continuous sesquilinear forms
+    the Riesz map of a Hilbert space
     adjoint operators
     the Hilbert space adjoint
     normal operators in Hilbert space

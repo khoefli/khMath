@@ -4,6 +4,8 @@
 CONFIG = Config.mk
 include $(CONFIG)
 
+TEX_FILES = ../target/Group_Theory.pdf
+
 .SUFFIXES: .pdf .tex
 .tex.pdf: ; $(LUATEX) $<
 
