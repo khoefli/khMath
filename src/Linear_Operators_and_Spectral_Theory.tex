@@ -665,7 +665,7 @@ defined on the closure $\overline{\domain{\linA}} \eq \banX$.
 This is the claim of the so-called
 \textit{bounded linear trans\-formation theorem} or
 briefly \textit{B.L.T.\,theorem}
-(see \cite{RS1}, page 6).
+(see \textsc{Reed,\,Simon} \cite{RS1}, page 6).
 It relies on the fact that
 a continuous linear operator $\linA$ is even \textit{uniformly} continuous,
 that is,
@@ -1644,20 +1644,18 @@ In spectral theory one is working with complex Banach spaces.
 But this is not a restriction
 since each real Banach space $\banX$ can be made
 into a complex Banach space $\banX_{\C}$,
-where the resulting construction is called
-the \textit{complexification} of $\banX$:
-let 
-\[
-\banX_{\C} \eqdef \banX + i \banX \= \{ x+iy \: x,y \in \banX \}
-\]
-and equipped with addition and multiplication derived from those in $\banX$.
-Then the norm in $\banX_{\C}$ is defined according to
+called the \textit{complexification} of $\banX$:
+let the set
+$\banX_{\C} := \banX + i \banX \= \{ x+iy \: x,y \xeof \banX \}$
+be equipped with addition and multiplication derived from those in $\banX$.
+Then it is possible to define various norms in $\banX_{\C}$,
+for example
 \[
 \norm{x+iy} \eqdef
 \sup \,
 \{ \norm{x} \cos \theta + \norm{y} \sin \theta \: \theta \xeof [0,2\pi) \},
 \]
-in which the space $\banX_{\C}$ is complete.
+in which the linear space $\banX_{\C}$ is complete.
 
 \subsection{} %-- resolvent set and spectrum
 %------------------------------------------------------------------------------%
@@ -1666,18 +1664,16 @@ Given a linear operator $\linA \: \domain{\linA} \xsubset \banX \xto \banX$,
 the basic idea in spectral theory is to split the complex plane $\C$
 into two disjoint sets $\rho(\linA)$ and $\sigma(\linA)$,
 denoted the \textit{resolvent set} and the \textit{spectrum} of $\linA$,
-respectively,
 where by definition $\zeta \xeof \rho(\linA)$
 \iff
 
-\begin{itemize}[leftmargin=12mm]
+\begin{itemize}[leftmargin=40pt,itemsep=1pt]
 \item[(R-1)]
 $\linA {-} \zeta := \linA {-} \zeta \, \1_{\banX} \: \domain{\linA} \xto \banX$
 is bijective,
 
 \item[(R-2)]
-the inverse map $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
-is continuous,
+the inverse map $(\linA {-} \zeta)^{-1}$ is continuous,
 \end{itemize}
 
 otherwise $\zeta$ is said to belong to $\sigma(\linA)$.
@@ -1690,8 +1686,8 @@ property (R-2) is a consequence of the closed graph theorem
 and hence does not have to be assumed separately.
 
 \subparagraph{} %- properties of the resolvent set
-The resolvent set $\rho(\linA)$ may be the empty set,
-a proper subset of the complex plane or the set $\C$ itself.
+The resolvent set $\rho(\linA)$ may be empty,
+a proper subset of the complex plane or the whole set $\C$.
 We summarize some more properties of the resolvent set
 in the following theorem:
 
@@ -1703,8 +1699,7 @@ Then:
 $\rho(\linA)$ is open.
 
 \item[(b)]
-If $\rho(\linA) \neq \emptyset$, then $\linA$ is closed
-(and often denoted \textit{regular}).
+If $\rho(\linA) \neq \emptyset$, then $\linA$ is closed.
 
 \item[(c)]
 If $\linA$ is continuous and everywhere defined in $\banX$,
@@ -1738,24 +1733,39 @@ which is simply closedness of $\linA$.
 
 \subsection{} %-- resolvent functions
 %------------------------------------------------------------------------------%
-If $\banX$ is a Banach space and $\linA$ is assumed
-to be regular,
-the operator-valued mapping
-$R(\linA,\cdot) \: \rho(\linA) \xto \BO{\banX}$
+A linear operator $\linA$ is often called \textit{regular},
+if $\rho(\linA) \neq 0$.
+Assume that $\banX$ is a Banach space and $\linA$ is regular,
+then the operator-valued mapping
+$R(\linA,\cdot) \: \rho(\linA) \xto \BO{\banX}$,
 defined by
 \[
-\zeta \mapsto R(\linA,\zeta) \eqdef (\linA {-} \zeta)^{-1}
+\zeta \mapsto R(\linA,\zeta) \eqdef (\linA {-} \zeta)^{-1},
 \]
 is called the \textit{resolvent function}
-or the \textit{resolvent} of $\linA$ for short.
+or for short the \textit{resolvent} of $\linA$.
 
-\subparagraph{} %- vector-valued holomorphic functions
+\subparagraph{} %- resolvent identity
+The resolvents $R(\linA,\zeta)$ are not independent of each other.
+In fact, they satisfy the so-called \textit{first resolvent identity}
+\begin{equation}\label{RESOLVENT_IDENTITY}
+R(\linA,\zeta_1) - R(\linA,\zeta_2)
+\=
+(\zeta_1-\zeta_2) \, R(\linA,\zeta_1) \circ R(\linA,\zeta_2)
+\end{equation}
+for $\zeta_1,\zeta_2 \xeof \rho(\linA)$,
+which in particular implies that
+the operators $R(\linA,\zeta_1)$ and $R(\linA,\zeta_2)$ commute
+with one another.
+
+\paragraph{} %- vector-valued holomorphic functions
 Recall the definition of a vector-valued holomorphic function:
 if $\G \xsubset \C$ is an open domain,
 a function $f \: \G \xto \banX$ is called \textit{holomorphic}
 if for every $\phi \xeof \banX^*$ the composition $\phi \circ f \: \G \xto \C$
 is holomorphic in the usual complex-analytic sense.
-The function $f$ is holomorphic
+Moreover,
+the function $f$ is holomorphic
 \iff
 $f$ is \textit{analytic},
 that is,
@@ -1766,9 +1776,13 @@ f(\zeta) = \sum_{k=0}^{\infty} a_k(\zeta_0) \, (\zeta - \zeta_0)^k
 \quad \for \; \abs{\zeta-\zeta_0} < R(\zeta_0).
 \]
 
+\paragraph{} %- analycity of the resolvent
+The following theorem states a fundamental property of the resolvent:
+
 \begin{theorem}
-The resolvent is holomorphic in every $\zeta_0 \xeof \rho(\linA)$,
-and $R(\linA,\zeta)$ can be represented by a power series
+If $\linA$ is regular,
+then the resolvent is holomorphic in every $\zeta_0 \xeof \rho(\linA)$,
+and $R(\linA,\zeta)$ can be represented by the power series
 \[
 \sum_{n \xeof \N} \, b_n(\zeta_0) \, (\zeta-\zeta_0)^n
 \]
@@ -1776,20 +1790,10 @@ for $\abs{\zeta-\zeta_0} $ sufficiently small
 and with coefficients $b_n(\zeta_0) \xeof \BO{\banX}$.
 \end{theorem}
 
-\subparagraph{} %- resolvent identity
-The resolvents $R(\linA,\zeta)$ satisfy the \textit{resolvent identity}
-\begin{equation}\label{RESOLVENT_IDENTITY}
-R(\linA,\zeta_1) - R(\linA,\zeta_2)
-\=
-(\zeta_1-\zeta_2) \, R(\linA,\zeta_1) \circ R(\linA,\zeta_2)
-\end{equation}
-for $\zeta_1,\zeta_2 \xeof \rho(\linA)$,
-which in particular implies that
-the operators $R(\linA,\zeta_1)$ and $R(\linA,\zeta_2)$ commute with one another.
-
 \paragraph{} %- norm estimate of the resolvent
-Estimates for the operator norm of resolvents play an important role
-in later sections.
+Estimates for the operator norm of a resolvent play an important role,
+for example,
+in semigroup theory (see section 9).
 In fact,
 the estimate
 \begin{equation}\label{RESOLVENT_ESTIMATE_I}
@@ -1808,23 +1812,23 @@ between the singleton $\{\zeta\}$ and the spectrum $\sigma(\linA)$.
 Estimate \eqref{RESOLVENT_ESTIMATE_I} is a consequence
 of the \textit{spectral mapping theorem}
 that establishes a relationship
-between the spectrum of a linear operator and the spectra of its resolvents:
+between the spectrum of a linear operator and the spectra of the resolvents:
 
 \begin{theorem}\label{SPECTRAL_MAPPING_THEOREM}
-If $\linA$ is a linear operator,
+If $\linA$ is a regular linear operator,
 then
 \[
-\sigma(R(\linA,\zeta)) \setminus \{0\} =
+\sigma(R(\linA,\zeta)) \setminus \{0\} \=
 \{ (\lambda-\zeta)^{-1} \: \lambda \xeof \sigma(\linA) \}
-\fa \zeta \xeof \rho(\linA).
+\for \zeta \xeof \rho(\linA).
 \]
 \end{theorem}
 
-\subsection{} %-- various kinds of spectra
+\subsection{} %-- spectrum
 %------------------------------------------------------------------------------%
 We next consider the spectrum of $\linA$.
 There are several possible reasons
-why a complex number $\lambda$ may belong to $\sigma(\linA)$ 
+that a complex number $\lambda$ may belong to $\sigma(\linA)$ 
 and thus prevent the operator $\linA {-} \lambda$ from being bijective:
 
 \begin{itemize}[leftmargin=4mm,itemsep=5pt]
@@ -1918,10 +1922,10 @@ at the real line.
 There is also an interesting identity between the residual spectrum of $\linA$
 and the point spectrum of $\linA^*$,
 namely
-$\sigma_r(\linA) \eq \sigma_p(\linA^*)$ (see \cite{EN}, p.\,161).
+$\sigma_r(\linA) \eq \sigma_p(\linA^*)$
+(see \textsc{Engel,\,Nagel} \cite{EN}, p.\,161).
 
-\subsection{} %-- the functional calculus for bounded operators
-%------------------------------------------------------------------------------%
+\subparagraph{} %- the spectrum of bounded linear operators is not empty
 If a linear operator $\linA$ is bounded and defined in the whole space $\banX$,
 we have $\sigma(\linA) \neq \emptyset$,
 which is a consequence of \textsc{Liouville}'s theorem in complex analysis.
@@ -1931,7 +1935,7 @@ is constant.
 
 \subparagraph{} %- spectral radius
 Furthermore,
-the \textit{spectral radius} of $\linA$ is defined according to
+the \textit{spectral radius} of a bounded operator $\linA$ is defined according to
 \[
 r(\linA) \eqdef \sup \, \{\abs{\lambda} \: \lambda \xeof \sigma(\linA)\}.
 \]
@@ -1944,20 +1948,23 @@ r(R(\linA,\zeta))     \, \geq \,
 \delta(\zeta,\sigma(\linA))^{-1}
 \end{equation}
 for any $\zeta \xeof \rho(\linA)$,
-where $\delta(\zeta,\sigma(\linA))$ is the minimal distance between
-the singleton $\{\zeta\}$ and the spectrum $\sigma(\linA)$.
-Note that inequality \eqref{RESOLVENT_ESTIMATE_2} is a consequence
+where $\delta(\zeta,\sigma(\linA))$ is the minimal distance
+between the singleton $\{\zeta\}$ and the set $\sigma(\linA)$.
+The estimate \eqref{RESOLVENT_ESTIMATE_2} is a consequence
 of the spectral mapping theorem.
 
-\paragraph{} %- Riesz-Dunford calculus
-A further topic is the \textit{holomorphic functional calculus},
-sometimes also called the \textit{Riesz-Dunford calculus}
+\subsection{} %-- the Riesz-Dunford functional calculus
+%------------------------------------------------------------------------------%
+A further topic in spectral theory is
+the \textit{holomorphic functional calculus},
+sometimes also called the \textit{Riesz-Dunford functional calculus}
 for bounded linear operators.
-It allows us to define functions $f(\linA)$ for a given linear operator $\linA$.
+It allows us to define functions $f(\linA)$ for a linear operator $\linA$,
+where $f$ is a holomorphic mapping.
 
 \subparagraph{}
 To introduce this kind of functional calculus,
-let $H(\G)$ be the space of analytic functions in $\G$.
+let $H(\G)$ be the space of holomorphic functions in $\G$.
 We denote $H^{\infty}(\G)$ the subspace
 of all \textit{bounded} functions in $H(\G)$,
 which is a Banach space {\wrt} the norm
@@ -1978,7 +1985,7 @@ where $\gamma$ is the image of $[a,b]$ under $g$.
 
 \paragraph{} %- Cauchy's integral theorem
 \textsc{Cauchy}\textit{'s integral theorem} is a cornerstone of
-complex analysis and asserts that if $f$ is analytic in $\G$,
+complex analysis and asserts that if $f$ is holomorphic in $\G$,
 then
 for \textit{every} closed curve $\gamma$ we have
 \[
@@ -2011,8 +2018,8 @@ f(z_0) \=
 
 \subparagraph{} %- Cauchy's integral formula
 The formula \eqref{CAUCHY_INTEGRAL_FORMULA_2} serves as a model
-for the \textit{holomorphic} or \textit{analytic functional calculus}
-in unital and complex Banach algebras like the operator algebra $\BO{\banX}$.
+for the \textit{holomorphic} in unital and complex Banach algebras
+like the operator algebra $\BO{\banX}$.
 Let $\linA$ be a bounded linear operator acting in $\banX$
 (so the spectrum $\sigma(\linA)$ is non-empty and bounded),
 let $\gamma$ be a closed rectifiable contour with winding number $1$
@@ -2033,51 +2040,60 @@ because $f$ is bounded and analytic.
 
 \subparagraph{}
 Recall
-that the set $H^{\infty}(\G)$ of bounded and analytic functions
-$f \: \openO \xto \C$ defined in an open neighbourhood $\openO$
-of $\sigma(\linA)$ forms a Banach algebra.
+that the set $H^{\infty}(\G)$ of bounded holomorphic functions
+$f \: \openO \xto \C$,
+defined in an open neighbourhood $\openO$ of $\sigma(\linA)$,
+forms a Banach algebra.
 Thus the mapping
 \[
 \Phi_{\linA}:\;
 \begin{cases}[1.2]
-\quad \Phi_{\linA} \: H^{\infty}(\openO) \xto \BO{\banB},\\
+\quad \Phi_{\linA} \: H^{\infty}(\openO) \xto \BO{\banX},\\
 \quad
 f \mapsto f(\linA) \; \mbox{as defined in \eqref{RIESZ-DUNFORD_FORMULA}} \\
 \end{cases}
 \]
-is a \textit{Banach algebra homomorphism}
-from $H^{\infty}(\openO)$ to $\BO{\banB}$,
+is a \textit{Banach algebra homomorphism} from $H^{\infty}(\openO)$ to $\BO{\banX}$,
 that is,
 it is linear, norm-preserving and respects the multiplicative operations
 in both algebras.
 But $\Phi_{\linA}$ also maps polynomials $p \xeof H^{\infty}(\openO)$
-to polynomials $p(\linA) \xeof \BO{\banB}$.
-Because of these properties and
-since $H^{\infty}(\openO)$ consists of analytic functions,
-the mapping $\Phi_{\linA}$ is called an \textit{analytic functional calculus}.
+to polynomials $p(\linA) \xeof \BO{\banX}$.
+
+\subparagraph{}
+Because of these properties
+and since $H^{\infty}(\openO)$ consists of holomorphic functions,
+the mapping $\Phi_{\linA}$ is called a \textit{holomorphic functional calculus}.
 The resulting operator $f(\linA) \xeof \BO{\banX}$
 defined by \eqref{RIESZ-DUNFORD_FORMULA}
-is called the \textsc{Riesz-Dunford} \textit{operator}
+is called the \textit{Riesz-Dunford operator}
 associated with $\linA$ and $f \xeof H^{\infty}(\G)$.
 
-\subsection{} %-- spectral mapping theorems
-%------------------------------------------------------------------------------%
-Note that for this kind of functional calculus the
-\textit{spectral mapping theorem} is also valid,
-namely
+\paragraph{} %- spectral mapping theorems
+Note that for this kind of functional calculus
+the \textit{spectral mapping theorem} also holds,
+which reads as
 $\sigma(f(\linA)) \eq f(\sigma(\linA))$
-for $\linA \xeof \BO{\banB}$ and $f \xeof H^{\infty}(\openO)$,
-which is a generalization of theorem \ref{SPECTRAL_MAPPING_THEOREM}.
-It implies that the spectrum of the perturbed operator
-$\linA+\zeta$ ($\zeta \xeof \C$) is simply the set
-$\{\lambda+\zeta \: \lambda \xeof \sigma(\linA)\}$.
+for $\linA \xeof \BO{\banB}$ and $f \xeof H^{\infty}(\openO)$.
+It is a generalization of theorem \ref{SPECTRAL_MAPPING_THEOREM}
+and particularly implies that
+for $\zeta \xeof \C$
+the spectrum $\sigma(\linA {-} \zeta$ of the \textit{perturbed} operator
+$\linA {-} \zeta$ is the set
+$\{ \lambda {-} \zeta \: \lambda \xeof \sigma(\linA) \}$.
 
-\subsection{} %-- projections in a Banach space
+\subsection{} %-- projections in Banach spaces
 %------------------------------------------------------------------------------%
-Henceforth, we assume that
-$\lambda$ is an \textit{isolated} point of the spectrum $\sigma(\linA)$,
-so $\sigma(\linA) \cap \U_{\lambda} \eq \{\lambda\}$ holds
+In the rest of this section
+we deal with projection in an arbitrary Banach space.
+Henceforth,
+we assume that
+$\lambda$ is an \textit{isolated} point of the spectrum $\sigma(\linA)$
+of a linear operator $\linA$ acting in the Banach space $\banX$,
+thus $\sigma(\linA) \cap \U_{\lambda} \eq \{\lambda\}$ holds
 for every sufficiently small neighbourhood $\U_{\lambda}$ of $\lambda$.
+
+\subparagraph{} %- Riesz projection
 Let $\gamma_{\lambda}$ be a closed and rectifiable path,
 which encloses $\lambda$ and no other point of $\sigma(\linA)$.
 Then for $x \xeof \banX$ the contour integral
@@ -2086,7 +2102,7 @@ Then for $x \xeof \banX$ the contour integral
 \frac{1}{2 \pi i} \, \int_{\,\gamma_{\lambda}} \, R(\linA,\zeta) x \, d\zeta
 \]
 defines a linear operator $\pi_{\lambda}$,
-called the \textsc{Riesz} \textit{projection} of $\linA$
+which is said to be the \textsc{Riesz} \textit{projection} of $\linA$
 associated with $\lambda$.
 
 \paragraph{} %- properties of the Riesz projection
@@ -2094,7 +2110,7 @@ In conclusion,
 we summarize the properties of the mapping $\pi_{\lambda}$
 in the following list:
 
-\begin{itemize}[leftmargin=12pt]
+\begin{itemize}[leftmargin=12pt,itemsep=1pt]
 \item[1.]
 $\pi_{\lambda}$ is linear.
 
@@ -2107,7 +2123,7 @@ The spectrum of $\pi_{\lambda}$ is contained in $\{0,1\}$.
 
 \item[4.]
 $\pi_{\lambda}$ commutes with $\linA$,
-so $\linA \circ \pi_{\lambda} \eq \pi_{\lambda} \circ \linA$ holds.
+so $\linA \circ \pi_{\lambda} \eq \pi_{\lambda} \circ \linA$.
 
 \item[5.]
 The range $\Pi_{\lambda}$ of $\pi_{\lambda}$
@@ -2120,8 +2136,7 @@ $\banX \eq \Pi_{\lambda} \, \oplus \, \Pi_{\lambda}^{\bot}$,
 where $\Pi_{\lambda}^{\bot}$ is given by the direct-sum decomposition.
 
 \item[7.]
-Both subspaces $\Pi_{\lambda}$ and $\Pi_{\lambda}^{\bot}$
-are $\linA$-invariant, so
+Both subspaces $\Pi_{\lambda}$ and $\Pi_{\lambda}^{\bot}$ are $\linA$-invariant, so
 $\linA \, \Pi_{\lambda}        \xsubset \Pi_{\lambda}$ and
 $\linA \, \Pi_{\lambda}^{\bot} \xsubset \Pi_{\lambda}^{\bot}$.
 One says that the subspaces 
@@ -2162,14 +2177,14 @@ if the ranges of $\linA$ and $\linA^*$ are \textit{closed} subspaces
 of $\banY$ and $\banX^*$,
 in which case we have
 \[
-{\range{\linA} } \= ^{\bot}\kernel{\linA^*}
-\quad \and \quad
-{\range{\linA^*} } \= \kernel{\linA}^{\bot}.
+{\range{\linA} } = \, ^{\bot}\kernel{\linA^*}
+\; \and \;
+{\range{\linA^*} } = \kernel{\linA}^{\bot}.
 \]
-An operator $\linA$ is also said to be \textit{normally solvable}
+A linear operator $\linA$ is also said to be \textit{normally solvable}
 if it is densely defined and
 $\range{\linA} \eq \, ^{\bot}\kernel{\linA^*}$ holds,
-which means by our next theorem that $\linA$ has closed range.
+which by our next theorem means that $\linA$ has closed range.
 
 \subsection{} %-- closed range theorem
 %------------------------------------------------------------------------------%
@@ -2196,7 +2211,7 @@ Then the following statements are equivalent:
 \subparagraph{}
 For a proof of this theorem see,
 for example,
-\cite{Yo}, pp. 205-207.
+\textsc{Yosida} \cite{Yo}, pp. 205-207.
 The statement was originally proved by \textsc{S.\,Banach}
 for continuous linear operators and
 was later extended to closed linear operators by \textsc{F.\,E.\,Browder},
@@ -2343,7 +2358,7 @@ c \, (\norm{\iota x}_{\banZ} \+ \norm{\linA \,x}_{\banY})
 
 \subparagraph{}
 This theorem is known as \textit{Peetre}\textit{'s lemma}.
-For a proof see, for example, \cite{Wl}, theorem 12.12, p.\,180.
+For a proof see, for example, \textsc{Wloka} \cite{Wl}, theorem 12.12, p.\,180.
 
 \subsection{} %-- perturbation theory of semi-Fredholm operators
 %------------------------------------------------------------------------------%
@@ -2622,7 +2637,7 @@ we have $\sigma_p(\linA) \xsubset \Theta(\linA)$,
 $\sigma_{ap}(\linA) \xsubset \overline{\Theta(\linA)}$
 and even $\sigma(\linA) \xsubset \overline{\Theta(\linA)}$
 for $\linA \xeof \BO{\hilH}$,
-(see, for example, \cite{Ha}, theorem A.23 on p.\,266).
+(see, for example, \textsc{Haase} \cite{Ha}, theorem A.23 on p.\,266).
 
 \paragraph{} %- external field of regularity
 %------------------------------------------------------------------------------%
@@ -3821,13 +3836,15 @@ but geometric multiplicity $1$.
 
 \subsection{} %-- Riesz-Schauder spectral theorem
 %------------------------------------------------------------------------------%
-A linear operator $\compA$ acting from a normed linear space $\banX$
+Recall that a linear operator $\compA$
+acting from a normed linear space $\banX$
 into a normed linear space $\banY$ is called \textit{compact},
 if it maps the unit ball $B_1(\0) \xsubset \banX$
 into a pre-compact subset of\,$\banY$,
 that is,
 the closure of the image $\compA(B_1(\0))$ is compact.
-Then the announced theorem due to \textsc{F.\,Riesz} and \textsc{J.\,Schauder}
+Then the announced spectral theorem
+due to \textsc{F.\,Riesz} and \textsc{J.\,Schauder}
 reads as follows:
 
 \begin{theorem}\label{RIESZ-SCHAUDER_SPECTRAL_THEOREM}
@@ -3847,7 +3864,8 @@ If $\banX$ is infinite-dimensional, then $0 \xeof \sigma(\compA)$.
 
 \item[(d)]
 Each $0 \neq \lambda \xeof \sigma(\compA)$ is an eigenvalue of $\compA$
-with $\alpha(\compA-\lambda) < \infty$. %of finite-dimensional eigenspace.
+with $\alpha(\compA {-} \lambda) < \infty$.
+%of finite-dimensional eigenspace.
 
 \item[(e)]
 Every spectral value $\lambda \neq 0$ is a pole of finite order
@@ -4011,54 +4029,57 @@ on the solution of the equation $\linA x \eq y$.
 
 \subsection{} %-- notions of solvability for linear equations
 %------------------------------------------------------------------------------%
-Let us conclude our discussion on linear equations
+Let us conclude our discussion on linear operator equations
 with a comprehensive collection of notions
 concerning the solvability of $\linA \, x \eq y$,
 where the operator $\linA$ is closed
 and acting between Banach spaces $\banX$ and\,$\banY$.
-Then the equation $\linA \, x \eq y$ is called
+Following the definitions given in \textsc{Browder} \cite{Br1}
+and \textsc{Krein} \cite{Kr},
+the equation $\linA \, x \eq y$ is called
 
 \begin{itemize}[leftmargin=9mm]
 \item[(a)]
-\textit{densely solvable} (\cite{Kr}),
+\textit{densely solvable}
 if $\overline{\range{\linA}} \eq \banY$;
 
 \item[(b)]
-\textit{normally solvable} (\cite{Kr}),
+\textit{normally solvable}
 if $\overline{\range{\linA}} \eq \range{\linA}$;
 
 \item[(c)]
-\textit{correctly solvable} (\cite{Kr}),
+\textit{correctly solvable}
 if $\linA$ is bounded below;
 
 \item[(d)]
 \textit{semi-solvable} (\cite{Br1}) if $\linA$ is Fredholm;
 
 \item[(e)]
-\textit{almost solvable} or \textit{regularly solvable} (\cite{Br1}),
+\textit{almost solvable}
+or \textit{regularly solvable}
 if $\linA$ is semi-solvable and $\chi(\linA) \eq 0$;
 
 \item[(f)]
-\textit{uniquely solvable} (\cite{Kr}),
+\textit{uniquely solvable}
 %if there is at most one solution for each $y \xeof \banY$;
 if $\linA$ is injective;
 
 \item[(g)]
-\textit{everywhere solvable} (\cite{Kr}),
+\textit{everywhere solvable}
 if $\linA$ is surjective;
 
 \item[(h)]
-\textit{solvable} (\cite{Br1}),
+\textit{solvable}
 if it is uniquely and everywhere solvable;
 
 \item[(i)]
 \textit{well-posed},
-if it is solvable and $\linA^{-1}$ is continuous,
+if it is solvable and $\linA^{-1}$ is bounded,
 or equivalently,
 if $0 \xeof \rho(\linA)$;
 
 \item[(j)]
-\textit{completely solvable} (\cite{Br1}) or \textit{compactly solvable}
+\textit{completely solvable} or \textit{compactly solvable}
 if it is solvable and $\linA^{-1}$ is compact.
 \end{itemize}
 
@@ -4071,7 +4092,7 @@ if it is solvable and $\linA^{-1}$ is compact.
 This section provides a brief introduction to \textit{semigroup theory},
 the subject that deals with families of bounded linear operators
 satisfying three fundamental properties.
-The theory of semigroups is proved to be one of the most useful tools
+The theory of semigroups is one of the most useful tools
 in the study of linear evolution equations.
 
 \subsection{} %-- strongly continuous semigroups of bounded linear operators
@@ -7404,8 +7425,8 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
     resolvent set and spectrum
     resolvent functions
     various kinds of spectra
-    spectrum and functional calculus for bounded operators
-    projections in a Banach space
+    Riesz-Dunford functional calculus
+    projections in Banach spaces
 
  5. NORMALLY SOLVABLE OPERATORS
     ---------------------------
