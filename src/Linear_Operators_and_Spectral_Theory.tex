@@ -665,7 +665,7 @@ defined on the closure $\overline{\domain{\linA}} \eq \banX$.
 This is the claim of the so-called
 \textit{bounded linear trans\-formation theorem} or
 briefly \textit{B.L.T.\,theorem}
-(see \textsc{Reed,\,Simon} \cite{RS1}, page 6).
+(see \textsc{Reed\,\&\,Simon} \cite{RS1}, page 6).
 It relies on the fact that
 a continuous linear operator $\linA$ is even \textit{uniformly} continuous,
 that is,
@@ -1798,14 +1798,10 @@ In fact,
 the estimate
 \begin{equation}\label{RESOLVENT_ESTIMATE_I}
 \norm{R(\linA,\zeta)} \, \geq \,
-r(R(\linA,\zeta))     \, \geq \,
 \mbox{dist}(\zeta,\sigma(\linA))^{-1}
 \end{equation}
 holds for any $\zeta \xeof \rho(\linA)$,
-where $r(R(\linA,\zeta)) \eq
-\sup \{ \abs{\lambda} \: \lambda \xeof \sigma(R(\linA,\zeta)) \}$
-is the \textit{spectral radius} of $R(\linA,\zeta)$ and
-$\mbox{dist}(\zeta,\sigma(\linA))$ is the minimal distance
+where $\mbox{dist}(\zeta,\sigma(\linA))$ is the minimal distance
 between the singleton $\{\zeta\}$ and the spectrum $\sigma(\linA)$.
 
 \paragraph{} %- spectral mapping theorem
@@ -1913,54 +1909,45 @@ the linear operators under consideration are densely defined.
 But if this is the case for a linear operator $\linA$,
 then the adjoint $\linA^*$ is uniquely defined,
 and one may ask for relations between the spectra of $\linA$ and $\linA^*$.
-In fact,
-it turns out that
+Indeed,
 if $\linA$ is densely defined and closed,
 then the resolvent set $\rho(\linA^*)$ and spectrum $\sigma(\linA^*)$
 are the reflections of the corresponding sets $\rho(\linA)$ and $\sigma(\linA)$
 at the real line.
-There is also an interesting identity between the residual spectrum of $\linA$
-and the point spectrum of $\linA^*$,
+There is also a further useful identity
+between the residual spectrum of $\linA$ and the point spectrum of $\linA^*$,
 namely
 $\sigma_r(\linA) \eq \sigma_p(\linA^*)$
-(see \textsc{Engel,\,Nagel} \cite{EN}, p.\,161).
+(see \textsc{Engel\,\&\,Nagel} \cite{EN}, p.\,161).
 
-\subparagraph{} %- the spectrum of bounded linear operators is not empty
-If a linear operator $\linA$ is bounded and defined in the whole space $\banX$,
+\subsection{} %-- the spectrum of bounded linear operators
+%------------------------------------------------------------------------------%
+Let us now take a look at the spectrum of a bounded linear operator.
+First,
+if $\linA$ is bounded and defined in the whole space $\banX$,
 we have $\sigma(\linA) \neq \emptyset$,
-which is a consequence of \textsc{Liouville}'s theorem in complex analysis.
-In fact,
-this theorem asserts that a bounded holomorphic function $f \:\C \xto \C$
-is constant.
+which is a consequence of \textsc{Liouville}'s theorem in complex analysis,
+stating that a bounded holomorphic function defined in the whole complex plane
+must be constant.
 
 \subparagraph{} %- spectral radius
-Furthermore,
-the \textit{spectral radius} of a bounded operator $\linA$ is defined according to
+Second,
+the \textit{spectral radius} of a bounded operator $\linA$ can be introduced by
+$r(\linA) := \sup \, \{ \abs{\lambda} \: \lambda \xeof \sigma(\linA) \}$,
+which can be calculated by the \textit{spectral radius formula}
 \[
-r(\linA) \eqdef \sup \, \{\abs{\lambda} \: \lambda \xeof \sigma(\linA)\}.
+r(\linA) = \lim_{\,n \to \infty} \norm{A^n}^{1/n}.
 \]
-It can be shown that $r(\linA) \leq \norm{\linA}$,
-and since each resolvent $R(\linA,\zeta)$ is bounded,
-we obtain the estimate
-\begin{equation}\label{RESOLVENT_ESTIMATE_2}
-\norm{R(\linA,\zeta)} \, \geq \,
-r(R(\linA,\zeta))     \, \geq \,
-\delta(\zeta,\sigma(\linA))^{-1}
-\end{equation}
-for any $\zeta \xeof \rho(\linA)$,
-where $\delta(\zeta,\sigma(\linA))$ is the minimal distance
-between the singleton $\{\zeta\}$ and the set $\sigma(\linA)$.
-The estimate \eqref{RESOLVENT_ESTIMATE_2} is a consequence
-of the spectral mapping theorem.
+Moreover,
+it can be shown that $r(\linA) \leq \norm{\linA}$ holds.
 
 \subsection{} %-- the Riesz-Dunford functional calculus
 %------------------------------------------------------------------------------%
-A further topic in spectral theory is
-the \textit{holomorphic functional calculus},
-sometimes also called the \textit{Riesz-Dunford functional calculus}
-for bounded linear operators.
+A further important subject in spectral theory is
+the \textit{holomorphic functional calculus} for bounded linear operators,
+sometimes also called the \textit{Riesz-Dunford functional calculus}.
 It allows us to define functions $f(\linA)$ for a linear operator $\linA$,
-where $f$ is a holomorphic mapping.
+where $f$ are holomorphic mappings.
 
 \subparagraph{}
 To introduce this kind of functional calculus,
@@ -1969,11 +1956,11 @@ We denote $H^{\infty}(\G)$ the subspace
 of all \textit{bounded} functions in $H(\G)$,
 which is a Banach space {\wrt} the norm
 \[
-\norm{f}_{\infty} \eqdef \sup_{\zeta \in \G} \, \abs{f(\zeta)} .
+\norm{f}_{\infty} \eqdef \sup_{\zeta \in \G} \; \abs{f(\zeta)} \,.
 \]
 
 \subparagraph{} %- contour integrals
-Let $\G \xsubset \C$ be an open and simply connected subset of the complex plane,
+Let the set $\G \xsubset \C$ be open and simply connected,
 $g \: [a,b] \xto \G$ be a rectifiable path
 and $f \: \G \xto \C$ be a complex-valued function.
 Then
@@ -1983,9 +1970,9 @@ Then
 is called the \textit{contour integral} of $f$ {\wrt} the function $g$,
 where $\gamma$ is the image of $[a,b]$ under $g$.
 
-\paragraph{} %- Cauchy's integral theorem
-\textsc{Cauchy}\textit{'s integral theorem} is a cornerstone of
-complex analysis and asserts that if $f$ is holomorphic in $\G$,
+\subparagraph{} %- Cauchy's integral theorem
+\textsc{Cauchy}\textit{'s integral theorem} is a fundamental result in
+complex analysis and states that if $f$ is holomorphic in $\G$,
 then
 for \textit{every} closed curve $\gamma$ we have
 \[
@@ -2008,7 +1995,7 @@ $Z_0 \: \C \xto \C \xeof \BO{\C}$,
 defined by $Z_0 \,\zeta := z_0 \cdot \zeta$ for $\zeta \xeof \C$,
 then $\sigma(\Z_0)$ consists of the single point $z_0$
 and the resolvent adopts the form
-$R(z_0,\zeta) \eq (z_0-\zeta)^{-1}$.
+$R(z_0,\zeta) \eq (z_0 {-} \zeta)^{-1}$.
 Using \eqref{CAUCHY_INTEGRAL_FORMULA_1}, 
 we obtain
 \begin{equation}\label{CAUCHY_INTEGRAL_FORMULA_2}
@@ -2070,14 +2057,12 @@ is called the \textit{Riesz-Dunford operator}
 associated with $\linA$ and $f \xeof H^{\infty}(\G)$.
 
 \paragraph{} %- spectral mapping theorems
-Note that for this kind of functional calculus
-the \textit{spectral mapping theorem} also holds,
-which reads as
-$\sigma(f(\linA)) \eq f(\sigma(\linA))$
+We also have for this functional calculus a \textit{spectral mapping theorem},
+which reads as $\sigma(f(\linA)) \eq f(\sigma(\linA))$
 for $\linA \xeof \BO{\banB}$ and $f \xeof H^{\infty}(\openO)$.
 It is a generalization of theorem \ref{SPECTRAL_MAPPING_THEOREM}
-and particularly implies that
-for $\zeta \xeof \C$
+and particularly implies for $f:x \mapsto x{-}\zeta$ with $\zeta \xeof \C$
+that 
 the spectrum $\sigma(\linA {-} \zeta$ of the \textit{perturbed} operator
 $\linA {-} \zeta$ is the set
 $\{ \lambda {-} \zeta \: \lambda \xeof \sigma(\linA) \}$.
@@ -2171,8 +2156,8 @@ This section is devoted to linear operators with closed range.
 In fact,
 given a densely defined linear operator $\linA$
 acting between Banach spaces $\banX$ and $\banY$,
-the relations \eqref{ORTHOGONALITY_RELATIONS}
-mentioned in section 3 can be strengthened
+the orthogonality relations \eqref{ORTHOGONALITY_RELATIONS}
+stated in section 3 can be strengthened
 if the ranges of $\linA$ and $\linA^*$ are \textit{closed} subspaces
 of $\banY$ and $\banX^*$,
 in which case we have
@@ -2209,7 +2194,7 @@ Then the following statements are equivalent:
 \end{theorem}
 
 \subparagraph{}
-For a proof of this theorem see,
+For a proof see,
 for example,
 \textsc{Yosida} \cite{Yo}, pp. 205-207.
 The statement was originally proved by \textsc{S.\,Banach}
@@ -2393,8 +2378,8 @@ Especially linear operators of the form $\linA {+}\lambda$ for $\abs{\lambda} $
 small enough are semi-Fredholm again.
 
 \subparagraph{} %- punctured neighbourhood theorem
-More can be said on the values $\alpha(\linA+\lambda)$,
-$\beta(\linA+\lambda)$ and $\chi(\linA+\lambda)$
+More can be said on the values $\alpha(\linA {+} \lambda)$,
+$\beta(\linA {+} \lambda)$ and $\chi(\linA {+} \lambda)$
 by \textsc{Gohberg}\textit{'s punctured neighbourhood theorem}:
 
 \begin{theorem}\label{PUNCTURED_NEIGHBOURHOOD_THEOREM}
@@ -2453,11 +2438,11 @@ $\linA^*$ is Fredholm \iff $\linA$ is.
 
 \item[2.]
 If one of $\linA$ or $\linA^*$ is Fredholm,
-then the dimensions of the kernels and ranges of $\linA$ and $\linA^*$
+the dimensions of the kernels and ranges of $\linA$ and $\linA^*$
 are related by
 $\alpha(\linA^*) \eq \beta(\linA)$ and
 $\beta(\linA^*)  \eq \alpha(\linA)$,
-which in particular implies $\chi(\linA^*) \eq - \chi(\linA)$.
+which in particular implies $\chi(\linA^*) \eq {-} \chi(\linA)$.
 
 \item[3.]
 Fredholm operators acting in $\banX$ and
@@ -2794,7 +2779,7 @@ then every other linear operator $\linS$ satisfying
 $\linA \prec \linS$ is called a \textit{symmetric extension} of $\linA$.
 Note 
 that $\linA \prec \linS$ always implies $\linS^* \prec \linA^*$,
-which is also true for non-symmetric operators $\linA$ and $\linS$.
+which also holds for non-symmetric operators $\linA$ and $\linS$.
 
 \subparagraph{}
 Now,
@@ -3342,7 +3327,7 @@ and is linear and self-adjoint.
 \subsection{} %-- the spectral theorem
 %------------------------------------------------------------------------------%
 The \textit{spectral theorem} for self-adjoint operators states
-that the inverse statement also holds:
+that the converse statement also holds:
 
 \begin{theorem}\label{SPECTRAL_THEOREM}
 Each self-adjoint linear operator $\linA$
@@ -3977,7 +3962,7 @@ If $k \: \banX \xto \banX$ is compact,
 then it follows from theorem \ref{RIESZ-SCHAUDER_SPECTRAL_THEOREM} (d),
 that the operator $\1_{\banX}{+}k$ has finite nullity index and closed range,
 hence it is upper semi-Fredholm.
-But this is also true for the operator $\1_{\banX^*}{+}k^*$,
+But this also holds for the operator $\1_{\banX^*}{+}k^*$,
 since $k^*$ is compact, too,
 and both properties together imply that $\1_{\banX}{+}k$ is Fredholm with
 index $\chi(\1_{\banX}{+}k) \eq 0$.
@@ -4052,7 +4037,7 @@ if $\overline{\range{\linA}} \eq \range{\linA}$;
 if $\linA$ is bounded below;
 
 \item[(d)]
-\textit{semi-solvable} (\cite{Br1}) if $\linA$ is Fredholm;
+\textit{semi-solvable} if $\linA$ is Fredholm;
 
 \item[(e)]
 \textit{almost solvable}
@@ -4329,7 +4314,8 @@ yields the classical solutions $x$ with initial values
 $x_0 \xeof \domain{\linA}$ of \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_IB},
 that is,
 $x(t,x_0) \eq S(t)\,x_0$ for $0 \leq t {\,<\,} \T$.
-The proof of this fundamental well-posedness theorem can be found in \cite{EN},
+The proof of this fundamental well-posedness theorem can be found
+in \textsc{Engel\,\&\,Nagel} \cite{EN},
 p.\,112 as that of theorem II.6.6.
 
 \subparagraph{}
@@ -4528,7 +4514,7 @@ and also to
 \[
 \norm{(\linA {-} \re \zeta)x} \, \geq \, \norm{\re \zeta \, x}
 \]
-for $\zeta < 0$ and $x \xeof \domain{\linA}$.
+for $\zeta {<}\,0$ and $x \xeof \domain{\linA}$.
 But this means that the operators $\linA {-} \zeta$ are bounded below,
 that is, 
 they are injective and in addition have closed ranges if $\linA$ is closed.
@@ -4557,7 +4543,7 @@ such that $\linA {-} \zeta$ is surjective,
 is called the \textit{range condition} for m-accretivity.
 It follows from the stability theory of semi-Fredholm operators
 that if such a number $\zeta_0$ exists,
-then $\linA {-} \zeta$ is surjective for every $\zeta < 0$,
+then $\linA {-} \zeta$ is surjective for every $\zeta {<}\, 0$,
 so $\zeta_0$ may be replaced by any other negative number $\zeta$.
 
 \subparagraph{} %- dense definiteness and closedness of m-accretive operators
@@ -4617,10 +4603,10 @@ The following statements are equivalent:
            $\norm{(\linA-\zeta)(\linA+\zeta)^{-1}} \leq 1$ for $\zeta > 0$;
 \item[(e)] $\C^- := \{z \xeof \C \: \re z < 0\} \xsubset \rho(\linA)$ and
            \[ \norm{R(\linA,\zeta)} \leq \frac{1}{\abs{\re \zeta} }
-             \quad (\re \zeta < 0);
+             \quad (\re \zeta {<}\, 0);
            \] 
 \item[(f)] $\linA$ is densely defined and closed, and $\linA^*$ is m-accretive
-           (this is the inverse statement of theorem
+           (this is the converse statement of theorem
            \ref{M_ACCRETIVITY_IMPLIES_CLOSENESS}).
 \end{itemize}
 \end{theorem}
@@ -4652,7 +4638,7 @@ Conversely,
 if ${-}\linA$ is the generator
 of a C$_0$-semigroup of contractions,
 $(0,\infty) \xsubset \rho(\linA)$ holds
-and therefore $\range{\linA {-} \zeta} \eq \hilH$ for all $\zeta > 0$.
+and therefore $\range{\linA {-} \zeta} \eq \hilH$ for all $\zeta {>}\, 0$.
 In addition,
 if $x \xeof \domain{\linA}$, then
 \[
@@ -4781,7 +4767,8 @@ is the Hilbert space $\domain{\sqrt{\linA} }$
 endowed with the graph norm.
 
 \paragraph{} %- Lumer-Phillips theorem for second-order problems
-The following theorem is for example proved in \cite{Go}, p.\,111:
+The following theorem is for example proved
+in \textsc{Goldberg} \cite{Go}, p.\,111:
 
 \begin{theorem}\label{LUMER-PHILLIPS_THEOREM_2}
 Let the linear operator $\linA$ be positive self-adjoint
@@ -4861,7 +4848,7 @@ hence the equation $\linA_{\sql} x \eq f$ is well-posed.
 
 \subparagraph{} %- quasi-coercive forms
 In applications it is often the case
-that sesquilinear forms are merely continuous but not coercive.
+that sesquilinear forms are continuous but not coercive.
 However,
 if a Hilbert pair $(\vecV,\hilH)$ is given,
 it is possible to make a form coercive
@@ -4941,9 +4928,9 @@ Let $(\vecV,\hilH,\vecV_a^*)$ be a triple of Hilbert spaces
 and the sesquilinear form $\sql$ be continuous and quasi-coercive
 on $\vecV$ with parameter $\lambda_0 \xeof \R$.
 Let $\linA_{\sql}$ be the operator associated with $\sql$.
-Then the following assertions are true:
+Then the following statements hold:
 
-\begin{itemize}[leftmargin=9mm]
+\begin{itemize}[leftmargin=9mm,itemsep=1pt]
 \item[(a)]
 $\linA_{\sql}$ is closed and densely defined in $\hilH$.
 
@@ -5121,7 +5108,7 @@ Then $\linA$ is sectorial with vertex $\omega$.
 \end{theorem}
 
 \subparagraph{} %- proof of the criterion for sectoriality.
-The proof of this theorem can be found in \cite{Lu}, p.\,43.
+The proof of this theorem can be found in \textsc{Lunardi} \cite{Lu}, p.\,43.
 
 \paragraph{} %- properties of sectorial operators in Hilbert spaces
 We next present two properties of a sectorial linear operator $\linA$,
@@ -5223,7 +5210,7 @@ by a contour integral around the spectrum $\sigma(\linA)$.
 But more is true in this case:
 
 \begin{theorem}\label{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC}
-$\linA$ is sectorial,
+$\linA$ is sectorial
 iff $\{e^{-tA}\}_{t \geq 0}$ is {analytic}.
 \end{theorem}
 
@@ -5241,10 +5228,11 @@ The generation theorem for the class of sectorially contractive
 analytic semigroups reads as follows:
 
 \begin{theorem}\label{CRITERION_FOR_SEMIGROUP_TO_BE_SECTORIALLY_CONTRACTIVE}
-Let $\linA$ be densely defined and let $\theta \xeof (0,\frac{\pi}{2}]$.
+Let $\linA$ be densely defined in $\banX$
+and let $\theta \xeof (0,\frac{\pi}{2}]$.
 Then the following assertions are equivalent:
 
-\begin{itemize}[leftmargin=9mm]
+\begin{itemize}[leftmargin=9mm,itemsep=1pt]
 \item[(a)]
 ${-}\linA$ generates a sectorially contractive analytic $C_0$-semigroup
 (of angle $\theta$).
@@ -5258,7 +5246,7 @@ for all $\zeta \xeof -\Sigma(\,\theta)$.
 
 \subsection{} %-- analytic semigroups created by quasi-coercive forms
 %------------------------------------------------------------------------------%
-Recall from section 10
+Recall from the last section
 that linear operators associated with quasi-coercive forms are m-accretive,
 and in this case these operators are called regularly accretive.
 Similarly,
@@ -5276,18 +5264,19 @@ in a Hilbert space triple $(\vecV,\hilH,\vecV_a^*)$ is sectorial.
 In fact,
 let $\sql$ be a coercive form with lower bound $\theta$,
 that is,
-$\re \sql(u,u) \geq \theta \norm{u}_V^2$,
+$\re \sql(u,u) \geq \theta \norm{u}_{\vecV}^2$ for $u \xeof \vecV$,
 and let $\lambda \xeof \C$ such that $\re \lambda \geq 0$.
-Then the form $\sql(u,v) + \lambda \scalar{u}{v}$ is also coercive,
+Then the form $(u,v) \mapsto \sql(u,v) + \lambda \scalar{u}{v}$ is also coercive,
 and the associated operator $\linA {+} \lambda \: \domain{\linA} \xto \hilH$
 is bijective.
-This implies that for $f \xeof \hilH$ there is $u \xeof \domain{\linA}$
+This implies that for $f \xeof \hilH$
+there exists $u \xeof \domain{\linA}$
 such that $\linA u + \lambda u \eq f$ and
 \[
 \sql_{\lambda}(u,v) \eqdef
-\sql(u,v) + \lambda \scalar{u}{v}_H \= \scalar{f}{v}_H.
+\sql(u,v) + \lambda \scalar{u}{v}_H \= \scalar{f}{v}_H,
 \]
-Letting $v=u$, we in particular have
+and in particular for $v \eq u$
 \[
    \sql_{\lambda}(u,u)
 \= \sql(u,u) + \lambda \norm{u}_{\hilH}^2
@@ -5305,15 +5294,18 @@ while a second estimate, using coercivity, yields
 Combining both estimates, we obtain
 \[
 \abs{\lambda} \norm{u}_H^2 \leq
-(1 + \frac{\Theta}{\theta}) \norm{f}_H \norm{u}_H,
+(1 + \Theta \, \theta^{-1}) \norm{f}_H \norm{u}_H,
 \]
 hence
 \[
-\snorm {\lambda (\linA+\lambda)^{-1}f} \leq
-(1 + \frac{\Theta}{\theta}) \norm{f}
+\snorm{\lambda (\linA {+} \lambda)^{-1} f} \leq
+(1 + \Theta \, \theta^{-1}) \norm{f}
 \]
-and $\norm{\lambda(\linA+\lambda)^{-1}} \leq M := 1 + \Theta/\theta$
-for all $\lambda \xeof \C$ with $\re \lambda \geq 0$.
+and
+\[
+\snorm{\lambda(\linA {+} \lambda)^{-1}} \leq M := 1 {+} \Theta \, \theta^{-1}
+\fa \lambda \xeof \C \mbox{ with } \re \lambda \geq 0.
+\]
 This shows that the suffcient criterion for sectoriality of $\linA$
 as stated in theorem \ref{CRITERION_FOR_SECTORIALITY} is satisfied.
 
@@ -5810,7 +5802,8 @@ in the investigation of this subject.
 But \textsc{Schauder} uses classical methods for the setup of his theory,
 coming from potential theory and complex analysis,
 so we do not want to go into the details
-(a good reference for this subject is \cite{GT}).
+(a good reference for this subject
+is \textsc{Gilbarg\,\&\,Trudinger} \cite{GT}).
 
 \item[2.] % realizations in Lebesgue spaces
 Instead of classical derivatives,
@@ -6059,7 +6052,7 @@ A useful criterion for establishing closability of a linear operator $\linA$
 acting in Hilbert space $\Lh$
 and induced by a differential expression $\A$ of order $k$
 is given by the following theorem
-(see also \cite{Yo}, p.\,78),
+(see also \textsc{Yosida} \cite{Yo}, p.\,78),
 whose proof uses the existence of the formally adjoint expression $\A^{\dag}$:
 
 \begin{theorem}\label{L2_CLOSABILITY_THEOREM}
@@ -6118,7 +6111,7 @@ Finally,
 the question arises whether any realization
 of the formally adjoint expression $\A^{\dag}$ is related
 to the adjoint of some realization of $\A$.
-This problem is studied in \cite{Br2} (section\,3: Adjoints)
+This problem is studied in \textsc{Browder} \cite{Br2} (section\,3: Adjoints)
 also in the setting of $L^p$-spaces.
 \textsc{Browder}'s result for Hilbert spaces $\Lh$
 and the Dirichlet realization $\linA_D$
@@ -6146,7 +6139,7 @@ ${\linA}^* \eq \linA^{\dag}$.
 
 \subparagraph{} %- adjointness theorem in L^p
 A similar result holds in the context of the spaces $\Lp$ for $1 < p < \infty$.
-As shown in \cite{Pa}, Lemma 7.3.4,
+As shown in \textsc{Pazy} \cite{Pa}, Lemma 7.3.4,
 we have 
 ${\linA_p}^* \eq {{\linA}^{\dag}}_q$,
 where $q \eq p/(p-1)$ respectively $\frac{1}{p} + \frac{1}{q} \eq 1$
@@ -6970,8 +6963,7 @@ the operator $\linA$ cannot be essentially self-adjoint in $L^2(\J)$.
 
 \subparagraph{} %- reference to the textbook of Riesz & Nagy
 The analysis on self-adjoint extensions of the operator $\A_1$
-can be found for example in the monograph \cite{RN}
-of \textsc{F.\,Riesz} and \textsc{B.\,Nagy}.
+can be found for example in \textsc{Riesz,\,Nagy} \cite{RN}.
 It is one of the earliest textbooks on functional analysis with many results
 on symmetric and self-adjoint operators and their realizations
 in Hilbert spaces of type $\Lh$.
@@ -7425,6 +7417,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Vol. 123, 1965.
     resolvent set and spectrum
     resolvent functions
     various kinds of spectra
+    the spectrum of bounded linear operators
     Riesz-Dunford functional calculus
     projections in Banach spaces
 
