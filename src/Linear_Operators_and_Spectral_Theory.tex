@@ -1808,15 +1808,15 @@ between the singleton $\{\zeta\}$ and the spectrum $\sigma(\linA)$.
 Estimate \eqref{RESOLVENT_ESTIMATE_I} is a consequence
 of the \textit{spectral mapping theorem}
 that establishes a relationship
-between the spectrum of a linear operator and the spectra of the resolvents:
+between the spectra of the resolvents and
+the spectrum of a linear operator:
 
 \begin{theorem}\label{SPECTRAL_MAPPING_THEOREM}
-If $\linA$ is a regular linear operator,
-then
+If $\linA$ is regular,
+then for every $\zeta \xeof \rho(\linA)$ we have
 \[
 \sigma(R(\linA,\zeta)) \setminus \{0\} \=
-\{ (\lambda-\zeta)^{-1} \: \lambda \xeof \sigma(\linA) \}
-\for \zeta \xeof \rho(\linA).
+\{ (\lambda-\zeta)^{-1} \: \lambda \xeof \sigma(\linA) \}.
 \]
 \end{theorem}
 
@@ -1902,7 +1902,6 @@ However,
 $\sigma_{ap}(\linA)$ can be empty only if
 $\sigma(\linA) \eq \emptyset$ or $\sigma(\linA) \eq \C$.
 
-\paragraph{} %- resolvent set and spectrum of adjoint operators
 So far,
 we have not assumed that
 the linear operators under consideration are densely defined.
@@ -1914,20 +1913,16 @@ if $\linA$ is densely defined and closed,
 then the resolvent set $\rho(\linA^*)$ and spectrum $\sigma(\linA^*)$
 are the reflections of the corresponding sets $\rho(\linA)$ and $\sigma(\linA)$
 at the real line.
-There is also a further useful identity
-between the residual spectrum of $\linA$ and the point spectrum of $\linA^*$,
-namely
-$\sigma_r(\linA) \eq \sigma_p(\linA^*)$
-(see \textsc{Engel\,\&\,Nagel} \cite{EN}, p.\,161).
 
 \subsection{} %-- the spectrum of bounded linear operators
 %------------------------------------------------------------------------------%
 Let us now take a look at the spectrum of a bounded linear operator.
 First,
-if $\linA$ is bounded and defined in the whole space $\banX$,
+if $\linA$ is bounded and defined in the whole Banach space $\banX$,
 we have $\sigma(\linA) \neq \emptyset$,
-which is a consequence of \textsc{Liouville}'s theorem in complex analysis,
-stating that a bounded holomorphic function defined in the whole complex plane
+which is a consequence of \textsc{Liouville}'s theorem in complex analysis.
+This theorem states
+that a bounded holomorphic function defined in the whole complex plane
 must be constant.
 
 \subparagraph{} %- spectral radius
@@ -1940,6 +1935,22 @@ r(\linA) = \lim_{\,n \to \infty} \norm{A^n}^{1/n}.
 \]
 Moreover,
 it can be shown that $r(\linA) \leq \norm{\linA}$ holds.
+
+\subparagraph{} %- resolvent set and spectrum of adjoint operators
+The spectrum of a bounded linear operator $\linA$
+acting in a complex Banach space
+is closely related to that of the adjoint $\linA^*$.
+In fact,
+we have $\sigma(\linA) \eq \sigma(\linA^*)$.
+There is also a further useful identity
+between the residual spectrum of $\linA$ and the point spectrum of $\linA^*$
+namely
+$\sigma_r(\linA) \eq \sigma_p(\linA^*)$
+(see \textsc{Engel\,\&\,Nagel} \cite{EN}, p.\,161).
+
+\subparagraph{} %- resolvent set and spectrum of adjoint operators
+For relationships between the spectra of an operator
+acting in a complex Hilbert space and its Hilbert adjoint we refer to section 7.
 
 \subsection{} %-- the Riesz-Dunford functional calculus
 %------------------------------------------------------------------------------%
@@ -3227,11 +3238,42 @@ $\overline{\linA {+} \linB} \eq \overline{\linA} + \overline{\linB}$.
 %-- 
 %--  7. SPECTRAL THEORY OF SELF-ADJOINT OPERATORS
 %--     -----------------------------------------
-The spectral theory of self-adjoint linear operators is one
-of the central results in functional analysis
-and has important applications in physics and engineering.
+The spectral theory of linear operators acting in Hilbert space
+and in particular that of self-adjoint operators
+is one of the central subjects in functional analysis
+and provides important applications in physics and engineering.
 
-\subparagraph{} %-- the spectrum of self-adjoint operators
+\paragraph{} %-- the spectra of Hilbert adjoints
+Recall that in the Hilbert space setting
+the definition of the adjoint slightly differs
+from that in the Banach space setting,
+so Hilbert adjoints appear as operators
+of the form $\linA^* \: \domain{\linA^*} \xsubset \hilH \xto \hilH$.
+
+\subparagraph{}
+In contrast to operators acting in Banach spaces,
+$\sigma(\linA^*) \eq \overline{\sigma(\linA)}$ holds
+for every closed and densely defined operator acting in $\hilH$.
+This included the case, where $\linA$ is bounded.
+Similar to the Banach space setting,
+the point spectrum of $\linA^*$ and
+the residual spectrum of $\linA$ are related by
+$\sigma_p(\linA^*) \eq \overline{\sigma_{res}(\linA)}$.
+
+\subparagraph{} %- resolvent estimate for the adjoint operator
+Finally,
+we also have $\norm{R(\linA,\zeta)} \eq \snorm{R(\linA^*,\overline{\zeta})}$
+for every $\zeta \xeof \rho(\linA)$,
+so resolvent estimates for $\linA$ and $\linA^*$ are equivalent,
+with complex conjugation of the spectral parameter.
+This is useful for several classes of operators,
+which are defined by the validness of certain resolvent estimates,
+see also sections 9-11.
+
+\subsection{} %-- spectral properties of self-adjoint operators
+The main topic of this section is the study of the spectral properties
+of self-adjoint operators,
+and the study of them has led to a well-elaborated theory.
 Let us begin with a characterization of self-adjointness
 for a symmetric operator in terms of its spectrum,
 which is an immediate consequence of the range condition \ref{RANGE_CONDITION}:
@@ -3247,7 +3289,7 @@ the validity of the range condition implies $d_+ \eq d_- \eq 0$,
 hence $\zeta \xeof \rho(\linA)$ for $\im \zeta \neq 0$.
 
 \paragraph{} %- resolvent estimate for self-adjoint operators
-A further result is given by the \textit{resolvent estimate}:
+A further useful result is given by the \textit{resolvent estimate}:
 if $\linA$ is self-adjoint,
 then for $\im \zeta \neq 0$ the resolvent estimate
 \[
