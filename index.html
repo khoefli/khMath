@@ -152,6 +152,7 @@
         <li>|</li>
         <li>other Subjects
           <ul>
+            <li onclick="displayArticle('overview')"><i>Overview</i></li>
             <li onclick="displayArticle('general_topology')">General Topology</li>
             <li onclick="displayArticle('linear_algebra')">Linear Algebra</li>
             <li onclick="displayArticle('measure_and_integration_theory')">Measure and Integration Theory</li>
@@ -269,6 +270,7 @@
               <li onclick="displayArticle('impressum')">Impressum</li>
               <li onclick="displayArticle('about_me')">About me</li>
               <li onclick="displayArticle('msc46')">Mathematical Subject Classification for '46-XX'</li>
+              <li onclick="displayArticle('overview')">Overview on the Subjects'</li>
 
               <li onclick="displayArticle('textbooks')">Textbooks</li>
               <li onclick="displayArticle('lecture_notes')">Lecture Notes</li>
@@ -1764,6 +1766,13 @@
 <!------------------------------------------------------------------------------
 |                                 OTHER SUBJECTS                               |
 ------------------------------------------------------------------------------->
+      <article id='overview'>
+        <h2>Overview</h2>
+        <div style='width:40%'>
+          <img alt='Overview' src="assets/images/overview.png">
+        </div>
+      </article>
+
       <article id='general_topology' class='container'>
         <h2>General Topology</h2>
         <section>
@@ -2168,13 +2177,6 @@
             </ul>
           </details>
         </section> </article>
-
-<!------------------------------------------------------------------------------
-|                                UNUSED ARTICLES                               |
-------------------------------------------------------------------------------->
-      <article id='topic_tree' class='kh-tree'>
-        <h2>Topics Tree</h2>
-      </article>
     </main>
 
 <!------------------------------------------------------------------------------
