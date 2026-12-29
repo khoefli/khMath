@@ -15,6 +15,20 @@
 \input{Definitions}
 \input{Titles}
 
+\hypersetup{bookmarksdepth=part,
+            bookmarksnumbered=true,
+            pdftitle={Measure and Integration Theory},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={measure spaces,
+                         Lebesgue integration,
+                         Haar measure},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
+
 \titleformat{\part}
 {\normalfont \rmfamily \bfseries \centering}
 {{\thepart.}}{3pt}{}
@@ -59,7 +73,7 @@ and the final one considers measures on locally compact topological spaces.
 \fancyhead[OC]{\small{\textsc{Measure and Integration Theory}}}
 \fancyhead[EC]{\small{\textsc{I. Measure Spaces}}}
 %------------------------------------------------------------------------------%
-\part{Measure Spaces}                                                          %
+\part{Abstract Measure Spaces}                                                 %
 %------------------------------------------------------------------------------%
 In mathematics a \textit{measure} is
 a way of assigning a numerical value to certain subsets of a given base set,
@@ -322,9 +336,22 @@ $\abs{\mu} := \abs{\mu} (X)$.
 Since $\abs{\mu} < \infty$,
 each complex measure is of \textit{bounded variation}.
 
+\fancyhead[OC]{\small{\textsc{Measure and Integration Theory}}}
+\fancyhead[EC]{\small{\textsc{II. Lebesgue Integration}}}
+%------------------------------------------------------------------------------%
+\part{Lebesgue Integration}                                                    %
+%------------------------------------------------------------------------------%
+Integration is a way of assigning a mean value to a given function.
+The basic idea of \textit{Lebesgue integration} is to decomposite
+the range of a function $f \: X \xto \R$ into intervals
+and to measure the preimages of them.
+If these preimages are measurable sets {\wrt} a measurable space $(X,\salgB)$,
+we can do a first step to assign a real number to $f$,
+which may be regarded as the integral of $f$.
+
 \section{Measurable Functions}
 %------------------------------------------------------------------------------%
-The main thing what one can do with a measure is
+The main thing what can be done with a measure is
 to integrate real-valued or complex-valued functions.
 But in general this is not possible for arbitrary functions,
 that is,
@@ -380,21 +407,6 @@ supposed the function $f$ is so.
 In case of complex-valued functions,
 a function $f \: X \xto \C$ is said to be measurable,
 iff both the real and imaginary part of $f$ are measurable.
-
-\newpage
-\thispagestyle{empty}
-\fancyhead[OC]{\small{\textsc{Measure and Integration Theory}}}
-\fancyhead[EC]{\small{\textsc{II. Lebesgue Integration}}}
-%------------------------------------------------------------------------------%
-\part{Lebesgue Integration}                                                    %
-%------------------------------------------------------------------------------%
-Integration is a way of assigning a mean value to a given function.
-The basic idea of \textit{Lebesgue integration} is to decomposite
-the range of a function $f \: X \xto \R$ into intervals
-and to measure the preimages of them.
-If these preimages are measurable sets {\wrt} a measurable space $(X,\salgB)$,
-we can do a first step to assign a real number to $f$,
-which may be regarded as the integral of $f$.
 
 \section{Setup of the Lebesgue Integral}
 %------------------------------------------------------------------------------%
@@ -787,8 +799,6 @@ $\nu_c \ll \mu$ and
 $\nu_s \bot \mu$.
 \end{theorem}
 
-\newpage
-\thispagestyle{empty}
 \fancyhead[OC]{\small{\textsc{Measure and Integration Theory}}}
 \fancyhead[EC]{\small{\textsc{III. Measures on Locally Compact Spaces}}}
 %------------------------------------------------------------------------------%
@@ -883,7 +893,7 @@ holds.
 A measure is called \textit{regular},
 if it is outer and inner regular.
 For any finite and regular measure $\mu$,
-for each Borel set $B \xsubset \topX$ and for each $\epsilon > 0$
+for each Borel set $B \xsubset \topX$ and each $\epsilon > 0$
 there is a compact set $\compK_{\epsilon}$
 and an open set $\openO_{\epsilon}$
 such that
@@ -950,8 +960,8 @@ Let $\topG$ be a locally compact Hausdorff space
 and a topological group together.
 Then there is a left invariant positive Radon measure
 $\mu \: \cal{B}(\topG) \xto [0,\infty]$,
-which is unique up to a constant $c > 0$.  
-This measure is called a \textit{Haar measure} on $\topG$.
+which is unique up to a constant $c > 0$
+and called a \textit{Haar measure} on $\topG$.
 
 \paragraph{}
 The following important examples of Haar measures are known:
@@ -990,7 +1000,7 @@ we get the measure space $(\Z,2^{\Z},\mu_{\#})$ this way.
 Concerning the Euclidean spaces $\Rd$,
 the situation is not quite so simple.
 Here only those measures come into consideration,
-which provide for such elementary sets like intervals,
+which provide for elementary sets like intervals,
 rectangles or $d$-dimensional cubes
 the associated lengths, areas or volumes.
 The question arises
@@ -1012,8 +1022,9 @@ called the \textit{Lebesgue-Borel measure} on the spaces $\Rd$.
 
 \subparagraph{}
 It is not surprising 
-that the measure $\LB^d$ is the Haar measure for the space $\Rd$.
-Thus the Lebesgue-Borel measure have the property
+that the measure $\LB^d$ is the Haar measure for $\Rd$
+considered as a locally compact Abelian group
+Thus the Lebesgue-Borel measure has the property
 to be invariant under Euclidean movements,
 that is,
 the equation $\LB^d(B) \eq \LB^d(\tau(B))$ holds
@@ -1029,7 +1040,7 @@ and the Lebesgue-Borel measure $\LB^1$.
 In it general form it states
 that each positive measure $\nu$ can be represented in the form
 \[
-\nu = \nu_{ac} + \nu_d + \nu_{cs},
+\nu \= \nu_{ac} + \nu_d + \nu_{cs},
 \]
 $\nu_{ac} \ll \lambda$ being absolutely continuous,
 $\nu_d$ being a measure 
@@ -1074,7 +1085,7 @@ $\sum_i \abs{ f(x_{i+1}) - f(x_i) } < \epsilon$.
 The set of absolutely continuous functions on the interval $[a,b]$
 forms a linear space denoted $\AC{[a,b]}$.
 
-\section{Comparison of Lebesgue and Riemann Integration}
+\section{Lebesgue and Riemann Integral in Comparison}
 %------------------------------------------------------------------------------%
 Finally,
 let us have a look to the question
@@ -1160,7 +1171,7 @@ is Lebesgue integrable {\wrt} the Lebesgue-Borel measure $\LB := \LB^1$.
 For these functions both kinds of integrals coincide,
 that is,
 \[
-\int_a^b f(x) \, dx \= \int_{\,[a,b]} f \, d\LB.
+\int_a^b f(x) \, dx \= \int_{\,[a,b\,]} f \, d\LB.
 \]
 \end{theorem}
 
@@ -1225,10 +1236,10 @@ Springer Verlag, 2018.
 %------------------------------------------------------------------------------%
 \end{document}
 
-  I. MEASURE SPACES
-     --------------
+  I. ABSTRACT MEASURE SPACES
+     -----------------------
   1. Measurable Spaces
-  2. Generators of sigma-Algebras
+  2. Generators of σ-Algebras
   3. Positive Measures
   4. Signed Measures
   5. Complex Measures
@@ -1247,4 +1258,4 @@ III. MEASURES ON LOCALLY COMPACT SPACES
   2. Haar Measures
   3. The Lebesgue-Borel Measure
   4. Decomposition of Measures
-  5. Comparison of Lebesgue and Riemann Integration
+  5. Lebesgue and Riemann Integral in Comparison

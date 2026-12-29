@@ -16,16 +16,24 @@
 \input{Titles}
 \input{Titles}
 
-\titleformat{\part}%[display]
-{\normalfont \rmfamily \bfseries \centering}
-{{\thepart.}}{3pt}{}
+\hypersetup{bookmarksdepth=part,
+            bookmarksnumbered=true,
+            pdftitle={Complex Analysis},
+            pdfsubject={},
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={complex analysis,
+                         holomorphic functions,
+                         Cauchy's integral formula},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
 
-\titleformat{\section}[runin]
+\titleformat{\part}
 {\normalfont \bfseries \filcenter}
-{\thesection.\,}{0mm}{}[.]
+{\thepart.\;}{0mm}{}
 
-\titlespacing*{\part}   {5pt}{12pt}{ 4pt}
-\titlespacing*{\section}{0pt}{ 3pt}{ 3pt}
+\titlespacing*{\part}{5pt}{12pt}{ 4pt}
 
 %------------------------------------------------------------------------------%
 %                                BEGIN OF DOCUMENT                             %
@@ -50,7 +58,8 @@
 %                                    CONTENT                                   %
 %------------------------------------------------------------------------------%
 
-\fancyhead[C] {\small{\textsc{I. Holomorphic Functions}}}
+\fancyhead[CO] {\small{\textsc{Complex Analysis}}}
+\fancyhead[CE] {\small{\textsc{I. Holomorphic Functions}}}
 \part{Holomorphic Functions}
 %------------------------------------------------------------------------------%
 Holomorphic functions are the objects studied in \textit{complex analysis}.
@@ -214,20 +223,39 @@ f(z) \eq \sum_{n \eq -\infty}^{\infty} a_n \, (z-a)^n
 in the punctured disk $K \eq K_{\epsilon}(a) \setminus \{a\}$.
 Then the following assertions are valid:
 
-\begin{itemize}[leftmargin=15pt]
+\begin{itemize}[leftmargin=22pt,itemsep=1pt]
 \item[1.]
 $a$ is revocable iff
 $a_n \eq 0$ for all $n < 0$.
+
 \item[2.]
 $a$ is a pole of order $n$ iff
 $a_{-n} \eq 0$ and $a_k \eq 0$ for all $k < -n$.
+
 \item[3.]
 $a$ is essential iff
-$a_{-n} \neq 0$ for infinitely many $n \xeof \N$.
+$a_{-n} \neq 0$ for infinitely many indices $n \xeof \N$.
 \end{itemize}
 \end{theorem}
 
-\fancyhead[C] {\small{\textsc{II. Meromorphic Functions}}}
+\fancyhead[CO] {\small{\textsc{Complex Analysis}}}
+\fancyhead[CE] {\small{\textsc{II. Integration Formulas}}}
+\part{Integration Formulas}
+%------------------------------------------------------------------------------%
+Let $\openO \xsubset \C$ be an open set and $f \: \openO \xto \C$ be
+a holomorphic mapping.
+Then \textsc{Cauchy}\textit{'s integral formula} states
+that for each $z_0 \xeof \openO$,
+lying in the interior of a closed curve $\gamma$,
+the value $f$ at $z_0$ is given by
+\begin{equation}\label{CAUCHY_INTEGRAL_FORMULA_1}
+f(z_0) \= \frac{1}{2 \pi i} \int_{\,\gamma} \, \frac{f(z)}{z-z_0} \, dz,
+\end{equation}
+where the \textit{winding number} of $\gamma$ has value $1$.
+This representation of $f(z_0)$ does not depend on the shape of $\gamma$.
+
+\fancyhead[CO] {\small{\textsc{Complex Analysis}}}
+\fancyhead[CE] {\small{\textsc{III. Meromorphic Functions}}}
 \part{Meromorphic Functions}
 %------------------------------------------------------------------------------%
 The behaviour of a holomorphic function near an isolated singularity
@@ -315,9 +343,7 @@ Eeach divisor defined in a domain $\G$ is principal.
 %------------------------------------------------------------------------------%
 %                                 BIBLIOGRAPHY                                 %
 %------------------------------------------------------------------------------%
-\newpage
-\thispagestyle{empty}
-
+\vspace{8mm}
 \begin{thebibliography}{99}
 \begin{small}
 

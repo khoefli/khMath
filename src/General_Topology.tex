@@ -15,6 +15,20 @@
 \input{Definitions}
 \input{Titles}
 
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={General Topology},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={topological spaces,
+                         metric spaces,
+                         topological groups},
+            pdfauthor={Klaus Höflinger}}
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
+
 \titleformat{\part}%[display]
 {\normalfont \rmfamily \bfseries \centering}
 {{\thepart.}}{3pt}{}
@@ -101,8 +115,7 @@ consisting of a set $\topX$ and a topology $\topT$.
 It is convenient to denote the elements of a topological space
 as \textit{points}.
 
-%------------------------------------------------------------------------------%
-\section{Open and Closed Sets}                                                 %
+\section{Open and Closed Sets}
 %------------------------------------------------------------------------------%
 For any topological space $(\topX,\topT)$
 the members of the topology $\topT$ are called
@@ -192,8 +205,7 @@ We obtain the boundary of $\setA$ as the intersection
 of the sets $\overline{\setA}$ and $\overline{\topX \setminus \setA}$,
 which implies that a boundary set is always closed.
 
-%------------------------------------------------------------------------------%
-\section{Neighbourhoods}                                                       %
+\section{Neighbourhoods}
 %------------------------------------------------------------------------------%
 The notion of \textit{neighbourhood} is one of
 the most important one in general topology.
@@ -234,8 +246,7 @@ Furthermore,
 a topological space is said to satisfy the \textit{first countability axiom},
 if each point has an at most \textit{countable} neighbourhood base.
 
-%------------------------------------------------------------------------------%
-\section{Hausdorff's Separation Axiom}                                         %
+\section{Hausdorff's Separation Axiom}
 %------------------------------------------------------------------------------%
 Every set $\topX$ containing at least two points
 can be employed with different topologies.
@@ -281,8 +292,7 @@ of a topological space:
 (1) each singleton $\{x\}$ is closed, and
 (2) the limit point of any convergent sequence is unique.
 
-%------------------------------------------------------------------------------%
-\section{Continuous Mappings}                                                  %
+\section{Continuous Mappings}
 %------------------------------------------------------------------------------%
 The notion of \textit{continuity} of a real-valued function
 at a certain point $t \xeof \R$ is well known from elementary calculus.
@@ -329,8 +339,7 @@ A property of a topological space is called
 a \textit{topological invariant},
 if it is preserved by homeomorphic mappings.
 
-%------------------------------------------------------------------------------%
-\section{Connected Sets}                                                       %
+\section{Connected Sets}
 %------------------------------------------------------------------------------%
 Open sets are suitable to define the notion of \textit{connectedness}
 for subsets of a topological space:
@@ -370,8 +379,7 @@ They form a disjoint decomposition of the space into connected subsets,
 being the coarsest qualitative information about the global structure
 of a space.
 
-%------------------------------------------------------------------------------%
-\section{Generators of New Topologies}                                         %
+\section{Generators of New Topologies}
 %------------------------------------------------------------------------------%
 It can be shown
 that for a base set $\topX$ the intersection of arbitrarily many topologies
@@ -425,7 +433,7 @@ such that $\openO \eq \setM \cap \openO'$.
 Note that the subset topology in $\setM$ can also be received by definition
 of its open sets,
 \[
-\topT_{\setM} \eqdef \{ \setM \cap \openO': \openO' \in {\topT} \}.
+\topT_{\setM} \eqdef \{ \setM \cap \openO' \: \openO' \in {\topT} \}.
 \]
 A \textit{continuous embedding} of a space $\topX$ into a space $\topY$
 is a mapping $\iota \: \topX \xto \topY$
@@ -459,8 +467,7 @@ Here,
 for each factor of $\R \times \R$ the standard topology
 of the space $\R$ is used.
 
-%------------------------------------------------------------------------------%
-\section{Compact and Locally Compact Spaces}                                   %
+\section{Compact and Locally Compact Spaces}
 %------------------------------------------------------------------------------%
 One of the most useful concepts coming from topology
 is that of \textit{compactness}.
@@ -532,8 +539,7 @@ so the notion \textit{LCH space} is a popular abbreviation for
 a topological space being both,
 namely \textit{locally compact} and \textit{Hausdorff}.
 
-%------------------------------------------------------------------------------%
-\section{Compact-Open Topologies}                                              %
+\section{Compact-Open Topologies}
 %------------------------------------------------------------------------------%
 Given the two sets $\topX$ and $\topY$,
 we denote $\topY^{\topX}$ the set of all mappings $f \: \topX \xto \topY$.
@@ -573,8 +579,7 @@ Since $\R$ and $\C$ are Hausdorff spaces according to the standard topologies,
 the functions sets $C(\topX,\R)$ and $C(\topX,\C)$ prove to be Hausdorff spaces,
 too.
 
-%------------------------------------------------------------------------------%
-\section{Baire Spaces}                                                         %
+\section{Baire Spaces}
 %------------------------------------------------------------------------------%
 A topological space is called a \textit{Baire space}
 (due to \textsc{R.L.\,Baire}),
@@ -593,24 +598,6 @@ and \textit{of second category} otherwise.
 We may reformule \textsc{Baire}'s theorem by quoting
 that \textit{all LCH spaces are of second category}.
 
-%------------------------------------------------------------------------------%
-%                                 BIBLIOGRAPHY                                 %
-%------------------------------------------------------------------------------%
-\begin{comment}
-\vspace{8mm}
-\begin{small}
-\begin{thebibliography}{99}
-
-\bibitem{Du_1} J.\,Dugundji:
-\textit{Topology}.
-Allyn and Bacon, 1966.
-
-\end{thebibliography}
-\end{small}
-\end{comment}
-
-%\newpage
-%\thispagestyle{empty}
 \fancyhead[OC]{\small{\textsc{General Topology}}}
 \fancyhead[EC]{\small{\textsc{II. Metric Spaces}}}
 %------------------------------------------------------------------------------%
@@ -629,8 +616,7 @@ is assigned to each pair of its elements.
 This leads to an intuitive understanding
 of the topological concept of \textit{closeness} between points.
 
-%------------------------------------------------------------------------------%
-\section{Metrics}                                                              %
+\section{Metrics}
 %------------------------------------------------------------------------------%
 Given a non-empty set $\metrS$,
 a mapping $\d \: \metrS \xtimes \metrS \xto \R$ is called a \textit{metric}
@@ -723,8 +709,7 @@ if there is a \textit{surjective} isometry between them.
 In particular,
 isometric spaces are homeomorphic {\wrt} their metric topologies.
 
-%------------------------------------------------------------------------------%
-\section{Convergence and Completeness}                                         %
+\section{Convergence and Completeness}
 %------------------------------------------------------------------------------%
 The concept of convergence is already known
 for sequences in arbitrary topological spaces.
@@ -829,8 +814,7 @@ of rational numbers is a prototypical example for that method.
 \subparagraph{}
 Complete metric spaces turn out to be Baire spaces.
 
-%------------------------------------------------------------------------------%
-\section{Compactness in Metric Spaces}                                         %
+\section{Compactness in Metric Spaces}
 %------------------------------------------------------------------------------%
 In the context of metric spaces 
 the property of compactness and relatively compactness of a given subset
@@ -884,8 +868,7 @@ then they have non-zero distance to each other,
 that is,
 $\delta(\setA_1,\setA_2) \eq \delta(\setA_2,\setA_1) > 0$ holds.
 
-%------------------------------------------------------------------------------%
-\section{Continuity in the Setting of Metric Spaces}                           %
+\section{Continuity in the Setting of Metric Spaces}
 %------------------------------------------------------------------------------%
 In metric spaces
 there is an alternative approach to define continuity of a mapping:
@@ -987,8 +970,7 @@ consider the mapping $f \: \R \xto \R$, $x \mapsto x^2$,
 which is indeed continuous,
 but \textit{not} uniformly continuous on the real line.
 
-%------------------------------------------------------------------------------%
-\section{{\HOELDER}-Continuity}                                                %
+\section{{\HOELDER}-Continuity}
 %------------------------------------------------------------------------------%
 A function $f \: \metrS_1 \xto \metrS_2$ between metric spaces $M_1,M_2$
 is called \textit{{\HOELDER}-continuous},
@@ -1031,24 +1013,6 @@ beginning with any $x_0 \xeof \metrS$,
 the sequence $(x_n)$ defined by $x_n := f(x_{n-1})$ is Cauchy,
 whose limit point $x$ is the solution of the equation $f(x) \eq x$.
 
-%------------------------------------------------------------------------------%
-%                                 BIBLIOGRAPHY                                 %
-%------------------------------------------------------------------------------%
-\begin{comment}
-\vspace{8mm}
-\begin{small}
-\begin{thebibliography}{99}
-
-\bibitem{Du_2} J.\,Dugundji:
-\textit{Topology}.
-Allyn and Bacon, 1966.
-
-\end{thebibliography}
-\end{small}
-\end{comment}
-
-%\newpage
-%\thispagestyle{empty}
 \fancyhead[OC]{\small{\textsc{General Topology}}}
 \fancyhead[EC]{\small{\textsc{III. Topological Groups}}}
 %------------------------------------------------------------------------------%
@@ -1084,11 +1048,10 @@ If the group operation is commutative,
 then the identity element is often denoted $\0$
 and each inverse element $x^{-1}$ is denoted $-x$.
 
+\section{Generalities}
 %------------------------------------------------------------------------------%
-\section{Generalities on Topological Groups}                                   %
-%------------------------------------------------------------------------------%
-These are mathematical objects having the algebraic structure of a group
-and a topological structure together.
+A topological group is a mathematical object
+that has the algebraic structure of a group and a topological structure together.
 Both must be consistent to each other in the following sense:
 let $(\topG,\circ)$ be an ordinary group and
 a topological space $(\topG,\topT)$ at once.
@@ -1181,20 +1144,21 @@ consisting of all complex numbers of modulus $1$ with group operation
 \[
 e^{i \alpha} \circ e^{i \beta} \eqdef
 e^{i \alpha} \cdot e^{i \beta} \eqdef
-e^{i(\alpha + \beta)},
-\quad \alpha,\beta \in \R.
+e^{i(\alpha + \beta)}
+\quad (\alpha,\beta \in \R).
 \]
 This group,
 endowed with the subset topology inherited
 by the standard topology on the field $\C$,
 is a topological group.
-Consider the set $C(\topG,\mathbb{T})$ consisting of all
-continuous functions $f \: \topG \xto \mathbb{T}$.
-We equip this set with the compact-open topology,
-so $C(\topG,\mathbb{T})$ becomes into a Hausdorff space.
+Consider the set $C(\topG,\mathbb{T})$ of continuous functions
+$f \: \topG \xto \mathbb{T}$.
+We can equip this set,
+for example,
+with the compact-open topology
+to make $C(\topG,\mathbb{T})$ into a Hausdorff space.
 
-%------------------------------------------------------------------------------%
-\section{Characters and Dual Groups}                                           %
+\section{Characters and Dual Groups}
 %------------------------------------------------------------------------------%
 A \textit{character} is a group homomorphism from a
 topological group $\topG$ to the circle group $\mathbb{T}$
@@ -1257,16 +1221,16 @@ we have
 As a consequence,
 the group isomorphisms $(\Rd)^* \cong \Rd$ hold for any integer $d$.
 
+\section{Pontryagin Duality}
 %------------------------------------------------------------------------------%
-\section{Pontryagin Duality}                                                   %
-%------------------------------------------------------------------------------%
-By the abbreviation \textit{LCA group} is usually meant
+The notion of \textit{LCA group} is the abbreviation for
 a \textit{locally compact Abelian group}.
-The meaning of locally compact groups is based on the fact
+The meaning of locally compact groups relies on the fact
 that they have nontrivial characters,
 that is,
-we have $\topG^* \neq \{\chi_1\}$ for such a group $\topG$,
-where $\chi_1$ is the character with $\chi_1(x) \eq 1$ for all $x \xeof \topG$.
+we have $\topG^* \neq \{\chi_{\1} \}$ for such a group $\topG$,
+where $\chi_{\1}$ is the character with $\chi_{\1}(x) \eq 1$
+for all $x \xeof \topG$.
 
 \paragraph{} %- Pontryagin duality theorem
 Suppose that the group ${\topG}$ is \textit{locally compact}.
@@ -1311,8 +1275,7 @@ $\topG$ is compact  if and only if ${\topG}^*$ is discrete.
 $\topG$ is discrete if and only if ${\topG}^*$ is compact.
 \end{itemize}
 
-%------------------------------------------------------------------------------%
-\section{Continuous Group Actions}                                             %
+\section{Continuous Group Actions}
 %------------------------------------------------------------------------------%
 The notion of \textit{group action} on a given set is already known
 from group theory:
@@ -1363,8 +1326,7 @@ the subgroup $\grpG_p := \set{g \in \grpG}{T(g,p) \eq p}$
 is said to be the \textit{isotropy group} $\grpG_p$ of $p$.
 The elements of $\grpG_p$ let the point $p$ invariant under the action $T$.
 
-%------------------------------------------------------------------------------%
-\section{Homogeneous Spaces}                                                   %
+\section{Homogeneous Spaces}
 %------------------------------------------------------------------------------%
 In the following let the triple $(\topG,T,\topX)$ be a G-space,
 $p \xeof \topX$ a fixed chosen point,
@@ -1447,22 +1409,6 @@ an epimorphism of topological groups.
 %------------------------------------------------------------------------------%
 %                                 BIBLIOGRAPHY                                 %
 %------------------------------------------------------------------------------%
-\begin{comment}
-\vspace{8mm}
-\begin{small}
-\begin{thebibliography}{99}
-
-\bibitem{Ru_3} W.\,Rudin:
-\textit{Fourier Analysis on Groups}.
-Wiley-Interscience, 1962.
-
-\end{thebibliography}
-\end{small}
-\end{comment}
-
-%------------------------------------------------------------------------------%
-%                                 BIBLIOGRAPHY                                 %
-%------------------------------------------------------------------------------%
 \vspace{8mm}
 \begin{thebibliography}{99}
 
@@ -1480,3 +1426,31 @@ Wiley-Interscience, 1962.
 %                               END OF DOCUMENT                                %
 %------------------------------------------------------------------------------%
 \end{document}
+
+  I. TOPOLOGICAL SPACES
+     ------------------
+  1. Open and Closed Sets
+  2. Neighbourhoods
+  3. Hausdorff's Separation Axiom
+  4. Continuous Mappings
+  5. Connected Sets
+  6. Generators of New Topologies
+  7. Compact and Locally Compact Spaces
+  8. Compact-Open Topologies
+  9. Baire Spaces
+
+ II. METRIC SPACES
+     -------------
+  1. Metrics 
+  2. Convergence and Completeness
+  3. Compactness in Metric Spaces
+  4. Continuity in the Setting of Metric Spaces
+  5. Hölder-Continuity
+
+III. TOPOLOGICAL GROUPS
+     ------------------
+  1. Generalities
+  2. Characters and Dual Groups
+  3. Pontryagin Duality 
+  4. Continuous Group Actions 
+  5. Homogeneous Spaces

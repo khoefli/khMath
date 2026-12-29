@@ -106,10 +106,6 @@ xxx:	xxx.tex $(SOURCES)
 	$(LUATEX) xxx
 	@echo "target 'xxx' done."
 
-yyy:	yyy.tex $(SOURCES)
-	$(LUATEX) yyy
-	@echo "target 'yyy' done."
-
 deploy:	
 	cp -p ../target/Group_Theory.pdf $(TARGET)
 	cp -p ../target/Linear_Algebra.pdf $(TARGET)
@@ -117,7 +113,7 @@ deploy:
 	cp -p ../target/General_Topology.pdf $(TARGET)
 #	cp -p ../target/Differential_Topology.pdf $(TARGET)
 #	cp -p ../target/Algebraic_Topology.pdf $(TARGET)
-#	cp -p ../target/Complex_Analysis.pdf $(TARGET)
+	cp -p ../target/Complex_Analysis.pdf $(TARGET)
 	cp -p ../target/Functional_Analysis_and_Applications.pdf $(TARGET)
 	cp -p ../target/Abstract_Harmonic_Analysis.pdf $(TARGET)
 	cp -p ../target/Linear_Operators_and_Spectral_Theory.pdf $(TARGET)

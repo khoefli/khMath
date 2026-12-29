@@ -37,8 +37,10 @@
             pdfsubject={}
 %           pdfpagemode=FullScreen,
             final=true,
-            pdfkeywords={locally convex spaces, distributions,
-                         Fourier transformation, partial differential equations},
+            pdfkeywords={locally convex spaces,
+                         distributions,
+                         Fourier transformation,
+                         partial differential equations},
             pdfauthor={Klaus Höflinger}}
 \makeatletter
     \renewcommand\Hy@numberline[1]{#1. }
@@ -81,8 +83,7 @@ distribution theory relies mainly on the concepts
 of locally convex topological linear space,
 continuous linear functional and adjoint linear operator.
 
-%------------------------------------------------------------------------------%
-\section{Locally Convex Topological Linear Spaces}                             %
+\section{Locally Convex Topological Linear Spaces}
 %------------------------------------------------------------------------------%
 Basically,
 the scalar field $\F$ of the linear spaces under consideration
@@ -402,9 +403,12 @@ the operator $\linA \: \vecV \xto \vecW$ is surjective
 iff
 $\linA^*$ is injective and $\range{\linA^*} $ is closed in $\vecV^*$.
 
+\section{Spaces of Distributions}
 %------------------------------------------------------------------------------%
-\section{Distributions}                                                        %
-%------------------------------------------------------------------------------%
+In the following we want to call a function $f$ \textit{smooth}
+if $f$ is infinitely differentiable.
+
+\subparagraph{} %- space of test functions
 The space $\TF$ of \textit{test functions} is of fundamental meaning
 in distribution theory.
 Recall that this space,
@@ -431,7 +435,7 @@ A sequence $(\phi_n)$ in $\TF$ is said to be convergent to $\phi \xeof \TF$,
 if there is a compact set $K \xsubset \G$
 such that
 
-\begin{itemize}[leftmargin=22mm]
+\begin{itemize}[leftmargin=40pt,itemsep=1pt]
 \item[(D-1)]
 $\supp{\phi_n} \xsubset K$ for all $n \xeof \N$,
 
@@ -553,8 +557,7 @@ $\D(\G) \, \hookrightarrow \, \E(\G)$.
 So we basically may regard
 each compactly supported distribution as a Schwartz distribution.
 
-%------------------------------------------------------------------------------%
-\section{Convolution and Tensor Products}                                      %
+\section{Convolution and Tensor Products}
 %------------------------------------------------------------------------------%
 The use of distributions for the solution theory of linear partial
 differential equations can only be exhausted in full strength
@@ -657,8 +660,7 @@ that is
  \disF \otimes (\disG \otimes \disH).
 \]
 
-%------------------------------------------------------------------------------%
-\section{Distributional Derivatives}                                           %
+\section{Distributional Derivatives}
 %------------------------------------------------------------------------------%
 Let $\PA$ be the elementary differential expression
 given by the multi-index $\alpha$.
@@ -679,8 +681,8 @@ or equivalently
 for all $\disF \xeof \D'(\G)$ and $\phi \xeof \D(\G)$.
 
 \subparagraph{}
-It should be noted
-that this definition is chosen in order
+Note
+that this definition is chosen
 to obtain compatibility with possible classical derivatives
 of \textit{regular} distributions.
 In fact,
@@ -705,8 +707,7 @@ between convolutions and tensor products:
  \disF \otimes (\PA_{\D} \disG).
 \]
 
-%------------------------------------------------------------------------------%
-\section{The Space of Tempered Distributions}                                  %
+\section{The Space of Tempered Distributions}
 %------------------------------------------------------------------------------%
 We continue with the introduction of the \textit{Schwartz space} $\SRd$,
 the linear space of all smooth functions $\phi \xeof C^{\infty}(\Rd)$
@@ -768,11 +769,11 @@ locally integrable functions.
 
 \subparagraph{}
 The following criterion determines
-under which conditions a linear functional $f$ on $\SRd$
-forms a tempered distribution:
+under which conditions a linear functional $f \: \SRd \xto \C$
+is a tempered distribution:
 this is the case 
-\iff
-there is a constant $C > 0$ and integers $m,l \xeof \N$ such that
+iff
+there is $C > 0$ and integers $m,l \xeof \N$ such that
 \[
 \abs{ f(\phi) } \, \leq \,
 C \cdot \sum_{\abs{\alpha} \leq l, \abs{\beta} \leq m} \, p_{\alpha,\beta}(\phi)
@@ -790,11 +791,10 @@ which is dual to that of the base spaces:
 \]
 Endowing each of these spaces with the so-called \textit{weak*-topology},
 these embeddings are continuous.
-Hence a distribution having compact support can also be regarded
+Hence a compactly supported distribution can be regarded
 as a tempered distribution.
 
-%------------------------------------------------------------------------------%
-\section{Fourier Transforms in Distributional Spaces}                          %
+\section{Fourier Transformation in Distributional Spaces}
 %------------------------------------------------------------------------------%
 In this section we shall elaborate that Fourier transformation can be
 extended to the space $\TD$ of tempered distributions.
@@ -860,8 +860,7 @@ with $\phi \xeof \SR1$,
 so $\FT(\delta_0)$ is precisely the distribution induced by
 the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
 
-%------------------------------------------------------------------------------%
-\section{Fundamental Solutions}                                                %
+\section{Fundamental Solutions}
 %------------------------------------------------------------------------------%
 We now study the action of linear partial differential operators 
 in distributional spaces.
@@ -1070,8 +1069,7 @@ But theorem \ref{THEOREM_ON_HYPOELLIPTIC_OPERATORS} implies
 that the hyperbolic wave operator $\Box \eq \partial_{tt}-\Delta$
 is not hypoelliptic.
 
-%------------------------------------------------------------------------------%
-\section{Free Space Problems}                                                  %
+\section{Free Space Problems}
 %------------------------------------------------------------------------------%
 To show the benefit of knowing the fundamental solution
 of a linear partial differential operator with constant coefficients,
@@ -1251,8 +1249,7 @@ $u \xeof C^2((0,\infty) \xtimes \Rd) \cap C([0,\infty) \xtimes \Rd)$.
 \end{itemize}
 \end{itemize}
 
-%------------------------------------------------------------------------------%
-\section{Applications of the Fourier Transform}                                %
+\section{Applications of the Fourier Transform}
 %------------------------------------------------------------------------------%
 The usability of Fourier transformation mainly relies on the fact
 that elementary differential operators $\partial_k$,
@@ -1521,10 +1518,6 @@ u(t,x) \=
 %\thispagestyle{empty}
 \vspace{10mm}
 
-\titleformat{\section}
-{\normalfont \bfseries \filcenter}
-{\thesection.\;}{0mm}{}
-
 \begin{thebibliography}{99}
 \begin{small}
 
@@ -1543,3 +1536,15 @@ Elsevier, 1967.
 %                               END OF DOCUMENT                                %
 %------------------------------------------------------------------------------%
 \end{document}
+
+   DISTRIBUTION_THEORY
+   -------------------
+1. Locally Convex Topological Linear Spaces
+2. Spaces of Distributions
+3. Convolution and Tensor Products
+4. Distributional Derivatives
+5. The Space of Tempered Distributions
+6. Fourier Transformation in Distributional Spaces
+7. Fundamental Solutions
+8. Free Space Problems
+9. Applications of the Fourier Transform
