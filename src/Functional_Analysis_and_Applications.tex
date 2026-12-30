@@ -272,6 +272,7 @@ and now want to obtain an update of the main results again.
  6. & Topological and Locally Compact Abelian Groups                 \Df & 76 \\
  7. & Abstract Fourier Transformation                                \Df & 79 \\
  8. & Fourier Transformation in Euclidean Spaces                     \Df & 83 \\
+ 9. & Vector-Valued Fourier Transforms                               \Df & 84 \\
 %------------------------------------------------------------------------------%
 \end{tabular}
 }
@@ -458,7 +459,7 @@ there are $\openO_x \subset \vecV$ and $\openO_y \subset \vecV$ with
 $x \xeof \openO_x$,
 $y \xeof \openO_y$ and
 $\openO_x \cap \openO_y \eq \emptyset$.
-The validness of this separation axiom implies not only
+The validity of this separation axiom implies not only
 that every singleton $\{x\}$ is closed,
 but also
 that the limit of a convergent sequence of elements in $\vecV$ is unique.
@@ -757,7 +758,7 @@ having the following property:
 for every $\epsilon > 0$ there is $\delta > 0$ 
 such that
 for any elements $x,y$ of the closed unit ball $B_1(\0)$ of $\banX$
-the validness of the inequality $\norm{(x+y)/2} > 1- \delta$
+the validity of the inequality $\norm{(x+y)/2} > 1- \delta$
 implies $\norm{x-y} < \epsilon$.
 In other words,
 if the center $(x+y)/2$ of the line segment $[x,y]$
@@ -1531,7 +1532,7 @@ from the inner product
 \scalar{f}{g} \eqdef \int_{\,\G} f \, \overline{g} \; d\mu
 \]
 by letting $\norm{f}_2 \eq \scalar{f}{f} ^{1/2}$,
-so $L^2(\G)$ becomes into a Hilbert space.
+so $L^2(\G)$ becomes a Hilbert space.
 
 \subparagraph{}
 For $p \eq \infty$ and a measurable function $f \: \G \xto \F$
@@ -2122,7 +2123,7 @@ is to present some fundamental facts on linear operators
 acting between Banach spaces.
 Furthermore,
 we want to introduce various classes of linear operators
-using the validness of certain topological properties,
+using the validity of certain topological properties,
 which finally lead to the concept of
 \textit{continuous},
 \textit{compact},
@@ -2926,7 +2927,7 @@ if $x$ satisfies equation \eqref{DUHAMEL_SOLUTION}.
 While in the homogeneous case a mild solution is classical
 \iff
 it is continuously differentiable,
-the validness of this assertion remains true for the inhomogeneous problem
+the validity of this assertion remains true for the inhomogeneous problem
 only
 under some additional regularity properties of the right hand side $y$.
 
@@ -3660,7 +3661,7 @@ the natural pairing between the linear spaces $\banX$ and $\banX^*$,
 {\ie}
 $\scalar{x}{x^*} \eqdef x^*(x)$ for $x \xeof \banX$ and $x^* \xeof \banX^*$.
 Then it is possible to define the adjoint operator $\linA^*$
-by the validness of the equations
+by the validity of the equations
 \[
 \scalar{\linA \,x}{y^*} \= \scalar{x}{\linA^* y^*}
 \quad \quad (x \in \banX, \, y^* \in \banY^*).
@@ -5699,7 +5700,7 @@ by the \textit{Alaoglu-Bourbaki theorem}
 the weak-*-topology on $\banB'$ is weak*-compact,
 implying
 that the Gelfand topology must be locally compact and Hausdorff.
-Hence the structure space $\Gamma$ becomes into
+Hence the structure space $\Gamma$ becomes
 a locally compact Hausdorff space.
 Moreover, 
 if $\banB$ is unital,
@@ -6177,7 +6178,7 @@ the unit circle $\mathbb{T}$ forms a topological group.
 Consider the set $C(\topG,\mathbb{T})$ consisting of all
 continuous functions $f \:\topG \xto \mathbb{T}$.
 By furnishing this set with the compact-open topology,
-it becomes into a Hausdorff space.
+it becomes a Hausdorff space.
 
 \subparagraph{} %- characters in the context of topological groups
 A \textit{character} $\chi$ is a (topological) group homomorphism from a
@@ -6229,7 +6230,7 @@ $\mathbb{T}$    & ${\mathbb{T}}^* \cong \Z$ & $\chi_n(z) := z^n,
 \vspace{2mm}
 
 \paragraph{}
-Concerning cartesian products of topological groups,
+Concerning Cartesian products of topological groups,
 for each topological group $\topG$ and $\topH$
 we have
 \[
@@ -9114,7 +9115,7 @@ are valid.
 If the linear space $\vecV$ is real, 
 however,
 then $\sql$ is assumed to be linear also in the second argument,
-so it becomes into a \textit{bilinear form} in this case.
+so it is a \textit{bilinear form} in this case.
 
 \subparagraph{} %- quadratic form
 The mapping $x \xeof \vecV \mapsto \sql[x] := \sql(x,x) \xeof \C$ is called
@@ -9321,7 +9322,7 @@ if there is $\theta > 0$ such that
 \re \, \sql(x,x) \, \geq \theta \norm{x}^2
 \qfa x \xeof \vecV.
 \end{equation}
-The estimate \eqref{COERCIVITY_PROPERTY} particularly implies the validness of
+The estimate \eqref{COERCIVITY_PROPERTY} particularly implies the validity of
 \[
 \norm{\linB_{\sql} x}\norm{x}    \, \geq \,
 \abs{\scalar{\linB_{\sql} x}{x}} \, \eq  \,
@@ -9475,7 +9476,7 @@ is often insufficent for applications.
 Hence it is quite natural to examine sesquilinear forms
 also {\wrt} pairs $(\vecV,\hilH)$ of Hilbert spaces.
 In applications it is often the case
-that sesquilinear forms are merely continuous but not coercive.
+that sesquilinear forms are continuous but not coercive.
 In the contex of a Hilbert pair $(\vecV,\hilH)$,
 however,
 we try to make a form $\sql$ coercive
@@ -9828,7 +9829,7 @@ in order to make $(\hilH_{\sql},\hilH)$ into a pair of Hilbert spaces.
 The normed linear space $(\domain{\sql},\abs{\,\cdot\,} _1$)
 is \textit{complete}.\\
 We denote the form $\sql$ \textit{closed} in this case,
-and $\domain{\sql}$ becomes into a Hilbert space in its own right,
+and $\domain{\sql}$ becomes a Hilbert space in its own right,
 hence we may define $\hilH_{\sql} := \domain{\sql}$ in this case. 
 Note that the norm $\abs{\,\cdot\,} _1$ on $\hilH_{\sql}$
 is stronger than the norm $\norm{\,\cdot\,}$ in $\hilH$
@@ -10510,7 +10511,7 @@ if
 \paragraph{} %- boundary condition for second-order problems
 Especially to each \textit{second-order} boundary value problem
 there is assigned exactly one boundary operator $\BDO_0$,
-hence problem \eqref{LEBVP} becomes into
+hence problem \eqref{LEBVP} becomes
 \begin{equation}\label{SECOND_ORDER_BOUNDARY_VALUE_PROBLEM}
 \begin{cases}[1.2]
 \quad \A(x,u)     = f(x)   & (x \xeof \G),\\
@@ -12915,7 +12916,7 @@ for the wave equation
 
 \subparagraph{}
 Applying partial Fourier transformation,
-this equation becomes into
+this equation becomes 
 \[
 \hat{u}_{tt}(t,\xi) \= \abs{\xi} ^2 \hat{u}(t,\xi),
 \quad \quad
@@ -13046,14 +13047,16 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 123, 1965.
    5. Basic Theory on Fredholm Operators
    6. Concepts of Solvability for Linear Equations
 
-  VI. GENERAL SPECTRAL THEORY
-      -----------------------
+  VI. SPECTRAL THEORY OF CLOSED LINEAR OPERATORS
+      ------------------------------------------
    1. Resolvent Sets and Resolvent Functions
    2. Parts of the Spectrum
-   3. Riesz-Schauder Spectral Theory
-   4. The Riesz-Dunford Functional Calculus
-   5. Essential and Discrete Spectrum
-   6. Linear Operators with Pure Point Spectrum
+   3. The Spectrum of Bounded Linear Operators
+   4. Riesz-Schauder Spectral Theory
+   5. The Riesz-Dunford Functional Calculus
+   6. Projections in a Banach Space
+   7. Essential and Discrete Spectrum
+   8. Linear Operators with Pure Point Spectrum
 
  VII. COMMUTATIVE BANACH ALGEBRAS
       ---------------------------
@@ -13065,6 +13068,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 123, 1965.
    6. Topological and Locally Compact Abelian Groups
    7. Abstract Fourier Transformation
    8. Fourier Transformation in Euclidean Spaces
+   9. Vector-Valued Fourier Transforms
 
 VIII. LINEAR OPERATORS IN HILBERT SPACE
       ---------------------------------
@@ -13102,7 +13106,7 @@ VIII. LINEAR OPERATORS IN HILBERT SPACE
    3. Triples of Hilbert Spaces
    4. Linear Operators Associated with a H-Elliptic Form
    5. Sectorial Forms and m-Sectorial Operators
-   6. The Friedrichs Extension Theorem
+   6. The Friedrichs Extension of Semibounded Operators
    7. Analytic Semigroups Created by Quasi-Coercive Forms
    8. Bochner-Sobolev Spaces
    9. Variational Evolution Equations
@@ -13112,14 +13116,13 @@ VIII. LINEAR OPERATORS IN HILBERT SPACE
       Linear Partial Differential Operators
    1. Free Space and Boundary Value Problems
    2. Operators of Elliptic, Parabolic and Hyperbolic Type
-   3. Realizations in Banach Spaces of Functions
-   4. Closeness and Closability of Differential Operators
-   5. Formally Adjoint Expressions and Adjointness Theorems
-   6. Gårding's Inequality and Quasi-Coercive Dirichlet Forms
-   7. Weak Solutions of Boundary Value Problems
-   8. The Fredholm Property of Properly Elliptic Operators
-   9. Sectorialness of Strongly Elliptic Operators
-  10. Self-Adjoint Extensions of Half-Bounded Operators
-  11. Eigenvalue Problems in Bounded Domains
-  12. Fundamental Solutions in Distributional Spaces
-  13. Fourier Transform Methods
+   3. Fundamental Solutions in Distributional Spaces
+   4. Fourier Transform Methods                           
+   5. Realizations in Banach Spaces of Functions
+   6. Closeness, Closability and Adjointness Theorems
+   7. Gårding's Inequality and Quasi-Coercive Dirichlet Forms
+   8. Weak Solutions of Boundary Value Problems
+   9. The Fredholm Property of Properly Elliptic Operators
+  10. Sectoriality of Strongly Elliptic Operators
+  11. Self-Adjoint Extensions of Symmetric Realizations
+  12. Eigenvalue Problems in Bounded Domains

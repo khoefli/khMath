@@ -66,13 +66,13 @@
 %\thispagestyle{empty}
 
 Our text is a short review of the core notations of general topology,
-often purely called \textit{point-set topology}.
+often simply called \textit{point-set topology}.
 This mathematical theory deals with the study of limits,
 continuity and geometric properties of the underlying sets.
 Rather topology has meaning in its own right,
 it mainly serves as foundation of other mathematical areas
 like \textit{functional analysis}, \textit{differential topology},
-\textit{Riemannian geometry} and other ones.
+\textit{Riemannian geometry} and other areas.
 Topological concepts are frequently required to understand
 mathematical analysis on a high and abstract level.
 One may justly assert
@@ -84,8 +84,8 @@ without including the extremely useful notions provided by topology.
 %------------------------------------------------------------------------------%
 \part{Topological Spaces}                                                      %
 %------------------------------------------------------------------------------%
-This first part deals with the main concepts of topology,
-and the first one has to consider is that of a \textit{topological space}.
+This part deals with the main concepts of topology,
+and the first one to consider is that of a \textit{topological space}.
 
 \subparagraph{} %- definition of a topological space
 Given a non-empty set $\topX$,
@@ -152,8 +152,6 @@ consider for a given set $\setA$ the intersection $\overline{\setA}$
 of all closed sets containing $\setA$.
 Then $\overline{\setA}$ is also closed,
 so it is called the \textit{closure} of $\setA$.
-Each point $x \xeof \overline{\setA}$ is said to be a \textit{limit point}
-of $\setA$.
 \end{itemize}
 
 In summary,
@@ -167,7 +165,7 @@ the sequence of inclusions
 \subseteq \, \topX.
 \end{equation}
 
-Let us regard the midth subchain
+Let us regard the middle part of the chain
 $\interior{\setA} \, \subseteq \, \setA \, \subseteq \, \overline{\setA}$.
 If these inclusions can be replaced by equality,
 that is,
@@ -186,7 +184,9 @@ On the other hand,
 in the case of $\overline{\setA} \eq \topX$,
 the set $\setA$ is called \textit{dense} in $\topX$,
 that is,
-every point $x \xeof \topX$ can be obtained as a limit point of $\setA$.
+every point $x \xeof \topX$ can be obtained as a accumulation point of $\setA$.
+This means that $\openO_x \cap \setA \neq \emptyset$
+for every open set $\openO_x$ containing the point $x$.
 
 \subparagraph{} %- boundary points and boundary
 Finally,
@@ -207,9 +207,9 @@ which implies that a boundary set is always closed.
 
 \section{Neighbourhoods}
 %------------------------------------------------------------------------------%
-The notion of \textit{neighbourhood} is one of
-the most important one in general topology.
-Roughly spoken,
+The concept of \textit{neighbourhood} is one of
+the most important notions in general topology.
+Roughly speaking,
 any set constitutes a neighbourhood of a point $x \xeof \topX$,
 if it contains all points sufficiently close to $x$.
 The exact definition states as follows:
@@ -254,7 +254,7 @@ Obviously,
 the largest one is the \textit{discrete} topology on $\topX$,
 which coincides with the power set of $\topX$.
 On the other hand,
-the coarsest thinkable topology on $\topX$ consists
+the coarsest possible topology on $\topX$ consists
 of the empty set and the set $\topX$ only.
 
 \subparagraph{} %- comparison of various topologies
@@ -344,8 +344,11 @@ if it is preserved by homeomorphic mappings.
 Open sets are suitable to define the notion of \textit{connectedness}
 for subsets of a topological space:
 a set $C \subseteq \topX$ is said to be \textit{connected},
-if there are \textit{not} two open sets $\openO_1,\openO_2$ with
-$\openO_1 \cap \openO_2=\emptyset$ and $C \subseteq \openO_1 \sqcup \openO_2$,
+if there are \textit{not} two non-empty relatively open subsets
+$\openO_1,\openO_2$ of $C$
+such that
+$\openO_1 \cap \openO_2 \eq \emptyset$
+and $C \subseteq \openO_1 \sqcup \openO_2$,
 otherwise it is called \textit{disconnected}.
 Each open and connected set is usually called a \textit{domain}.
 
@@ -421,7 +424,7 @@ We define the \textit{subset topology} $\topT_{\setM}$ on $\setM$
 as the initial topology
 {\wrt} the inclusion mapping $\setM \hookrightarrow \topX$,
 that is,
-this topology is the smallest one such that
+this topology is the coarsest topology for which
 the inclusion of $\setM$ into $\topX$ is continuous.
 The pair $(\setM,\topT_{\setM})$ constitutes a topological space,
 and a subset $\openO \xsubset \setM$ is open {\wrt} $\topT_{\setM}$
@@ -430,8 +433,8 @@ there is an open set $\openO'$ in $\topX$
 such that $\openO \eq \setM \cap \openO'$.
 
 \subparagraph{}
-Note that the subset topology in $\setM$ can also be received by definition
-of its open sets,
+Note that the subset topology in $\setM$ can also be obtained
+by definition of its open sets,
 \[
 \topT_{\setM} \eqdef \{ \setM \cap \openO' \: \openO' \in {\topT} \}.
 \]
@@ -443,15 +446,15 @@ of $\topY$.
 
 \item[2.]
 The \textit{product topology} $\topT_{\topX \times \topY}$
-on the cartesian product $\cross{\topX}{\topY}$ is defined
+on the Cartesian product $\cross{\topX}{\topY}$ is defined
 to be the initial topology {\wrt} the projection mappings
 $\pi_X \: \cross{\topX}{\topY} \xto \topX$ and
 $\pi_Y \: \cross{\topX}{\topY} \xto \topY$.
 In other words,
 the product topology is the coarsest topology
 for which the both mappings are continuous.
-This definition of the product topology can be extended
-to the cartesian product of arbitrarily many topological spaces.
+%This definition of the product topology can be extended
+%to the Cartesian product of arbitrarily many topological spaces.
 Another way to define the product topology on the set $\cross{\topX}{\topY}$
 is given by the following one:
 $\topT_{\topX \times \topY}$ is the topology generated by the set of all pairs
@@ -462,7 +465,7 @@ $(\openO_1,\openO_2)$ with $\openO_1 \xeof \topX$ and $\openO_2 \xeof \topY$.
 We can use the product topology to define
 the \textit{standard topology} $\topT_{\C}$
 on the field $\C$ of complex numbers,
-since $\C$ can be considered as the cartesian product $\R \times \R$.
+since $\C$ can be considered as the Cartesian product $\R \times \R$.
 Here,
 for each factor of $\R \times \R$ the standard topology
 of the space $\R$ is used.
@@ -488,7 +491,7 @@ that many proofs are much easier and more transparent,
 if the set under consideration is assumed to be compact.
 In general,
 when examining a topological problem
-it is a benefite to consider primarily the compact case if possible.
+it is beneficial to consider primarily the compact case if possible.
 Note that compactness is an {inner property} of a subset,
 that is,
 a subset $\compK \xsubset \topX$ is compact
@@ -516,7 +519,7 @@ let $\topX$ be a compact space and $\topY$ be a Hausdorff space,
 then each continuous bijection is a homeomorphism.
 
 \paragraph{} %- locally compactness
-Since compactness is a rather ambitious property,
+Since compactness is a rather strong property,
 topological spaces having this property are very sparse.
 But there is a weaker property,
 called \textit{locally compactness},
@@ -543,7 +546,7 @@ namely \textit{locally compact} and \textit{Hausdorff}.
 %------------------------------------------------------------------------------%
 Given the two sets $\topX$ and $\topY$,
 we denote $\topY^{\topX}$ the set of all mappings $f \: \topX \xto \topY$.
-In additon,
+In addition,
 if both sets are topological spaces,
 let $C(\topX,\topY) \xsubset \topY^{\topX}$ be the subset
 of \textit{continuous} mappings $f \: \topX \xto \topY$.
@@ -563,7 +566,7 @@ that the set $C(\topX,\topY)$ equipped with this topology is a Hausdorff space
 whenever $\topY$ is Hausdorff.
 
 \paragraph{}
-The establishment of the compact-open topology on sets of continuous mappings
+The introduction of the compact-open topology on sets of continuous mappings
 can be seen as a standard method in general topology.
 Its meaning is based on the fact that
 functions in $C(\topX,\topY)$ are closed together,
@@ -576,7 +579,7 @@ Then for the spaces $C(\topX,\R)$ and $C(\topX,\C)$
 we get the compact-open topology,
 respectively.
 Since $\R$ and $\C$ are Hausdorff spaces according to the standard topologies,
-the functions sets $C(\topX,\R)$ and $C(\topX,\C)$ prove to be Hausdorff spaces,
+the function spaces $C(\topX,\R)$ and $C(\topX,\C)$ prove to be Hausdorff spaces,
 too.
 
 \section{Baire Spaces}
@@ -595,7 +598,7 @@ The word "category" is due to \textsc{Baire}'s original terminology,
 according to which a set is said to be \textit{of first category}
 if it is a countable union of nowhere dense sets,
 and \textit{of second category} otherwise.
-We may reformule \textsc{Baire}'s theorem by quoting
+We may reformulate \textsc{Baire}'s theorem by saying
 that \textit{all LCH spaces are of second category}.
 
 \fancyhead[OC]{\small{\textsc{General Topology}}}
@@ -713,7 +716,7 @@ isometric spaces are homeomorphic {\wrt} their metric topologies.
 %------------------------------------------------------------------------------%
 The concept of convergence is already known
 for sequences in arbitrary topological spaces.
-By the validness of the first countability axiom
+By the validity of the first countability axiom
 in a metric space $(\metrS,\d)$,
 a sequence $(x_n)$ of elements in $\metrS$ converges to
 a limit point $x \xeof \metrS$ \iff $\lim_{n \xto \infty} \d(x,x_n)=0$,
@@ -772,14 +775,14 @@ if each Cauchy sequence $(x_n)$ is convergent to an element $x \xeof \metrS$.
 
 \subparagraph{}
 One can easily prove
-that the cartesian product of arbitrarily many metric spaces is complete
+that the Cartesian product of arbitrarily many metric spaces is complete
 iff each single space is complete,
 and that a subset $\A$ of a complete metric space is complete
 \iff $\A$ is closed.
 
 \paragraph{}
 In the following we shall point out the fundamental assertion
-that for each \textit{uncomplete} metric space $(\metrS,\d)$
+that for each \textit{incomplete} metric space $(\metrS,\d)$
 there is a \textit{complete} metric space $(\overline{\metrS},\delta)$ and
 a continuous embedding $\iota \: \metrS \xto \overline{\metrS}$,
 which preserves the metric in the sense that
@@ -793,7 +796,7 @@ Moreover,
 the image of $\metrS$ is a dense subset in $\overline{\metrS}$.
 
 \subparagraph{}
-The space $\overline{\metrS}$ is usually designed as
+The space $\overline{\metrS}$ is usually constructed as
 a set of equivalence classes consisting of Cauchy sequences in $\metrS$.
 More precisely,
 two Cauchy sequences $(x_n)$ and $(y_n)$ are called equivalent,
@@ -803,7 +806,7 @@ and the mapping
 \delta([(x_n)],[(y_n)]) \eqdef \lim_{n \to \infty} \d(x_n,y_n)
 \]
 defines a metric function on $\overline{\metrS}$,
-which is independent of the representants in $[(x_n)]$ and $[(y_n)]$.
+which is independent of the representatives in $[(x_n)]$ and $[(y_n)]$.
 The embedding of $\metrS$ into the metric space $\overline{\metrS}$
 is performed by mapping an element $x \xeof \metrS$
 to that equivalent class $[x]$,
@@ -818,7 +821,7 @@ Complete metric spaces turn out to be Baire spaces.
 %------------------------------------------------------------------------------%
 In the context of metric spaces 
 the property of compactness and relatively compactness of a given subset
-can be expressed in terms of \textit{sequentially compactness}
+can be expressed in terms of \textit{sequential compactness}
 (\textsc{Bolzano-Weierstrass} \textit{theorem}):
 
 \begin{theorem}\label{BOLZANO_WEIERSTRASS_THEOREM}
@@ -845,7 +848,7 @@ such that their $\epsilon$-balls form an open cover of $\setA$.
 \paragraph{}
 For \textit{complete} metric spaces the \textit{Heine-Borel} \textit{theorem}
 asserts
-that there is a strong link between the concepts of totally boundedness
+that there is a strong link between the concepts of total boundedness
 and relatively compactness:
 
 \begin{theorem}
@@ -855,15 +858,15 @@ if and only if it is totally bounded.
 \end{theorem}
 
 \subparagraph{}
-For the Euclidean spaces $\Rd$ the notion of totally boundedness
+For the Euclidean spaces $\Rd$ the notion of total boundedness
 and usual boundedness are equivalent, 
 so a subset $\compK \xsubset \R^n$ is compact
 iff $\compK$ is closed and bounded.
 
 \paragraph{}
 The following property of a compact subset in a metric space is often used:
-if a set $\setA_1$ is \textit{compact} and
-another set $\setA_2$ is \textit{closed},
+if a set $\setA_1$ is \textit{compact},
+another set $\setA_2$ is \textit{closed} and both are disjoint,
 then they have non-zero distance to each other,
 that is,
 $\delta(\setA_1,\setA_2) \eq \delta(\setA_2,\setA_1) > 0$ holds.
@@ -911,10 +914,10 @@ More precisely,
 the question arises,
 under which conditions a subset of $C(\topX)$ is relatively compact.
 The main condition in this problem is called \textit{equicontinuity}:
-a family $\famF \xsubset C(\topX)$  is called \textit{equicontinuous},
+a family $\famF \xsubset C(\topX)$ is called \textit{equicontinuous},
 if for each $\epsilon > 0$ there exists a $\delta > 0$ such that
 \[
-\abs{(f(x)-f(y)} < \epsilon, \, \mbox{ whenever } \, \d(x,y) < \delta
+\abs{f(x)-f(y)} < \epsilon, \, \mbox{ whenever } \, \d(x,y) < \delta
 \]
 for every function $f \xeof \famF$.
 In addition,
@@ -974,12 +977,13 @@ but \textit{not} uniformly continuous on the real line.
 %------------------------------------------------------------------------------%
 A function $f \: \metrS_1 \xto \metrS_2$ between metric spaces $M_1,M_2$
 is called \textit{{\HOELDER}-continuous},
-if there a real constants $c \geq 0$ and $\alpha \geq 0$ such that
-for all $x,y \xeof \metrS_1$ the so called \textit{{\HOELDER} condition}
+if there are real constants $c > 0$ and $\alpha > 0$
+such that
+the so-called \textit{{\HOELDER} condition}
 \[
 \d_2(f(x),f(y)) \, \leq \, c \cdot \d_1(x,y)^{\alpha}
 \]
-is satisfied.
+holds for all $x,y \xeof \metrS_1$.
 Moreover,
 each {\HOELDER} continuous function $f \: M_1 \xto M_2$
 is even uniformly continuous.
@@ -989,7 +993,7 @@ whereas in the case of $\alpha \eq 1$ it is equivalent to the inequality
 \[
 \d_2(f(x),f(y)) \, \leq \, c \cdot \d_1(x,y),
 \]
-whose validness is known as \textit{Lipschitz continuity}.
+whose validity is known as \textit{Lipschitz continuity}.
 The number $c$ is called the \textit{Lipschitz constant} of the function $f$.
 
 \subparagraph{}
@@ -999,7 +1003,7 @@ Contractions in the context of complete metric spaces
 are very useful,
 because they ensure the existence and uniqueness
 of the solution for some nonlinear equations.
-This fact is based on the \textsc{Banach} \textit{fixpoint theorem}:
+This fact is based on the \textsc{Banach} \textit{fix-point theorem}:
 
 \begin{theorem}\label{BANACH_FIXPOINT_THEOREM}
 Let $(\metrS,\d)$ be a complete metric space
@@ -1056,13 +1060,7 @@ Both must be consistent to each other in the following sense:
 let $(\topG,\circ)$ be an ordinary group and
 a topological space $(\topG,\topT)$ at once.
 Then $\topG$ is called a \textit{topological group},
-if the group operation
-\[
-\circ \: \cross{\topG}{\topG} \xto \topG,
-\quad
-(x,y) \mapsto x \circ y^{-1}
-\]
-is a continuous mapping.
+if the group operation and the inversion mapping are continuous.
 Note that
 instead to require continuity for the mapping $(x,y) \mapsto x \circ y^{-1}$,
 one can equivalently require
@@ -1100,7 +1098,7 @@ a \textit{homomorphism} between topological groups
 is defined to be a \textit{continuous} group homomorphism,
 and a homomorphism is called an \textit{isomorphism},
 if it is continuous and a group isomorphism at the same time.
-A well-known example of a group isomorphism is
+A well-known example of a topological group isomorphism is
 the \textit{exponential function} $t \mapsto e^{t}$,
 which maps the topological group $(\R,+)$ to the group $(\R^+,\cdot)$.
 Similarly,
@@ -1115,7 +1113,7 @@ Since in a topological group the
 left  translation $x \mapsto g \circ x$ and the
 right translation $x \mapsto x \circ g$
 are continuous mappings,
-they are both examples for \textit{automorphisms},
+they are both examples of \textit{automorphisms},
 that is,
 isomorphisms on the group $\topG$ to itself.
 Hence the topological properties of a topological group $\topG$
@@ -1164,10 +1162,10 @@ A \textit{character} is a group homomorphism from a
 topological group $\topG$ to the circle group $\mathbb{T}$
 (in the sense of topological groups) and hence a continuous mapping.
 We denote $\topG^*$ the set of all characters $\chi \: \topG \xto \mathbb{T}$,
-which turns out to be a subset of the function space $C(\topG,\mathbb{T})$.
-The set $\topG^*$ can be made into a topological space by choosing
-the topology $\topT_{\topG^*}$ on $\topG^*$ to be the subset topology
-{\wrt} the compact-open topology on $C(\topG,\mathbb{T})$.
+which of course is a subset of the function space $C(\topG,\mathbb{T})$.
+The set $\topG^*$ can be made into a topological space
+by choosing the topology $\topT_{\topG^*}$ on $\topG^*$,
+the subset topology {\wrt} the compact-open topology on $C(\topG,\mathbb{T})$.
 
 \paragraph{} %- definition of the dual group
 Now,
@@ -1177,7 +1175,7 @@ $\chi_1,\chi_2 \xeof \topG^*$ by
 \chi_1 \circ \chi_2 \: g \mapsto \chi_1(g) \cdot \chi_2(g),
 \]
 we obtain a further character $\chi_1 \circ \chi_2 \xeof \topG^*$,
-which owns all the properties of a group operation.
+which satisfies the group axioms.
 Since it is commutative,
 the set $\topG^*$ of all characters of $\topG$
 has the structure of an Abelian group,
@@ -1185,7 +1183,7 @@ called the \textit{character group} or the \textit{dual group} of $\topG$.
 
 \subparagraph{}
 Furthermore,
-one it can be shown
+one can be show
 that the group operation in $\topG^*$ is continuous
 {\wrt} the topology $\topT_{\topG^*}$,
 hence the dual group of any topological group is a topological group as well.
@@ -1212,7 +1210,7 @@ $\mathbb{T}$ & ${\mathbb{T}}^* \cong \Z$ & $\chi_n(z) := z^n, \, n \in \Z$ \\
 \centerline{\small Table 1: classical topological groups and dual groups.}
 
 \paragraph{}
-Concerning cartesian products of topological groups,
+Concerning Cartesian products of topological groups,
 for each topological group $\topG$ and $\topH$
 we have
 \[
@@ -1226,7 +1224,7 @@ the group isomorphisms $(\Rd)^* \cong \Rd$ hold for any integer $d$.
 The notion of \textit{LCA group} is the abbreviation for
 a \textit{locally compact Abelian group}.
 The meaning of locally compact groups relies on the fact
-that they have nontrivial characters,
+that they have nontrivial characters, % to improve
 that is,
 we have $\topG^* \neq \{\chi_{\1} \}$ for such a group $\topG$,
 where $\chi_{\1}$ is the character with $\chi_{\1}(x) \eq 1$
@@ -1257,12 +1255,14 @@ on $\topG^*$ given by $\chi_x(\xi) := \xi(x)$ for $\xi \xeof \topG^*$.
 Thus the mapping $x \mapsto \chi_x \xeof \topG^{**}$
 is an injective group homomorphism,
 and Pontryagin duality means
-that the canonical embedding $\iota \: \topG \xto {\topG}^{**}$,
-$x \mapsto \chi_x$ is also surjective.
+that the canonical embedding
+$\iota \: \topG \xto {\topG}^{**}$ with
+$x \mapsto \chi_x$ by $\chi_x(x) := \chi(x)$
+is also surjective.
 
 \paragraph{}
 It is easy to see
-that the groups listed in table 1 are examples for Pontryagin duality.
+that the groups listed in table 1 are examples of Pontryagin duality.
 This kind of duality also implies remarkable relationships
 between the topological properties of the LCA group $\topG$
 and its dual group $\topG^*$:
@@ -1347,12 +1347,13 @@ if these conditions are satisfied,
 the orbits can be regarded as quotient spaces $\topG/\topG_p$.
 
 \subparagraph{}
-A topological space is called \textit{homogeneous},
-if two points each can be transfered by a homeomorphism.
+A topological space is called \textit{homogeneous}
+if for every pair of points $x,y$
+there is a homeomorphism $f \: \topX \xto \topX$ such that $f(x) \eq y$.
 In other words,
 the topological space is the orbit of a transitive group action and
 homeomorphic to the quotient of a topological group by a suitable subgroup.
-The formal definition of the concept of homogeneneous space is given as follows:
+The formal definition of the concept of homogeneous space is given as follows:
 let $\topG$ be a topological group,
 $\topU \xsubset \topG$ be a subgroup
 and $\topG/\topU$ be the set of left co-sets endowed with the quotient topology,
@@ -1375,7 +1376,7 @@ is the singleton $\{1\} \xsubset S^1$,
 hence $\topG/\topG_z \cong S^1$.
 The spaces $[z]$ and $\topG/\topG_z$ are homeomorphic,
 that is,
-the set $S^1$ constitutes a homogeneneous space.
+the set $S^1$ constitutes a homogeneous space.
 
 \item[3.]
 Each quotient space $\R^{n+k}/\R^k$ is denoted a \textit{{\GRASSMANN} manifold},

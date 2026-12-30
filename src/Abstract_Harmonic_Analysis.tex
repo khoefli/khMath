@@ -15,6 +15,22 @@
 \input{Definitions}
 \input{Titles}
 
+\hypersetup{bookmarksdepth=section,
+            bookmarksnumbered=true,
+            pdftitle={Abstract Harmonic Analysis},
+            pdfsubject={}
+%           pdfpagemode=FullScreen,
+            final=true,
+            pdfkeywords={locally compact groups,
+                         Pontraygin duality,
+                         convolution algebras,
+                         Fourier transformation,
+                         Fourier Stieltjes transformation},
+            pdfauthor={Klaus Höflinger}}
+
+\makeatletter
+    \renewcommand\Hy@numberline[1]{#1. }
+
 \titleformat{\section}
 {\normalfont \bfseries \filcenter}
 {\thesection.\;}{0mm}{}
@@ -49,7 +65,7 @@
 
 \input{footnote}
 
-\fancyhead[C] {\small{\textsc{\Title}}}
+\fancyhead[EC] {\small{\textsc{\Title}}}
 \fancyhead[OL]{\small{\thepage}}
 \fancyhead[ER]{\small{\thepage}}
 
@@ -62,6 +78,7 @@ the theory of Fourier transformation on locally compact Abelian groups.
 It has important applications in a multiplicity of other mathematical fields,
 like functional analysis, mathematical physics and others.
 
+\fancyhead[OC] {\small{\textsc{1. Basic Theory of Banach Algebras}}}
 \section{Basic Theory of Banach Algebras}
 %------------------------------------------------------------------------------%
 A \textit{normed algebra} (rsp. \textit{Banach algebra}) is
@@ -212,6 +229,7 @@ $\mu_0 \ast \nu \eq \nu \ast \mu_0 \eq \nu$
 for all $\nu \xeof \cal{M}^r(\topG)$.
 \end{itemize}
 
+\fancyhead[OC] {\small{\textsc{2. Gelfand Representation}}}
 \section{Gelfand Representation}
 %------------------------------------------------------------------------------%
 Given the Banach algebras $\banB_1, \banB_2$,
@@ -265,7 +283,7 @@ Since
 the weak-*-topology on $\banB'$ is weak*-compact
 by the \textit{Alaoglu-Bourbaki theorem},
 the Gelfand topology is locally compact and Hausdorff,
-and the spectruem $\Gamma$ becomes into a locally compact Hausdorff space.
+and the spectruem $\Gamma$ becomes a locally compact Hausdorff space.
 Moreover, 
 it can be shown
 that if $\banB$ is unital,
@@ -311,6 +329,7 @@ The Gelfand representation is injective
 called the \textit{Jacobsen radical} of $\banB$,
 is $\{\0\}$.
 
+\fancyhead[OC] {\small{\textsc{3. Topological Groups}}}
 \section{Topological Groups}
 %------------------------------------------------------------------------------%
 Before discussing abstract Fourier transformation,
@@ -477,7 +496,7 @@ $\mathbb{T}$    & ${\mathbb{T}}^* \cong \Z$ & $\chi_n(z) := z^n,
 \vspace{2mm}
 
 \paragraph{}
-Concerning cartesian products of topological groups,
+Concerning Cartesian products of topological groups,
 we have
 \[
 (\topG \times \topH)^*
@@ -488,7 +507,9 @@ for all topological groups $\topG$ and $\topH$
 As a consequence,
 the group isomorphisms ${\Rn}^* \cong \Rn$ hold for every integer $n$.
 
-\paragraph{} %-- locally compact abelian groups
+\fancyhead[OC] {\small{\textsc{4. LCA Groups and Pontryagin Duality}}}
+\section{LCA Groups and Pontryagin Duality}
+%------------------------------------------------------------------------------%
 A topological space is called \textit{locally compact},
 if every subset owns a compact neighbourhood.
 By the abbreviation \textit{LCA group} is meant
@@ -539,8 +560,10 @@ $\topG$ is compact \iff $\topG^*$ is discrete.
 $\topG$ is discrete \iff $\topG^*$ is compact.
 \end{itemize}
 
-\section{Abstract Fourier Transformation}
+\fancyhead[OC] {\small{\textsc{5. Fourier Transformation on LCA Groups}}}
+\section{Fourier Transformation on LCA Groups}
 %------------------------------------------------------------------------------%
+Let $\topG$ be a locally compact Abelian group.
 Since $L^1(\topG,+,\ast)$ forms a commutative Banach algebra for every
 LCA group $\topG$,
 we may study its Gelfand transformation in detail,
@@ -562,14 +585,14 @@ that is defined according to
 \gamma(\chi) \eqdef \int_{\topG} \, f \, \overline{\chi} \, d\mu,
 \]
 and conversely every continuous multiplicative functional
-$\gamma \xeof \Gamma_{\topG}$ can be represented in this way,
+$\gamma \xeof \Gamma_{\topG}$ can be represented in this way.
 Thus,
 we identify the structure space of the convolution algebra $L^1(\topG,+,\ast)$
 with the dual group $\topG^*$,
 and Fourier transformation appears as the Gelfand transformation
 up to this identification:
 
-\begin{itemize}[leftmargin=12pt]
+\begin{itemize}[leftmargin=22pt,itemsep=1pt]
 \item[1.]
 For $f \xeof L^1(\topG)$
 the mapping $\hat{f} \: \widehat{\topG} \mapsto \C$ according to
@@ -681,6 +704,7 @@ $f \: \mathbb{T} \xto \R$ is the sequence $\hat{f}:\Z \xto \C$ with members
 \end{itemize}
 
 \paragraph{} %- inverse Fourier transformation
+%------------------------------------------------------------------------------%
 By \textit{Inverse Fourier transformation} is meant the method
 how a function in the algebra $L^1(\topG)$ can be retrieved
 from the function values of its Fourier transforms.
@@ -718,7 +742,9 @@ we obtain the inverse Fourier transform of $\hat{f} \xeof L^1(\R)$ according to
 F(x) \= \int_R \hat{f}(t) \, e^{itx} \, dt, \quad (x \in \R).
 \]
 
-\paragraph{} %- the algebra of finite Borel measures
+\fancyhead[OC] {\small{\textsc{6. Fourier-Stieltjes Transformation}}}
+\section{Fourier-Stieltjes Transformation}
+%------------------------------------------------------------------------------%
 Let $\topX$ be any topological space and $\mu$ be a measure
 define on the Borel $\sigma$-algebra $\Borel{\topX}$.
 A Borel set $B \subseteq \topX$ is called \textit{inner regular} if
@@ -746,7 +772,7 @@ Finally,
 a measure is called \textit{regular},
 if it is inner and outer regular at the same time.
 
-\paragraph{} %- convolution algebras of measures
+\paragraph{} %- the convolution algebra of finite Borel measures
 Let $\MCR{\topG}$ be the Banach space of finite regular Borel measures,
 where $\topG$ is a LCA group.
 Let $\mu_1, \mu_2$ be measures in $\MCR{\topG}$ and let $\mu_1 \xtimes \mu_2$
@@ -827,6 +853,7 @@ The set $B(\topG^*)$ is invariant under translation, multiplication and
 complex conjugation.
 \end{itemize}
 
+\fancyhead[OC] {\small{\textsc{7. Fourier Transformation in Euclidean Space}}}
 \section{Fourier Transformation in Euclidean Space}
 %------------------------------------------------------------------------------%
 Finally,
@@ -1107,9 +1134,7 @@ induced by the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
 
 % BIBLIOGRAPHY
 %------------------------------------------------------------------------------%
-\newpage
-\thispagestyle{empty}
-
+\vspace{4mm}
 \begin{thebibliography}{99}
 \begin{small}
 
@@ -1137,7 +1162,8 @@ Princeton Mathematical Series 32, Princeton University Press, 1971.
    --------------------------
 1. Basic Theory of Banach Algebras
 2. Gelfand Representation
-3. Generalities on Topological Groups
-4. Locally Compact Abelian Groups
-5. Abstract Fourier Transformation
+3. Topological Groups
+4. LCA Groups and Pontryagin Duality
+5. Fourier Transformation on LCA Groups
+5. Fourier-Stieltjes Transformation
 6. Fourier Transformation in Euclidean Space

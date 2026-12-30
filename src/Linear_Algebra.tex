@@ -55,8 +55,8 @@
 %------------------------------------------------------------------------------%
 \textit{Linear algebra} is the mathematical subject of modules and linear spaces
 together with the linear mappings defined between them.
-It is the fundament for some other topics in mathematics,
-which relies on the concepts provided by linear algebra.
+It is the foundation for some other topics in mathematics,
+which rely on the concepts provided by linear algebra.
 
 \subparagraph{}
 The content is divided up into three main parts,
@@ -69,10 +69,10 @@ such that
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-there is exactly one element $\0 \xeof \grpG$
-such that the computation rule
-$x + \0 \eq \0 + x \eq x$ holds for all other $x \xeof \grpG$,
-and $\0$ is called the \textit{unit element} in $\grpG$.
+there exists a unique element $\0 \xeof \grpG$
+such that
+$x + \0 \eq \0 + x \eq x$ holds for every $x \xeof \grpG$,
+called the \textit{unit element} in $\grpG$.
 
 \item[2.]
 to each $x \xeof \grpG$ there is a unique element $-x \xeof \grpG$,
@@ -121,7 +121,7 @@ Moreover,
 a ring is called \textit{commutative},
 if the multiplication is so,
 that is,
-$(R,\circ)$ is a commutativee semigroup.
+$(R,\circ)$ is a commutative semigroup.
 
 \paragraph{}
 The following examples of rings are well-known:
@@ -187,7 +187,7 @@ if there are no zero divisors.
 
 \subparagraph{}
 Let $(R,+,\circ)$ be a ring with unit element $\1 \xeof R$.
-An element $r \xeof R$ is called a \textit{unit} rsp. \textit{invertible},
+An element $r \xeof R$ is called a \textit{unit} or \textit{invertible},
 if there is $r' \xeof R$ such that $r \circ r' \eq \1$.
 If $r'$ exists, then it is uniquely defined by $r$
 (notation: $r' \eq r^{-1}$).
@@ -195,11 +195,11 @@ If $r$ and $r^{-1}$ are both units, then $(r^{-1})^{-1} \eq r$ holds.
 
 \subparagraph{}
 We denote $E(R)$ to be the set of units of a ring $R$.
-The pair $(E(R),\circ)$ forms an Abelian group for every ring $R$.
+The pair $(E(R),\circ)$ forms a group for every ring $R$.
 
 \section{Subrings}
 %------------------------------------------------------------------------------%
-Subrings are defined in a smiliar way as subgroups.
+Subrings are defined in a similar way to subgroups.
 Let $(R,+,\circ)$ be a ring.
 Then a set $U \xsubset R$ is called a \textit{subring} of $R$, 
 if for all $r,s \xeof U$ we have $r+s \xeof U$ and $r \circ s \xeof U$.
@@ -234,8 +234,8 @@ if it is a left and right-sided ideal at the same time.
 
 \subparagraph{}
 It follows from this definition
-that for ideals of a \textit{commutative} ring all this notations
-are equivalent to each other.
+that for ideals of a \textit{commutative} ring
+all these notations are equivalent to each other.
 
 \subparagraph{}
 The intersection of arbitrarily many ideals in $R$ is also an ideal.
@@ -253,13 +253,13 @@ $I$ is called a \textit{maximal ideal},
 if it is not contained in a larger ideal besides $R$ itself.
 
 \item[2.]
-$I$ is called a \textit{primary ideal} if the following statement holds:
+$I$ is called a \textit{prime ideal} if the following statement holds:
 if $x,y \xeof R \setminus I$, then $x \circ y \xeof R \setminus I$,
 that is,
 the set $R \setminus I$ is closed {\wrt} multiplication.
 
 \item[3.]
-The set $\operatorname{Spec}(R)$ of all primary ideals in $R$
+The set $\operatorname{Spec}(R)$ of all prime ideals in $R$
 is called the \textit{spectrum} of $R$.
 The set of all maximal ideals in $R$ is called
 the \textit{maximal spectrum} of $R$.
@@ -273,7 +273,7 @@ $I \eq \set{x \xeof R}{x \eq r \cdot y, \, r \xeof R}$ rsp. $I \eq [y]$.
 \end{itemize}
 
 \paragraph{} %- principal ideal rings
-Let $R$ a commutative ring without zero divisors,but with unit element.
+Let $R$ be a commutative ring without zero divisors, but with unit element.
 Then $R$ is called a \textit{principal ideal ring},
 if each ideal in $R$ is principal.
 
@@ -282,9 +282,6 @@ if each ideal in $R$ is principal.
 Each ring $R$ itself is an ideal.
 
 \item[2.]
-The singleton $\{1\}$ with $\1$ being the unital element of a ring is an ideal.
-
-\item[3.]
 Let $I$ be an interval
 and $(C(I),+,\cdot)$ be the ring of continuous functions $f \:I \xto \R$.
 For $x \xeof I$ let $I_x := \{f \xeof C(I) \: f(x) \eq 0 \}$.
@@ -292,7 +289,7 @@ Then $I_x$ is a maximal ideal in $C(I)$.
 Moreover,
 each maximal ideal in $C(I)$ is a set $I_x$ for an element $x \xeof I$.
 
-\item[4.]
+\item[3.]
 Let $R \eq (\Z,+,\cdot)$ and 
 $m \, \Z := \{z \xeof \Z \: z = m \cdot i, \, i \xeof \Z \}$ for $m \xeof \N$.
 Then the sets $m \, \Z$ are principal ideals in $\Z$.
@@ -368,8 +365,8 @@ Then the ideals $R_1 / \kernel{\phi}$ and $R_2$ are isomorphic to each other.
 \end{theorem}
 
 \paragraph{}
-In some cases a variant of the concept of ring homomorphisms is meaningful,
-which is denoted \textit{derivations} over a given ring:
+In some cases a variant of the concept of ring homomorphism is meaningful,
+namely the concept of a \textit{derivation} over a given ring:
 Let $(R_1,+,\circ)$ and $(R_2,+,\bullet)$ be rings.
 Then a \textit{derivative} is a group homomorphism $\phi \: R_1 \xto R_2$,
 if it is consistent with the ring multiplications,
@@ -381,7 +378,7 @@ that is
 
 \subparagraph{}
 Look at the following example:
-let $R := C^1(\R)$ be the ring of countinuously differentiable functions
+let $R := C^1(\R)$ be the ring of continuously differentiable functions
 $f \: \R \xto \R$
 and $S := C(\R)$ be the ring of continuous functions $f \: \R \xto \R$.
 Then the differential operator $\phi \: R \xto S$ 
@@ -397,7 +394,7 @@ It should be clear
 that for two sequences $p,q \xeof R_0$ the addition
 $p + q \xeof R_0$ is defined component-wise.
 Moreover,
-theres is a multiplicative operation $\bullet$ in $R_0$,
+there is a multiplicative operation $\bullet$ in $R_0$,
 which is close to that of convolution:
 \[
 (p \bullet q)_k \eqdef (\sum_{i+j=k} p_i \cdot q_j), \quad k \in \N.
@@ -417,23 +414,23 @@ if $R_0$ has a generating element $x := (0,1,0,\ldots)$,
 {\ie} $R_0 \eq [x]$, 
 then each other element $p \xeof R_0$ can be represented by the formula
 \[
-p \= a_0 + a_1 \circ x + a_2 + x^2 + \ldots + a_n \circ x^n,
+p \= a_0 \+ a_1 x \+ a_2 x^2 \+ \ldots \+ a_n x^n,
 \]
 which coincides with the usual notations for polynomials.
-The elements $a_i$ are called the \textit{coefficients} of this polynomial.
+The elements $a_i$ are called the \textit{coefficients} of $p$.
 
 \subparagraph{}
 By the \textit{degree} of a polynomial $p$ is meant the number
-$\grad{p} := \max \set{a_k}{k \xeof \N_0}$.
+$\deg(p) := \max \{ k \xeof \N_0 \: a_k \neq \0 \}$.
 The following computation rules are valid for arbitrary $p,q \xeof R_0$:
 \[
 \begin{cases}[1.2]
-\quad \grad{p+q}         \, \leq \, \max \{ \grad{p}, \grad{q} \},\\
-\quad \grad{p \bullet q} \, \leq \, \grad{p} + \grad{q}.\\
+\quad \deg(p+q)         \, \leq \, \max \{ \deg(p), \deg(q) \},\\
+\quad \deg(p \bullet q) \, \leq \, \deg(p) + \deg(q).\\
 \end{cases}
 \]
 It is of interest to know
-that by inserting a ring element $x \xeof R$ into a polynomal $p \xeof R_0$
+that by inserting a ring element $x \xeof R$ into a polynomial $p \xeof R_0$
 we obtain a ring homomorphism
 \[
 \phi_x \: R_0 \to R, \quad p \mapsto p(x),
@@ -442,8 +439,8 @@ which is often called the \textit{insertion homomorphism}.
 
 \section{Fields}  
 %------------------------------------------------------------------------------%
-By a \textit{field} is meant a ring $(R,+,\circ)$,
-for which all its elements besides $\0 \xeof R$ has an inverse element.
+A \textit{field} is a ring $(R,+,\circ)$,
+for which each of its elements besides $\0 \xeof R$ has an inverse element.
 In what follows,
 let $(K,+,\circ)$ be a ring with unit element $\1$.
 
@@ -465,18 +462,19 @@ constitute fields,
 but the set of \textit{quaternions} is only a skew field.
 
 \paragraph{}
-We next answer the question,
-whether for a given ring $R$ and an ideal $I$ in $R$
+We next answer the question
+of whether for a given ring $R$ and an ideal $I$ in $R$
 the factor ring $R/I$ forms a field.
 The following result is valid:
-let $(R,+,\circ)$ be a commutative ring with unit element and $I$ an ideal in $R$. 
+let $(R,+,\circ)$ be a commutative ring
+with unit element and $I$ an ideal in $R$. 
 Then $R/I$ is a field
 \iff
 $I$ is a \textit{maximal} ideal.
 
 \subparagraph{}
 Let $K$ be a field and $\1 \xeof K$ be the unit element {\wrt} multiplication.
-Then the smallst integer $\chi(K)$ having the property
+Then the smallest integer $\chi(K)$ having the property
 \[
 \underbrace{\1 \+ \ldots \+ \1}_{\chi(K)} \= 0
 \]
@@ -489,7 +487,7 @@ is given by the field $\Q$ of rational numbers.
 \subparagraph{}
 For every integrity ring $R$ it is possible to construct a specific field,
 called the \textit{quotient field} of $R$.
-First define an equivalence relation on the cartesian product
+First define an equivalence relation on the Cartesian product
 $\setM := R \times R {\setminus} \{0\}$ according to
 \[
 (a,b) \sim (c,d) \, \Leftrightarrow : \, a \circ d = b \circ c.
@@ -507,7 +505,7 @@ But addition and multiplication on $Q$ is still required:
 \frac{a}{b} \bullet \frac{c}{d} := \frac{a \circ c}{b \circ d}.
 \]
 The reduction rule in integrity rings implies
-that these operations are independent of the representants
+that these operations are independent of the representatives
 of the equivalence classes.
 
 \subparagraph{}
@@ -570,14 +568,14 @@ and forms the smallest subspace in $\vecV$ containing the set $\genG$.
 The subspace $[\genG]$ is called the \textit{span} of the set $\genG$.
 Any vector $x \xeof \vecV$ is an element of $[\genG]$
 \iff
-$x$ can be represented as \textit{linear combination} of vectors in $\genG$,
+$x$ can be represented as a \textit{linear combination} of vectors in $\genG$,
 that is, there are vectors $x_1,\ldots,x_n \xeof \genG$ and
 coefficients $\xi_1,\ldots,\xi_n \xeof \F$ such that
 $x \eq \xi_1 x_1 + \xi_2 x_2 + \ldots + \xi_n x_n$.
 
 \paragraph{} %- Hamel bases
 One of the main concepts in the theory of linear spaces
-is that of a \textit{Hamel base}.
+is that of a \textit{Hamel basis}.
 First,
 a non-empty set $B \xsubset \vecV$ is called \textit{linearly independent},
 if for each selection $\{e_1,\ldots,e_n\}$ of vectors in $B$
@@ -588,7 +586,7 @@ Note
 that the null vector cannot be an element of any linearly independent set.
 
 \subparagraph{}
-A \textit{Hamel base} of a linear space $\vecV$ is
+A \textit{Hamel basis} of a linear space $\vecV$ is
 a linearly independent subset $\basH$,
 which generates the whole space,
 {\ie} $[\basH] \eq \vecV$.
@@ -596,7 +594,7 @@ In this case the set $\basH$ cannot be extended to a larger linearly
 independent set by adding further vectors $\0 \neq v \notin \basH$.
 
 \paragraph{}
-The question arises,
+The question arises
 whether each linear space has a Hamel basis.
 Indeed,
 this holds
@@ -608,25 +606,25 @@ there is a natural partial order on the family
 of linearly independent subsets in $\vecV$,
 since each chain of linearly independent sets is bounded
 by the linear space $\vecV$ itself.
-Due to \textit{Zorn's lemma},
+By \textit{Zorn's lemma},
 which is equivalent to the axiom of choice,
 there is a maximal linearly independent set $\basH$
-being a Hamel base in $\vecV$.
+being a Hamel basis in $\vecV$.
 
 \paragraph{}
 Two Hamel bases $\basH,\basH'$ of a linear space $\vecV$
 have always identical cardinalities,
 that is,
 there exists a bijective mapping $\phi \:\basH \xto \basH'$.
-By this reason,
+For this reason,
 the linear space $\vecV$ is called \textit{free of rank $\abs{\basB} $},
 and we can speak of the \textit{dimension} of a linear space $\vecV$,
-which is defined to be the cardinality of any Hamel base in $\vecV$
+which is defined to be the cardinality of any Hamel basis in $\vecV$
 (we will assign the dimension $0$ to the linear space
 consisting of the null vector only).
 
 \subparagraph{}
-If a Hamel base of $\vecV$ consists of a finite number of elements,
+If a Hamel basis of $\vecV$ consists of a finite number of elements,
 then the linear space $\vecV$ is called \textit{finite-dimensional}
 respectively \textit{n-dimensional},
 otherwise the space is said to be \textit{infinite-dimensional}.
@@ -708,20 +706,20 @@ is a subspace of $\vecW$.
 
 \subparagraph{}
 To define the cokernel of $\linT$,
-we consider the factor group $V/T := \vecV / \kernel{\linT}$.
+we consider the factor group $W/T := \vecW / \range{\linT}$.
 This group is well-defined due to the fact
-that the subgroup $\kernel{\linT}$ is \textit{normal} in $\vecV$.
-We still have to endow the group $V/T$ with a linear structure:
+that the subgroup $\range{\linT}$ is \textit{normal} in $\vecV$.
+We still have to endow the group $W/T$ with a linear structure:
 let
-$\circ \: \F \times V/T \xto V/T$
-be the outer multiplication on $V/T$ defined by
+$\circ \: \F \times W/T \xto W/T$
+be the outer multiplication on $W/T$ defined by
 \[
 \lambda \circ [x] \eqdef
-[\lambda x] \quad \mbox{for } [x] \in V/T.
+[\lambda x] \quad \mbox{for } [x] \in W/T.
 \]
-This operation is independent of the representants in $[x]$,
-thus $V/T$ is even a $\F$-linear space,
-called the \textit{cokernel} of $\vecV$ {\wrt} $\linT$.
+This operation is independent of the representatives in $[x]$,
+thus $W/T$ is even a $\F$-linear space,
+called the \textit{cokernel} of $\linT$.
 
 \paragraph{}
 A vector $x \neq \0$ is called an \textit{eigenvector}
@@ -753,7 +751,7 @@ then each linear functional $f \xeof \vecU_2^*$ induces
 a linear functional $f' \xeof \vecU_1^*$ by restriction to $\vecU_1$,
 that is, we have $\vecU_2^* \xsubset \vecU_1^*$.
 This means
-that it is possible to increase the dual space by decreasing the base space.
+that it is possible to enlarge the dual space by shrinking the underlying space.
 
 \paragraph{}
 Furthermore,
@@ -767,7 +765,7 @@ This mapping is linear,
 hence its image forms a subspace of $\vecV^{**}$.
 It is remarkable
 that the mapping $\iota$ may be defined without any specification
-of a Hamel base in $\vecV$.
+of a Hamel basis in $\vecV$.
 Thus $\iota$ is said to be a \textit{natural} linear space homomorphism
 from $\vecV$ into its bidual space $\vecV^{**}$.
 
@@ -782,7 +780,7 @@ in the case of an infinite-dimensional linear space
 no such assertion can be done without additional assumptions.
 
 \paragraph{}
-Let $\vecV, \vecW$ be vecor spaces and $\vecV^*, \vecW^*$ their
+Let $\vecV, \vecW$ be vector spaces and $\vecV^*, \vecW^*$ their
 dual spaces.
 Given a linear trans\-formation $\linT \:\vecV \xto \vecW$,
 each linear functional $f \xeof \vecW^*$ defines
@@ -830,24 +828,24 @@ for all $x,y,z \xeof \vecV$ and $\lambda,\mu \xeof \C$ the following rules hold:
       \lambda \overline{\mu} \, \sql(x,y)\,.\\
 \end{cases}
 \]
-If the underlaying linear space is real,
+If the underlying linear space is real,
 then $\sql$ is also linear in the second argument and 
 thus called a \textit{bilinear form}.
 The mapping $x \mapsto \sql[x] := \sql(x,x)$ is called
-the \textit{quadratic form} related to $\sql$.
+the \textit{quadratic form} associated with to $\sql$.
 
 \subparagraph{}
 Furthermore,
-an \textit{conjugate linear functional} on $\vecV$
-is a mapping $f \:\topX \xto \C$ having the properties
+a \textit{conjugate-linear functional} on $\vecV$
+is a mapping $f \:\vecV \xto \C$ having the properties
 \[
 f(x+y) = f(x) + f(y)\,, \quad
 f(\lambda x) = \overline{\lambda}f(x)
 \quad \quad
-(x,y \in \topX, \; \lambda \in \C).
+(x,y \in \vecV, \; \lambda \in \C).
 \]
 Then each sesquilinear form $\sql$ on $\vecV$ can be considered
-as a linear map $\linA \:\vecV \xto \vecV^*$,
+as a linear map $\linA \: \vecV \xto \vecV^*$,
 where $\vecV^*$ is the algebraic dual space of $\vecV$,
 that is,
 the linear space of all conjugate linear functionals on $\vecV$,
@@ -885,7 +883,7 @@ $\scalar{x}{y} \eq \overline{\scalar{y}{x}}$ \; \textit{(hermitean symmetry)}.
 $\scalar{x}{x} \geq 0$ \; \textit{(positivity)}.
 
 \item[(I-3)]
-$\scalar{x}{x} \eq 0$ implies $x \eq 0$ \; \textit{(regularity)}.
+$\scalar{x}{x} \eq 0$ implies $x \eq 0$ \; \textit{(positive definiteness)}.
 \end{itemize}
 
 \subparagraph{}
@@ -895,7 +893,7 @@ $\scalar{\cdot}{\cdot}$ are said to be \textit{unitary spaces} or
 
 \paragraph{}
 Due to the existence of the inner product in $\vecV$,
-the concept of \textit{orthogonality} in such spaces is really new
+the concept of \textit{orthogonality} in such spaces is genuinely new
 in comparison to ordinary linear spaces.
 Two vectors $x,y \xeof \vecV$ are called \textit{orthogonal} to each other,
 if $\scalar{x}{y} \eq 0$ (notation: $x \bot y$).
@@ -934,7 +932,8 @@ x \circ (\lambda \cdot y) = \lambda \cdot (x \circ y)
 (\lambda \in \F, \, x,y \in \algA).
 \]
 An algebra $\algA$ is called \textit{unital},
-if it has an identity element $\1 \xeof \algA$ {\wrt} the ring operation $\circ$.
+if it has an identity element $\1 \xeof \algA$
+{\wrt} the ring operation $\circ$.
 Finally,
 $\algA$ is called a \textit{commutative} algebra,
 if $\algA$ (considered as a ring) is commutative.
@@ -943,9 +942,10 @@ For abbreviation one often writes $xy$ instead of $x \circ y$.
 \section{Algebra Homomorphisms}
 %------------------------------------------------------------------------------%
 For some $\F$-algebras $\algA$ and $\algB$,
-an \textit{algebra homomorphism} $\Phi \:\algA \xto \algB$
+an \textit{algebra homomorphism} $\Phi \: \algA \xto \algB$
 is a linear trans\-formation,
-which is compliant with the ring operation, that is
+which is compliant with the ring operation,
+that is
 \[
 \Phi(x \circ y) \= \Phi(x) \circ \Phi(y) \quad \quad (x,y \in \algA).
 \]
@@ -961,10 +961,10 @@ $\algA$ and $\algB$ is denoted by $\algA \cong \algB$.
 
 \paragraph{}
 There is a natural way to endow a non-unital algebra with an identity element.
-If $\algA$ is an $\F$-algebra \textit{without} identity,
+If $\algA$ is a $\F$-algebra \textit{without} identity,
 then an extended algebra \textit{with} identity can be created by
 $\algB := \algA \oplus \F$ and $\1 := (\0,1)$,
-where $\algA \oplus \F$ is the cartesian product of $\algA$ and $\F$
+where $\algA \oplus \F$ is the Cartesian product of $\algA$ and $\F$
 endowed with algebra operations componentwise defined as follows:
 \[
 \begin{cases}[1.2]
@@ -975,7 +975,7 @@ endowed with algebra operations componentwise defined as follows:
 \]
 for all $x,y \xeof \algA$ and $\lambda,\mu \xeof \F$.
 Note
-that he original algebra $\algA$ is a two-sided ideal
+that the original algebra $\algA$ is a two-sided ideal
 in the extended algebra $\algB$,
 and the factor algebra $\algB/\algA$ is isomorphic to the field $\F$
 (considered as a $\F$-algebra): $\algB/\algA \cong \F$.
@@ -1005,7 +1005,7 @@ by performing the formal linear combinations
 \]
 with coefficients $\alpha_i \xeof \R$.
 The set $A_{\R}(\grpG)$ of these linear combinations constitutes
-a $\R$-linear space.
+an $\R$-linear space.
 
 \subparagraph{}
 An additional ring structure on $A_{\R}(\grpG)$ is given according to
@@ -1031,11 +1031,8 @@ the minimal ideal $[\genG]$, which is called the
 \textit{ideal generated by $\genG$}.
 
 \subparagraph{}
-Let $\algA / \idI$ be the quotient linear space of an ideal $\idI$ in $\algA$.
-Then $\algA/\idI$ is also a subring in $\algA$,
-so it is possible to factorize each algebra $\algA$
-by an ideal $\idI$ in $\algA$.
-The set $\algA/\idI$ is also a $\F$-Algebra
+Let $\idI$ be an ideal in $\algA$.
+Then the space $\algA / \idI$ inherits a natural algebra structure
 and is called the \textit{factor algebra} of $\algA$ by $\idI$.
 
 %------------------------------------------------------------------------------%

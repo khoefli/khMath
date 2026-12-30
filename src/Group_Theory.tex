@@ -56,7 +56,8 @@ It should be seen as a preparation for other mathematical
 subjects, which are based on group theory,
 like \textit{linear algebra} and others.
 
-\fancyhead[OC]{\small{\textsc{I. Sets, Relations and Mappings}}}
+\begin{comment}
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
 \fancyhead[EC]{\small{\textsc{I. Sets, Relations and Mappings}}}
 %------------------------------------------------------------------------------%
 \part{Sets, Relations and Mappings}                                            %
@@ -65,7 +66,8 @@ Following the German mathematician \textsc{Georg Cantor} (1845-1918),
 \begin{quotation}
 \textit{
 a set is a gathering together into a whole of definite, distinct objects
-of our perception or our thought—which are called elements of the set.
+of our perception or our thought,
+which are called elements of the set.
 }
 \end{quotation}
 
@@ -78,10 +80,9 @@ the notation $x \notin \setM$ says
 that $x$ is not an element of $\setM$.
 
 \subparagraph{}
-In set theory there are various possibilites to describe sets. 
+In set theory there are various possibilities to describe sets. 
 One of them is to enumerate explicitly all the elements of a set.
-A simple example for this approach is the set $\N$ of \textit{natural numbers}
-respective the \textit{positive integers}
+A simple example for this approach is the set $\N$ of {positive integers},
 enumerated by $\N := \{1,2,3,\ldots\}$.
 
 \subparagraph{}
@@ -92,7 +93,7 @@ but where these elements are also the members of a larger set $\setN$.
 In this case the set $\setM$ is described by the expression
 $\setM := \{x \xeof N \: E(x)\}$.
 An example of this approach is again the set of natural numbers,
-but now characterized by a property of the \textit{unsigned integers} $\Z$,
+but now characterized by a property of the set of all integers $\Z$,
 which are a superset of $\N$.
 In this case we obtain $\N \eq \{i \xeof \Z \: i > 0\}$. 
 
@@ -109,7 +110,7 @@ and operations dealing with sets:
 \item intersections
 \item unions
 \item complementary sets
-\item cartesian products
+\item Cartesian products
 \end{itemize}
 
 \begin{itemize}[leftmargin=5mm]
@@ -120,7 +121,7 @@ Then $\setM$ is called a \textit{subset} of $\setN$
 if each element of $\setM$ is also an element of $\setN$.
 In this case $\setN$ is called a \textit{superset} of $\setM$.
 The set $\setM$ is said to be a \textit{proper} subset of $\setN$,
-if there is an element $y \xeof \setN$ with $y \notin \setM$
+if there exists an element $y \xeof \setN$ with $y \notin \setM$
 (notation: $\setM \subsetneq \setN$).
 
 \item[b.] \textit{Equality of sets.}
@@ -157,18 +158,18 @@ then one often writes $\setM \sqcup N$ instead of $\setM \cup \setN$.
 Let $\setM$ be a subset of $\setN$.
 Then $\setN \setminus \setM$ consists of all elements in $\setN$,
 which are \textit{not} contained in $\setM$,
-called the complementary set rsp. the \textit{complement} of $\setM$ in $\setN$.
+called the \textit{complement} of $\setM$ in $\setN$.
 
 \item[g.] \textit{Cartesian products.}
 For given sets $\setM, \setN$,
-the set $\cross{\setM}{\setN}$ is called the \textit{cartesian product}
+the set $\cross{\setM}{\setN}$ is called the \textit{Cartesian product}
 of $\setM$ and $\setN$.
 It contains all \textit{ordered pairs} $(x,y)$ of elements $x \xeof \setM$
 and $y \xeof \setN$.
 Note
-that for $\setM \neq \setN$ the cartesian product $\cross{\setM}{\setN}$
-is different from the cartesian product $\cross{\setN}{\setM}$.
-The $n$-fold cartesian product of a set $\setM$ with itself is denoted $\setM^n$.
+that for $\setM \neq \setN$ the Cartesian product $\cross{\setM}{\setN}$
+is different from the Cartesian product $\cross{\setN}{\setM}$.
+The $n$-fold Cartesian product of a set $\setM$ with itself is denoted $\setM^n$.
 \end{itemize}
 
 \section{Collections of Sets}
@@ -202,29 +203,31 @@ In some mathematical areas there is the need to require the operations of
 union and intersection of arbitrarily many collections of sets:
 
 \subparagraph{}
-Let $\cal{F}_i (i \xeof I)$ be a family of collection of sets.
+Let $\cal{F}_{\alpha} (\alpha \xeof I)$ be a family of set collections.
 Then the \textit{intersection}
 \[
-\cal{F} \eqdef \bigcap_{i \xeof I} \cal{F}_i
+\cal{F} \eqdef \bigcap_{\alpha \xeof I} \cal{F}_{\alpha}
 \]
-of this collection of sets is that collection of sets $\cal{F}$,
-which contains exactly the sets being members
-of all sets $\cal{F}_i$.
+is the collection of sets $\cal{F}$,
+which contains exactly those sets
+being members of every set collection $\cal{F}_{\alpha}$.
 
 \subparagraph{}
-By the \textit{union} of collections of sets $\cal{F}_i$
-is meant the collection of sets
+By the \textit{union} of set collections $\cal{F}_{\alpha}$
+is meant the set collection
 \[
-\cal{F} \eqdef \bigcup_{i \xeof I} \cal{F}_i,
+\cal{F} \eqdef \bigcup_{\alpha \xeof I} \cal{F}_{\alpha},
 \]
-which contains each set being a member in some $\cal{F}_i$.
+that is,
+a set belongs to $\cal{F}$,
+if it is a member of at least one $\cal{F}_{\alpha}$.
 
 \section{Relations}
 %-------------------------------------------------------------------------------
 The concept of \textit{relation} is fundamental in mathematics
 and defined as follows:
 a \textit{relation} between two sets $\setM,N$ is a subset of the 
-cartesian product $\cross{M}{N}$. 
+Cartesian product $\cross{M}{N}$. 
 
 \subparagraph{}
 \textit{Equivalence relations}, \textit{order relations}
@@ -251,7 +254,8 @@ In this case the element $x$ is said to be
 \textit{in relation with $y$}.
 Another phrase is to say
 that the elements $x,y$ are \textit{equivalent to one another}.
-The relation $\setM/\sim$ causes a disjoint decomposition of the set $\setM$.
+In fact,
+the equivalence relation induces a partition of the set $\setM$.
 
 \subparagraph{}
 Given an equivalence relation $(\setM,\sim)$,
@@ -277,15 +281,17 @@ and $y \xeof F_i$ for some $F_i \xeof \cal{F}$.
 
 \paragraph{} %-- order relations
 Let $\setM$ be a set.
-A relation $R \subset \cross{\setM}{\setM}$ is called a \textit{order relation}
-respective a \textit{semi-order} on $\setM$ if
+A relation $R \subset \cross{\setM}{\setM}$ is called
+an \textit{order relation} or a \textit{partial order} on $\setM$ if
 
 \begin{itemize}[leftmargin=15mm]
 \item[1.]
 $(x,x) \xeof R$ for all $x \xeof \setM$ \textit{(reflexivity)}.
+
 \item[2.]
 $(x,y) \xeof R$ and $(y,x) \xeof R$ implies $x \eq y$
-\textit{(anti-symmetriy)}.
+\textit{(antisymmetriy)}.
+
 \item[3.]
 $(x,y) \xeof R$ and $(y,z) \xeof R$ implies $(x,z) \xeof R$
 \textit{(transitivity)}.
@@ -293,7 +299,7 @@ $(x,y) \xeof R$ and $(y,z) \xeof R$ implies $(x,z) \xeof R$
 
 \subparagraph{}
 For example,
-the natural order on the set $\Z$ of unsigned integers
+the natural order on the set $\Z$ of integers
 satisfies all the properties of an order relation.
 
 \subparagraph{}
@@ -313,7 +319,7 @@ such that for all $x,y \xeof K$ either $x \leq y$ or $y \leq x$ holds.
 If the set $\setM$ itself is a chain,
 then $\setM$ is called \textit{totally ordered}.
 \item[3.]
-Any chain $K$ is called \textit{bounded above (rsp. below)},
+Any chain $K$ is called \textit{upper- bounded (rsp. lower-bounded)},
 if there is an element $z \xeof \setM$ with $x \leq z$ (rsp. $z \leq x$)
 for all $x \xeof K$.
 The element $z$ is called an upper (rsp. lower) \textit{bound} of $K$.
@@ -325,16 +331,16 @@ if $m \leq x$ (rsp. $x \leq m$) for each $x \xeof \setM$ implies $x \eq m$.
 
 \subparagraph{}
 For example,
-the subset of even rsp. odd integers in $\N$ are bounded above chains,
-where the number $1$ forms a minimal element of $\N$.
+the even and odd integers in $\N$ are chains,
+and both are lower-bounded with the numbers $1$ and $2$ as minimal elements.
 
 \subparagraph{}
-For certain order relations the existence of a maximal elements
+For certain order relations the existence of a maximal element
 is postulated axiomatically by \textsc{Zorn}'s lemma:
 
 \begin{theorem}
 Let $\setM$ be a set and $(\setM,\leq)$ be an order relation on $\setM$
-such that each chain $K \subset \setM$ is bounded above.
+such that each chain $K \subset \setM$ is upper-bounded in $\setM$.
 Then there is a maximal element in $\setM$.
 \end{theorem}
 
@@ -351,9 +357,9 @@ sharing with each set $F_i \xeof \cal{F}$ exactly one common element.
 \end{theorem}
 
 \subparagraph{}
-Any set $\setM$ is called \textit{well-ordered},
-if $\setM$ is totally ordered and owns a lower bound $m \xeof \setM$.
-The standard example of a well-ordered set is that of natural numbers
+Any set $\setM$ is called \textit{well-ordered}
+if every non-empty subset has a least element.
+The standard example of a well-ordered set is that of the integers
 endowed with the natural semi-order.
 The following well-ordering theorem is equivalent
 to \textsc{Zorn}'s lemma and the axiom of choice:
@@ -364,8 +370,11 @@ Each set can be well-ordered.
 
 \section{Mappings}
 %-------------------------------------------------------------------------------
-\textit{Mappings} rsp. \textit{functions} form the most important subclass
-within that of relations and are of fundamental meaning in modern mathematics.
+\textit{Mappings} (or \textit{functions}) form the most important subclass
+within that of relations and are of fundamental importance
+in modern mathematics.
+
+\subparagraph{}
 They are defined as follows:
 let $\setM, \setN$ be sets and
 $f \subset \cross{\setM}{\setN}$ be a relation between $\setM$ and $\setN$.
@@ -375,9 +384,10 @@ if for each $x \xeof \setM$ there is \textit{exactly} one element $y \xeof \setN
 such that $(x,y) \xeof f$.
 
 \subparagraph{}
-For a mapping $f$ from $\setM$ to $\setN$ we often write $f \: \setM \xto \setN$.
-The set $\setM$ is called the \textit{domain}
-and $\setN$ is called the \textit{range}.
+For a mapping $f$ from $\setM$ to $\setN$
+we often write $f \: \setM \xto \setN$.
+The set $\setM$ is called the \textit{domain set}
+and $\setN$ is called the \textit{range set}.
 The relation $f \subseteq \cross{\setM}{\setN}$ itself is denoted
 the \textit{graph} of $f$.
 
@@ -385,14 +395,14 @@ the \textit{graph} of $f$.
 The following concepts are useful when dealing with mappings:
 
 \begin{itemize}[leftmargin=12mm]
-\item image, pre-image
+\item image, range and preimage
 \item composition
-\item injection, surjektion, bijection 
+\item injection, surjection, bijection 
 \item embedding
 \item restriction
 \item constant mapping
 \item identity mapping, involution
-\item fixpoint
+\item fixed point
 \item permutation and transposition
 \item projection 
 \item fiber bundle
@@ -404,21 +414,21 @@ In what follows, let $\setM, \setN$ be arbitrary sets
 and $f \: \setM \xto \setN$ be a mapping.
 
 \begin{itemize}[leftmargin=15pt]
-\item[1.] \textit{Image and pre-image.}
+\item[1.] \textit{Image, range and preimage.}
 The element $y \xeof \setN$,
 uniquely assigned to the element $x \xeof \setM$,
-is called the \textit{image} of $x$ and is denoted by $f(x)$.
+is called the \textit{image} of $x$ and is denoted by $f(x)$.\\
 The set
 $f(\setM) := \{ y \xeof \setN \: y \eq f(x) \mbox{ for some } x \xeof \setM \}$
-is called the \textit{image set} of $\setM$ by the mapping $f$,
+is called the \textit{range} of $\setM$ by the mapping $f$,
 and for a subset $\setN'$ of $\setN$ the set
-$f^{-1}(\setN') := \{x \xeof \setM \: f(x) \xeof \setN'\}$
-is called the \textit{pre-image} of $\setN'$ in $\setM$.
+$f^{-1}(\setN') := \{x \xeof \setM \: f(x) \xeof \setN' \}$
+is called the \textit{preimage} of $\setN'$ in $\setM$.
 
 \item[2.] \textit{Composition.}
-If $M_1,M_2,M_3$ are ordinary sets and $f \: M_1 \xto M_2$ rsp.
+If $M_1,M_2,M_3$ are ordinary sets and $f \: M_1 \xto M_2$ and
 $g \: M_2 \xto M_3$ are mappings,
-then there is a mapping $g \circ f \: M_1 \xto M_3$ defined by
+then there exists a mapping $g \circ f \: M_1 \xto M_3$ defined by
 $(g \circ f)(x) := g(f(x))$ for all $x \xeof M_1$,
 called the \textit{composition} of $f$ and $g$.
 
@@ -426,7 +436,7 @@ called the \textit{composition} of $f$ and $g$.
 The mapping $f \: \setM \xto \setN$ is called \textit{injective},
 if $f(x) \eq f(x')$ for $x,x' \xeof \setM$ implies $x \eq x'$.
 Hence each element $y \xeof f(M)$ of an injective mapping $f$
-owns exactly one pre-image.
+has exactly one pre-image.
 
 \subparagraph{}
 A mapping $f \: \setM \xto \setN$ is called \textit{surjective},
@@ -437,7 +447,7 @@ of at least one element $x \xeof \setM$.
 
 \subparagraph{}
 A mapping $f \: \setM \xto \setN$
-is called \textit{bijective} rsp. a \textit{bijection}, 
+is called \textit{bijective} or a \textit{bijection}, 
 if $f$ is injective and surjective at the same time.
 Then there is an \textit{inverse map}
 $f^{-1} \: \setN \xto \setM$ with $f^{-1}(y) := x$ in the case of $y \eq f(x)$. 
@@ -470,8 +480,8 @@ then $f$ is called the \textit{identity mapping} on $\setM$
 Moreover,
 if $f \circ f \eq Id$, then $f$ is denoted an \textit{involution}.
 
-\item[8.] \textit{Fixpoint.}
-An element $x \xeof \setM$ is called a \textit{fixpoint}
+\item[8.] \textit{Fixed point.}
+An element $x \xeof \setM$ is called a \textit{fixed point}
 of a mapping $f \: \setM \xto \setM$,
 if $f(x) \eq x$.
 
@@ -481,7 +491,7 @@ a bijective mapping $\pi \: \setM \xto \setM$
 is called a \textit{permutation} of $\setM$.
 If in a permutation $\pi$ only two elements are permuted,
 then $\pi$ is said to be a \textit{transposition},
-and in this case all other elements are fixpoints of $\pi$.
+and in this case all other elements are fixed points of $\pi$.
 
 \subparagraph{}
 Each permutation $\pi$ can be represented as a composition
@@ -492,9 +502,11 @@ $\pi \mapsto \operatorname{sgn}(\pi) \xeof \{-1,1\}$,
 called the \textit{signature} of the permutation.
 Let $\operatorname{sgn}(\pi) :=  1$ for $n$ even
 and $\operatorname{sgn}(\pi) := -1$ for $n$ odd.
+Note that other representations of $\pi$ lead to the same signature,
+rather the numbers of transpositions may be different.
 
 \subparagraph{}
-In case of $\setM \eq \N$ each mapping $f \: \N \xto \setN$
+In the case $\setM \eq \N$ each mapping $f \: \N \xto \setN$
 is called a \textit{sequence} of elements in $\setN$.
 One often writes $\{f_n\}_{n=1}^{\infty}$ for such a mapping.
 
@@ -534,7 +546,7 @@ given the inverse map $f^{-1}$.
 \subparagraph{}
 A fiber bundle with \textit{typical} fiber $F$ is
 a projection mapping $f \: \cross{\setM}{F} \xto \setM$ with $f(x,y) \eq x$,
-where $f$ is the projection onto the first factor of the cartesian product,
+where $f$ is the projection onto the first factor of the Cartesian product,
 and the equality $f^{-1}(y) \eq \cross{y}{F}$, $y \xeof \setM$
 holds for the fibers of $y \xeof \setM$.
 \end{itemize}
@@ -553,15 +565,15 @@ we introduce the concept of \textit{identical cardinality} of sets.
 Two sets $\setM$ and $\setN$ are called to have {identical cardinality}, 
 if there is at least one bijective mapping $\iota \: \setM \xto \setN$.
 This defines an equivalence relation on the system of all sets.
-The related equivalence classed are called \textit{cardinal numbers}.
+The related equivalence classes are called \textit{cardinal numbers}.
 
 \paragraph{}
-A well-known criterion to establisch identical cardinality of sets
+A well-known criterion to establish identical cardinality of sets
 is the \textit{Cantor-Bernstein equivalence theorem}:
 
 \begin{theorem}
-Let a set $\setM$ have same cardinality as a subset of a set $\setN$
-and let $\setN$ have same cardinality as a subset of $\setM$.
+Let a set $\setM$ have the same cardinality as a subset of a set $\setN$
+and let $\setN$ have the same cardinality as a subset of $\setM$.
 Then $\setM$ and $\setN$ have identical cardinality.
 \end{theorem}
 
@@ -577,33 +589,37 @@ between $\setM$ and $\pot{\setM} $.
 \end{theorem}
 
 \subparagraph{}
-Those sets are of special interest,
-which have identical cardinality as the set $\N$ of natural numbers:
+Those sets are of special interest
+that have identical cardinality like the set $\{1,2,\ldots,n\}$ for some $n$
+or like the set $\N$ of positive integers.
 In fact,
-any set $\setM$ is called \textit{countable} rsp. \textit{countable infinite},
-if the have same cardinality like $\N$.
+a set $\setM$ is called \textit{finite} in the first case
+and \textit{countable} or \textit{countable infinite} in the second case.
 
 \subparagraph{}
 The sets of numbers $\Z$ and $\Q$ prove to be countable.
 However,
-the set $\R$ of real numbers however is not countable,
+the set $\R$ of real numbers,
+however,
+is not countable,
 that is,
-it owns larger cardinality than $\N$, $\Z$ and $\Q$.
+it has a larger cardinality than $\N$, $\Z$ and $\Q$.
 This fact justifies the following definition:
 each set having same cardinality as $\R$ is called \textit{uncountable}.
+\end{comment}
 
-\fancyhead[OC]{\small{\textsc{II. Basic Concepts in Group Theory}}}
-\fancyhead[EC]{\small{\textsc{II. Basic Concepts in Group Theory}}}
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
+\fancyhead[EC]{\small{\textsc{I. Basic Concepts}}}
 %------------------------------------------------------------------------------%
-\part{Basic Concepts in Group Theory}                                          %
+\part{Basic Concepts}                                                          %
 %------------------------------------------------------------------------------%
-Many mathematical objekts coming from different topics
-own the structure of a group.
-Hence group theory is an area with applications in nearly all subjects of
-modern mathematics.
+Many objects coming from different mathematical areas
+have the structure of a group.
+Hence group theory is a subject with applications in nearly all other fields
+of modern mathematics.
 Moreover,
 the concept of group is the foundation for the definition of more complex
-algebraical structures like rings, moduls, algebras and so on.
+algebraic structures like rings, modules, algebras and so on.
 
 \section{Semigroups and Monoids}
 %-------------------------------------------------------------------------------
@@ -620,23 +636,23 @@ consisting of a set $\grpH$ and an associative inner operation $\circ$
 on $\grpH$,
 is called a \textit{semigroup}.
 An element $\1 \xeof \grpH$ of a semigroup $\grpH$ is said to be
-a \textit{unital} rsp. a \textit{unit} of $\grpH$,
+a \textit{unital} or an \textit{identity element} of $\grpH$,
 if
 \[
 x \circ \1 \= \1 \circ x \= x \quad \mbox{ for all }
 x \in \grpH.
 \]
-A unit of a semigroup is always unique,
+An identity element of a semigroup is always unique,
 that is,
 $x \circ \1' \eq \1' \circ x \eq x$ and
 $x \circ \1 \eq \1  \circ x \eq x$
 for all $x \xeof \grpH$ implies $\1' \eq \1$.
-If a semigroup $\grpH$ owns a unital element,
+If a semigroup $\grpH$ has an identity element,
 then it is called a \textit{monoid}.
 
 \subparagraph{}
 Two elements $x,y \xeof \grpH$ of a semigroup $\grpH$ are said to be
-\textit{commutable} rsp. \textit{commutative},
+\textit{commuting} or \textit{commutative},
 if $x \circ y \eq y \circ x$.
 If an element $x \xeof \grpH$ is commutative
 with all other elements $y \xeof \grpH$,
@@ -646,13 +662,12 @@ that is,
 \[
 Z_{\grpH} \eqdef \{x \in \grpH \: x \circ y \eq y \circ x \fa y \in \grpH \}.
 \]
-Any semigroup $(\grpH,\circ)$ is called \textit{commutative} rsp.
-\textit{Abelian},
+A semigroup $(\grpH,\circ)$ is called \textit{commutative} or \textit{Abelian},
 if $Z_{\grpH} \eq \grpH$.
-So in this case we have $x \circ y \eq y \circ x$
+So in an Abelian group we have $x \circ y \eq y \circ x$
 for all elements $x,y \xeof \grpH$
-(for a commutativee group the inner operation $\circ$ is usually denoted by $+$).
-If a unital element is present,
+(for a commutative group the inner operation $\circ$ is usually denoted by $+$).
+If an identity element exists,
 then it is usually denoted $\0$).
 
 \paragraph{}
@@ -662,18 +677,18 @@ The following assertions are valid:
 \item[1.]
 For each set $\setM$ the collection of mappings $f \: \setM \xto \setM$ forms
 a non-commutative monoid,
-where the unital element is given by the identity mapping.
+where the identity element is given by the identity mapping.
 
 \item[2.]
-The set of natural numbers $(\N,+)$ is a semigroup,
-but the pair $(\N,\cdot)$ is a monoid only.
+The pairs $(\N,+)$ and $(\N,\cdot)$ are semigroups,
+whereas $(\N,\cdot)$ is also a monoid.
 
 \item[3.]
 Let $\setM$ be a set and $\mathfrak{P}(\setM)$ its power set.
 Then the pair $(\mathfrak{P}(\setM),\cap)$ forms a commutative monoid,
-where $\cap(\setA,\setB) := \setA \cap \setB$ is the union
+where $\cap(\setA,\setB) := \setA \cap \setB$ is the intersection
 of $\setA,\setB \subset \setM$.
-The unital element is given by the set $\setM$ itself.
+The identity element in this monoid ist the set $\setM$ itself.
 \end{itemize}
 
 \section{Groups}
@@ -683,19 +698,19 @@ to the element $x \xeof \grpG$,
 if $x \circ y \eq y \circ x \eq \1$.
 For each $x \xeof \grpG$ there is at most one inverse element,
 usually denoted by $x^{-1}$,
-and if $x$ owns an inverse element,
-then it is called $x$ \textit{invertable}
+and if $x$ has an inverse element,
+then it is called $x$ \textit{invertible}
 (if the monoid is commutative, then one often writes $-x$ instead of $x^{-1}$).
-We always have gilt $(x^{-1})^{-1} \eq x$ and
+We always have $(x^{-1})^{-1} \eq x$ and
 $(x \circ y)^{-1} \eq y^{-1} \circ x^{-1}$ for $x,y \xeof \grpG$.
-The unital element is always inverse to itself, {\ie} $\1^{-1} \eq \1$.
+The identity element is always inverse to itself, {\ie} $\1^{-1} \eq \1$.
 
 \paragraph{} %-- groups
 Any monoid $(\grpG,\circ)$ is called a \textit{group},
-if each element $x \xeof \grpG$ owns an inverse element.
+if each element $x \xeof \grpG$ has an inverse element.
 A group is characterized by the fact
 that there is defined an inner operation on the base set,
-a unital element exists and each element is invertible. 
+a identity element exists and each element is invertible. 
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
@@ -713,16 +728,16 @@ with addition are groups.
 
 \item[5.]
 The sets $\R^{\times} := \R \setminus \{0\}$
-and       $\C^{\times} := \C \setminus \{0\}$
+and      $\C^{\times} := \C \setminus \{0\}$
 with multiplication are groups.
 
 \item[6.]
-The set of regular $(n,n)$-matrices with real entries
-with matrix multiplication forms a group,
-called the \textit{linear group} $\GL{n,\R} $.
+The set of regular $(d,d)$-matrices with real entries
+and with matrix multiplication forms a group,
+called the \textit{linear group} $\GL{d,\R} $.
 
 \item[7.]
-Let for of a set $\setM$ the \textit{symmetric difference}
+Let for a set $\setM$ the \textit{symmetric difference}
 of two subsets $A,B \subseteq \setM$ be defined according to
 \[
 A \, \triangle \, B
@@ -731,7 +746,7 @@ A \, \triangle \, B
 \]
 Then the collection of sets $\pot{\setM}$ with operation $\triangle$
 forms a commutative group.
-The unit element is the empty set,
+The identity element is the empty set,
 and the inverse element of $A \xeof \pot{\setM}$
 is the complementary set $\setM \setminus A$.
 \end{itemize}
@@ -754,7 +769,7 @@ characterizes whether a subset forms a subgroup or not:
 a subset $\grpU \subset \grpG$ is a subgroup of $\grpG$
 iff for all $x,y \xeof \grpU$ we have $x \circ y^{-1} \xeof \grpU$.
 
-\begin{itemize}[leftmargin=15pt]
+\begin{itemize}[leftmargin=15pt,itemsep=2pt]
 \item[1.]
 $(\Z,+) \subset (\Q,+) \subset (\R,+) \subset (\C,+)$.
 
@@ -762,23 +777,23 @@ $(\Z,+) \subset (\Q,+) \subset (\R,+) \subset (\C,+)$.
 $(m \Z,+)$ is a subgroup of $(\Z,+)$ for $m > 1$.
 
 \item[3.]
-$\GL{n,\R} := \{A \xeof \GL{n,\R} \: \abs{ \det(A)} \eq 1\}$.
-The \textit{special linear group}, is a subgroup of $\GL{n,\R} $.
+$\SLG{n,\R} := \{A \xeof \GL{d,\R} \: \abs{ \det(A)} \eq 1 \}$.
+The \textit{special linear group} is a subgroup of $\GL{d,\R} $.
 
 \item[4.]
-The set $\OG{n} $ of \textit{orthogonal} $(n,n)$-matrices
-({\ie} $A^{-1} \eq A^T$ for $A \xeof \GL{n,\R} $) forms a subgroup
-of the linear group $\GL{n,\R} $,
-called the \textit{orthogonale group}.
+The set $\OG{d,\R} $ of \textit{orthogonal} $(n,n)$-matrices
+({\ie} $A^{-1} \eq A^T$ for $A \xeof \GL{d,\R} $)
+forms a subgroup of the linear group $\GL{d,\R} $,
+called the \textit{orthogonal group}.
 
 \item[5.]
 The \textit{special orthogonal group}
-$\SOG{n} := \{A \xeof \OG{n} \: \det(A) \eq 1\}$ is a subgroup of $\OG{n} $,
-where $\SOG{n} \eq \OG{n} \,\cap\, \GL{n,\R} $ holds.
+$\SOG{d,\R} := \{A \xeof \OG{d,\R} \: \det(A) \eq 1\}$
+is a subgroup of $\OG{d,\Rn} $.
 \end{itemize}
 
 \subparagraph{}
-Each group $\grpG$ owns two natural subgroups:
+Each group $\grpG$ has two natural subgroups:
 the trivial group $\{\1\}$ and the group $\grpG$ itself.
 
 \subparagraph{}
@@ -791,59 +806,55 @@ is again a subgroup of $\grpG$.
 \subparagraph{}
 If $\grpU$ is a subgroup of $\grpG$ and $g \xeof \grpG$,
 then the set $g\,\grpU := \{g\,x \: x \xeof \grpU\}$ is called
-the \textit{left coset} of $\grpU$ with respect to $g$.
-The set $\grpU g := \{x\,g\: x \xeof \grpU\}$ is called
-the \textit{right coset} of $\grpU$ with respect to $g$.
+the \textit{left coset} of $\grpU$ {\wrt} $g$.
+The set $\grpU g := \{ x\,g \: x \xeof \grpU \}$ is called
+the \textit{right coset} of $\grpU$ {\wrt} $g$.
 
-\subparagraph{}
-For a finite group $\grpG$ the number of elements is called
-the \textit{order} of the group
+\subparagraph{} %- index of a group
+For a \textit{finite} group $\grpG$ the number of elements
+is called the \textit{order} of the group
 (notation: $\abs{\grpG} $).
-If $\grpG$ is a finite group,
-then for each $g \xeof \grpG$ the numbers of left classes und
-right classes of $\grpU$ coincide.
-It is called the \textit{index} of $\grpU$ in $\grpG$
+In this case
+the numbers of left cosets and right cosets of $\grpU$ coincide
+for every $g \xeof \grpG$,
+and this common value is called the \textit{index} of $\grpU$ in $\grpG$
 (notation: $[G:\grpU]$).
-To compute the index of subgroups of a \textit{finite} group,
-the \textit{Lagrange theorem} may be useful:
-if $\grpG$ is finite and $\grpU$ is a subgroup of $\grpG$,
-then $\abs{\grpU} \cdot [G:\grpU] \eq \abs{\grpG} $.
+To compute the index of subgroups of a finite group,
+the \textit{Lagrange theorem} can be useful:
+if $\grpU$ is a subgroup of $\grpG$,
+then $\abs{\grpU} \cdot [G:\grpU] \eq \abs{\grpG} $ holds.
 
-\section{Generating Sets and Free Groups}
+\section{Generators}
 %-------------------------------------------------------------------------------
 As already mentioned,
 arbitrary intersections of subgroups of a group $\grpG$ are 
-subgroups of $\grpG$.
+also subgroups of $\grpG$.
 Now,
 if a subset $S$ of a group $\grpG$ is given,
-then it is possible to build the smallest subgroup $[S]$ in $\grpG$,
-which still contains $S$.
-
-\subparagraph{}
-This subgroup $[S]$ is obtained,
-if one performs the intersection of all the subgroups of $\grpG$
-containing the set $S$.
-In this case the set $S$ is called a \textit{generator} of $[S]$
+it is possible to construct the smallest subgroup in $\grpG$
+containing $S$,
+denoted by $[S]$.
+This subgroup $[S]$ is obtained
+by intersecting those subgroups of $\grpG$,
+for which $S$ is a subset of them.
+The set $S$ is called a \textit{generator} of $[S]$
 and the subgroup $[S]$ is said to be \textit{generated by $S$}.
+A group $\grpG$ is called \textit{finitely generated},
+if it has a finite generator.
 
 \subparagraph{}
 If $S \subset \grpG$ is a generator of a group $\grpG$,
 then each element $g \xeof \grpG$ can be represented by
 \[
 g \eq g_1^{k_1} \circ \ldots \circ g_n^{k_n},
-\quad k_i \in \Z, \quad g_i \in S,
+\quad k_i \in \Z, \quad g_i \xeof S,
 \]
 where $g^0 := \1$ and $g^{-k} := (g^{-1})^k$ for $k \xeof \N$.
 
-\subparagraph{}
-A group $\grpG$ is called \textit{finitely generated},
-if there is a finite subset $S$
-such that $\grpG$ is generated by $S$.
-
-\subparagraph{}
-Any set $S \subset \grpG$ is called
-a \textit{minimal} generator of $\grpG$
-if $\grpG$ cannot be generated by a proper subset of $S$.
+\begin{comment}
+\subparagraph{} % to be optimized
+Any generating set $S \subset \grpG$ is called a \textit{minimal} 
+if no proper subset of $S$ generates $\grpG$.
 Any group $\grpG$ is called \textit{free} over the set $S \subset \grpG$
 if $S$ is a minimal generator of $\grpG$.
 The group $\grpG$ is called \textit{free}
@@ -867,98 +878,68 @@ To any set $\setM$ there is always a group $F(\setM)$ and
 an injective mapping $\iota \: \setM \xto F(\setM)$
 such that $F(\setM)$ is free over the image $\iota(\setM)$.
 The group $F(\setM)$ is called the \textit{freely generated} group by $\setM$.
+\end{comment}
 
-\section{Cyclic Groups}
+\begin{comment}
+\section{Products and Sums of Groups}
 %-------------------------------------------------------------------------------
-If a group $\grpG$ is generated by a singleton $\{g\} \xsubset \grpG$,
-then for each other element $h \xeof \grpG$ there is an integer $z$
-such that $g^z \eq h$.
-In this case the group owns a very simple structure.
-Any group $\grpG$ is called \textit{cyclic}
-if there is an element $g \xeof \grpG$ with $[g] \eq \grpG$.
-
-\subparagraph{}
-For a cyclic group each $g$ with $[g] \eq \grpG$ is called a
-\textit{primitive element} and a \textit{generator} of $\grpG$,
-respectively.
-Cyclic groups obviously are Abelian.
-
-\subparagraph{}
-If $\grpG$ is a \textit{finite} and cyclic group of order $n \xeof \N$
-and $g$ a primitive element of $\grpG$,
-then $\grpG$ consists of the elements
+Let $\grpG_1$ and $\grpG_2$ be groups.
+Then the Cartesian product $\cross{\grpG_1}{\grpG_2}$
+with component-wise defined operation
 \[
-G \eq \{ g, g^2, g^3, \ldots, g^{n-1}, \1 \}.
+(x_1,x_2) \circ (y_1,y_2) \eqdef (x_1 \circ y_1, x_2 \circ y_2)
 \]
-The \textit{order} $\#g$ of an element $g \xeof \grpG$
-is the smallest integer $n$ such that $g^n \eq \1$.
-Clearly, for a generator $g$ of a finite cyclic group
-group $\grpG$ the identity $\#g \eq \abs{\grpG} $ holds.
-On the other hand,
-if $g \xeof \grpG$ is an element of a group $\grpG$,
-then generated subgroup $[g]$ is denoted
-the \textit{cyclic subgroup of $\grpG$ with generator $g$}.
+for $x_1,y_1 \xeof \grpG_1$ and $x_2,y_2 \xeof \grpG_2$
+forms a group as well.
+This operation can also be defined for the Cartesian product
+$\{\grpG_{\alpha}\}_{\alpha \in I}$
+of arbitrarily many groups.
+The group $(\prod_{\alpha \in I} G_{\alpha}, \bullet)$ defined this way is
+called the \textit{product} of the groups $\{\grpG_{\alpha}\}_{\alpha \in I}$.
 
 \subparagraph{}
-Given a group $\grpG$,
-the set $\operatorname{Tor}(\grpG)$
-of all elements $x \xeof \grpG$ with $x^n \eq \1$ for $n \xeof \N$
-is called the \textit{torsion set} of $\grpG$.
-Any group $\grpG$ is called \textit{torsion-free}
-if $\operatorname{Tor}(\grpG)$ is empty.
-If $\grpG$ is Abelian,
-then $\operatorname{Tor}(\grpG)$ forms a subgroup of $\grpG$.
+If $\{\grpG_{\alpha}\}_{\alpha \in I}$ is a family of monoids
+and $\1_{\alpha}$ the identity element in $\grpG_{\alpha}$,
+then the \textit{direct sum} $\bigoplus_{\alpha \in I} \grpG_{\alpha}$
+is the set of all elements in $\prod_{\alpha \in I} \grpG_{\alpha}$
+having the property
+that only for finitely many components $x_{\alpha} \neq \1_{\alpha}$ holds.
+Then $(\bigoplus_{\alpha \in I} \grpG_{\alpha}, \bullet)$
+is a submonoid of $(\prod_{\alpha \in I} \grpG_{\alpha}, \bullet)$.
+
+\subparagraph{}
+Let $\grpG$ be a monoid and
+$\grpU_1,\grpU_2$ proper submonoids of $\grpG$,
+that is,
+$\grpU_i \neq \grpG$ and $\grpU_i \neq \{\1\}$ for $i \eq 1,2$.
+Then $\grpG$ is called the \textit{(inner) direct sum}
+of $\grpU_1$ and $\grpU_2$,
+if each element $x \xeof \grpG$ can uniquely be represented by
+$x \eq x_1 \circ x_2$ with $x_1 \xeof \grpU_1$ and $x_2 \xeof \grpU_2$.
+In this case the monoid is called \textit{decomposable}.
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-The groups $\Z_m := \Z / m\Z$ are cyclic for $m > 1$.
+The group $(\R^d,+)$ is the $d$-fold direct sum of the group $(\R \, ,+)$.
+
 \item[2.]
-For a finite cyclic group $\grpG$ each element
-is a torsion element,
-that is,
-$\grpG \eq \operatorname{Tor}(\grpG)$.
-\item[3.]
-The group $(\Z,+)$ is cyclic with generators $1$ or $-1$
-as well as torsion-free.
+Each direct sum $\grpG_1 \bigoplus \grpG_2$ of groups $\grpG_1,\grpG_2$
+is the inner direct sum of the groups
+$\cross{\grpG_1}{\{\1_2\}}$ and
+$\cross{\{\1_1\}}{\grpG_2}$,
+since for all $x_1 \xeof \grpG_1, x_2 \xeof \grpG_2$ we have
+$(x_1,\1_2) \bullet (\1_1,x_2) \eq (x_1,x_2) \xeof \grpG_1 \bigoplus \grpG_2$.
 \end{itemize}
+\end{comment}
 
-\section{Free Products of Groups}
-%-------------------------------------------------------------------------------
-Let $A$ a be a finite set,
-which in the following is denoted an \textit{alphabet} and whose elements
-are called \textit{Buchstaben}.
-The \textit{free word-semigroup} $F(A)$ over the alphabet $A$
-is that semigroup,
-whose elements are finite sequences of Buchstaben.
-
-\subparagraph{}
-Hence the elements of $F(A)$ are obtained by concatenating Buchstaben.
-To the word-semigroup $F(A)$ can be assigned a unit element by
-the \textit{empty} word $\1$,
-that does not contain any Buchstaben.
-In this way the set $F(A)$ becomes into a finitely generated monoid,
-whose Alphabet $A$ forms a generator for $F(A)$.
-
-\subparagraph{}
-Let $\grpG_1$ and $\grpG_2$ be \textit{disjoint} groups.
-Then the \textit{free product} $\grpG_1 \* \grpG_2$ is that group,
-whose elements are finite sequences $f\:\N \xto \grpG_1 \sqcup \grpG_2$,
-where the members $f_i$ are alternately elements in $\grpG_1$ and $\grpG_2$.
-Hence for $f \xeof \grpG_1 \* \grpG_2$ we have:
-$f_i \xeof \grpG_1$,
-if $f_{i+1} \xeof \grpG_2$ and
-$f_i \xeof \grpG_2$,
-if $f_{i+1} \xeof \grpG_1$.
-The group operation in $\grpG_1 \* \grpG_2$ is given
-by concatenating the elements $f_1,f_2 \xeof \grpG_1 \* \grpG_2$.
-
-\subparagraph{}
-For example,
-let $\grpG := \{g_1,g_2,     \ldots\}$ and
-     $\topH := \{h_1,h_2,h_3,\ldots\}$ be groups and
-$f_1 := \{g_1,h_2,g_2\}$, $f_2 := \{g_3,h_3,g_4,h_4\}$
-elements of $\grpG_1 \* \grpG_2$,
-then $f_1 \* f_2$ is the element $\{g_1,h_2,g_2 g_3,h_3,g_4,h_4\}$.
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
+\fancyhead[EC]{\small{\textsc{II. Group Homomorphisms}}}
+%------------------------------------------------------------------------------%
+\part{Group Homomorphisms}                                                     %
+%------------------------------------------------------------------------------%
+Group homomorphisms are mappings between groups,
+which are consistent with the group operation in each group.
+They constitute an important tool for classifying groups.
 
 \section{Translation and Conjugation}
 %-------------------------------------------------------------------------------
@@ -981,24 +962,25 @@ we obtain the mapping $\phi_g := L_g \circ R_g$ by
 \]
 denoted the \textit{conjugation} of $\grpG$ with the element $g$.
 Two elements $x,y \xeof \grpG$ are called \textit{conjugated},
-if they are mapped to each other by conjugation with an element $g$,
+if they are mapped onto each other by conjugation with an element $g$,
 that is,
 $y \eq g \circ x \circ g^{-1}$.
 The conjugation between elements of a group is an equivalence relation,
 and the equivalence classes of this relation are said to be
-the \textit{conjugation classes} of the group.
+the \textit{conjugacy classes} of the group.
 
 \paragraph{}
-The following examples of translations and conjugation classes are known:
+The following examples of translations and conjugacy classes are known:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-For the additive group $(\Z,+)$ the left and right translations
-are given by the mappings $z \mapsto z-1$ rsp. $z \mapsto z+1$.
+For the additive group $(\Z,+)$ left and right translations
+are given by the mappings $z \mapsto z+n$ rsp. $z \mapsto z-n$
+($n \xeof \N$).
 
 \item[2.]
 If $(\grpG,+)$ is commutative,
-then the conjugation classs of $\grpG$ are the singletons of $\grpG$.
+then the conjugacy classs of $\grpG$ are the singletons of $\grpG$.
 \end{itemize}
 
 \subparagraph{}
@@ -1011,14 +993,14 @@ For any fixed subgroup $\grpU$ of $\grpG$ let
 \[
 N_{\grpU} \eqdef \set{g \in \grpG}{g \circ \grpU \circ g^{-1} \eq \grpU}
 \]
-be set of all elements of $\grpG$,
-which map $\grpU$ by conjugation to itself.
+be the set of all elements of $\grpG$
+that map $\grpU$ onto itself by conjugation.
 This set is called the \textit{normalizer} of $\grpU$ and forms a subgroup
 of $\grpG$,
 which contains $\grpU$ as a further subgroup.
 Hence we always have $\grpU \subseteq N_{\grpU} \subseteq \grpG$.
 
-\section{Normal Groups}
+\section{Normal Subgroups}
 %-------------------------------------------------------------------------------
 Let $\grpG$ be a group.
 Any subgroup $\grpU \subseteq \grpG$ is called \textit{normal}
@@ -1047,12 +1029,13 @@ Then we can define an operation
 \[
 \bullet \: \grpG / \grpU \times \grpG / \grpU \mapsto \grpG / \grpU
 \]
-according to $[x \bullet y] := [x] \circ [y]$,
-which is independent of the representants \iff
+according to $[x \bullet y] := [x] \circ [y]$ for $x,y \xeof \grpG / \grpU$,
+which is independent of the representatives $x,y$
+\iff
 $\grpU$ is a normal subgroup in $\grpG$.
 In this case $\grpG / \grpU$ is the set of left rsp. right cosets,
 and $\grpG / \grpU$ endowed with the operation $\bullet$
-owns the structure of a group.
+has the structure of a group.
 The group $(\grpG / \grpU,\bullet)$ is called the \textit{factor group}
 of $\grpG$ by $\grpU$.
 
@@ -1071,8 +1054,9 @@ Each subgroup $\grpU \subset \grpG$ is a normal subgroup in $N_{\grpU}$.
 
 \item[3.]
 For $m > 1$ the subsets
-$m \, \Z := \{z \xeof Z \: z \eq mx, \, x\xeof \Z \}$ normal subgroup in $\Z$.
-The related factor groups $\Z_m := \Z / m \, \Z$ are finite
+$m \, \Z := \{z \xeof Z \: z \eq mx, \, x\xeof \Z \}$
+are normal subgroup of $\Z$.
+The corresponding factor groups $\Z_m := \Z / m \, \Z$ are finite
 and have order $\abs{\Z_m} \eq m$.
 
 \item[4.]
@@ -1080,66 +1064,8 @@ Each subgroup $\grpU$ of a finite group $\grpG$ with $[G:\grpU] \eq 2$
 is normal.
 \end{itemize}
 
-\section{Products and Sums of Groups}
+\section{Homomorphisms}
 %-------------------------------------------------------------------------------
-Let $\grpG_1$ and $\grpG_2$ be groups.
-Then the cartesian product $\cross{\grpG_1}{\grpG_2}$
-with component-wise defined operation
-\[
-(x_1,x_2) \circ (y_1,y_2) \eqdef (x_1 \circ y_1, x_2 \circ y_2)
-\]
-for $x_1,y_1 \xeof \grpG_1$ and $x_2,y_2 \xeof \grpG_2$
-forms a group as well.
-This operation can also be defined for the cartesian product
-$\{\grpG_{\alpha}\}_{\alpha \in I}$
-of arbitrarily many groups.
-The group $(\prod_{\alpha \in I} G_{\alpha}, \bullet)$ defined this way is
-called the \textit{product} of the groups $\{\grpG_{\alpha}\}_{\alpha \in I}$.
-
-\subparagraph{}
-If $\{\grpG_{\alpha}\}_{\alpha \in I}$ is a family of monoids
-and $\1_{\alpha}$ the unit element in $\grpG_{\alpha}$,
-then the \textit{direct sum} $\bigoplus_{\alpha \in I} \grpG_{\alpha}$
-is set of all elements in $\prod_{\alpha \in I} \grpG_{\alpha}$
-having the property
-that only for finitely many components $x_{\alpha} \neq \1_{\alpha}$ holds.
-Then $(\bigoplus_{\alpha \in I} \grpG_{\alpha}, \bullet)$
-is a submonoid of $(\prod_{\alpha \in I} \grpG_{\alpha}, \bullet)$.
-
-\subparagraph{}
-Let $\grpG$ be a monoid and
-$\grpU_1,\grpU_2$ proper submonoids of $\grpG$,
-that is,
-$\grpU_i \neq \grpG$ and $\grpU_i \neq \{\1\}$ for $i \eq 1,2$.
-Then $\grpG$ is called the \textit{(inner) direct sum}
-of $\grpU_1$ and $\grpU_2$,
-if each element $x \xeof \grpG$ can uniquely be represented by
-$x \eq x_1 \circ x_2$ with $x_1 \xeof \grpU_1$ and $x_2 \xeof \grpU_2$.
-In this case the monoid is called \textit{decomposable}.
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-The group $(\R^n,+)$ is the $n$-fold direct sum of the group $(\R \, ,+)$.
-
-\item[2.]
-Each direct sum $\grpG_1 \bigoplus \grpG_2$ of groups $\grpG_1,\grpG_2$
-ist the inner direct sum of the groups
-$\cross{\grpG_1}{\{\1_2\}}$ and
-$\cross{\{\1_1\}}{\grpG_2}$,
-since for all $x_1 \xeof \grpG_1, x_2 \xeof \grpG_2$ we have
-$(x_1,\1_2) \bullet (\1_1,x_2) \eq (x_1,x_2) \xeof \grpG_1 \bigoplus \grpG_2$.
-\end{itemize}
-
-\fancyhead[OC]{\small{\textsc{III. Group Homomorphisms}}}
-\fancyhead[EC]{\small{\textsc{III. Group Homomorphisms}}}
-%------------------------------------------------------------------------------%
-\part{Group Homomorphisms}                                                     %
-%------------------------------------------------------------------------------%
-Group homomorphisms are mappings between groups,
-which are consistent with the group operation in each group.
-They constitute an important tool for classifying groups.
-
-\subparagraph{}
 Let $(\grpG_1,\circ)$, $(\grpG_2,\bullet)$ be arbitrary groups.
 Any mapping $\phi \: \grpG_1 \xto \grpG_2$ is called
 a \textit{group homomorphism} between $\grpG_1$ and $\grpG_2$,
@@ -1149,8 +1075,8 @@ if
 \]
 
 \subparagraph{}
-By group homomorphisms the unit element of a group is mapped
-to the unit element again.
+By group homomorphisms the identiy element of a group is mapped
+to the identiy element again.
 Moreover,
 each subgroup of $\grpG_1$ is mapped to a subgroup of $\grpG_2$,
 and in particular the range $\phi(\grpG_1)$ forms a subgroup of $\grpG_2$.
@@ -1170,7 +1096,7 @@ Two groups $(\grpG_1,\circ)$ and $(\grpG_2,\bullet)$ are said to be
 \textit{isomorphic} to each other
 (notation: $\grpG_1 \cong \grpG_2$),
 if there is a group isomorphism $\phi \: \grpG_1 \xto \grpG_2$.
-In this case we can talk of \textit{structural identity}
+In this case we can talk of \textit{tructural equivalence}
 of these groups.
 It is a basic task in group theory to classify all groups up to isomorphisms.
 
@@ -1178,7 +1104,7 @@ It is a basic task in group theory to classify all groups up to isomorphisms.
 \item[1.]
 Let $\grpG$ be a group and $N \subset \grpG$ be a normal subgroup.
 Then the projection mapping $\pi\:\grpG \xto \grpG/N$, $x \mapsto [x]$
-is a surjective groups homomorphism,
+is a surjective group homomorphism,
 called the \textit{canonical epimorphism} of $\grpG$ to $\grpG/N$.
 
 \item[2.]
@@ -1205,14 +1131,15 @@ and with each isomorphism $\phi       \: \grpG_1 \xto \grpG_2$
 the inverse map            $\phi^{-1} \: \grpG_2 \xto \grpG_1$
 is an isomorphism as well.
 Groups together with their homomorphisms form a \textit{category},
-which is usually denote with \textit{(gr)}.
+which is usually denoted by \textit{(gr)}.
 The Abelian groups with their homomorphisms
 are a \textit{full subcategory} \textit{(ab)} of \textit{(gr)}.
 
 \subparagraph{}
 If $\grpG$ is a group and if $\grpU_1,\grpU_2$ are subgroups of $\grpG$,
 then $\grpG$ is isomorphic to the direct sum $\grpU_1 \oplus \grpU_2$
-\iff $\grpU_1,\grpU_2$ are normal subgroups in $\grpG$,
+\iff
+$\grpU_1,\grpU_2$ are normal subgroups of $\grpG$,
 $[\grpU_1 \cup \grpU_2] \eq \grpG$
 and $\grpU_1 \cap \grpU_2 \eq \{ \1 \}$.
 
@@ -1221,21 +1148,23 @@ and $\grpU_1 \cap \grpU_2 \eq \{ \1 \}$.
 In the following let $\grpG_1,\grpG_2$ be groups and
 $\phi \: \grpG_1 \xto \grpG_2$ be a group homomorphism.
 Then the \textit{kernel} of $\phi$ is the set of all elements of $\grpG_1$,
-which are mapped by $\phi$ to the unit element $\1 \xeof \grpG_2$,
-that is,
+which are mapped by $\phi$ to the identity element $\1 \xeof \grpG_2$,
+in short
 \[
 \kernel{\phi} \eqdef \{x \in \grpG_1 \: \phi(x) \eq \1 \}.
 \]
 Obviously,
-$\phi$ is injective if and only if $\kernel{\phi} \eq \{\1\}$.
+$\phi$ is injective
+\iff
+$\kernel{\phi} \eq \{\1\}$.
 The kernel of a homomorphism $\phi \: \grpG_1 \xto \grpG_2$
 forms a normal subgroup of $\grpG_1$,
 hence one can perform the factor group $\grpG_1 / \kernel{\phi}$.
 
 \paragraph{}
-The \textit{homomorphism theorem of group theory} asserts
-that the factor group $\grpG_1 / \kernel{\phi}$ and the image
-$\phi(\grpG_1)$ are structurally identical.
+The \textit{homomorphism theorem of group theory} states
+that the factor group $\grpG_1 / \kernel{\phi}$ and the range
+$\phi(\grpG_1)$ are structurally equivalent.
 
 \begin{theorem}
 Let $\grpG_1$, $\grpG_2$ be groups and $\phi \: \grpG_1 \xto \grpG_2$
@@ -1250,9 +1179,10 @@ if $\setN \subset \grpG_1$ is a normal subgroup of $\grpG_1$
 and $\grpG_2$ a group,
 then there is a group homomorphism $\phi \: \grpG_1 \xto \grpG_2$
 with $\kernel{\phi} \eq \setN$.
-The normal subgroups of a group $\grpG$ correspond with the kernels
+The normal subgroups of a group $\grpG$ correspond to the kernels
 of group homomorphisms from $\grpG$ to other groups.
 
+\begin{comment}
 \subparagraph{}
 Each group $\grpG_{\alpha}$ of a direct product
 $\prod_{\alpha \xeof I} \grpG_{\alpha}$
@@ -1261,10 +1191,10 @@ On the other hand,
 every group $\grpG_{\alpha}$ is always the image of a homomorphism
 of the direct product $\prod_{\alpha \in I} \grpG_{\alpha}$
 (choose the canonical epimorphism
-$\pi_{\alpha}\:\prod_{\alpha \in I} \grpG_{\alpha} \xto \grpG_{\alpha}$).
+$\pi_{\alpha} \: \prod_{\alpha \in I} \grpG_{\alpha} \xto \grpG_{\alpha}$).
+\end{comment}
 
-\section{Automorphism Groups}
-%-------------------------------------------------------------------------------
+\paragraph{} %- automorphisms
 Especially in the case of $\grpG \eq \grpG_1 \eq \grpG_2$,
 each group homomorphism
 $\phi\:\grpG \xto \grpG$ is called an \textit{endomorphism}.
@@ -1291,10 +1221,12 @@ $\operatorname{Aut}(\grpG)$,
 the so-called \textit{inner automorphism group} of $\grpG$.
 Hence every conjugation is denoted an \textit{inner automorphism}.
 
+\begin{comment}
 \section{Exact Sequences of Groups}
 %-------------------------------------------------------------------------------
 Exact sequences of groups primarily appear in algebraic topology,
-where they are a useful tool to compute fundamental groups of topological spaces.
+where they are a useful tool
+to compute fundamental groups of topological spaces.
 
 \subparagraph{}
 A \textit{short sequence} of the groups $\grpG_1$, $\grpG$ and $\grpG_2$
@@ -1304,7 +1236,7 @@ is a sequence
         \longrightarrow \grpG_1
         \stackrel{f}{\longrightarrow} \grpG
         \stackrel{g}{\longrightarrow} \grpG_2
-        \longrightarrow                  \{\1 \}
+        \longrightarrow               \{\1 \}
 \]
 with group homomorphisms $f \:\grpG_1 \xto \grpG$ and $g\:\grpG \xto \grpG_2$,
 where $(g \circ f) x \eq \1$ for all $x \xeof \grpG_1$.
@@ -1314,36 +1246,39 @@ a short sequence is denoted \textit{exact},
 if $f(\grpG_1) \eq \kernel{g}$.
 
 \subparagraph{}
-A group $\grpG$ is called \textit{semi-direct product} of the groups
+A group $\grpG$ is called \textit{semidirect product} of the groups
 $\grpG_1$ and $\grpG_2$ (notation $\grpG \eq \grpG_1 \rtimes \grpG_2$),
 if $\grpG_1$ is a normal subgroup of $\grpG$
 and there is a short exact sequence $\grpG_1,\grpG,\grpG_2$.
-Let us consider the following both examples:
+Let us consider the following two examples:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-Let $\iota:\SOG{n} \hookrightarrow \OG{n} $ be the embedding
+Let $\iota:\SOG{d,\R} \hookrightarrow \OG{d,\R} $ be the embedding
 of the special orthogonal group into the orthogonal group and
-$\det \: \OG{n} \xto \{-1,1\}$ be the determinant function.
-For two matrices $A,B \xeof \OG{n} $ we always have
+$\det \: \OG{d,\R} \xto \{-1,1\}$ be the determinant function.
+For two matrices $A,B \xeof \OG{d,\R} $ we always have
 $\det(A \cdot B) \eq \det(A) \cdot \det(B) \xeof \{-1,1\}$.
-Then $\OG{n,\R} \eq \SOG{n} \rtimes \Z_2$ holds,
+Then $\OG{d,\R} \eq \SOG{d,\R} \rtimes \Z_2$ holds,
 since $(\{-1,1\},\cdot) \cong (\Z_2,+)$ and the following sequence is exact:
 \[
-        \SOG{n} \,
-        \stackrel{\iota} {\longrightarrow} \, \OG{n} \,
+        \SOG{d,\R} \,
+        \stackrel{\iota} {\longrightarrow} \, \OG{d,\R} \,
         \stackrel{\det}  {\longrightarrow} \, \{-1,1\}
 \]
+
 \item[2.]
 The group $E_3$ of \textit{Euclidean movements} contains the mappings
 $\phi \: \R^3 \xto \R^3$ of type $\phi(x) := Ax + b$,
-where $A \xeof \OG{3}$ and $b \xeof \R^3$.
-Then $E_3$ is the semi-direct product between the subgroup of rotations
-$\OG{3}$ and the subgroup $\R^3$ of translations.
+where $A \xeof \OG{3,\R}$ and $b \xeof \R^3$.
+Then $E_3$ is the semidirect product
+between the subgroup of rotations $\OG{3,\R}$
+and the subgroup $\R^3$ of translations.
 \end{itemize}
+\end{comment}
 
-\fancyhead[OC]{\small{\textsc{IV. Abelian Groups}}}
-\fancyhead[EC]{\small{\textsc{IV. Abelian Groups}}}
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
+\fancyhead[EC]{\small{\textsc{III. Abelian Groups}}}
 %------------------------------------------------------------------------------%
 \part{Abelian Groups}                                                          %
 %------------------------------------------------------------------------------%
@@ -1362,9 +1297,9 @@ that the distributive laws are valid.
 
 \subparagraph{}
 The generalization of the outer multiplication with $\Z$ to a ring
-$\riR$ with unit element leads to the concept of \textit{$\riR$-module}.
+$\riR$ with identity element leads to the concept of \textit{$\riR$-module}.
 Hence the theory of Abelian groups is embedded into the theory of
-$\riR$-moduls.
+$\riR$-modules.
 
 \section{Commutative Monoids}
 %-------------------------------------------------------------------------------
@@ -1378,7 +1313,7 @@ then the mapping
 \]
 is also a group homomorphism.
 The set $\operatorname{Hom}(\grpA,\grpA')$ of homomorphisms
-from $\grpA$ to $\grpA'$ forms a commutativee semigroup,
+from $\grpA$ to $\grpA'$ forms a commutative semigroup,
 which in the case of $\grpA \eq \grpA'$ is even a commutative monoid.
 
 \subparagraph{}
@@ -1404,12 +1339,12 @@ By means of commutators it is possible to construct for each group $\grpG$
 an \textit{Abelian} group $\grpG^{ab}$.
 For this, let
 \[
-\operatorname{Kom}(\grpG) \eqdef [\{aba^{-1}b^{-1} \: a,b \in \grpG\}].
+\com(\grpG) \eqdef [\{aba^{-1}b^{-1} \: a,b \in \grpG\}].
 \]
 be the subgroup generated by the set of commutators.
 This subgroup is normal in $\grpG$,
 called the \textit{commutator group} of $\grpG$,
-and the associated factor group $\grpG^{ab} := G / \operatorname{Kom}(\grpG)$
+and the associated factor group $\grpG^{ab} := G / \com(\grpG)$
 is always Abelian.
 
 \subparagraph{}
@@ -1420,32 +1355,87 @@ then there is exactly one mapping
 $\psi\: G^{ab} \xto \grpA$ with $\phi \eq \psi \circ \pi$.
 
 \subparagraph{}
-For an Abelian group $\grpA$ the unit element
+For an Abelian group $\grpA$ the identity element
 is the only one commutator,
 and $\grpA \eq \grpA^{ab}$ holds.
+
+\section{Cyclic Groups}
+%-------------------------------------------------------------------------------
+If a group $\grpG$ is generated by a singleton $\{g\} \xsubset \grpG$,
+then for each other element $h \xeof \grpG$ there is an integer $z$
+such that $g^z \eq h$.
+In this case the group has a very simple structure.
+Any group $\grpG$ is called \textit{cyclic}
+if there is an element $g \xeof \grpG$ with $[g] \eq \grpG$.
+
+\subparagraph{}
+For a cyclic group each $g$ with $[g] \eq \grpG$ is called a
+\textit{primitive element} or a \textit{generator} of $\grpG$,
+Cyclic groups obviously are Abelian.
+
+\subparagraph{}
+If $\grpG$ is a \textit{finite} cyclic group of order $n \xeof \N$
+and $g$ a primitive element of $\grpG$,
+then $\grpG$ consists of the elements
+\[
+\{ g, g^2, g^3, \ldots, g^{n-1}, \1 \}.
+\]
+The \textit{order} $\ord(g)$ of an element $g \xeof \grpG$
+is the smallest positive integer $n$ such that $g^n \eq \1$.
+Clearly,
+the identity $\ord(g) \eq \abs{\grpG} $ holds
+for a generator $g$ of a finite cyclic group $\grpG$.
+On the other hand,
+if $g \xeof \grpG$ is an element of a group $\grpG$,
+then generated subgroup $[g]$ is denoted
+the \textit{cyclic subgroup of $\grpG$ with generator $g$}.
+
+\subparagraph{}
+Given a group $\grpG$,
+the set $\operatorname{Tor}(\grpG)$
+of all elements $x \xeof \grpG$ with $x^n \eq \1$ for $n \xeof \N$
+is called the \textit{torsion set} of $\grpG$.
+Any group $\grpG$ is called \textit{torsion-free}
+if $\operatorname{Tor}(\grpG)$ is empty.
+If $\grpG$ is Abelian,
+then $\operatorname{Tor}(\grpG)$ forms a subgroup of $\grpG$.
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+The groups $\Z_m := \Z / m\Z$ are cyclic for $m > 1$.
+\item[2.]
+For a finite cyclic group $\grpG$ each element
+is a torsion element,
+that is,
+$\grpG \eq \operatorname{Tor}(\grpG)$.
+\item[3.]
+The group $(\Z,+)$ is cyclic with generators $1$ or $-1$
+as well as torsion-free.
+\end{itemize}
 
 \section{The Structure Theorem}
 %-------------------------------------------------------------------------------
 For finitely generated Abelian groups there is a classification theorem,
 which describes the structure of such groups up to isomorphisms.
-It was proved in the recent version by \textsc{Leopold\,Kronecker} (1823-1891)
+It was established in its classical version
+by \textsc{Leopold\,Kronecker} (1823-1891)
 in 1870.
 
 \begin{theorem}
 Let $\grpA$ be a {finitely generated} Abelian group.
 Then $\grpA$ is isomorphic to the group
 \[
-\Z^m \oplus Z_{r_i} \oplus \ldots \oplus Z_{r_n}
+\Z^r \oplus Z_{n_1} \oplus \ldots \oplus Z_{n_k}
 \]
-with suitable numbers $m, r_i \xeof \N$.
+with suitable numbers $r, n_k \xeof \N$.
 \end{theorem}
 
 \subparagraph{}
-The numbers $r_i$ are called \textit{Betti numbers},
-and the number $m$ is called the \textit{rank} of the Abelian group.
+The number $r$ is the rank of the free part of $\grpA$,
+whereas the numbers $r_i$ are the orders of the torsion part of $\grpA$.
 
 \subparagraph{}
-This theorem even remains valid for arbitrary $R$-moduls
+This theorem even remains valid for arbitrary $R$-modules
 over a principal ideal domain $R$,
 and the presented theorem is the special case for $R \eq \Z$.
 An important consequence from this structure theorem is given by the fact
@@ -1459,8 +1449,8 @@ having the property $f(x) \neq 0$ for finitely many $x \xeof \setM$ only.
 With element-wise addition,
 $\cal{F}(\setM)$ forms an Abelian group,
 called the \textit{free-Abelian group} over $\setM$.
-Its unit element and their inverse elements
-are defined defined in a quite natural way.
+Its identity element and inverse elements
+are defined in a quite natural way.
 There is a natural embedding $\iota\:\setM \hookrightarrow \cal{F}(\setM)$,
 which identifies $\setM$ as a subset of $\cal{F}(\setM)$.
 
@@ -1471,6 +1461,7 @@ for each mapping $f \: \setM \xto \grpA$ to an Abelian group $\grpA$
 there is exactly one group homomorphism $\phi \: \cal{F}(\setM) \xto \grpA$
 such that $\phi \circ \iota \eq f$.
 
+\begin{comment}
 \section{Free-Abelian Groups}
 %-------------------------------------------------------------------------------
 In general, an Abelian group $\grpA$ is called \textit{free-Abelian},
@@ -1489,18 +1480,18 @@ The group $\Z$ itself is free-Abelian over the singleton $\{1\} \subset \Z$.
 
 \section{Abelian Groups Generated by Abelian Monoids}
 %-------------------------------------------------------------------------------
-In some case we there is a constellation,
-where a mathematical item owns the structure of a commutative monoid.
+In some cases, there is a situation,
+where a mathematical item has the structure of a commutative monoid.
 To apply group theory,
-it is advantagous to construct a commutativee group
+it is advantageous to construct a commutative group
 out of the elements of the  monoid,
 which is {embedded} into the monoid.
-The prototypical example for this approach is the number extension
-from $\N$ to $\Z$.
+The prototypical example for this approach is the extension
+of the natural numbers to the integers.
 
 \subparagraph{}
 Let $(\grpG,\circ)$ be a commutative monoid.
-On the cartesiaon product $\cross{\grpG}{\grpG}$
+On the Cartesian product $\cross{\grpG}{\grpG}$
 we define the equivalence relation by
 \[
 (x_1,x_2) \sim (y_1,y_2): \quad \Longleftrightarrow \quad
@@ -1514,7 +1505,7 @@ k + x_1 + y_2 \eq k + x_2 + y_1.
 Then the group operation on $\grpG$
 defines an associative and commutative operation
 on the set $\cross{\grpG}{\grpG} / \sim$ of equivalence classed,
-which is independent of their represents,
+which is independent of their representatives,
 that is,
 \[
 [(x_1,y_1)] \bullet [(x_2,y_2)] \eqdef [(x_1 + x_2, y_1 + y_2)].
@@ -1522,7 +1513,7 @@ that is,
 Each class $[(x,y)]$ is invertible,
 and its inverse element is given by the class $[(y,x)]$.
 Hence the set $A(\grpG) := \cross{\grpG}{\grpG} / \sim$
-becomes into an Abelian group.
+becomes an Abelian group.
 The monoid $\grpG$ can be embedded into the group $\cross{\grpG}{\grpG} / \sim$
 using the mapping $x \mapsto [(x,\1)]$.
 The group $A(\grpG)$ itself is called \textit{associated with} $\grpG$.
@@ -1606,8 +1597,199 @@ of Abelian groups $\grpA',\grpA,\grpA''$ the sequence
 \{0\}
 \]
 is exact, too.
+\end{comment}
 
-\fancyhead[OC]{\small{\textsc{V. Finite Groups}}}
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
+\fancyhead[EC]{\small{\textsc{IV. Group Actions on Sets}}}
+%------------------------------------------------------------------------------%
+\part{Group Actions on Sets}                                                   %
+%------------------------------------------------------------------------------%
+The theory of group actions on sets requires the use of permutation groups,
+so we shall start with this important class of groups.
+
+\paragraph{}
+Let $\setM$ be a set and $\setM^{\setM}$ be the set of all mappings
+$\pi \: \setM \xto \setM$.
+Taking the composition of mappings as operation,
+the pair $(\setM^{\setM},\circ)$ constitutes a monoid.
+The subset of \textit{bijective} mappings is not only a submonoid
+of $(\setM^{\setM},\circ)$,
+but also a group.
+It is called the \textit{permutation group} $\cal{P}(\setM)$ of $\setM$,
+and its elements are denoted \textit{permutations}.
+
+\subparagraph{}
+Now \textsc{Cayley}'s \textit{representation theorem} states
+that each group $\grpG$ is isomorphic to a subgroup of a permutation group.
+This isomorphism is constructed using
+left translations $L_g \xeof S(\grpG)$ for $g \xeof \grpG$.
+In fact,
+the mapping $g \mapsto L_g$ is an injective group homomorphism,
+whose image forms a subgroup of $S(\grpG)$ being isomorphic to $\grpG$ itself.
+
+\section{Left and Right Actions}
+%-------------------------------------------------------------------------------
+A permutation group $\operatorname{per}(\setM)$ is said
+\textit{to act on a set $\setM$},
+if it is permuting the elements of $\setM$.
+In the same way a subgroup of $\operatorname{per}(\setM)$ is acting on $\setM$.
+The concept of group action on sets can be formulated
+in an abstract way:
+let $(\grpG,\circ)$ be a group and $\setM$ be a set.
+Then the group $\grpG$ is called a \textit{left action on $\setM$}
+if there is a mapping $T \: \cross{\grpG}{\setM} \xto \setM$
+having the properties
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+$T(\1,x) \eq x$ for all $x \xeof \setM$
+
+\item[2.]
+$T(g,T(h,x)) \eq T(g \circ h, x)$
+for all $g,h \xeof \grpG$ and all $x \xeof \setM$.
+\end{itemize}
+
+\subparagraph{}
+The mapping $T$ is called an \textit{action} of $\grpG$ on $\setM$.
+If the operation defines a mapping $T \: \cross{\setM}{\grpG} \xto \setM$,
+then $T$ is called a \textit{right action} on $\setM$.
+
+\subparagraph{}
+For any element $T(g,x)$ we briefly write $g \, x$.
+For each fixed element $g \xeof \grpG$ the action of $\grpG$ on $\setM$
+defines a mapping $f_g \: \setM \xto \setM$.
+The mapping $f_g$ is even bijective,
+since
+\[
+(f_{g^{-1}} \circ f_g)(x) = g^{-1}(g\,x) = x
+\]
+holds for all $x \xeof \setM$.
+Moreover,
+$f_g \circ f_h \eq f_{gh}$,
+that is,
+$g \xeof \grpG \mapsto f_g$ is a group homomorphism from $\grpG$
+to the group $\operatorname{per}(\setM)$ of permutations on $\setM$.
+Hence a group action of $\grpG$ on $\setM$ can be seen
+as a group homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$.
+
+\section{Effective Actions}
+%-------------------------------------------------------------------------------
+A group action $T$ is called \textit{faithful} or \textit{effective},
+if the homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$
+is injective.
+For an effective action no element other than $e \xeof \grpG$
+acts as the identity on all of $\setM$.
+Consider the following examples:
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+Left translations, right translations and conjugations are
+examples of actions of groups on themselves.
+
+\item[2.]
+The groups $\GL{d,\R} $, $\OG{d,\R} $ and $\SOG{d,\R} $ are acting on $\Rd$.
+\end{itemize}
+
+\paragraph{} %-- orbits
+If $x \xeof \setM$ is given,
+then by collecting together all other elements of $\setM$,
+which are images of $x$ under the group action,
+one is led to the notion of \textit{orbit}.
+
+\subparagraph{}
+Let $\grpG$ be a group acting on a set $\setM$.
+Then for $x \xeof \setM$ the set
+$\operatorname{Orb}(x) := \set{g\,x}{g \xeof \grpG} \subseteq \setM$
+is called the \textit{orbit} of $x$ with respect to $\grpG$.
+The orbits of a group action on $\setM$ form equivalence classes
+of $\setM$ and are generated by the following relation:
+\[
+x \sim y
+\quad :\Longleftrightarrow \quad
+g \, x \eq y \, \mbox{ for a } g \xeof \grpG.
+\]
+Let $\setM / \grpG$ be the set of orbits in $\setM$.
+It is denoted the \textit{orbit space} of $\grpG$ in $\setM$.
+The mapping $\pi \: \setM \xto \setM / \grpG$,
+which assigns to each element $x \xeof \setM$ the corresponding orbit,
+is called the \textit{canonical projection} of $\setM$ on $\setM / \grpG$.
+
+\section{Transitive and Free Actions}
+%-------------------------------------------------------------------------------
+A group action $T$ is called \textit{transitive},
+if any pair of elements $x,y \xeof \setM$ can be transmitted into one another
+by an element $g \xeof \grpG$:
+$y \eq g\,x$.
+Hence transitive actions have exactly one orbit in $\setM$.
+The action is called \textit{simply transitive},
+if for each pair $x,y \xeof \setM$
+there is exactly \textit{one} element $g \xeof \grpG$ such that $g\,x \eq y$.
+
+\subparagraph{}
+The elements of a group $\grpG$,
+which let for a given group action $T \: \cross{T}{\setM} \xto \setM$
+a given element $x \xeof \setM$ unchanged,
+form a subgroup of $\grpG$.
+Let $\grpG$ be a group, $T$ be an action of $\grpG$ on a set $\setM$
+and $x \xeof \setM$:
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+The subgroup
+$\grpG_x := \set{g \xeof \grpG}{g\,x \eq x} \subseteq \grpG$ is called
+the \textit{isotropy group} of $x$ or the \textit{stabilizator}
+{\wrt} the action $T$.
+
+\item[2.]
+An element $x$ is called a \textit{fixed point} of $T$,
+if $g \, x \eq x$ for all $g \xeof \grpG$
+(rsp. $\grpG_x \eq \grpG$).
+
+\item[3.]
+The action $T$ is called \textit{free}
+if $\grpG_x \eq \{ \1 \}$ for all $x \xeof \setM$.
+\end{itemize}
+
+\subparagraph{}
+If two elements $x,y \xeof \setM$ belong to one and the same orbit,
+then the corresponding isotropy groups $\grpG_x,\grpG_y$
+are conjugated to one another,
+where each $g \xeof \grpG$ satisfying $g\,x \eq y$
+is a conjugating element.
+
+\subparagraph{}
+If the group $\grpG$ is finite,
+then the cardinality of an orbit $\operatorname{Orb}(x)$
+is defined by the index of the isotropy group
+$\grpG_x$ of any element in the orbit:
+$\abs{\operatorname{Orb}(x) } := [\grpG:\grpG_x]$.
+
+\paragraph{}
+The following examples of group actions are known:
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+Let $\setM \eq \R^2$ and $\grpG$ be the group of rotations
+for elements $x \xeof \setM$ with center $\0 := (0,0)$.
+Then $\grpG$ is acting on $\setM$,
+and the orbits in $\setM$ are the singleton $\{\0\}$
+and all circles with center $\0$.
+The element $\0$ is the only fixed point of the action,
+hence the action is neither transitive nor free.
+The isotropy groups are $\grpG_x \eq \{ \1 \}$
+for $x \neq \0$ and $\grpG_x \eq \grpG$ for $x \eq \0$.
+
+\item[2.]
+If the action is restricted to the set $\setM \setminus \{\0\}$,
+then it is transitive and free.
+
+\item[3.]
+The restriction of the action to the unit circle $\Torus$
+is transitive and free.
+\end{itemize}
+
+\begin{comment}
+\fancyhead[OC]{\small{\textsc{Group Theory}}}
 \fancyhead[EC]{\small{\textsc{V. Finite Groups}}}
 %------------------------------------------------------------------------------%
 \part{Finite Groups}                                                           %
@@ -1664,7 +1846,7 @@ $2$     & $2$ & $0$ & $1$ \\
 For $n \eq 4$ there are essentially two groups,
 which are \textit{not} isomorphic to each other.
 These are the cyclic group $\Z_4$ and
-\textsc{F.\,Klein}'s \textit{four-group} $V_4$:
+\textsc{Klein}'s \textit{four-group} $V_4$:
 
 \paragraph{}
 \centerline{
@@ -1691,7 +1873,7 @@ $3$     & $3$ & $2$ & $1$ & $0$ \\
 Both groups are Abelian.
 The four-group is isomorphic to the direct sum $\Z_2 \oplus \Z_2$.
 Moreover,
-the dieder group $D_2$ owns four elements and is isomorphic to $V_4$.
+the dihedral group $D_2$ has four elements and is isomorphic to $V_4$.
 
 \vspace{1mm}
 
@@ -1704,9 +1886,9 @@ In each case it is the cyclic group $\Z_5, \Z_7, \Z_{11}, \ldots$.
 If $n \eq 6$,
 then the cyclic group $\Z_6$ is isomorphic to $\Z_2 \oplus \Z_3$.
 There is another group,
-the dieder group $D_3$,
+the dihedral group $D_3$,
 which is not isomorphic to $\Z_6$,
-also forming the smallest non-Abelian existing group.
+also forming the smallest non-Abelian group.
 
 \vspace{1mm}
 
@@ -1718,15 +1900,15 @@ $\Z_8$, $\Z_4 \oplus \Z_4$, $V_4 \oplus \Z_2$.
 
 \vspace{1mm}
 
-For $n \eq 10$ we have two groups being not isomorphic to each other.
+For $n \eq 10$ we have two groups that are not isomorphic to each other.
 These are the cyclic group $\Z_{10}$
-and the non-commutative dieder group $D_5$.
+and the non-commutative dihedral group $D_5$.
 
 \vspace{1mm}
 
-In case of $n \eq 12$ we obtain the Abelian groups
+In the case $n \eq 12$ we obtain the Abelian groups
 $\Z_{12}$ and $\Z_2 \oplus \Z_6$.
-Further non-Abelian groups of order $12$ are the dieder group $D_6$,
+Further non-Abelian groups of order $12$ are the dihedral group $D_6$,
 the alternating group $A_4$ and the so-called $T$-group.
 
 \section{Classification of Finite Simple Groups}
@@ -1735,7 +1917,7 @@ A group $\grpG$ is called \textit{simple},
 if besides $\{ \1 \}$ and $\grpG$ itself
 there is no further normal subgroup of $\grpG$.
 Nowadays,
-one can assert that all finite simple groups can be catalogized by five classes:
+one can assert that all finite simple groups can be classified by five classes:
 
 \begin{theorem}
 Each finite simple group is isomorphic to a group belonging to
@@ -1759,34 +1941,46 @@ $26$ so-called \textit{sporadic} groups.
 \end{itemize}
 \end{theorem}
 
-\fancyhead[OC]{\small{\textsc{VI. Group Actions on Sets}}}
-\fancyhead[EC]{\small{\textsc{VI. Group Actions on Sets}}}
-%------------------------------------------------------------------------------%
-\part{Group Actions on Sets}                                                   %
-%------------------------------------------------------------------------------%
-The theory of group operations on sets requires the use of permutation groups,
-so we shall start with this important class of groups.
-
-\section{Permutation Groups}
+\section{Free Products of Finite Groups}
 %-------------------------------------------------------------------------------
-Let $\setM$ be a set and $\setM^{\setM}$ be the set of all mappings
-$\pi \: \setM \xto \setM$.
-Taking the composition of mappings as operation,
-the pair $(\setM^{\setM},\circ)$ constitutes a monoid.
-The subset of \textit{bijective} mappings is not only a submonoid
-of $(\setM^{\setM},\circ)$,
-but also a group.
-It is called the \textit{permutation group} $\cal{P}(\setM)$ of $\setM$,
-an its elements are denoted \textit{permutations}.
+Let $A$ be a finite set,
+which in the following is denoted an \textit{alphabet} and whose elements
+are called \textit{letters}.
+The \textit{free word-semigroup} $F(A)$ over the alphabet $A$
+is that semigroup,
+whose elements are finite sequences of letters.
 
 \subparagraph{}
-Now \textsc{Caley}'s \textit{representation theorem} states
-that each group $\grpG$ is isomorphic to a subgroup of a permutation group.
-This isomorphism is constructed using
-left translations $L_g \xeof S(\grpG)$ for $g \xeof \grpG$.
-In fact,
-the mapping $g \mapsto L_g$ is an injective group homomorphism,
-whose image forms a subgroup of $S(\grpG)$ being isomorphic to $\grpG$ itself.
+Hence the elements of $F(A)$ are obtained by concatenating letters.
+To the word-semigroup $F(A)$ can be assigned an identity element by
+the so-called \textit{empty} word,
+denote by $\1$,
+which does not contain any letters.
+In this way the set $F(A)$ becomes a finitely generated monoid,
+whose alphabet $A$ forms a generator for $F(A)$.
+
+\subparagraph{}
+Let $\grpG_1$ and $\grpG_2$ be \textit{disjoint} groups.
+Then the \textit{free product} $\grpG_1 \ast \grpG_2$ is that group,
+whose elements are words consisting with letters either from $\grpG_1$
+or $\grpG_2$,
+but they do contain neither identity elements nor adjacent letters
+belonging to the same factor.
+Hence for a word $f \xeof \grpG_1 \ast \grpG_2$ with letters $f_i$ we have:
+$f_i \xeof \grpG_1$,
+if $f_{i+1} \xeof \grpG_2$ and
+$f_i \xeof \grpG_2$,
+if $f_{i+1} \xeof \grpG_1$.
+The group operation in $\grpG_1 \ast \grpG_2$ is given
+by concatenating the elements of $\grpG_1 \ast \grpG_2$.
+
+\subparagraph{}
+For example,
+let $\grpG := \{g_1,g_2,     \ldots\}$ and
+     $\topH := \{h_1,h_2,h_3,\ldots\}$ be groups and
+$f_1 := \{g_1,h_2,g_2\}$, $f_2 := \{g_3,h_3,g_4,h_4\}$
+elements of $\grpG_1 \ast \grpG_2$,
+then $f_1 \ast f_2$ is the element $\{g_1,h_2,g_2 g_3,h_3,g_4,h_4\}$.
 
 \section{The Permutation Group of Finite Sets}
 %-------------------------------------------------------------------------------
@@ -1797,11 +1991,11 @@ It is known from combinatorics
 that the group $S_n$ has order $\abs{S_n} \eq n!$.
 
 \subparagraph{}
-An element $x \xeof \setM$ is said to be a \textit{fixpoint}
+An element $x \xeof \setM$ is said to be a \textit{fixed point}
 of a permutation $\sigma$,
 if $\sigma(x) \eq x$.
 Two permutations $\sigma, \tau \xeof S_n$ are called \textit{disjoint},
-if the sets of fixpoints of $\sigma$ and $\tau$ are so.
+if the sets of fixed points of $\sigma$ and $\tau$ are so.
 It is obvious
 that disjoint permutations commute with one another,
 that is,
@@ -1821,7 +2015,7 @@ z(x_r) = x_1
 \]
 as well as $z(y) \eq y$ for further elements $y \xeof \setM$.
 Hence the permutation $z$ moves exactly $r$ elements,
-whereas all other elements are fixpoints of $z$.
+whereas all other elements are fixed points of $z$.
 Especially for $r \eq 2$ each $2$-cycle
 is called a \textit{transposition} of $\setM$.
 
@@ -1853,8 +2047,8 @@ $\operatorname{sign}: S_n \mapsto \{-1,1\}$ according to
 \[
 \sign{\sigma} =
 \begin{cases}
-+1, \quad \mbox{falls } \sigma \, \mbox{ even},\\
--1, \quad \mbox{falls } \sigma \, \mbox{ odd}.
++1, \quad \mbox{if } \sigma \, \mbox{ even},\\
+-1, \quad \mbox{if } \sigma \, \mbox{ odd}.
 \end{cases}
 \]
 The mapping $\operatorname{sign}$ forms a group homomorphism
@@ -1863,15 +2057,15 @@ and its kernel $A_n$ consisting of even permutations is normal in $S_n$.
 It is called the \textit{alternating group} of degree $n$.
 The index of $A_n$ in $S_n$ may be computed by $[S_n:A_n] \eq 2$.
 Each element $\sigma \xeof A_n$ can always be represented as the product
-of transpositions between adjacented elements $\{i,i+1\}$.
+of transpositions between adjacent elements $\{i,i+1\}$.
 
 \paragraph{}
 Consider the following examples:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1]
-The elements of the permutation group $S_3$ are the idemtity mapping $Id$,
-the $2$-cycles $(12)$, $(13)$, $(23)$ and the $3$-Zykeln $(123)$,$(132)$.
+The elements of the permutation group $S_3$ are the identity mapping $Id$,
+the $2$-cycles $(12)$, $(13)$, $(23)$ and the $3$-cycles $(123)$,$(132)$.
 Finally, $(123) \eq (12)(23)$ and $(132) \eq (23)(12)$ holds.
 
 \item[2]
@@ -1881,237 +2075,73 @@ The alternating group $A_3$ consists of the cycles $Id,(123),(132)$.
 \subparagraph{}
 Besides the alternating group $A_n$,
 there is a further subgroup in $S_n$ of interest:
-the \textit{dieder group} of degree $n$.
+the \textit{dihedral group} of degree $n$.
 It is denoted by $D_n$ and is generated by the permutations
 \[
 a:=(12\ldots n), \quad b:=(2 \,n)(3\,n-1)\ldots(n\,2)
 \]
 that is,
 $D_n := [ \{a,b\} ]$.
-A dieder group can geometrically be seen as the group of transformations,
+A dihedral group can geometrically be seen as the group of transformations,
 which are generated by rotations with angles
-$2\pi k/n$, $(1 \leq k < n)$ and by reflections of a regular $n$-edge.
+$2\pi k/n$, $(1 \leq k < n)$
+and by reflections of a regular $n$-sided polygon.
 
 \subparagraph{}
-The dieder group of degree $n$ has order $\abs{D_n} \eq 2n$.
+The dihedral group of degree $n$ has order $\abs{D_n} \eq 2n$.
 For its generating elements $a,b$ we have $a^k \neq Id$ for $1 \leq k < n$
 and $a^n \eq Id$ for $b^2 \eq Id$.
-
-\section{Group Actions}
-%-------------------------------------------------------------------------------
-A permutation group $\operatorname{per}(\setM)$ is said
-\textit{to act on a set $\setM$},
-if it is permuting the elements of $\setM$.
-In the same way a subgroup of $\operatorname{per}(\setM)$ is operating
-on the $\setM$.
-The concept of group action on sets can be formulated
-in an abstract way:
-let $(\grpG,\circ)$ be a group and $\setM$ be a set.
-Then the group $\grpG$ is called \textit{acting on $\setM$
-(by left)},
-if ther is a mapping $T \: \cross{\grpG}{\setM} \xto \setM$
-having the properties
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-$T(e,x) \eq x$ for all $x \xeof \setM$
-
-\item[2.]
-$T(g,T(h,x)) \eq T(g \circ h, x)$
-for all $g,h \xeof \grpG$ and all $x \xeof \setM$.
-\end{itemize}
-
-\subparagraph{}
-The mapping $T$ is called an \textit{action} of $\grpG$ on $\setM$.
-If the operation defines a mapping $T \: \cross{\setM}{\grpG} \xto \setM$,
-then $T$ is called to be \textit{acting from the right} on $\setM$.
-
-\subparagraph{}
-For any element $T(g,x)$ we briefly write $g \, x$.
-For each fixed element $g \xeof \grpG$ the action of $\grpG$ on $\setM$
-defines a mapping $f_g \: \setM \xto \setM$.
-The mapping $f_g$ is even bijective,
-since
-\[
-(f_{g^{-1}} \circ f_g)(x) = g^{-1}(g\,x) = x
-\]
-holds for all $x \xeof \setM$.
-Moreover,
-$f_g \circ f_h \eq f_{gh}$,
-that is,
-$g \xeof \grpG \mapsto f_g$ is a group homomorphism from $\grpG$
-to the group $\operatorname{per}(\setM)$ of permutations on $\setM$.
-Hence a group action of $\grpG$ on $\setM$ can be seen
-as a group homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$.
-
-\section{Effective Operations}
-%-------------------------------------------------------------------------------
-A group action $T$ is called \textit{faithful} rsp. \textit{effective},
-if the homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$
-is injective.
-For an effective action there is,
-besides the element $e \xeof \grpG$,
-no further element letting all other elements of $\setM$ unchanged.
-Consider the following examples:
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-Left translations, right translations and conjugations are
-examples for actions of groups on themselves.
-
-\item[2.]
-The groups $\GL{n,\R} $, $\OG{n} $ and $\SOG{n} $ are acting on $\R^n$.
-\end{itemize}
-
-\section{Orbits}
-%-------------------------------------------------------------------------------
-If $x \xeof \setM$ is given,
-then by collection together all other elements of $\setM$,
-which are images of group actions applied to $x$,
-one is led to the notion of \textit{orbit}.
-
-\subparagraph{}
-Let $\grpG$ be a group acting on a set $\setM$.
-Then for $x \xeof \setM$ the set
-$\operatorname{Orb}(x) := \set{g\,x}{g \xeof \grpG} \subseteq \setM$
-is called the \textit{orbit} of $x$ with respect to $\grpG$.
-The orbits of a group action on $\setM$ form equivalence classes
-of $\setM$ and are generated by the following relation:
-\[
-x \sim y
-\quad :\Longleftrightarrow \quad
-g \, x \eq y \, \mbox{ for a } g \in \grpG.
-\]
-Let $\setM / \grpG$ be the set of orbits in $\setM$.
-It is denoted the \textit{orbit space} of $\grpG$ in $\setM$.
-The mapping $\pi \: \setM \xto \setM / \grpG$,
-which assigns to each element $x \xeof \setM$ the corresponding orbit,
-is called the \textit{canonical projection} of $\setM$ on $\setM / \grpG$.
-
-\section{Transitive Operations and Fixpoints}
-%-------------------------------------------------------------------------------
-A group action $T$ is called \textit{transitive},
-if any pair of elements $x,y \xeof \setM$ can be transmitted into one another
-by an element $g \xeof \grpG$:
-$y \eq g\,x$.
-Hence transitive actions have exactly one orbit in $\setM$.
-The action is called \textit{simply transitive},
-if for each pair $x,y \xeof \setM$
-there is exactly \textit{one} element $g \xeof \grpG$ such that $g\,x \eq y$.
-
-\subparagraph{}
-The elements of a group $\grpG$,
-which let for a given group action $T \: \cross{T}{\setM} \xto \setM$
-a given element $x \xeof \setM$ unchanged,
-form a subgroup of $\grpG$.
-Let $\grpG$ be a group, $T$ be an action of $\grpG$ on a set $\setM$
-and $x \xeof \setM$:
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-The subgroup
-$\grpG_x := \set{g \xeof \grpG}{g\,x \eq x} \subseteq \grpG$ is called
-the \textit{isotropy group} of $x$ with respect to the action $T$.
-
-\item[2.]
-An element $x$ is called a \textit{fixpoint} of $T$,
-if $g \, x \eq x$ for all $g \xeof \grpG$
-(rsp. $\grpG_x \eq \grpG$).
-
-\item[3.]
-The action $T$ is called \textit{free},
-if it does not have any fixpoint.
-\end{itemize}
-
-\subparagraph{}
-If two elements $x,y \xeof \setM$ belong to one and the same orbit,
-then the related isotropy groups $\grpG_x,\grpG_y$
-are conjugated to one another,
-where each $g \xeof \grpG$ satisfying $g\,x \eq y$
-forms a conjugating element.
-
-\subparagraph{}
-If the base set $\setM$ is finite,
-then the cardinality of an orbit $\operatorname{Orb}(x)$
-is defined by the index of the isotropy group
-$\grpG_x$ of any element in the orbit:
-$\abs{\operatorname{Orb}(x) } := [\grpG:\grpG_x]$.
-
-\paragraph{}
-The following examples of group actions are known:
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-Let $\setM \eq \R^2$ and $\grpG$ be the group of rotations
-for elements $x \xeof \setM$ with center $\0 := (0,0)$.
-Then $\grpG$ is acting on $\setM$,
-and the orbits in $\setM$ are the singleton $\{\0\}$
-and all circles with center $\0$.
-The element $\0$ is the only fixpoint of the action,
-hence the action is neither transitive nor free.
-The isotropy groups are $\grpG_x \eq \{ \1 \}$
-for $x \neq \0$ and $\grpG_x \eq \grpG$ for $x \eq \0$.
-
-\item[2.]
-If the action is restricted to the set $\setM \setminus \{\0\}$,
-then it does not have fixpoints and therefore is free.
-
-\item[3.]
-The restriction of the action to the unit circle $\T$
-is free and transitive.
-\end{itemize}
+\end{comment}
 
 %------------------------------------------------------------------------------%
 %                                END OF DOCUMENT                               %
 %------------------------------------------------------------------------------%
 \end{document}
 
-  I. SETS, RELATIONS AND MAPPINGS
+  I. SETS, RELATIONS AND MAPPINGS*
      ----------------------------
-  1. Set Operations
-  2. Collections of Sets
-  3. Relations
-  4. Mappings
-  5. Cardinality of Sets
+  1. Set Operations*
+  2. Collections of Sets*
+  3. Relations*
+  4. Mappings*
+  5. Cardinality of Sets*
 
  II. BASIC CONCEPTS IN GROUP THEORY
      ------------------------------
   1. Semigroups and Monoids
   2. Groups
   3. Subgroups
-  4. Generating Sets and Free Groups
-  5. Cyclic Groups
-  6. Free Products of Groups
-  7. Translation and Conjugation
-  8. Normal Groups
-  9. Products and Sums of Groups
+  4. Generators
+  5. Products and Sums of Groups*
 
 III. GROUP HOMOMORPHISMS
      -------------------
-  1. Isomorphisms
-  2. The Isomorphism Theorem
-  3. Automorphism Groups
-  4. Exact Sequences of Groups
+  1. Translation and Conjugation
+  2. Normal Subgroups
+  3. Isomorphisms
+  4. The Isomorphism Theorem
+  5. Automorphism Groups
+  6. Exact Sequences of Groups*
 
  IV. ABELIAN GROUPS
      --------------
   1. Commutative Monoids
   2. Commutator Groups
-  3. The Structure Theorem
-  4. Free-Abelian Groups
-  5. Abelian Groups Generated by Abelian Monoids
-  6. The Tensor Product of Abelian Groups
+  3. Cyclic Groups
+  4. The Structure Theorem
+  5. Free-Abelian Groups*
+  6. Abelian Groups Generated by Abelian Monoids*
+  7. The Tensor Product of Abelian Groups*
 
-  V. FINITE GROUPS
-     -------------
-  1. Finite Groups with Small Order
-  2. Classification of Finite Simple Groups
-
- VI. GROUP ACTIONS ON SETS
+  V. GROUP ACTIONS ON SETS
      ---------------------
-  1. Permutation Groups
-  2. The Permutation Group of Finite Sets
-  3. Group Actions
-  4. Effective Operations
-  5. Orbits
-  6. Transitive Operations and Fixpoints
+  1. Left and Right Actions
+  2. Effective Actions
+  3. Transitive and Free Actions
+
+ VI. FINITE GROUPS*
+     -------------
+  1. Finite Groups with Small Order*
+  2. Classification of Finite Simple Groups*
+  3. Free Products of Finite Groups*
+  4. The Permutation Group of Finite Sets*
