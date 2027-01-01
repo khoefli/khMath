@@ -82,9 +82,8 @@ like functional analysis, mathematical physics and others.
 \section{Basic Theory of Banach Algebras}
 %------------------------------------------------------------------------------%
 A \textit{normed algebra} (rsp. \textit{Banach algebra}) is
-a normed linear space (rsp. Banach space)
-together with a multiplicative operation,
-which is compliant with the norm in some sense.
+a normed linear space (rsp. Banach space) together with a multiplication,
+which is compatible with the norm.
 
 \subparagraph{}
 More specifically,
@@ -120,7 +119,7 @@ thus a normed algebra is called a \textit{Banach algebra},
 if it is complete as a normed linear space.
 
 \subparagraph{} %- the unital Banach algebra of bounded linear operators
-A prominent example of a non-commutative Banach algebra is given by
+A prominent example of a non-commutative Banach algebra is
 the $\C$-algebra $\BO{\banX}$ of bounded linear operators
 $\linA \:\banX \xto \banX$,
 where $\banX$ is a real or complex Banach space.
@@ -139,7 +138,7 @@ then $\banB \cong \C$.
 
 \subparagraph{}
 In other words, 
-theorem \ref{GELFAND_MAZUR_THEOREM} states that
+Theorem \ref{GELFAND_MAZUR_THEOREM} states that
 the field of complex numbers is essentially the only complex Banach algebra,
 in which each element $x \neq 0$ is invertible.
 
@@ -149,7 +148,7 @@ The \textit{Neumann series} of $x \xeof \banB$ is defined by the infinite sum
 $s_x := \sum_{n=0}^{\infty} \, x^n$.
 If $s_x$ is convergent in $\banB$,
 then the element $\1-x$ is invertible,
-and a short computation showes that $(\1-x)^{-1} \eq s_x$.
+and a short computation shows that $(\1-x)^{-1} \eq s_x$.
 Like in the case $\banB \eq \C$,
 the {Neumann series} is convergent for all $x \xeof \banB$
 satisfying $\norm{x} < 1$.
@@ -185,7 +184,7 @@ as a complex unital Banach algebra.
 For any topological space $\topX$
 the function spaces $C_b(\topX)$ and $C_0(\topX)$,
 both endowed with the \textit{supremum norm}
-$\norm{f} := \sup_{\,x \in \topX} \abs{f(x)} $.
+$\norm{f} := \sup_{\,x \xeof \topX} \abs{f(x)} $.
 
 \subparagraph{}
 If $\topX$ is \textit{compact},
@@ -205,8 +204,8 @@ for $f,g \xeof L^1(\topG)$.
 It can be equipped with an involutional mapping $^* \: L^1(\topG) \xto L^1(\topG)$,
 defined by $ f^*(x) := \overline{f(-x)}$
 for $f \xeof L^1(\topG), x \xeof \topG$.
-Important examples for $\topG$ are the classical groups $\Rn$, $\Z$
-and $\mathbb{T} \eq \{z \xeof \C: \norm{z} \eq 1\}$.
+Important examples for $\topG$ are the classical groups $\Rd$, $\Z$
+and $\Torus := \{ z \xeof \C: \norm{z} \eq 1 \}$.
 
 \item[4.]
 The Banach algebra $L^{\infty}(\X)$ of essentially bounded functions
@@ -220,7 +219,7 @@ defined on a locally compact topological group $\topG$.
 The multiplication is defined by convolution of measures:
 \[
 (\mu \ast \nu)(B) \eqdef
-(\mu \times \nu) (\{(x,y) \in \topG \xtimes \topG:x+y \in B\})
+(\mu \times \nu) (\{(x,y) \xeof \topG \xtimes \topG:x+y \xeof B\})
 \]
 for any Borel set $B \subset \topG$.
 This Banach algebra is unital, 
@@ -238,7 +237,7 @@ is called a \textit{Banach algebra homomorphism},
 if it preserves multiplication according to 
 \[
 \Phi(x \circ y) \= \Phi(x) \circ \Phi(y)
-\fa x,y \in \banB_1.
+\fa x,y \xeof \banB_1.
 \]
 Moreover,
 $\banB_1$ and $\banB_2$ are said to be \textit{isomorphic} to each other, 
@@ -283,10 +282,9 @@ Since
 the weak-*-topology on $\banB'$ is weak*-compact
 by the \textit{Alaoglu-Bourbaki theorem},
 the Gelfand topology is locally compact and Hausdorff,
-and the spectruem $\Gamma$ becomes a locally compact Hausdorff space.
+and the spectrum $\Gamma$ becomes a locally compact Hausdorff space.
 Moreover, 
-it can be shown
-that if $\banB$ is unital,
+if $\banB$ is unital,
 then $\Gamma$ is compact.
 
 \paragraph{} %- Gelfand representation
@@ -338,12 +336,12 @@ and particularly from that of topological groups,
 which plays a fundamental role in our subject.
 
 \subparagraph{} %- topological groups
-There is a subclass within that of general topological spaces
-being of great importance in higher analysis,
+There is an important subclass of general topological spaces
+with applications in higher analysis,
 whose members are called \textit{topological groups}.
 They are mathematical objects having the algebraic structure of a group
 and a topological structure together.
-Both should to be consistent to each other in the following sense:
+Both structures must be compatible with each other in the following sense:
 let $(G,\circ)$ be an ordinary group and a topological space $(G,\topT)$
 at once.
 Then $G$ is called a \textit{topological group},
@@ -358,7 +356,7 @@ have to be continuous.
 \paragraph{} %- examples of topological groups
 Well-known examples of topological groups are:
 
-\begin{itemize}[leftmargin=12pt]
+\begin{itemize}[leftmargin=12pt,itemsep=1pt]
 \item[1.]
 each group $\grpG$ with its discrete topology $2^{\grpG}$,
 
@@ -369,13 +367,13 @@ the group $\R^{\times} := \R - \{0\}$,
 the group $\C^{\times} := \C - \{(0,0)\}$,
 
 \item[4.]
-the group $\R^+ := \{x \xeof \R: x >0\}$,
+the group $\R^+ := \{x \xeof \R \: x >0\}$,
 
 \item[5.]
 the additive groups $(\R,+)$ and $(\C,+)$,
 
 \item[6.]
-the \textit{circle group} $\mathbb{T} := \{z \xeof \C: \abs{z} \eq 1 \}$,
+the \textit{circle group} $\Torus := \{z \xeof \C \: \abs{z} \eq 1 \}$,
 
 \item[7.]
 each subgroup $\topU$ of a topological group $\topG$
@@ -396,11 +394,11 @@ too
 A well-known example of a group isomorphism is
 the \textit{exponential function} $t \mapsto e^{t}$,
 which maps the topological group $(\R,+)$ to the group $(\R^+,\cdot)$.
-Rather similar,
+Similarly,
 the function
 $t \xeof [0,1) \mapsto e^{2 \pi it}$
 forms a group isomorphism between the topological groups
-$\R / \Z$ and $\mathbb{T}$.
+$\R / \Z$ and $\Torus$.
 
 \paragraph{} %- automorphisms between topological groups
 Because in a topological group $\topG$
@@ -418,9 +416,9 @@ in this case.
 
 \subparagraph{}
 Moreover,
-the kind,
-how the identity $\1$ of a topological group $\topG$ lies
-in a given subgroup $\topU$,
+the way
+in which the identity $\1$ of a topological group $\topG$
+lies in a given subgroup $\topU$,
 determines the topology of that subgroup.
 In particular,
 
@@ -433,7 +431,7 @@ $\topU$ is discrete iff $\1$ is an isolated point of $\topU$.
 \end{itemize}
 
 \paragraph{} %- circle group
-Recall that the {circle group} $\mathbb{T}$ is the group
+Recall that the {circle group} $\Torus$ is the group
 consisting of all complex numbers of modulus $1$ with group operation
 \[
 e^{i \alpha} \circ e^{i \beta} \eqdef
@@ -443,20 +441,20 @@ e^{i(\alpha + \beta)},
 \]
 Endowed with the subset topology inherited
 from the standard topology on the field $\C$,
-the unit circle $\mathbb{T}$ forms a topological group.
-Consider the set $C(\topG,\mathbb{T})$
-consisting of all continuous functions $f \:\topG \xto \mathbb{T}$.
-It is a Hausdoff space,
+the unit circle $\Torus$ forms a topological group.
+Consider the set $C(\topG,\Torus)$
+consisting of all continuous functions $f \:\topG \xto \Torus$.
+It is a Hausdorff space,
 when endowing it with the compact-open topology.
 
 \subparagraph{} %- characters in the context of topological groups
 A \textit{character} $\chi$ is a (topological) group homomorphism
-from a topological group $\topG$ to the circle group $\mathbb{T}$
+from a topological group $\topG$ to the circle group $\Torus$
 and hence continuous.
-Let $\topG^*$ be the set of characters $\chi \:\topG \xto \mathbb{T}$,
-which forms a subset of the Hausdorff space $C(\topG,\mathbb{T})$.
-We can make $\topG^*$ into a topological space by introducing the subset topology
-{\wrt} the compact-open topology on $C(\topG,\mathbb{T})$.
+Let $\topG^*$ be the set of characters $\chi \: \topG \xto \Torus$,
+which forms a subset of the Hausdorff space $C(\topG,\Torus)$.
+We can make $\topG^*$ a topological space by introducing the subset topology
+{\wrt} the compact-open topology on $C(\topG,\Torus)$.
 
 \paragraph{} %- dual groups
 Performing multiplication of characters $\chi_1,\chi_2 \xeof \topG^*$ by
@@ -464,7 +462,7 @@ Performing multiplication of characters $\chi_1,\chi_2 \xeof \topG^*$ by
 \chi_1 \circ \chi_2\: g \mapsto \chi_1(g) \cdot \chi_2(g),
 \]
 we obtain a further character $\chi_1 \circ \chi_2 \xeof \topG^*$.
-It can be shown that this operation makes $\topG^*$ into a commutative group,
+This operation makes $\topG^*$ into a commutative group,
 called the \textit{character group} or the \textit{dual group} of $\topG$.
 Moreover,
 since the group operation in $\topG^*$ is continuous,
@@ -480,13 +478,12 @@ together with their dual groups and characters:
 {
 \begin{tabular}{|c|c|c|}
 \hline
-$\topG$ & $\topG^*$       & characters                            \\
+%------------------------------------------------------------------------------%
+$\topG$  & $\topG^*$             & characters                                \\
 \hline
-$\R$    & ${\R}^* \cong \R$ & $\chi_x(t) := e^{itx}, \, x \in \R$ \\
-$\Z$    & ${\Z}^* \cong \mathbb{T}$ & $\chi_z(n) := e^{inz},
-                 z \in \mathbb{T}$                                \\
-$\mathbb{T}$    & ${\mathbb{T}}^* \cong \Z$ & $\chi_n(z) := z^n, 
-                 \, n \in \Z$                                     \\
+$\R$     & ${\R}^* \cong \R$     & $\chi_x(t) := e^{itx}, \, x \xeof \R$     \\
+$\Z$     & ${\Z}^* \cong \Torus$ & $\chi_z(n) := e^{inz}, \, z \xeof \Torus$ \\
+$\Torus$ & ${\Torus}^* \cong \Z$ & $\chi_n(z) := z^n,     \, n \xeof \Z$     \\
 \hline
 \end{tabular}
 }
@@ -505,7 +502,7 @@ we have
 \]
 for all topological groups $\topG$ and $\topH$
 As a consequence,
-the group isomorphisms ${\Rn}^* \cong \Rn$ hold for every integer $n$.
+the group isomorphisms ${\Rd}^* \cong \Rd$ hold for every integer $d$.
 
 \fancyhead[OC] {\small{\textsc{4. LCA Groups and Pontryagin Duality}}}
 \section{LCA Groups and Pontryagin Duality}
@@ -514,14 +511,14 @@ A topological space is called \textit{locally compact},
 if every subset has a compact neighbourhood.
 In this text the abbreviation \textit{LCA group} consistently stands for
 a \textit{locally compact Abelian group}.
-The importance of locally compact groups is based on the fact
+The importance of locally compact groups stems from the fact
 that these groups have nontrivial characters,
 that is,
 $\topG^* \neq \{\chi_1\}$ for such a group ${\topG}$,
 where $\chi_1$ is the character with $\chi_1(x) \eq 1$ for $x \xeof \topG$.
 
 \subparagraph{}
-In the following wee assume that
+In the following we assume that
 the Abelian group ${\topG}$ is \textit{locally compact}.
 It then can be shown, for example by the {\ARZELA}-Ascoli theorem,
 that the dual group $\topG^*$ is also locally compact
@@ -549,7 +546,7 @@ that $\iota$ is surjective.
 The groups listed in table 1 are known examples of this duality.
 
 \subparagraph{}
-Pontryagin duality provides also remarkable relationships
+Pontryagin duality also provides relationships
 between the topological properties of $\topG$ and $\topG^*$:
 
 \begin{itemize}[leftmargin=15pt]
@@ -599,7 +596,7 @@ the mapping $\hat{f} \: \widehat{\topG} \mapsto \C$ according to
 \[
 \hat{f}(\chi) := \int_{\topG} \, f \, \overline{\chi} \, d\mu,
 \quad
-\chi \in \widehat{\topG}
+\chi \xeof \widehat{\topG}
 \]
 is called the \textit{Fourier transform} of $f$.
 
@@ -610,7 +607,7 @@ is called \textit{Fourier transformation}.
 \end{itemize}
 
 \paragraph{} %- properties of Fourier transformation
-Let us repeat some properties of Fourier transformation
+Let us recall some properties of Fourier transformation
 that are already known from the general Gelfand transformation:
 
 \begin{itemize}[leftmargin=12pt]
@@ -651,14 +648,14 @@ which lies even dense in $C_0(\Gamma_{\topG})$.
 \paragraph{} %- Fourier transformation for the groups R,Z,T
 It is natural to consider Fourier transformation
 on $L^1(\topG,+,\ast)$ for the classical groups
-$\R$, $\R^n$, $\Z$ and $\mathbb{T}$:
+$\R$, $\R^n$, $\Z$ and $\Torus$:
 
 \begin{itemize}[leftmargin=12pt]
 \item[1.]
 If $\topG \eq \R$,
 then the character group of $(\R,+)$ is the group $(\R,+)$ itself.
 Hence to function $f \xeof L^1(\R)$ is assigned the Fourier transform
-$\hat{f} \:\R \xto \C$,
+$\hat{f} \: \R \xto \C$,
 whose function values are defined as follows:
 \[
 \hat{f}(x) \eqdef
@@ -681,33 +678,33 @@ The Fourier transform of $f \xeof L^1(\R^n)$ is the function defined by
 Let $\topG \eq \Z$.
 The normed Haar measure on this group is simply the counting measure,
 and the character group $(\Z,+)$ is isomorphic to the multiplicative group
-$(\mathbb{T},\cdot)$.
-Hence the Fourier transform of a sequence $\{f_n\}_{n \in \N}$
-is the mapping $\hat{f} \: \mathbb{T} \xto \C$,
+$(\Torus,\cdot)$.
+Hence the Fourier transform of a sequence $\{f_n\}_{n \xeof \N}$
+is the mapping $\hat{f} \: \Torus \xto \C$,
 which is defined pointwise by the \textit{Fourier series}
 \[
 \hat{f}(\omega) \eqdef
  \frac{1}{\sqrt{2\pi}} \sum_{n= - \infty}^{\infty} f_n \, e^{-i n \omega},
- \quad (\omega \in \mathbb{T}).
+ \quad (\omega \xeof \Torus).
 \]
 
 \item[4.]
-The character group of the group $(\mathbb{T},\cdot)$ is isomorphic
+The character group of the group $(\Torus,\cdot)$ is isomorphic
 to the group $(\Z,+)$,
 hence the Fourier transform of a function
-$f \: \mathbb{T} \xto \R$ is the sequence $\hat{f}:\Z \xto \C$ with members
+$f \: \Torus \xto \R$ is the sequence $\hat{f} \: \Z \xto \C$ with members
 \[
 \hat{f}_n \eqdef
-\frac{1}{\sqrt{2\pi}} \int_{\mathbb{T}} f(z) \, e^{-inz} \, dz,
-\quad (n \in \Z).
+\frac{1}{\sqrt{2\pi}} \int_{\Torus} f(z) \, e^{-inz} \, dz,
+\quad (n \xeof \Z).
 \]
 \end{itemize}
 
 \paragraph{} %- inverse Fourier transformation
 %------------------------------------------------------------------------------%
-\textit{Inverse Fourier transformation} is the method
-how a function in the algebra $L^1(\topG)$ can be retrieved
-from the function values of its Fourier transforms.
+\textit{Fourier inversion} provides a method for
+retrieving a function in the algebra $L^1(\topG)$
+by the function values of its Fourier transform.
 
 \paragraph{}
 Since the adjoint group $\topG^*$ of a LCA group $\topG$
@@ -729,28 +726,27 @@ and we may define the \textit{inverse Fourier transform} $F$
 according to
 \[
 F(x) \= \int_{\topG^*} \hat{f}(\gamma) \, \overline{\gamma(x)} \, d \mu,
-\quad (x \in \topG).
+\quad (x \xeof \topG).
 \]
-It can be shown that the functions $f$ and $F$ are $\mu$-nearly everywhere
-identical on $\topG$.
+The functions $f$ and $F$ are $\mu$-nearly everywhere identical on $\topG$.
 
 \subparagraph{}
 Especially for the group $(\R,+)$,
 where $\R^*$ can be identified with $\R$,
 we obtain the inverse Fourier transform of $\hat{f} \xeof L^1(\R)$ according to
 \[
-F(x) \= \int_R \hat{f}(t) \, e^{itx} \, dt, \quad (x \in \R).
+F(x) \= \int_R \hat{f}(t) \, e^{itx} \, dt, \quad (x \xeof \R).
 \]
 
 \fancyhead[OC] {\small{\textsc{6. Fourier-Stieltjes Transformation}}}
 \section{Fourier-Stieltjes Transformation}
 %------------------------------------------------------------------------------%
 Let $\topX$ be any topological space and $\mu$ be a measure
-define on the Borel $\sigma$-algebra $\Borel{\topX}$.
+defined on the Borel $\sigma$-algebra $\Borel{\topX}$.
 A Borel set $B \subseteq \topX$ is called \textit{inner regular} if
 \[
 \mu(B) \= \sup \,
-          \{\mu(\compK): \compK \subset B, \, \compK \mbox{ kompact}\}.
+          \{\mu(\compK): \compK \subset B, \, \compK \mbox{ compact}\}.
 \]
 Then a measure $\mu$ is called \textit{inner regular},
 if so are all Borel sets.
@@ -760,7 +756,7 @@ Each inner regular measure on a topological space is said to be \textit{Radon}
 if it adopts finite values for compact sets.
 
 \subparagraph{}
-Rather similar,
+Similarly,
 a measure $\mu$ is called \textit{outer regular}
 if for each Borel set $B \subseteq \topX$ the equality
 \[
@@ -780,16 +776,16 @@ be the product measure defined on the group $\topG \xtimes \topG$.
 If $B \xeof \Borel{\topG}$ is measurable,
 then the set $B'$ is defined by
 \[
-B' \eqdef \{(x,y) \in \topG \times \topG: x+y \in B\}.
+B' \eqdef \{(x,y) \xeof \topG \times \topG: x+y \xeof B\}.
 \]
-This set is measurable {\wrt} the $\sigma$-Algebra
+This set is measurable {\wrt} the $\sigma$-algebra
 in $\topG \xtimes \topG$.
 Moreover,
 the \textit{convolution} operation $\mu_1 * \mu_2$
-of two measures $\mu_1$ und $\mu_2$ is defined to be the measure
+of two measures $\mu_1$ and $\mu_2$ is defined to be the measure
 \[
 (\mu_1 * \mu_2)(B) \eqdef (\mu_1 \times \mu_2)(B')
-\quad (B \in \Borel{\topG}),
+\quad (B \xeof \Borel{\topG}),
 \]
 which has the following properties:
 
@@ -812,10 +808,10 @@ which distinguishes from other measures in this algebra by the property
 that it is concentrated to the element $\0 \xeof \topG$.
 
 \paragraph{}
-In case of $\topG=(\Rn,+)$,
-we may regard the algebra $\MCR{\Rn,+,*}$ as the Banach algebra,
+In case of $\topG=(\Rd,+)$,
+we may regard the algebra $\MCR{\Rd,+,*}$ as the Banach algebra,
 that is norm-isomorphic to the completion
-of the non-unital convolution algebra $L^1(\Rn,+,*)$.
+of the non-unital convolution algebra $L^1(\Rd,+,*)$.
 
 \paragraph{} %- Fourier-Stieltjes transformation
 \textit{Fourier-Stieltjes transformation} is another phrase for
@@ -827,7 +823,7 @@ if $\mu \xeof \MCR{\topG,+,*}$,
 then the mapping $\hat{\mu}$ defined on the dual group $\topG^*$ by
 \[
 \hat{\mu}(\gamma) \eqdef
-\int_{\topG} -\gamma(x) \, d\, \mu(x), \quad \quad \gamma \in \topG^*
+\int_{\topG} -\gamma(x) \, d\, \mu(x), \quad \quad \gamma \xeof \topG^*
 \]
 is called \textit{Fourier-Stieltjes transform} of  $\mu$.
 
@@ -857,13 +853,13 @@ complex conjugation.
 \section{Fourier Transformation in Euclidean Space}
 %------------------------------------------------------------------------------%
 Finally,
-we elaborate \textit{Fourier transformation} in the spaces $\Rd$,
+we discuss {Fourier transformation} in the spaces $\Rd$,
 which is an important tool in advanced analysis with many useful applications,
 especially to the study of
 linear differential operators with constant coefficients.
 
 \paragraph{} %- convolutions
-Rather Fourier transformation can be defined in various linear spaces,
+Although Fourier transformation can be defined in various linear spaces,
 it is customary to introduce this mapping first in Lebesgue space $L^1(\Rd)$.
 Recall that this space contains all measurable functions $f \: \R \xto \C$
 having the property
@@ -904,7 +900,7 @@ called the \textit{Fourier transform} of $f$ and defined by
 where $\scalar{\xi}{x}$ is the usual inner product of $\xi,x \xeof \Rd$.
 
 \paragraph{} %- properties of Fourier transformation in L1
-Let us again collect the remarkable properties of the mapping $\FT$
+Let us again collect the properties of the mapping $\FT$
 in the special case $\topG \eq \topG^* \eq \Rd$:
 
 \begin{itemize}[leftmargin=12pt,itemsep=5pt]
@@ -936,7 +932,7 @@ $L^1(\Rd,+,\ast)$ and $C_0(\Rd,+,\cdot)$.
 
 \item[7.]
 If $f \xeof L^1(\Rd)$ and
-$g \: x \xeof \Rd \mapsto \abs{x} f(x) \in L^1(\Rd)$,
+$g \: x \xeof \Rd \mapsto \abs{x} f(x) \xeof L^1(\Rd)$,
 then $\hat{f} \xeof C^1(\Rd)$ and
 \[
 \partial_j f(x) \= \widehat{-i \, \xi_j f(\xi)}
@@ -948,7 +944,7 @@ then $\hat{f} \xeof C^1(\Rd)$ and
 %------------------------------------------------------------------------------%
 We now introduce Fourier transformation in the space $L^2(\Rd)$.
 Indeed,
-Recall that
+recall that
 this space consists of the measurable functions $u \: \Rd \xto \C$ satisfying
 \[
 \int_{\,\Rd} \, \abs{u} ^2 \, dx \, < \, \infty,
@@ -964,9 +960,9 @@ by formula \eqref{L1_FOURIER_TRANSFORM}.
 
 \subparagraph{}
 However, 
-if is not only a member of $L^1(\Rd)$, 
-but also $u \xeof L^2(\Rd)$,
-we define Fourier transformation a little bit different:
+if $u$ not only an element of $L^1(\Rd)$, 
+but also an element of $L^2(\Rd)$,
+we define Fourier transformation slightly different:
 \begin{equation}\label{L2_FOURIER_TRANSFORM}
 \hat{u}(\xi) \eqdef
 \frac{1}{(2 \pi)^{d/2}}
@@ -989,7 +985,7 @@ Now it is a crucial fact
 that $L^{1,2}(\Rd)$ is dense in $L^2(\Rd)$.
 Since the mapping $\FT$ is linear and continuous on $L^{1,2}(\Rd)$ ,
 it is even \textit{uniformly continuous} on that space
-and can be extended to an \textit{unitary},
+and can be extended to a \textit{unitary},
 that is,
 bijective and isometric linear operator
 $\FT_P \: L^2(\Rd) \xto L^2(\Rd)$,
@@ -997,7 +993,7 @@ called the \textit{Fourier-Plancherel operator}
 or the \textit{$L^2$-Fourier transformation} in $L^2(\Rd)$.
 
 \subparagraph{}
-But in general a function $u \xeof L^2(\Rd)$ is does not belong to $L^1(\Rd)$.
+But in general a function $u \xeof L^2(\Rd)$ it does not belong to $L^1(\Rd)$.
 Thus it is not possible to define the $L^2$-Fourier transform $\hat{u}$
 of every $u \xeof L^2(\Rd)$ using formula \eqref{L2_FOURIER_TRANSFORM}.
 However,
@@ -1024,12 +1020,12 @@ therefore it has also a meaning in the linear subspaces $H^k(\Rd)$
 for $k \xeof \N$.
 We define for each $k \xeof \N$ the real-valued mapping
 \begin{equation}\label{DEFINITION_OF_FUNCTION_P}
-p_k:x \in \Rd \mapsto (1 + \abs{x} ^{2k})^{1/2}
+p_k:x \xeof \Rd \mapsto (1 + \abs{x} ^{2k})^{1/2}
 \end{equation}
 and the linear space
 \[
 \cal{H}^k(\Rd) \eqdef
-\{ f \in L^2(\Rd): p_k \, \hat{f} \in L^2(\Rd) \},
+\{ f \xeof L^2(\Rd): p_k \, \hat{f} \xeof L^2(\Rd) \},
 \]
 which is Hilbertian with inner product
 $\scalar{f}{g}_{p_k} := \scalar{p_k \hat{f}}{p_k \hat{g}}$
@@ -1048,7 +1044,7 @@ so $\FT_P$ is a bijective isometric mapping
 from $H^k(\Rd)$ to $\cal{H}^k(\Rd)$, {\ie}
 \[
 \abs{f} _k \= \lVert \hat{f} \rVert _{p_k}
-\quad \, \qfa f \in H^k(\Rd).
+\quad \, \qfa f \xeof H^k(\Rd).
 \]
 
 \subparagraph{}
@@ -1058,7 +1054,7 @@ but with $s > 0$ instead of $k \xeof \N$.
 Let
 \[
 \cal{H}^s(\Rd) \eqdef
-\{ \, f \in L^2(\Rd): p_s \hat{f} \in L^2(\Rd) \, \},
+\{ \, f \xeof L^2(\Rd): p_s \hat{f} \xeof L^2(\Rd) \, \},
 \]
 then for $s \eq k \xeof \N$
 the spaces $\cal{H}^s(\Rd)$
@@ -1069,7 +1065,8 @@ however,
 we set $H^s(\Rd) := H^{-s}(\Rd)^*$.
 
 \paragraph{} %-- Fourier transformation in the space of tempered distributions
-We finally outline that
+Finally,
+we note that
 Fourier transformation can be extended
 to the very large space $\TD$ of \textit{tempered distributions}.
 
@@ -1090,8 +1087,8 @@ $\hat{\phi} \xeof \SRd$ according to the well-known formula
 \end{equation}
 
 \subparagraph{}
-The extraordinary meaning of Schwartz functions is based on the fact that
-their Fourier transforms has excellent properties.
+The particular importance of Schwartz functions stems from the fact
+that their Fourier transforms have excellent properties.
 More precisely,
 besides the well-known features of the Fourier transform in $L^1(\Rd,+,\ast)$,
 the mapping $\FT$ is \textit{bijective} on $\SRd$.
