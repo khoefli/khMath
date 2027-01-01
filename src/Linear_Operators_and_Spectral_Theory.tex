@@ -138,7 +138,7 @@ which satisfies for all $x,y \xeof \banX$ and $\lambda \xeof \F$
 \end{itemize}
 
 \paragraph{} %- norm topology
-Linear spaces may of course be equipped with different norms.
+Linear spaces may be equipped with different norms.
 We call two norms
 $\norm{\,\cdot\,}_{\alpha}$ and $\norm{\,\cdot\,}_{\beta}$
 on a linear space $\banX$ \textit{equivalent}
@@ -529,7 +529,7 @@ The space $\banX$ is denoted the \textit{domain space} of $\linA$,
 whereas $\banY$ is called the \textit{range space} of $\linA$.
 
 \paragraph{} %- domains of definition and choices of the domain space
-The domain of definition $\domain{\linA}$ may of course
+The domain of definition $\domain{\linA}$ may
 coincide with the whole space $\banX$,
 but it is often sufficient to require that 
 $\domain{\linA}$ lies dense in $\banX$,
@@ -2907,20 +2907,20 @@ the adjoint $\linA^*$ is symmetric, too.
 \paragraph{} %- multiplication operators
 We now introduce an important class of self-adjoint operators.
 Recall from \textsc{Lebesgue}'s integration theory
-that for a given measure space $(X,\salgB,\mu)$
-the linear space $L^2(X)$ of measurable, square-integrable functions
-$f\:X \xto \C$ forms a Hilbert space with inner product
+that for a given measure space $(\X,\salgB,\mu)$
+the linear space $L^2(\X)$ of measurable, square-integrable functions
+$f \: \X \xto \C$ forms a Hilbert space with inner product
 \[
-\scalar{f}{g} \eqdef \int_X f \, \overline{g} \, d\mu.
+\scalar{f}{g} \eqdef \int_{\X} f \, \overline{g} \, d\mu.
 \]
-If $m \: X \xto \C$ is measurable,
+If $m \: \X \xto \C$ is measurable,
 then the linear mapping $\linM_m$ defined by
 \[
 \linM_m:\;
 \begin{cases}[1.2]
-\quad \domain{\linM_m} & := \{f \xeof L^2(X) \: \; m \, f \in L^2(X)\}, \\
+\quad \domain{\linM_m} & := \{f \xeof L^2(\X) \: \; m \, f \in L^2(\X)\}, \\
 \quad (\linM_m f)(x)   & := m(x) \cdot f(x)   \;
-                            \for x \xeof X \and f \xeof \domain{\linM_m} \\
+                            \for x \xeof \X \and f \xeof \domain{\linM_m} \\
 \end{cases}
 \]
 is called a \textit{multiplication operator} with \textit{generator} $m$.
@@ -4657,7 +4657,7 @@ The following statements are equivalent:
 %------------------------------------------------------------------------------%
 The usefulness of m-accretivity is illustrated by the next theorem.
 By means of this concept,
-the celebrated \textit{Lumer-Phillips} \textit{theorem}
+the \textit{Lumer-Phillips} \textit{theorem}
 characterizes those linear operators
 that are infinitesimal generators of contractive C$_0$-semigroups:
 
@@ -4869,7 +4869,7 @@ if there exists $\theta {\,>\,} 0$ such that
 \re \, \sql(x,x) \, \geq \theta \norm{x}^2
 \qfa x \xeof \vecV.
 \]
-The celebrated \textit{Lax-Milgram lemma} states
+The well-known \textit{Lax-Milgram lemma} states
 that if $\sql$ is coercive,
 then the \textit{variational equation}
 \[
@@ -5766,7 +5766,7 @@ give rise to self-adjoint realizations in Hilbert space $\Lh$;
 \end{itemize}
 
 \subparagraph{}
-This list is of course only a small selection of results,
+This enumeration is of course only a small selection of results,
 but may give a good impression of
 how functional analysis tools can help to verify these quotations.
 Let us now go into the details:
@@ -6513,9 +6513,7 @@ this assertion also holds for the heat equation governed by $\linA_D$ itself.
 
 \paragraph{} %- Gauss-Weierstrass semigroup
 Let us finally consider this problem in the whole space $\Rd$,
-which,
-of course,
-is a free space problem.
+which then becomes a free space problem.
 Theorem \ref{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC} ensures
 that the realization $\Delta_D$ in Hilbert space $L^2(\Rd)$
 with domain of definition
@@ -6611,8 +6609,7 @@ these values are well-defined using so-called \textit{trace operators}.
 \subparagraph{}
 We first consider the case $k \eq 0$,
 corresponding to function values on the boundary.
-For a function $u \xeof C(\clG)$ there is,
-of course,
+For a function $u \xeof C(\clG)$ there is
 no difficulty in defining the function values $u(x)$ in $x \xeof \bndG$,
 usually denoted the \textit{trace values} of $u$ in $\bndG$.
 If $u \xeof \Lp$ is a Lebesgue function,
@@ -6679,8 +6676,7 @@ u(x),\,
 \quad (x \in \bndG)
 \]
 are well-defined for $u \xeof \SobW$.
-Of course,
-for $u \xeof C^k(\clG)$
+For $u \xeof C^k(\clG)$
 the trace values of $u$ at $x \xeof \bndG$ coincide
 with the values rsp. derivatives of $u$ at $x$ in the classical sense.
 Thus,
@@ -6888,7 +6884,7 @@ and will start with the simplest case $\J \eq \R$.
 \subparagraph{}
 If $\linA$ is a realization of $\A_1$ in Hilbert space $L^2(\R)$
 with domain of definition $\domain{\linA} \eq C_c^{\infty}(\R)$,
-then $\linA$ is of course densely defined. 
+then $\linA$ is densely defined. 
 For $\phi,\psi \xeof \domain{\linA}$ we compute
 \[
 \scalar{\linA \phi}{\psi} \eq

@@ -98,8 +98,8 @@ By a \textit{topological linear space} is meant an ordinary vector space $\vecV$
 over a topological field $\F$ (usually that of real or complex numbers),
 together with a topology $\topT_{\,\vecV}$ 
 such that addition $(x,y) \mapsto x\,{+}\,y$
-and outer multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
-Hence a multiplicity of topological concepts,
+and scalar multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
+Hence a variety of topological concepts,
 like
 the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
@@ -226,7 +226,8 @@ It turns out
 that each such pair $(\vecV,\topT_{\,\vecV})$ gives rise
 to a family of \textit{seminorms} on the space $\vecV$.
 By the concept of seminorm
-we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
+we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto [0,\infty)$
+having the properties
 
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(SN-1)] \quad
@@ -234,11 +235,11 @@ $\abs{\lambda x} \eq \abs{\lambda} \cdot \abs{x} \for \lambda \xeof \F$
 \textit{(homogeneity)},
 
 \item[(SN-2)] \quad
-$\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \xeof \vecV$
+$\abs{x+y} \, \leq \, \abs{x} + \abs{y} \for x,y \xeof \vecV$
 \textit{(subadditivity)},
 \end{itemize}
 
-which in particular implies $\abs{x} \leq 0$ for $x \xeof \vecV$
+which in particular implies $\abs{x} \geq 0$ for $x \xeof \vecV$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
@@ -295,7 +296,7 @@ is called a \textit{pre-{\FRECHET} space}.}.
 Alternatively,
 a locally convex space is {\FRECHET}
 \iff
-it is complete and its family of seminorms is at most countable.
+it is complete and its family of seminorms is separting and at most countable.
 In this case
 we may define a translation-invariant metric on a {\FRECHET} space $\vecV$
 according to
@@ -314,7 +315,7 @@ Based on the preceded results,
 a normed linear space is simply a pre-{\FRECHET} space,
 whose family of separating seminorms consists of only one element
 $\norm{\,\cdot\,} \eqdef \abs{\,\cdot\,} _0$,
-which of course must be a separating one,
+which course must be separating,
 that is,
 $\norm{x} \eq 0$ implies $x \eq \0$.
 
@@ -688,7 +689,7 @@ and the series is uneffected by rearrangements
 of the elements $e_{\alpha} \xeof \orthO$.
 
 \subparagraph{}
-There is of course the need to determine,
+There is the need to determine,
 whether a given orthonormal system $\orthO$ forms an orthonormal basis.
 In fact,
 it can be shown that
@@ -1091,7 +1092,7 @@ having \textit{compact} support
 \]
 usually denoted the \textit{space of test functions}.
 This function space plays an outstanding role in mathematical analysis,
-since it lies dense in a multiplicity of other function spaces.
+since it lies dense in a multitude of other function spaces.
 
 \subparagraph{}
 Unfortunately,
@@ -1264,7 +1265,7 @@ briefly written
 \, \eqdef \,
 \{\,f \in \Lp: \PA f \in \Lp, \; \abs{\alpha} \leq k \, \}.
 \]
-Sobolev spaces are of course linear spaces,
+Sobolev spaces are linear spaces,
 and in particular for $k \eq 0$
 the spaces $W^{0,p}(\G)$ are nothing but the Lebesgue spaces $\Lp$.
 

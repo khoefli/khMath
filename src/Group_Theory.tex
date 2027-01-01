@@ -56,7 +56,7 @@ It should be seen as a preparation for other mathematical
 subjects, which are based on group theory,
 like \textit{linear algebra} and others.
 
-\begin{comment}
+%\begin{comment}
 \fancyhead[OC]{\small{\textsc{Group Theory}}}
 \fancyhead[EC]{\small{\textsc{I. Sets, Relations and Mappings}}}
 %------------------------------------------------------------------------------%
@@ -553,60 +553,58 @@ holds for the fibers of $y \xeof \setM$.
 
 \section{Cardinality of Sets}
 %-------------------------------------------------------------------------------
-The notion of \textit{cardinality} of a set $\setM$ provides information
-on the number of its elements.
-If a set contains finite elements only,
-then it is called \textit{finite},
-otherwise it said to be \textit{infinite}.
+The notion of \textit{cardinality} provides information
+on the number of elements of a set.
+A first rough classification of sets is given as follows:
+a set is called \textit{finite}
+if it contains finitely many elements,
+otherwise it is called \textit{infinite}.
 
 \subparagraph{}
-To obtain a classification for \textit{infinite sets},
-we introduce the concept of \textit{identical cardinality} of sets.
-Two sets $\setM$ and $\setN$ are called to have {identical cardinality}, 
-if there is at least one bijective mapping $\iota \: \setM \xto \setN$.
-This defines an equivalence relation on the system of all sets.
-The related equivalence classes are called \textit{cardinal numbers}.
+To obtain a more precise classification for \textit{infinite sets},
+we introduce the concept of \textit{identical cardinality}.
+Two sets $\setM$ and $\setN$ are said to have {identical cardinality}
+if there exists a bijective mapping $\iota \: \setM \xto \setN$,
+which defines an equivalence relation in the totality of all sets.
+The equivalence classes of this relation are called \textit{cardinal numbers}.
 
 \paragraph{}
 A well-known criterion to establish identical cardinality of sets
 is the \textit{Cantor-Bernstein equivalence theorem}:
 
 \begin{theorem}
-Let a set $\setM$ have the same cardinality as a subset of a set $\setN$
-and let $\setN$ have the same cardinality as a subset of $\setM$.
-Then $\setM$ and $\setN$ have identical cardinality.
+Let a set $\setM$ have identical cardinality as a subset of a set $\setN$ and
+let       $\setN$ have identical cardinality as a subset of $\setM$.
+Then both sets have identical cardinality.
 \end{theorem}
 
 \paragraph{}
 The following theorem states
-that the power set of a given set has always larger cardinality
-as the set itself.
+that the power set of a set always has larger cardinality as the set itself:
 
 \begin{theorem}
 Let $\setM$ be a set and $\pot{\setM} $ be the power set.
-Then there is \textit{no} bijective mapping
-between $\setM$ and $\pot{\setM} $.
+Then there is \textit{no} bijection between $\setM$ and $\pot{\setM} $.
 \end{theorem}
 
 \subparagraph{}
 Those sets are of special interest
-that have identical cardinality like the set $\{1,2,\ldots,n\}$ for some $n$
-or like the set $\N$ of positive integers.
-In fact,
+that have the same cardinality as a certain set $\{1,2,\ldots,n\}$
+or the set $\N$ of positive numbers.
+Again,
 a set $\setM$ is called \textit{finite} in the first case
-and \textit{countable} or \textit{countable infinite} in the second case.
+but \textit{infinitely countable} or \textit{countable} for short
+in the second case.
 
 \subparagraph{}
-The sets of numbers $\Z$ and $\Q$ prove to be countable.
+The sets $\Z$ and $\Q$ are countable.
 However,
-the set $\R$ of real numbers,
-however,
-is not countable,
+the set $\R$ of real numbers is not countable,
 that is,
-it has a larger cardinality than $\N$, $\Z$ and $\Q$.
-This fact justifies the following definition:
-each set having same cardinality as $\R$ is called \textit{uncountable}.
-\end{comment}
+it has larger cardinality than $\N$, $\Z$ and $\Q$.
+This statement justifies the following definition:
+each set having the same cardinality as $\R$ is called \textit{uncountable}.
+%\end{comment}
 
 \fancyhead[OC]{\small{\textsc{Group Theory}}}
 \fancyhead[EC]{\small{\textsc{I. Basic Concepts}}}
@@ -628,8 +626,7 @@ then each mapping $\circ \: \cross{\grpH}{\grpH} \xto \grpH$ is called
 an \textit{inner operation}.
 It is  called \textit{associative} if
 \[
-(x \circ y) \circ z \= x \circ (y \circ z) \quad \mbox{for all }
-\, x,y,z \in \grpH.
+(x \circ y) \circ z \= x \circ (y \circ z) \; \fa x,y,z \in \grpH.
 \]
 Any pair $(\grpH,\circ)$,
 consisting of a set $\grpH$ and an associative inner operation $\circ$
@@ -639,8 +636,7 @@ An element $\1 \xeof \grpH$ of a semigroup $\grpH$ is said to be
 a \textit{unital} or an \textit{identity element} of $\grpH$,
 if
 \[
-x \circ \1 \= \1 \circ x \= x \quad \mbox{ for all }
-x \in \grpH.
+x \circ \1 \= \1 \circ x \= x \; \fa x \in \grpH.
 \]
 An identity element of a semigroup is always unique,
 that is,
@@ -699,8 +695,8 @@ if $x \circ y \eq y \circ x \eq \1$.
 For each $x \xeof \grpG$ there is at most one inverse element,
 usually denoted by $x^{-1}$,
 and if $x$ has an inverse element,
-then it is called $x$ \textit{invertible}
-(if the monoid is commutative, then one often writes $-x$ instead of $x^{-1}$).
+then $x$ is called \textit{invertible}
+(if the monoid is Abelian, one often writes $-x$ instead of $x^{-1}$).
 We always have $(x^{-1})^{-1} \eq x$ and
 $(x \circ y)^{-1} \eq y^{-1} \circ x^{-1}$ for $x,y \xeof \grpG$.
 The identity element is always inverse to itself, {\ie} $\1^{-1} \eq \1$.
@@ -712,28 +708,31 @@ A group is characterized by the fact
 that there is defined an inner operation on the base set,
 a identity element exists and each element is invertible. 
 
-\begin{itemize}[leftmargin=15pt]
+\paragraph{} %-- examples of groups
+The following examples of groups are well-known:
+
+\begin{itemize}[leftmargin=15pt,itemsep=1pt]
 \item[1.]
-Each singleton forms a group, called a \textit{trivial group}.
+Each singleton, called a \textit{trivial group}.
 
 \item[2.]
-Each set $\{\1,x\}$ forms a group by the operation $x \circ x \mapsto \1$.
+Each set $\{\1,x\}$ with action $x \circ x \mapsto \1$.
 
 \item[3.]
-The number sets $\Z,\Q,\R$ and $\C$ with addition are groups.
+The number sets $\Z,\Q,\R$ and $\C$ with addition.
 
 \item[4.]
-The sets $m \Z := \set{n \xeof \Z}{ n \eq m \cdot z, \, z \xeof \Z}$
-with addition are groups.
+The sets $m \Z := \{ n \xeof \Z \: n \eq m {\cdot} z, \, z \xeof \Z \}$
+with addition.
 
 \item[5.]
 The sets $\R^{\times} := \R \setminus \{0\}$
 and      $\C^{\times} := \C \setminus \{0\}$
-with multiplication are groups.
+with multiplication.
 
 \item[6.]
 The set of regular $(d,d)$-matrices with real entries
-and with matrix multiplication forms a group,
+and with matrix multiplication,
 called the \textit{linear group} $\GL{d,\R} $.
 
 \item[7.]
@@ -745,10 +744,10 @@ A \, \triangle \, B
 (A \setminus B) \, \cup \, (B \setminus A).
 \]
 Then the collection of sets $\pot{\setM}$ with operation $\triangle$
-forms a commutative group.
+is an Abelian group.
 The identity element is the empty set,
 and the inverse element of $A \xeof \pot{\setM}$
-is the complementary set $\setM \setminus A$.
+is the complement $\setM \setminus A$.
 \end{itemize}
 
 \section{Subgroups}
@@ -880,6 +879,60 @@ such that $F(\setM)$ is free over the image $\iota(\setM)$.
 The group $F(\setM)$ is called the \textit{freely generated} group by $\setM$.
 \end{comment}
 
+\section{Cyclic Groups}
+%-------------------------------------------------------------------------------
+If a group $\grpG$ is generated by a singleton $\{g\} \xsubset \grpG$,
+then for each other element $h \xeof \grpG$ there is an integer $z$
+such that $g^z \eq h$.
+In this case the group has a very simple structure.
+Any group $\grpG$ is called \textit{cyclic}
+if there is an element $g \xeof \grpG$ with $[g] \eq \grpG$.
+
+\subparagraph{}
+For a cyclic group each $g$ with $[g] \eq \grpG$ is called a
+\textit{primitive element} or a \textit{generator} of $\grpG$,
+Cyclic groups obviously are Abelian.
+
+\subparagraph{}
+If $\grpG$ is a \textit{finite} cyclic group of order $n \xeof \N$
+and $g$ a primitive element of $\grpG$,
+then $\grpG$ consists of the elements
+\[
+\{ g, g^2, g^3, \ldots, g^{n-1}, \1 \}.
+\]
+The \textit{order} $\ord(g)$ of an element $g \xeof \grpG$
+is the smallest positive integer $n$ such that $g^n \eq \1$.
+Clearly,
+the identity $\ord(g) \eq \abs{\grpG} $ holds
+for a generator $g$ of a finite cyclic group $\grpG$.
+On the other hand,
+if $g \xeof \grpG$ is an element of a group $\grpG$,
+then generated subgroup $[g]$ is denoted
+the \textit{cyclic subgroup of $\grpG$ with generator $g$}.
+
+\subparagraph{}
+Given a group $\grpG$,
+the set $\operatorname{Tor}(\grpG)$
+of all elements $x \xeof \grpG$ with $x^n \eq \1$ for $n \xeof \N$
+is called the \textit{torsion set} of $\grpG$.
+Any group $\grpG$ is called \textit{torsion-free}
+if $\operatorname{Tor}(\grpG)$ is empty.
+If $\grpG$ is Abelian,
+then $\operatorname{Tor}(\grpG)$ forms a subgroup of $\grpG$.
+
+\begin{itemize}[leftmargin=15pt]
+\item[1.]
+The groups $\Z_m := \Z / m\Z$ are cyclic for $m > 1$.
+\item[2.]
+For a finite cyclic group $\grpG$ each element
+is a torsion element,
+that is,
+$\grpG \eq \operatorname{Tor}(\grpG)$.
+\item[3.]
+The group $(\Z,+)$ is cyclic with generators $1$ or $-1$
+as well as torsion-free.
+\end{itemize}
+
 \begin{comment}
 \section{Products and Sums of Groups}
 %-------------------------------------------------------------------------------
@@ -970,7 +1023,7 @@ and the equivalence classes of this relation are said to be
 the \textit{conjugacy classes} of the group.
 
 \paragraph{}
-The following examples of translations and conjugacy classes are known:
+Here is a list of examples of translations and conjugacy classes:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
@@ -979,26 +1032,29 @@ are given by the mappings $z \mapsto z+n$ rsp. $z \mapsto z-n$
 ($n \xeof \N$).
 
 \item[2.]
-If $(\grpG,+)$ is commutative,
+If $(\grpG,+)$ is Abelian,
 then the conjugacy classs of $\grpG$ are the singletons of $\grpG$.
 \end{itemize}
 
 \subparagraph{}
-The notion of conjugation can be extended to subgroups:
-indeed,
-two subgroups $\grpU_1,\grpU_2$ of $\grpG$ are called \textit{conjugated},
-if there is $g \xeof \grpG$ such that
-$\grpU_2 \eq \set{g \circ x \circ g^{-1}}{x \xeof \grpU_1}$.
-For any fixed subgroup $\grpU$ of $\grpG$ let
+The notion of conjugation can be extended to subgroups.
+The subgroups $\grpU_1,\grpU_2$ of $\grpG$ are called \textit{conjugated}
+to each other
+if there exists $g \xeof \grpG$ such that
+$\grpU_2 \eq \{ g \circ x \circ g^{-1} \: x \xeof \grpU_1 \}$.
+For any subgroup $\grpU$ of $\grpG$ let
 \[
-N_{\grpU} \eqdef \set{g \in \grpG}{g \circ \grpU \circ g^{-1} \eq \grpU}
+N_{\grpU} \eqdef \{g \in \grpG \: g \circ \grpU \circ g^{-1} \eq \grpU \}
 \]
 be the set of all elements of $\grpG$
 that map $\grpU$ onto itself by conjugation.
 This set is called the \textit{normalizer} of $\grpU$ and forms a subgroup
 of $\grpG$,
 which contains $\grpU$ as a further subgroup.
-Hence we always have $\grpU \subseteq N_{\grpU} \subseteq \grpG$.
+Hence we always have
+\[
+\grpU \subseteq N_{\grpU} \subseteq \grpG.
+\]
 
 \section{Normal Subgroups}
 %-------------------------------------------------------------------------------
@@ -1038,10 +1094,10 @@ and $\grpG / \grpU$ endowed with the operation $\bullet$
 has the structure of a group.
 The group $(\grpG / \grpU,\bullet)$ is called the \textit{factor group}
 of $\grpG$ by $\grpU$.
+The method to construct the factor group for $\grpG$ and $\grpU$
+is called a \textit{factorization}.
 
-\subparagraph{}
-The method to build the factor group for a group $\grpG$
-by a normal subgroup $\grpU$ is called a \textit{factorization}.
+\paragraph{} %- examples of factor groups
 We enumerate some examples of factor groups:
 
 \begin{itemize}[leftmargin=15pt,itemsep=2pt]
@@ -1067,11 +1123,11 @@ is normal.
 \section{Homomorphisms}
 %-------------------------------------------------------------------------------
 Let $(\grpG_1,\circ)$, $(\grpG_2,\bullet)$ be arbitrary groups.
-Any mapping $\phi \: \grpG_1 \xto \grpG_2$ is called
+Any mapping $\Phi \: \grpG_1 \xto \grpG_2$ is called
 a \textit{group homomorphism} between $\grpG_1$ and $\grpG_2$,
 if
 \[
-\phi(x \circ y) \eq \phi(x) \bullet \phi(y) \quad \fa x,y \in \grpG_1.
+\Phi(x \circ y) \eq \Phi(x) \bullet \Phi(y) \quad \fa x,y \in \grpG_1.
 \]
 
 \subparagraph{}
@@ -1079,28 +1135,28 @@ By group homomorphisms the identiy element of a group is mapped
 to the identiy element again.
 Moreover,
 each subgroup of $\grpG_1$ is mapped to a subgroup of $\grpG_2$,
-and in particular the range $\phi(\grpG_1)$ forms a subgroup of $\grpG_2$.
+and in particular the range $\Phi(\grpG_1)$ forms a subgroup of $\grpG_2$.
 
 \subparagraph{}
-A group homomorphism $\phi$ is called a \textit{monomorphism},
-if the mapping $\phi$ is injective,
+A group homomorphism $\Phi$ is called a \textit{monomorphism},
+if the mapping $\Phi$ is injective,
 and it is called an \textit{epimorphism},
-if $\phi$ is surjective.
+if $\Phi$ is surjective.
 Moreover,
-if $\phi$ is bijective ({\ie} a monomorphism and an epimorphism at once),
-then $\phi$ is called an \textit{isomorphism}.
+if $\Phi$ is bijective ({\ie} a monomorphism and an epimorphism at once),
+then $\Phi$ is called an \textit{isomorphism}.
 
-\section{Isomorphisms}
+\section{Isomorphisms and Automorphisms}
 %-------------------------------------------------------------------------------
 Two groups $(\grpG_1,\circ)$ and $(\grpG_2,\bullet)$ are said to be
 \textit{isomorphic} to each other
 (notation: $\grpG_1 \cong \grpG_2$),
-if there is a group isomorphism $\phi \: \grpG_1 \xto \grpG_2$.
+if there is a group isomorphism $\Phi \: \grpG_1 \xto \grpG_2$.
 In this case we can talk of \textit{tructural equivalence}
 of these groups.
 It is a basic task in group theory to classify all groups up to isomorphisms.
 
-\begin{itemize}[leftmargin=15pt]
+\begin{itemize}[leftmargin=15pt,itemsep=1pt]
 \item[1.]
 Let $\grpG$ be a group and $N \subset \grpG$ be a normal subgroup.
 Then the projection mapping $\pi\:\grpG \xto \grpG/N$, $x \mapsto [x]$
@@ -1122,13 +1178,13 @@ is isomorphic to the group $\Z_2$.
 This is also valid for the groups $(\{1,-1\}, \cdot)$ and $(\{0,1\},+)$.
 \end{itemize}
 
-\subparagraph{}
-If $\phi_1 \: \grpG_1 \xto \grpG_2$ and $\phi_2 \: \grpG_2 \xto \grpG_3$
+\paragraph{}
+If $\Phi_1 \: \grpG_1 \xto \grpG_2$ and $\Phi_2 \: \grpG_2 \xto \grpG_3$
 are homomorphisms,
-then the mapping $\phi_2 \circ \phi_1 \: \grpG_1 \xto \grpG_3$
+then the mapping $\Phi_2 \circ \Phi_1 \: \grpG_1 \xto \grpG_3$
 is a homomorphism, too,
-and with each isomorphism $\phi       \: \grpG_1 \xto \grpG_2$
-the inverse map            $\phi^{-1} \: \grpG_2 \xto \grpG_1$
+and with each isomorphism $\Phi      \: \grpG_1 \xto \grpG_2$
+the inverse map           $\Phi^{-1} \: \grpG_2 \xto \grpG_1$
 is an isomorphism as well.
 Groups together with their homomorphisms form a \textit{category},
 which is usually denoted by \textit{(gr)}.
@@ -1143,33 +1199,32 @@ $\grpU_1,\grpU_2$ are normal subgroups of $\grpG$,
 $[\grpU_1 \cup \grpU_2] \eq \grpG$
 and $\grpU_1 \cap \grpU_2 \eq \{ \1 \}$.
 
-\section{The Isomorphism Theorem}
-%-------------------------------------------------------------------------------
+\paragraph{} %- the isomorphism theorem
 In the following let $\grpG_1,\grpG_2$ be groups and
-$\phi \: \grpG_1 \xto \grpG_2$ be a group homomorphism.
-Then the \textit{kernel} of $\phi$ is the set of all elements of $\grpG_1$,
-which are mapped by $\phi$ to the identity element $\1 \xeof \grpG_2$,
+$\Phi \: \grpG_1 \xto \grpG_2$ be a group homomorphism.
+Then the \textit{kernel} of $\Phi$ is the set of all elements of $\grpG_1$,
+which are mapped by $\Phi$ to the identity element $\1 \xeof \grpG_2$,
 in short
 \[
-\kernel{\phi} \eqdef \{x \in \grpG_1 \: \phi(x) \eq \1 \}.
+\kernel{\Phi} \eqdef \{x \in \grpG_1 \: \Phi(x) \eq \1 \}.
 \]
 Obviously,
-$\phi$ is injective
+$\Phi$ is injective
 \iff
-$\kernel{\phi} \eq \{\1\}$.
-The kernel of a homomorphism $\phi \: \grpG_1 \xto \grpG_2$
+$\kernel{\Phi} \eq \{\1\}$.
+The kernel of a homomorphism $\Phi \: \grpG_1 \xto \grpG_2$
 forms a normal subgroup of $\grpG_1$,
-hence one can perform the factor group $\grpG_1 / \kernel{\phi}$.
+hence one can perform the factor group $\grpG_1 / \kernel{\Phi}$.
 
 \paragraph{}
 The \textit{homomorphism theorem of group theory} states
-that the factor group $\grpG_1 / \kernel{\phi}$ and the range
-$\phi(\grpG_1)$ are structurally equivalent.
+that the factor group $\grpG_1 / \kernel{\Phi}$ and the range
+$\Phi(\grpG_1)$ are structurally equivalent.
 
 \begin{theorem}
-Let $\grpG_1$, $\grpG_2$ be groups and $\phi \: \grpG_1 \xto \grpG_2$
+Let $\grpG_1$, $\grpG_2$ be groups and $\Phi \: \grpG_1 \xto \grpG_2$
 be a homomorphism.
-Then the groups $\grpG_1 / \kernel{\phi}$ and $\phi(\grpG_1)$
+Then the groups $\grpG_1 / \kernel{\Phi}$ and $\Phi(\grpG_1)$
 are isomorphic to each other.
 \end{theorem}
 
@@ -1177,8 +1232,8 @@ are isomorphic to each other.
 On the other hand,
 if $\setN \subset \grpG_1$ is a normal subgroup of $\grpG_1$
 and $\grpG_2$ a group,
-then there is a group homomorphism $\phi \: \grpG_1 \xto \grpG_2$
-with $\kernel{\phi} \eq \setN$.
+then there is a group homomorphism $\Phi \: \grpG_1 \xto \grpG_2$
+with $\kernel{\Phi} \eq \setN$.
 The normal subgroups of a group $\grpG$ correspond to the kernels
 of group homomorphisms from $\grpG$ to other groups.
 
@@ -1197,29 +1252,57 @@ $\pi_{\alpha} \: \prod_{\alpha \in I} \grpG_{\alpha} \xto \grpG_{\alpha}$).
 \paragraph{} %- automorphisms
 Especially in the case of $\grpG \eq \grpG_1 \eq \grpG_2$,
 each group homomorphism
-$\phi\:\grpG \xto \grpG$ is called an \textit{endomorphism}.
-Any subgroup $\grpU \subset G$ is called $\phi$-invariant
-rsp. a \textit{characteristic subgroup} of $\grpG$ {\wrt} $\phi$,
-if $\phi(\grpU) \subseteq \grpU$.
+$\Phi\:\grpG \xto \grpG$ is called an \textit{endomorphism}.
+Any subgroup $\grpU \subset G$ is called $\Phi$-invariant
+rsp. a \textit{characteristic subgroup} of $\grpG$ {\wrt} $\Phi$,
+if $\Phi(\grpU) \subseteq \grpU$.
 Furthermore,
-if $\phi$ is bijective,
-then $\phi$ is called an \textit{automorphism} on $\grpG$,
-and the inverse map $\phi^{-1}$ is also an automorphism on $\grpG$.
+if $\Phi$ is bijective,
+then $\Phi$ is called an \textit{automorphism} on $\grpG$,
+and the inverse map $\Phi^{-1}$ is also an automorphism on $\grpG$.
 
 \subparagraph{}
-The automorphism $\phi \: \grpG \xto \grpG$ of a group $\grpG$
+The automorphism $\Phi \: \grpG \xto \grpG$ of a group $\grpG$
 together with the composition mappings
 forms a group $\operatorname{Aut}(\grpG)$,
 called the \textit{automorphism group} of $\grpG$.
 It is a subgroup of the permutation group $\operatorname{per}(\grpG)$.
 
 \subparagraph{}
-Each conjugation $\phi_g$ of a group $\grpG$ with an element $g \xeof \grpG$
+Each conjugation $\Phi_g$ of a group $\grpG$ with an element $g \xeof \grpG$
 is an automorphism on $\grpG$.
 The set of all conjugations on $\grpG$ constitutes a normal subgroup of
 $\operatorname{Aut}(\grpG)$,
 the so-called \textit{inner automorphism group} of $\grpG$.
 Hence every conjugation is denoted an \textit{inner automorphism}.
+
+\section{Commutator Groups}
+%-------------------------------------------------------------------------------
+Each element of the form $aba^{-1}b^{-1} \xeof \grpG$ in a group
+$\grpG$ with $a,b \xeof \grpG$ is called a \textit{commutator} of $\grpG$.
+By means of commutators it is possible to construct for each group $\grpG$
+an \textit{Abelian} group $\grpG^{ab}$.
+For this, let
+\[
+\com(\grpG) \eqdef [\{aba^{-1}b^{-1} \: a,b \in \grpG\}].
+\]
+be the subgroup generated by the set of commutators.
+This subgroup is normal in $\grpG$,
+called the \textit{commutator group} of $\grpG$,
+and the associated factor group $\grpG^{ab} := G / \com(\grpG)$
+is always Abelian.
+
+\subparagraph{}
+We also have a natural epimorphism $\pi \: \grpG \xto G^{ab}$.
+If $\Phi \: \grpG \xto \grpA$ is a group homomorphism
+to an Abelian group $\grpA$,
+then there is exactly one mapping
+$\Psi\: G^{ab} \xto \grpA$ with $\Phi \eq \Psi \circ \pi$.
+
+\subparagraph{}
+For an Abelian group $\grpA$ the identity element
+is the only one commutator,
+and $\grpA \eq \grpA^{ab}$ holds.
 
 \begin{comment}
 \section{Exact Sequences of Groups}
@@ -1270,20 +1353,17 @@ since $(\{-1,1\},\cdot) \cong (\Z_2,+)$ and the following sequence is exact:
 \item[2.]
 The group $E_3$ of \textit{Euclidean movements} contains the mappings
 $\phi \: \R^3 \xto \R^3$ of type $\phi(x) := Ax + b$,
-where $A \xeof \OG{3,\R}$ and $b \xeof \R^3$.
+where $A \xeof \OG{3,\R} $ and $b \xeof \R^3$.
 Then $E_3$ is the semidirect product
 between the subgroup of rotations $\OG{3,\R}$
 and the subgroup $\R^3$ of translations.
 \end{itemize}
-\end{comment}
 
 \fancyhead[OC]{\small{\textsc{Group Theory}}}
 \fancyhead[EC]{\small{\textsc{III. Abelian Groups}}}
 %------------------------------------------------------------------------------%
 \part{Abelian Groups}                                                          %
 %------------------------------------------------------------------------------%
-Let us repeat that \textit{Abelian groups} are those groups,
-whose group operation is {commutative}.
 For each Abelian group $(\grpA,+)$ there is a natural outer multiplication
 $\cdot \: \cross{\Z}{\grpA} \xto \grpA$ according to
 \[
@@ -1304,12 +1384,12 @@ $\riR$-modules.
 \section{Commutative Monoids}
 %-------------------------------------------------------------------------------
 If $(\grpA,+)$ rsp. $(\grpA',+)$ are commutative semigroups and
-$\phi \: \grpA \xto \grpA'$ rsp. $\psi \: \grpA \xto \grpA'$
+$\Phi \: \grpA \xto \grpA'$ rsp. $\Psi \: \grpA \xto \grpA'$
 are group homomorphisms,
 then the mapping
 \[
-\phi + \psi\: \grpA \xto \grpA', \quad
-(\phi+\psi)\,g := \phi \,g \,+\, \psi \,g
+\Phi + \Psi\: \grpA \xto \grpA', \quad
+(\Phi+\Psi)\,g := \Phi \,g \,+\, \Psi \,g
 \]
 is also a group homomorphism.
 The set $\operatorname{Hom}(\grpA,\grpA')$ of homomorphisms
@@ -1328,90 +1408,8 @@ $\sigma$ of $\{1,\ldots,n\}$.
 \subparagraph{}
 Let $S$ be a basis of $\grpA$.
 Then for each mapping $\alpha \: S \xto \grpA'$ there is exactly one
-homomorphism $\phi\:\grpA \xto \grpA'$
-such that $\phi(s) \eq \alpha(s)$ for $s \xeof S$.
-
-\section{Commutator Groups}
-%-------------------------------------------------------------------------------
-Each element of the form $aba^{-1}b^{-1} \xeof \grpG$ in a group
-$\grpG$ with $a,b \xeof \grpG$ is called a \textit{commutator} of $\grpG$.
-By means of commutators it is possible to construct for each group $\grpG$
-an \textit{Abelian} group $\grpG^{ab}$.
-For this, let
-\[
-\com(\grpG) \eqdef [\{aba^{-1}b^{-1} \: a,b \in \grpG\}].
-\]
-be the subgroup generated by the set of commutators.
-This subgroup is normal in $\grpG$,
-called the \textit{commutator group} of $\grpG$,
-and the associated factor group $\grpG^{ab} := G / \com(\grpG)$
-is always Abelian.
-
-\subparagraph{}
-We also have a natural epimorphism $\pi \: \grpG \xto G^{ab}$.
-If $\phi \: \grpG \xto \grpA$ is a group homomorphism
-to an Abelian group $\grpA$,
-then there is exactly one mapping
-$\psi\: G^{ab} \xto \grpA$ with $\phi \eq \psi \circ \pi$.
-
-\subparagraph{}
-For an Abelian group $\grpA$ the identity element
-is the only one commutator,
-and $\grpA \eq \grpA^{ab}$ holds.
-
-\section{Cyclic Groups}
-%-------------------------------------------------------------------------------
-If a group $\grpG$ is generated by a singleton $\{g\} \xsubset \grpG$,
-then for each other element $h \xeof \grpG$ there is an integer $z$
-such that $g^z \eq h$.
-In this case the group has a very simple structure.
-Any group $\grpG$ is called \textit{cyclic}
-if there is an element $g \xeof \grpG$ with $[g] \eq \grpG$.
-
-\subparagraph{}
-For a cyclic group each $g$ with $[g] \eq \grpG$ is called a
-\textit{primitive element} or a \textit{generator} of $\grpG$,
-Cyclic groups obviously are Abelian.
-
-\subparagraph{}
-If $\grpG$ is a \textit{finite} cyclic group of order $n \xeof \N$
-and $g$ a primitive element of $\grpG$,
-then $\grpG$ consists of the elements
-\[
-\{ g, g^2, g^3, \ldots, g^{n-1}, \1 \}.
-\]
-The \textit{order} $\ord(g)$ of an element $g \xeof \grpG$
-is the smallest positive integer $n$ such that $g^n \eq \1$.
-Clearly,
-the identity $\ord(g) \eq \abs{\grpG} $ holds
-for a generator $g$ of a finite cyclic group $\grpG$.
-On the other hand,
-if $g \xeof \grpG$ is an element of a group $\grpG$,
-then generated subgroup $[g]$ is denoted
-the \textit{cyclic subgroup of $\grpG$ with generator $g$}.
-
-\subparagraph{}
-Given a group $\grpG$,
-the set $\operatorname{Tor}(\grpG)$
-of all elements $x \xeof \grpG$ with $x^n \eq \1$ for $n \xeof \N$
-is called the \textit{torsion set} of $\grpG$.
-Any group $\grpG$ is called \textit{torsion-free}
-if $\operatorname{Tor}(\grpG)$ is empty.
-If $\grpG$ is Abelian,
-then $\operatorname{Tor}(\grpG)$ forms a subgroup of $\grpG$.
-
-\begin{itemize}[leftmargin=15pt]
-\item[1.]
-The groups $\Z_m := \Z / m\Z$ are cyclic for $m > 1$.
-\item[2.]
-For a finite cyclic group $\grpG$ each element
-is a torsion element,
-that is,
-$\grpG \eq \operatorname{Tor}(\grpG)$.
-\item[3.]
-The group $(\Z,+)$ is cyclic with generators $1$ or $-1$
-as well as torsion-free.
-\end{itemize}
+homomorphism $\Phi\:\grpA \xto \grpA'$
+such that $\Phi(s) \eq \alpha(s)$ for $s \xeof S$.
 
 \section{The Structure Theorem}
 %-------------------------------------------------------------------------------
@@ -1442,7 +1440,8 @@ An important consequence from this structure theorem is given by the fact
 that each cyclic group is isomorphic to one of the groups
 $\Z$ and $\Z_m$ ($m > 1$).
 
-\paragraph{}
+\section{Free-Abelian Groups}
+%-------------------------------------------------------------------------------
 Let $\setM$ be a set and $\cal{F}(\setM)$ be
 the set of all mappings $f \: \setM \xto \Z$
 having the property $f(x) \neq 0$ for finitely many $x \xeof \setM$ only.
@@ -1458,15 +1457,13 @@ which identifies $\setM$ as a subset of $\cal{F}(\setM)$.
 The group $\cal{F}(\setM)$ together with the embedding $\iota$ is characterized
 by the following universal property:
 for each mapping $f \: \setM \xto \grpA$ to an Abelian group $\grpA$
-there is exactly one group homomorphism $\phi \: \cal{F}(\setM) \xto \grpA$
-such that $\phi \circ \iota \eq f$.
+there is exactly one group homomorphism $\Phi \: \cal{F}(\setM) \xto \grpA$
+such that $\Phi \circ \iota \eq f$.
 
-\begin{comment}
-\section{Free-Abelian Groups}
-%-------------------------------------------------------------------------------
+\subparagraph{}
 In general, an Abelian group $\grpA$ is called \textit{free-Abelian},
 if there is a subset $\setM$ of $\grpA$
-such that the homomorphism $\phi \: \cal{F}(\setM) \xto \grpA$
+such that the homomorphism $\Phi \: \cal{F}(\setM) \xto \grpA$
 associated with the inclusion $\setM \xto \grpA$ forms an \textit{isomorphism}.
 
 \begin{itemize}[leftmargin=15pt]
@@ -1670,12 +1667,12 @@ that is,
 $g \xeof \grpG \mapsto f_g$ is a group homomorphism from $\grpG$
 to the group $\operatorname{per}(\setM)$ of permutations on $\setM$.
 Hence a group action of $\grpG$ on $\setM$ can be seen
-as a group homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$.
+as a group homomorphism $\Phi_T \: \grpG \xto \operatorname{per}(\setM)$.
 
 \section{Effective Actions}
 %-------------------------------------------------------------------------------
 A group action $T$ is called \textit{faithful} or \textit{effective},
-if the homomorphism $\phi_T \: \grpG \xto \operatorname{per}(\setM)$
+if the homomorphism $\Phi_T \: \grpG \xto \operatorname{per}(\setM)$
 is injective.
 For an effective action no element other than $e \xeof \grpG$
 acts as the identity on all of $\setM$.
@@ -1699,19 +1696,19 @@ one is led to the notion of \textit{orbit}.
 \subparagraph{}
 Let $\grpG$ be a group acting on a set $\setM$.
 Then for $x \xeof \setM$ the set
-$\operatorname{Orb}(x) := \set{g\,x}{g \xeof \grpG} \subseteq \setM$
+$\operatorname{Orb}(x) := \{ g\,x \: g \xeof \grpG \} \xsubset \setM$
 is called the \textit{orbit} of $x$ with respect to $\grpG$.
-The orbits of a group action on $\setM$ form equivalence classes
-of $\setM$ and are generated by the following relation:
+The orbits of a group action on $\setM$ define equivalence classes
+on $\setM$ and are generated by the relation
 \[
 x \sim y
 \quad :\Longleftrightarrow \quad
-g \, x \eq y \, \mbox{ for a } g \xeof \grpG.
+g \, x \eq y \; \mbox{ for some } g \xeof \grpG.
 \]
-Let $\setM / \grpG$ be the set of orbits in $\setM$.
-It is denoted the \textit{orbit space} of $\grpG$ in $\setM$.
-The mapping $\pi \: \setM \xto \setM / \grpG$,
-which assigns to each element $x \xeof \setM$ the corresponding orbit,
+The set $\setM / \grpG$ of orbits in $\setM$ is denoted
+the \textit{orbit space} of $\grpG$ in $\setM$,
+and the mapping $\pi \: \setM \xto \setM / \grpG$
+assigning to each element $x \xeof \setM$ the corresponding orbit
 is called the \textit{canonical projection} of $\setM$ on $\setM / \grpG$.
 
 \section{Transitive and Free Actions}
@@ -1736,7 +1733,7 @@ and $x \xeof \setM$:
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
 The subgroup
-$\grpG_x := \set{g \xeof \grpG}{g\,x \eq x} \subseteq \grpG$ is called
+$\grpG_x := \{ g \xeof \grpG \: g\,x \eq x \} \xsubset \grpG$ is called
 the \textit{isotropy group} of $x$ or the \textit{stabilizator}
 {\wrt} the action $T$.
 
@@ -2094,17 +2091,31 @@ and $a^n \eq Id$ for $b^2 \eq Id$.
 \end{comment}
 
 %------------------------------------------------------------------------------%
+%                                 BIBLIOGRAPHY                                 %
+%------------------------------------------------------------------------------%
+\vspace{8mm}
+\begin{thebibliography}{99}
+\begin{small}
+
+\bibitem{Ba} W.\,R.\,Scott:
+\textit{Group Theory}.
+Dover Publications, 1987.
+
+\end{small}
+\end{thebibliography}
+
+%------------------------------------------------------------------------------%
 %                                END OF DOCUMENT                               %
 %------------------------------------------------------------------------------%
 \end{document}
 
-  I. SETS, RELATIONS AND MAPPINGS*
+  I. SETS, RELATIONS AND MAPPINGS
      ----------------------------
-  1. Set Operations*
-  2. Collections of Sets*
-  3. Relations*
-  4. Mappings*
-  5. Cardinality of Sets*
+  1. Set Operations
+  2. Collections of Sets
+  3. Relations
+  4. Mappings
+  5. Cardinality of Sets
 
  II. BASIC CONCEPTS IN GROUP THEORY
      ------------------------------
@@ -2112,23 +2123,22 @@ and $a^n \eq Id$ for $b^2 \eq Id$.
   2. Groups
   3. Subgroups
   4. Generators
-  5. Products and Sums of Groups*
+  5. Cyclic Groups
+  6. Products and Sums of Groups*
 
 III. GROUP HOMOMORPHISMS
      -------------------
   1. Translation and Conjugation
   2. Normal Subgroups
-  3. Isomorphisms
-  4. The Isomorphism Theorem
-  5. Automorphism Groups
+  3. Homomorphisms
+  4. Isomorphisms and Automorphisms
+  5. Commutator Groups
   6. Exact Sequences of Groups*
 
- IV. ABELIAN GROUPS
+ IV. ABELIAN GROUPS*
      --------------
-  1. Commutative Monoids
-  2. Commutator Groups
-  3. Cyclic Groups
-  4. The Structure Theorem
+  1. Commutative Monoids*
+  4. The Structure Theorem*
   5. Free-Abelian Groups*
   6. Abelian Groups Generated by Abelian Monoids*
   7. The Tensor Product of Abelian Groups*

@@ -14,6 +14,7 @@
 \def\ele{{\,\in\,}}
 \def\exists{\mbox{ exists }}
 \def\and{\mbox{ and }}
+\def\qor{\mbox{ or }}
 \def\for{\mbox{ for }}
 \def\fa{\mbox{ for all }}
 \def\fe{\mbox{ for each }}
@@ -128,6 +129,7 @@
 \def\closure#1{{\overline{#1}}}
 
 \def\topT{\mathcal{T}}   % topology T
+\def\X{\cal{X}}          % base space of a measurable space
 \def\topX{X}             % topological space X
 \def\topY{Y}             % topological space Y
 \def\topZ{Z}             % topological space Z
@@ -185,7 +187,7 @@
 \def\BV#1{BV(#1) }               % set of functions of bounded variation
 \def\AC#1{AC(#1) }               % set of absolutely continuous functions
 
-\def\MP#1{\mathscr{M}^+(#1) }    % set of positive measures
+\def\MP#1{\mathscr{M}^+(#1) }    % set of finite positive measures
 \def\MS#1{\mathscr{M}^-(#1) }    % vector space of finite signed measures
 \def\MC#1{\mathscr{M}(#1) }      % vector space of complex measures
 \def\MCR#1{\mathscr{M}_{r}(#1) } % vector space of regular complex measures
@@ -288,12 +290,13 @@
 \def\SF{C^{\infty}(\G)}       % space of smooth functions
 \def\TF{C_c^{\infty}(\G)}     % space of compactly supported smooth functions
 \def\TFRd{C_c^{\infty}(\R^d)} % space of test functions
-\def\SRd{\mathscr{S}(\R^d)}   % Schwartz space
-\def\SR1{\mathscr{S}(\R)}     % Schwartz space
+\def\SRd{\mathcal{S}(\R^d)}   % Schwartz space
+\def\SR1{\mathcal{S}(\R)}     % Schwartz space
+\def\TD{\mathcal{S}'(\R^d)}   % space of temperated distributions
+\def\Tone{\mathcal{S}'(\R)}   % space of temperated distributions
 \def\B1#1{C^1(#1) }           % space of continuously differentiable functions
 \def\Bm#1{C^m(#1) }           % space of continuously differentiable functions
 \def\Ck{C^k(\G)}
-\def\TD{\mathscr{S}'(\R^d)}   % space of temperated distributions
 \def\E{\cal{E}}               % space of distributions with compact support
 \def\D{\cal{D}}               % D
 \def\FT{\mathcal{F}}          % Fourier transformation F

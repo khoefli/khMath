@@ -87,27 +87,27 @@ that the involved intervals are pairwise disjoint.
 \section{Measurable Spaces}
 %------------------------------------------------------------------------------%
 Motivated by the introductory statements,
-we are interested in collections of subsets of a set $X$,
+we are interested in collections of subsets of a set $\X$,
 which are closed under taking countable unions,
 and each member of such a collection will be called a \textit{measurable set}.
 This means
 that the collection of measurable sets will be the natural domain for a measure.
 
 \subparagraph{}
-For a non-empty set $X$,
-the domain of a measure on $X$ is a collection of subsets of $X$,
+For a non-empty set $\X$,
+the domain of a measure on $\X$ is a collection of subsets of $\X$,
 called a \textit{$\sigma$-algebra}.
 In particular,
-a $\sigma$-algebra $\salgB$ on $X$ is defined by the following properties:
+a $\sigma$-algebra $\salgB$ on $\X$ is defined by the following properties:
 
-\begin{itemize}[leftmargin=22pt]
+\begin{itemize}[leftmargin=22pt,itemsep=1pt]
 \item[1.]
 $\salgB$ contains the empty set $\emptyset$.
 
 \item[2.]
 $\salgB$ is closed under complements:
 if $A,B \xeof \salgB$, then $A \setminus B \xeof \salgB$
-(this property implies $X \xeof \salgB$).
+(this property implies $\X \xeof \salgB$).
 
 \item[3.]
 $\salgB$ is closed under taking countable unions,
@@ -123,13 +123,13 @@ as it is for finite ones),
 one can see
 that $\sigma$-algebras are also closed under countable intersections.
 We call an element of a $\sigma$-algebra a \textit{measurable set},
-and each pair $(X,\salgB)$ consisting of a set $X$ and
+and each pair $(\X,\salgB)$ consisting of a set $\X$ and
 a $\sigma$-algebra $\salgB$ is said to be a \textit{measurable space}.
 
 \section{Generators of \textsigma-Algebras}
 %------------------------------------------------------------------------------%
 We now describe two methods
-for constructing $\sigma$-algebras a given base set $X$.
+for constructing $\sigma$-algebras a given base set $\X$.
 
 \subparagraph{}
 First,
@@ -137,7 +137,7 @@ we may assert
 that the intersection of arbitrarily many $\sigma$-algebras
 is also a $\sigma$-algebra.
 Thus,
-for a given collection $\setA$ of subsets of the set $X$
+for a given collection $\setA$ of subsets of the set $\X$
 (think of the collection of finite intervals in $\R$ for instance),
 we define the coarsest $\sigma$-algebra still containing $\setA$.
 The resulting $\sigma$-algebra $[\setA]$ is called
@@ -146,9 +146,9 @@ and $\setA$ is said to be a \textit{generator} of $[\setA]$.
 
 \subparagraph{}
 Second,
-if $X'$ is a subset of $X$ and $\salgB$ is a $\sigma$-algebra on $X$,
-it is possible to define the \textit{trace $\sigma$-algebra} on $X'$
-as the collection of all intersections $X' \cap B$ with $B \xeof \salgB$.
+if $\X'$ is a subset of $\X$ and $\salgB$ is a $\sigma$-algebra on $\X$,
+it is possible to define the \textit{trace $\sigma$-algebra} on $\X'$
+as the collection of all intersections $\X' \cap B$ with $B \xeof \salgB$.
 
 \paragraph{}
 Using the first method as described above,
@@ -180,7 +180,7 @@ a measure is simply a \textit{set function} acting additively
 on sequences of pairwise disjoint measurable sets.
 
 \subparagraph{}
-Let $(X,\salgB)$ be a measurable space.
+Let $(\X,\salgB)$ be a measurable space.
 Then a \textit{measure} is a mapping
 $\mu \: \salgB \xto \R^+ \cup \{\infty\}$,
 for which (1) $\mu(\emptyset)=0$ and (2) the main condition
@@ -196,12 +196,12 @@ denoted \textit{countable additivity} or \textit{$\sigma$-additivity}.
 Since a measure $\mu$ takes values in the interval $[0,\infty]$,
 it is often called an \textit{unsigned} or a \textit{positive} measure
 (in contrast to other concepts like 
-\textit{signed} and \textit{complex} measures which are discussed below).
+\textit{signed} and \textit{complex} measures which are outlined below).
 
 \subparagraph{}
-Each triple $(X, \salgB, \mu)$ consisting of a measurable space
-and a measure $\mu$ on $X$ is called a \textit{measure space}.
-It is a central concept in measure theory,
+Each triple $(\X, \salgB, \mu)$ consisting of a measurable space
+and a measure $\mu$ on $\X$ is called a \textit{measure space},
+which is a central concept in measure theory,
 
 \paragraph{}
 Given a measure $\mu$,
@@ -220,7 +220,7 @@ such that
 \[
 \quad A_n \subset A_{n+1} \and
 \mu(A_n) < \infty \, \for n \in \N,
-\quad X = \bigcup_{n \in \N} A_n.
+\quad \X = \bigcup_{n \in \N} A_n.
 \]
 
 \item[2.]
@@ -236,26 +236,36 @@ Then $\mu, \nu$ are called \textit{mutually singular} denoted $\mu \bot \nu$.
 \end{itemize}
 
 \subparagraph{}
-Finally,
-a property $E$ defined for elements $x \xeof X$ is called
+A property $E$ defined for elements $x \xeof \X$ is called
 \textit{$\mu$-almost everywhere valid},
 if the set of all elements $x$,
 for which $E(x)$ does \textit{not} hold,
 is a null set or the subset of a null set.
 
-\section{Signed Measures}
+\subparagraph{}
+Let $\MP(\X,\salgB)$ be the set of finite measures
+on the measurable space $(\X,\salgB)$.
+Rather the sum of two measures is well-defined,
+$\MP(\X,\salgB)$ is \textit{not} a vector space,
+since the scalar multiples of measures with negative numbers
+are not measures again.
+
+\section{Other Concepts of Measure}
 %------------------------------------------------------------------------------%
 There are several possibilities to extend the notion of (positive) measure.
+
+\paragraph{} %- signed measures
 One of them is that of \textit{signed measure},
-which is characterized by the property to take values in the extended real lines
-$(-\infty,\infty] := \R \cup \{\infty\}$
-and
-$[-\infty,\infty) := \R \cup \{-\infty\}$,
-respectively.
+which is characterized by taking values in the extended real lines
+\[
+(-\infty,\infty] := \R \cup \{\infty\}
+\qor
+[-\infty,\infty) := \R \cup \{-\infty\}.
+\]
 
 \subparagraph{}
 In particular,
-for a measurable space $(X,\salgB)$ a set function
+for a measurable space $(\X,\salgB)$ a set function
 \[
 \mu \: \salgB \to (-\infty,+ \infty] \quad \mbox{or} \quad
 \mu \: \salgB \to [-\infty,+ \infty)
@@ -280,64 +290,79 @@ quoting that each signed measure can be represented
 as the difference of two positive measures:
 
 \begin{theorem}\label{HAHN_JORDAN_DECOMPOSITION_THEOREM}
-For each signed measure $\mu$ on the measurable space $(X,\salgB)$
+For each signed measure $\mu$ on the measurable space $(\X,\salgB)$
 there are two positive measures $\mu_+$ and $\mu_-$,
 such that for every set $A \xeof \salgB$ the equality
 $\mu(A) \eq \mu_+(A) - \mu_-(A)$ holds.
 
 \subparagraph{}
 In addition, 
-there is a disjoint decomposition of the base set $X$ into sets $P$ and $N$
+there is a disjoint decomposition of the base set $\X$ into sets $P$ and $N$
 such that
 $\mu_+$ is the zero measure on $N$ and
 $\mu_-$ is the zero measure on $P$.
-If $X \eq P' \sqcup N'$ is another decomposition having these properties,
+If $\X \eq P' \sqcup N'$ is another decomposition having these properties,
 then the sets $P,P'$ and $N,N'$ differ only in null sets {\wrt} $\mu$.
 \end{theorem}
   
 \subparagraph{}
 The sum of two finite signed measures is a finite signed measure
-as well as scalar multiples of a finite signed measure.
-Hence finite signed measures on a measurable space $(X,\salgB)$
-form a real vector space, denoted $\cal{M}^-(X,\salgB)$.
+as well as real multiples of a finite signed measure.
+Hence finite signed measures on a measurable space $(\X,\salgB)$
+form a real vector space, denoted $\MS{\X,\salgB}$.
 Given a signed measure $\mu$,
-the measure $\abs{\mu} := \mu_+ + \mu_-$ is called
+the positive measure $\abs{\mu} := \mu_+ + \mu_-$ is called
 the \textit{total variation} of $\mu$,
 which in the case of $\abs{\mu} < \infty$
 is called of \textit{bounded variation}.
  
-\section{Complex Measures}
-%------------------------------------------------------------------------------%
+\paragraph{} %- complex measures
 In contrast to positive and signed measures,
-a \textit{complex measure} on the measurable space $(X,\salgB)$
+a \textit{complex measure} on the measurable space $(\X,\salgB)$
 is a $\sigma$-additive set function $\mu \: \salgB \xto \C$.
 The condition $\mu(\emptyset) \eq 0$ is satisfied by itself,
 so it need not be part of the definition of this notation.
 
-\subparagraph{}
+\subparagraph{} %- total variation
 When dealing with complex measures,
-it is possible to define the concept of \textit{total variation}.
+we may introduce the concept of \textit{total variation}.
 More precisely,
 the total variation $\abs{\mu} $ of a complex measure $\mu$
 is that mapping $\abs{\mu} \: \salgB \xto [0,\infty]$,
-which assigns to each measurable set $A$ the value
+which assigns to each measurable set $\A$ the value
 \[
-\abs{\mu} (A) \eqdef
-\sup \, \sum_{n=1}^{\infty} \, \norm{\mu(A_n)},
+\abs{\mu} (\A) \eqdef
+\sup \, \sum_{n=1}^{\infty} \, \norm{\mu(\A_n)},
 \]
-where the sequences $(A_n)$ may be
-at most countable measurable partitions of $A$.
-It is a surprising result
-that for a complex measure $\mu$
-the total variation $\abs{\mu} $ is a \textit{finite} positive measure.
+where the sequences $(\A_n)$ may be
+at most countable measurable partitions of $\A$,
+so the total variation of a complex measure is an arbitrary positive measure.
 
 \subparagraph{}
 The \textit{total variation} of a complex measure $\mu$
-is defined to be the variation of the whole set $X$,
-that is,
-$\abs{\mu} := \abs{\mu} (X)$.
-Since $\abs{\mu} < \infty$,
-each complex measure is of \textit{bounded variation}.
+is defined to be the variation of the whole set $\X$.
+Since $\abs{\mu}(\X) < \infty$
+for \textit{every} complex measure $\mu$,
+the positive measure $\abs{\mu} $ is of bounded variation and \textit{finite}.
+
+\subparagraph{}
+The sum of two complex measures is a complex measure
+as well as complex multiples of a complex measure.
+Hence complex measures on a measurable space $(\X,\salgB)$
+form a complex vector space, denoted $\MC{\X,\salgB}$.
+
+\paragraph{} % vector-valued measures
+Finally,
+one often has to consider so-called \textit{vector-valued measures},
+which is a $\sigma$-additive set function taking values in a vector space.
+This is mostly a Banach space,
+which allows us to define the total variation of a vector-valued measure
+like for signed and complex measures.
+The totality of finite vector-valued measures,
+defined on a measurable spaces and with values in a fixed Banach space,
+constitutes a complete normed space,
+and by the use of such measures one may study
+the \textit{Radon-Nikodym property} of this Banach space.
 
 \fancyhead[OC]{\small{\textsc{Measure and Integration Theory}}}
 \fancyhead[EC]{\small{\textsc{II. Lebesgue Integration}}}
@@ -346,9 +371,9 @@ each complex measure is of \textit{bounded variation}.
 %------------------------------------------------------------------------------%
 Integration is a way of assigning a mean value to a given function.
 The basic idea of \textit{Lebesgue integration} is to decompose
-the range of a function $f \: X \xto \R$ into intervals
+the range of a function $f \: \X \xto \R$ into intervals
 and to measure the preimages of them.
-If these preimages are measurable sets {\wrt} a measurable space $(X,\salgB)$,
+If these preimages are measurable sets {\wrt} a measurable space $(\X,\salgB)$,
 we can do a first step to assign a real number to $f$,
 which may be regarded as the integral of $f$.
 
@@ -371,8 +396,8 @@ need not be Riemann-integrable again.
 
 \paragraph{}
 The notion of measurability of a function is elementary in integration theory.
-Let $(X,\salgB)$ and $(X',\salgB')$ be measurable spaces,
-then any mapping $f \: X \xto X'$ is called \textit{measurable},
+Let $(\X,\salgB)$ and $(\X',\salgB')$ be measurable spaces,
+then any mapping $f \: \X \xto \X'$ is called \textit{measurable},
 if $f^{-1}(A) \xeof \salgB$ for every set $A \xeof \salgB'$.
 Note
 that this definition is rather similar to that of continuity
@@ -380,10 +405,10 @@ for functions between topological spaces.
 
 \subparagraph{}
 The measurability of a given function $f$ is ensured,
-if the preimages of those subsets in $X'$ are measurable in $X$,
+if the preimages of those subsets in $\X'$ are measurable in $\X$,
 which form a generator of the $\sigma$-algebra $\salgB'$.
-Especially in the case of a measurable space $(X,\salgB)$
-and a real-valued function $f \: X \xto \R$,
+Especially in the case of a measurable space $(\X,\salgB)$
+and a real-valued function $f \: \X \xto \R$,
 the function $f$ is measurable {\wrt} the $\sigma$-algebra
 $\cal{B}(\R)$
 \iff
@@ -408,51 +433,51 @@ supposed the function $f$ is so.
 
 \subparagraph{}
 In case of complex-valued functions,
-a function $f \: X \xto \C$ is said to be measurable,
+a function $f \: \X \xto \C$ is said to be measurable,
 iff both the real and imaginary part of $f$ are measurable.
 
 \section{Setup of the Lebesgue Integral}
 %------------------------------------------------------------------------------%
 Usually the definition of the Lebesgue integral is carried out in four steps,
 beginning with that for elementary functions.
-Let $(X, \salgB, \mu)$ be a measure space.
+Let $(\X, \salgB, \mu)$ be a measure space.
 Our aim is to define Lebesgue integration for every measurable function,
 which will be done by a couple of steps:
 
 \begin{itemize}[leftmargin=12pt,itemsep=2pt]
 \item[1.]
-A mapping $\chi_A \: X \xto \R$ is called the \textit{characteristic function}
+A mapping $\chi_A \: \X \xto \R$ is called the \textit{characteristic function}
 of a measurable set $A$,
 if $\chi(x)=1$ for $x \xeof A$ and $\chi(x)=0$ otherwise.
 We can simply define the Lebesgue integral of $\chi_A$ by
 \[
-\int_{\,X} \chi_A \, d \mu \eqdef \mu(A),
+\int_{\,\X} \chi_A \, d \mu \eqdef \mu(A),
 \]
 and the function $\chi_A$ is called \textit{Lebesgue-integrable},
 iff $\mu(A) < \infty$.
 
 \item[2.]
-A measurable function $e \: X \xto \R$ is called \textit{simple},
+A measurable function $e \: \X \xto \R$ is called \textit{simple},
 if there are finitely many real numbers $a_1,\ldots,a_n$
-such that $e(x) \xeof \{a_1,\ldots,a_n\}$ for all $x \xeof X$,
+such that $e(x) \xeof \{a_1,\ldots,a_n\}$ for all $x \xeof \X$,
 that is,
 the range of a simple function is a finite set.
 Equivalently,
 a simple function $e$ is a linear combination of characteristic functions,
 and we define the Lebesgue integral for $e$ according to
 \[
-\int_{\,X} e \, d \mu \eqdef
-\sum_{i=1}^m a_i \cdot \int_{\,X} \chi_{A_i} \, d \mu.
+\int_{\,\X} e \, d \mu \eqdef
+\sum_{i=1}^m a_i \cdot \int_{\,\X} \chi_{A_i} \, d \mu.
 \]
 If this is a finite value,
 then the simple function $e$ is said to be \textit{Lebesgue-integrable}.
 
 \item[3.]
 Now,
-let the function $f \: X \xto \R$ be nonnegative and measurable.
+let the function $f \: \X \xto \R$ be nonnegative and measurable.
 In this case we define the set $\cal{E}_f$ as the collection
 of all simple functions $e$ satisfying the property $e(x) \leq f(x)$
-for all $x \xeof X$.
+for all $x \xeof \X$.
 Note
 that the set $\cal{E}_f$ is non-empty,
 since for each measurable function $f$
@@ -461,9 +486,9 @@ $e_1 \leq e_2 \leq e_3 \leq \ldots$ and
 $\lim_{n \to \infty} e_n \eq f$ pointwise.
 We define the \textit{Lebesgue integral} of $f$ as follows:
 \[
-\int_{\,X} f \, d \mu
+\int_{\,\X} f \, d \mu
 \eqdef
-\sup_{e \in \cal{E}_f} \, \int_{\,X} e \, d \mu.
+\sup_{e \in \cal{E}_f} \, \int_{\,\X} e \, d \mu.
 \]
 If the supremum is a finite number,
 the nonnegative and measurable function $f$ is called
@@ -471,7 +496,7 @@ the nonnegative and measurable function $f$ is called
 
 \item[4.]
 In order to define the Lebesgue integral
-of a measurable function $g \: X \xto \R$,
+of a measurable function $g \: \X \xto \R$,
 let us decompose $g$ into the difference of nonnegative measurable functions
 $f^+, f^-$, i.e. $g := f^+ - f^-$,
 reducing the concept of integration for $g$
@@ -480,8 +505,8 @@ Then the function $g$ is said to be \textit{Lebesgue-integrable},
 if $f^+$ and $f^-$ are both Lebesgue-integrable,
 and the Lebesgue integral of $g$ is defined according to
 \[
-\int_{\,X} g \, d \mu \eqdef
-\int_{\,X} f^+ \, d \mu \, - \, \int_{\,X} f^- \, d \mu,
+\int_{\,\X} g \, d \mu \eqdef
+\int_{\,\X} f^+ \, d \mu \, - \, \int_{\,\X} f^- \, d \mu,
 \]
 It turns out that a measurable function $g$ is Lebesgue-integrable,
 \iff the function $\abs{g} := f^+ + f^-$ is Lebesgue-integrable,
@@ -505,78 +530,78 @@ If two functions $f,g$ are Lebesgue-integrable,
 then any linear combination $\alpha f + \beta g$ with $\alpha, \beta \xeof \R$
 is Lebesgue-integrable, too, and the equation
 \[
-\int_{\,X} (\alpha f + \beta g) \, d \mu
+\int_{\,\X} (\alpha f + \beta g) \, d \mu
 \=
-\alpha \int_{\,X}  f \, d \mu + \beta \int_{X}  g \, d \mu
+\alpha \int_{\,\X}  f \, d \mu + \beta \int_{\X}  g \, d \mu
 \]
 holds.
-Thus the mapping $f \mapsto \int_{X} f \, d \mu$ is a linear map.
+Thus the mapping $f \mapsto \int_{\X} f \, d \mu$ is a linear map.
 More precisely, it is  a linear functional
 on the $\R$-vector space of Lebesgue-integrable functions.
 
 \item[3.]
 For a Lebesgue-integrable function the following inequality holds:
 \[
-\abs{\int_{\,X} f \, d\mu \,} \, \leq \, \int_{\,X} \abs{f} \, d\mu \,
+\abs{\int_{\,\X} f \, d\mu \,} \, \leq \, \int_{\,\X} \abs{f} \, d\mu \,
 \]
 
 \item[4.]
 If $f \leq g$ $\mu$-almost everywhere, then
 \[
-\int_{\,X} f \, d\mu \, \leq \, \int_{X} g \, d\mu,
+\int_{\,\X} f \, d\mu \, \leq \, \int_{\X} g \, d\mu,
 \]
 \end{itemize}
 
 \subparagraph{}
 Extensions of the Lebesgue integral are possible to
 (1) complex-valued measurable functions and
-(2) measurable subsets of the base space $X$.
+(2) measurable subsets of the base space $\X$.
 Firstly,
 for the class of complex-valued functions
 we define $f$ to be Lebesgue-integrable,
 iff real and imaginary part of $f$ are so,
 and in this case the Lebesgue integral is
 \[
-\int_{\,X} f \, d \mu
+\int_{\,\X} f \, d \mu
 \eqdef
-\int_{\,X} \re f \, d \mu
+\int_{\,\X} \re f \, d \mu
 \+
-i \cdot \int_{\,X} \im f \, d \mu.
+i \cdot \int_{\,\X} \im f \, d \mu.
 \]
 The mapping $f \mapsto \int f d\mu$ is $\C$-linear on the vector space
 of Lebesgue-integrable complex-valued functions.
 Like in the case of real-valued functions,
 a Lebesgue-integrable complex-valued function satisfies the inequality
 \[
-\abs{\int_{\,X}      f  \, d\mu \,} \, \leq \,
-     \int_{\,X} \abs{f} \, d\mu.
+\abs{\int_{\,\X}      f  \, d\mu \,} \, \leq \,
+     \int_{\,\X} \abs{f} \, d\mu.
 \]
 Second,
 if $A \xeof \salgB$ is measurable, then
 \[
-\int_{\,A} f \, d\mu \eqdef \int_{\,X} f {\cdot} \chi_A \, d\mu.
+\int_{\,A} f \, d\mu \eqdef \int_{\,\X} f {\cdot} \chi_A \, d\mu.
 \]
 
 \subparagraph{}
-For a fixed measure space $(X,\salgB,\mu)$,
+For a fixed measure space $(\X,\salgB,\mu)$,
 one can construct further measures
 using Lebesgue integration
 \[
-\mu_f(A) \eqdef \int_{\,X} f {\cdot} \chi_A \, d \mu \qquad (A \in \salgB),
+\mu_f(A) \eqdef \int_{\,\X} f {\cdot} \chi_A \, d \mu \qquad (A \in \salgB),
 \]
-where $f \: X \xto [0,\infty]$ is any nonnegative measurable function.
+where $f \: \X \xto [0,\infty]$ is any nonnegative measurable function.
 If $g$ is another function satisfying these properties,
 the formula
 \[
-\int_{\,X} g \, d \mu_f \= \int_{\,X} g {\cdot} f \, d \mu
+\int_{\,\X} g \, d \mu_f \= \int_{\,\X} g {\cdot} f \, d \mu
 \]
 holds,
 and if $\mu$ is $\sigma$-finite, the identity $\mu_f \eq \mu_g$ is valid,
 if and only if
 $f \eq g$ $\mu$-almost everywhere.
-Thus a function $f \: X \xto [0,\infty]$
+Thus a function $f \: \X \xto [0,\infty]$
 (modulo $\mu$-almost everywhere equivalence)
-can be identified with a positive measure $\mu_f$ on $X$.
+can be identified with a positive measure $\mu_f$ on $\X$.
 
 \section{Convergence Theorems}
 %------------------------------------------------------------------------------%
@@ -586,9 +611,9 @@ that under some restrictions
 we can swap the limit process of a pointwise convergent sequence
 of functions with integration in the sense that
 \[
-\lim_{n \to \infty} \int_{X} f_n \, d \mu
+\lim_{n \to \infty} \int_{\X} f_n \, d \mu
 \=
-\int_{X} \lim_{n \to \infty} f_n \, d \mu.
+\int_{\X} \lim_{n \to \infty} f_n \, d \mu.
 \]
 There are some cases in which this exchange can be done without doubt,
 and we will mention two theorems which describe such a desirable situation.
@@ -602,15 +627,15 @@ is called the \textit{monotone convergence theorem} and reads as follows:
 Let the real-valued functions $\{f_n\}_{n=1}^{\infty}$ be nonnegative,
 Lebesgue-integrable and monotone increasing, i.e.
 \[
-f_i(x) \leq f_j(x) \, \mbox{ for all } x \xeof X, \quad i < j.
+f_i(x) \leq f_j(x) \, \mbox{ for all } x \xeof \X, \quad i < j.
 \]
 Assume that there is a Lebesgue-integrable function $f$ such that
 that $f \eq \lim_{n \to \infty} f_n$ pointwise or $\mu$-almost-everywhere,
 then
 \[
-\int_{X} \lim_{n \to \infty} f_n \, d \mu
+\int_{\X} \lim_{n \to \infty} f_n \, d \mu
 \=
-\lim_{n \to \infty} \int_{X} f_n \, d \mu.
+\lim_{n \to \infty} \int_{\X} f_n \, d \mu.
 \]
 \end{theorem}
 
@@ -622,7 +647,7 @@ which is defined by the limit process of a sequence of integrable functions:
 
 \begin{theorem}\label{DOMINATED_CONVERGENCE_THEOREM}
 If a sequence $(f_n)$ of Lebesgue-integrable functions
-$f_n \: X \xto \R$ has the property
+$f_n \: \X \xto \R$ has the property
 \[
 \lim_{n \to \infty} f_n = f \quad \mu \mbox{-almost everywhere}
 \]
@@ -633,9 +658,9 @@ too.
 In this case integration can be commuted with taking the limit,
 that is,
 \[
-\int_{\,X} f \, d \mu
+\int_{\,\X} f \, d \mu
 \=
-\lim_{n \to \infty} \int_{\,X} f_n \, d \mu.
+\lim_{n \to \infty} \int_{\,\X} f_n \, d \mu.
 \]
 \end{theorem}
 
@@ -646,13 +671,13 @@ of a base set can be used to define a $\sigma$-algebra
 over the Cartesian product of measurable spaces.
 
 \subparagraph{}
-Let $(X_1,{\salgB}_1)$ and $(X_2,{\salgB}_2)$ be measurable spaces.
-Then for the Cartesian product $\cross{X_1}{X_2}$
+Let $(\X_1,{\salgB}_1)$ and $(\X_2,{\salgB}_2)$ be measurable spaces.
+Then for the Cartesian product $\cross{\X_1}{\X_2}$
 there is a $\sigma$-algebra $\cross{{\salgB}_1}{{\salgB}_2}$
 called the \textit{product $\sigma$-algebra},
 which is generated by all sets $\cross{A_1}{A_2}$
 with $A_1 \xeof \salgB_1, A_2 \xeof \salgB_2$.
-It is the smallest $\sigma$-algebra over $\cross{X_1}{X_2}$,
+It is the smallest $\sigma$-algebra over $\cross{\X_1}{\X_2}$,
 such that the projection mappings $(x_1,x_2) \mapsto x_1$ and
 $(x_1,x_2) \mapsto x_2$ are still measurable.
 This construction can be extended to a finite number of products
@@ -660,7 +685,7 @@ of measurable spaces.
 
 \subparagraph{}
 If $\mu_1,\mu_2$ are measures on the measurable spaces
-$(X_1,{\salgB}_1)$ and $(X_2,{\salgB}_2)$,
+$(\X_1,{\salgB}_1)$ and $(\X_2,{\salgB}_2)$,
 then there is a measure $\mu_1 \otimes \mu_2$ on the $\sigma$-algebra
 $\cross{{\salgB}_1}{{\salgB}_2}$,
 such that for all measurable sets $A_1 \xeof \salgB_1$, $A_2 \xeof \salgB_2$:
@@ -669,19 +694,19 @@ such that for all measurable sets $A_1 \xeof \salgB_1$, $A_2 \xeof \salgB_2$:
 \]
 The measure $\mu_1 \otimes \mu_2$ obtained this way is called
 the \textit{product measure} on the measurable space
-$(\cross{X_1}{X_2}, \cross{\salgB_1}{\salgB_2})$.
+$(\cross{\X_1}{\X_2}, \cross{\salgB_1}{\salgB_2})$.
 If both measures $\mu_1,\mu_2$ are $\sigma$-finite,
 then $\mu_1 \otimes \mu_2$ is unique and $\sigma$-finite, too.
 
 \paragraph{}
 Under certain conditions
 the Lebesgue integral for any measurable function
-$f \: X_1 \otimes X_2 \xto \R$ {\wrt} the product measure $\mu_1 \otimes \mu_2$
+$f \: \X_1 \otimes \X_2 \xto \R$ {\wrt} the product measure $\mu_1 \otimes \mu_2$
 can be reduced to the Lebesgue integrals of the single measures.
 This is the assertion of the \textsc{Fubini-Tonelli} \textit{theorem}:
 
 \begin{theorem}
-Let $f \: X_1 \xtimes X_2 \xto \R$ be $\mu_1 \otimes \mu_2$-integrable.
+Let $f \: \X_1 \xtimes \X_2 \xto \R$ be $\mu_1 \otimes \mu_2$-integrable.
 Then the following holds:
 
 \begin{itemize}[leftmargin=12pt]
@@ -696,17 +721,17 @@ the order of integration can be commuted,
 that is,
 if
 \[
-M_1(x) \eqdef \int_{\,X_2} f^x(y) \, d \mu_2
+M_1(x) \eqdef \int_{\,\X_2} f^x(y) \, d \mu_2
 \quad \and \quad
-M_2(y) \eqdef \int_{\,X_1} f_y(x) \, d \mu_1,
+M_2(y) \eqdef \int_{\,\X_1} f_y(x) \, d \mu_1,
 \]
 then the following identities hold:
 \[
-\int_{X_1 \xtimes X_2} f(x,y) \, d(\mu_1 \otimes \mu_2)
+\int_{\X_1 \xtimes \X_2} f(x,y) \, d(\mu_1 \otimes \mu_2)
 =
-\int_{X_1} M_1(x) \, d \mu_1
+\int_{\X_1} M_1(x) \, d \mu_1
 =
-\int_{X_2} M_2(y) \, d \mu_2.
+\int_{\X_2} M_2(y) \, d \mu_2.
 \]
 \end{itemize}
 \end{theorem}
@@ -715,8 +740,8 @@ then the following identities hold:
 %------------------------------------------------------------------------------%
 The concept of an \textit{absolutely continuous measure} is of 
 fundamental importance in measure theory.
-Let $(X,\salgB,\mu)$ be a measure space
-and $\nu$ be a further measure defined on the measurable space $(X,\salgB)$.
+Let $(\X,\salgB,\mu)$ be a measure space
+and $\nu$ be a further measure defined on the measurable space $(\X,\salgB)$.
 Then $\nu$ is called \textit{absolutely continuous} {\wrt} $\mu$
 (notation: $\nu \ll \mu$),
 if each $\mu$-null set is always a $\nu$-null set,
@@ -731,7 +756,7 @@ into equivalence classes and denote each of them a \textit{measure class}.
 \subparagraph{}
 Given any positive measure $\mu$,
 the related absolutely continuous measures {\wrt} $\mu$ can easily be found.
-If $f \: X \xto [0,\infty)$ is Lebesgue integrable,
+If $f \: \X \xto [0,\infty)$ is Lebesgue integrable,
 then $f$ defines an absolutely continuous measure $\nu_f$ {\wrt} $\mu$
 according to
 \[
@@ -740,16 +765,16 @@ according to
 
 \subparagraph{}
 Thus Lebesgue integrable functions can be regarded as
-absolutely continuous measures on the measurable space $(X,\salgB)$.
+absolutely continuous measures on the measurable space $(\X,\salgB)$.
 On the other side,
 the \textit{Radon-Nikodym} \textit{theorem} states that
 the measure $\nu_f$ are the only absolutely continuous measures {\wrt} $\mu$:
 
 \begin{theorem}\label{RADON_NIKODYM_THEOREM_A}
-Let $\mu,\nu$ be a $\sigma$-finite measure on a measurable space $(X,\salgB)$
+Let $\mu,\nu$ be a $\sigma$-finite measure on a measurable space $(\X,\salgB)$
 and $\nu$ be absolutely continuous {\wrt} $\mu$.
 Then there exists a nonnegative measurable function
-$f_{\nu} \: X \xto [0,\infty)$
+$f_{\nu} \: \X \xto [0,\infty)$
 such that
 \[
 \nu(A) \= \int_{\,A} f_{\nu}\, d \, \mu
@@ -777,25 +802,25 @@ a second variant of the {Radon-Nikodym theorem} reads as follows:
 
 \begin{theorem}\label{RADON_NIKODYM_THEOREM_B}
 Let $\mu$ be a $\sigma$-finite positive measure on the measurable space
-$(X,\salgB)$ and $\nu$ be a complex measure satisfying $\nu \ll \mu$.
-Then there is a Lebesgue-integrable function $f \: X \xto \C$
+$(\X,\salgB)$ and $\nu$ be a complex measure satisfying $\nu \ll \mu$.
+Then there is a Lebesgue-integrable function $f \: \X \xto \C$
 such that
 \[
-\nu(A) \= \int_{X} f \, d\mu \quad \fa A \in \salgB.
+\nu(A) \= \int_{\X} f \, d\mu \quad \fa A \in \salgB.
 \]
 \end{theorem}
 
 \paragraph{} %- Lebesgue's decomposition theorem
 We finish with the \textsc{Lebesgue} \textit{decomposition theorem},
 stating that
-for a given $\sigma$-finite measure space $(X,\salgB,\mu)$
+for a given $\sigma$-finite measure space $(\X,\salgB,\mu)$
 each complex measure $\nu$ can be represented as the sum
 of an absolutely continuous measure $\nu_c$ and a singular measure $\nu_s$,
 both {\wrt} $\mu$:
 
 \begin{theorem}\label{LEBESGUE_DECOMPOSITION_THEOREM}
 Let $\mu$ be a positive $\sigma$-finite measure
-and $\nu$ a complex (positive) measure on the measurable space $(X,\salgB)$.
+and $\nu$ a complex (positive) measure on the measurable space $(\X,\salgB)$.
 Then there is a uniquely defined pair $(\nu_c,\nu_s)$
 of complex (positive) measures
 such that
@@ -816,7 +841,7 @@ to be \textit{locally compact} in order to obtain a satisfactory theory.
 
 \subparagraph{}
 Recall that the $\sigma$-algebra $[\cal{F}]$,
-generated by a family of subsets $\cal{F} \xsubset 2^{X}$ of a base set $X$,
+generated by a family of subsets $\cal{F} \xsubset 2^{\X}$ of a base set $\X$,
 can be obained as the intersection of all $\sigma$-algebras
 containing this family $\cal{F}$.
 If $(\topX,\topT)$ is a topological space,
@@ -1258,8 +1283,7 @@ Url: \href{\khMath/assets/documents/General\_Topology.pdf}
   1. Measurable Spaces
   2. Generators of σ-Algebras
   3. Positive Measures
-  4. Signed Measures
-  5. Complex Measures
+  4. Other Concepts of Measure
 
  II. LEBESGUE INTEGRATION
      ---------------------

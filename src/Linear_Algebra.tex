@@ -674,7 +674,7 @@ is a hull operator.
 Thus we have $\setM \subseteq \convC(\setM)$
 and $\convC(\convC(\setM)) \eq \convC(\setM)$.
 
-\section{Linear Mappings}
+\section{Linear Transformations}
 %------------------------------------------------------------------------------%
 Let $\vecV$ and $\vecW$ be arbitrary $\F$-linear spaces.
 Then each mapping $\linT \:\vecV \xto \vecW$ satisfying the condition
@@ -724,7 +724,7 @@ called the \textit{cokernel} of $\linT$.
 \paragraph{}
 A vector $x \neq \0$ is called an \textit{eigenvector}
 associated with the \textit{eigenvalue} $\lambda \xeof \F$
-and {\wrt} the linear transformation $\linT$,
+and {\wrt} the linear trans\-formation $\linT$,
 if $\linT x \eq \lambda \, x$ holds.
 It can be easily shown
 that the \textit{eigenspace} $E_{\lambda}(\linT)$ 
@@ -857,11 +857,13 @@ each vector $x \xeof \vecV$ defines the conjugate linear functional
 f_x(y) := \sql(x,y) \quad (y \in \vecV).
 \]
 The mapping $\linA \:V \xto V^*$ defined by $\linA \, x := f_x$ is linear
-and sometimes called the \textit{representation operator} for $\sql$.
+and sometimes called the \textit{representation operator} of $\sql$.
+
+\subparagraph{}
 Conversely,
 if $\linA \:\vecV \xto \vecV^*$ is linear,
-then there is a sesquilinear form $\sql \:\vecV \times \vecV \xto \F$
-associated with $\linA$ according to
+then there is a corresponding sesquilinear form
+$\sql \:\vecV \times \vecV \xto \F$ defined by
 $
 \sql(x,y) := (\linA \,x) y$ for all $x,y \xeof \vecV.
 $

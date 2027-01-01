@@ -436,7 +436,7 @@ over a topological field $\F$ (usually that of real or complex numbers),
 together with a topology $\topT_{\,\vecV}$ 
 such that addition $(x,y) \mapsto x\,{+}\,y$
 and outer multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
-Hence a multiplicity of topological concepts,
+Hence a variety of topological concepts,
 like
 the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
@@ -563,7 +563,8 @@ It turns out
 that each such pair $(\vecV,\topT_{\,\vecV})$ gives rise
 to a family of \textit{seminorms} on the space $\vecV$.
 By the concept of seminorm
-we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
+we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto [0,\infty)$
+having the properties
 
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(SN-1)] \quad
@@ -571,11 +572,11 @@ $\abs{\lambda x} \eq \abs{\lambda} \cdot \abs{x} \for \lambda \xeof \F$
 \textit{(homogeneity)},
 
 \item[(SN-2)] \quad
-$\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \xeof \vecV$
+$\abs{x+y} \, \leq \, \abs{x} + \abs{y} \for x,y \xeof \vecV$
 \textit{(subadditivity)},
 \end{itemize}
 
-which in particular implies $\abs{x} \leq 0$ for $x \xeof \vecV$
+which in particular implies $\abs{x} \geq 0$ for $x \xeof \vecV$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
@@ -632,7 +633,7 @@ is called a \textit{pre-{\FRECHET} space}.}.
 Alternatively,
 a locally convex space is {\FRECHET}
 \iff
-it is complete and its family of seminorms is at most countable.
+it is complete and its family of seminorms is separating and at most countable.
 In this case
 we may define a translation-invariant metric on a {\FRECHET} space $\vecV$
 according to
@@ -651,7 +652,7 @@ Based on the preceded results,
 a normed linear space is simply a pre-{\FRECHET} space,
 whose family of separating seminorms consists of only one element
 $\norm{\,\cdot\,} \eqdef \abs{\,\cdot\,} _0$,
-which of course must be a separating one,
+which must be separating,
 that is,
 $\norm{x} \eq 0$ implies $x \eq \0$.
 
@@ -1424,7 +1425,7 @@ having \textit{compact} support
 \]
 usually denoted the \textit{space of test functions}.
 This function space plays an outstanding role in mathematical analysis,
-since it lies dense in a multiplicity of other function spaces.
+since it lies dense in a multitude of other function spaces.
 
 \subparagraph{}
 Unfortunately,
@@ -1439,7 +1440,7 @@ which is known as $\D$-convergence in $\TF$:
 a sequence $(\phi_n)$ in $\TF$ is convergent to $\phi \xeof \TF$,
 if there is a compact set $\compK \xsubset \G$
 such that
-(i)  $\supp{\phi_n} \xsubset \compK$ for all $n \in \N$ and
+(i)  $\supp{\phi_n} \xsubset \compK$ for all $n \xeof \N$ and
 (ii) for each multi-index $\alpha$ the sequence $(\PA \phi_n)$
      converges to $\PA \phi$ \textit{uniformly} on $\compK$.
 
@@ -1594,7 +1595,7 @@ briefly written
 \, \eqdef \,
 \{\,f \in \Lp: \PA f \in \Lp, \; \abs{\alpha} \leq k \, \}.
 \]
-Sobolev spaces are of course linear spaces,
+Sobolev spaces are linear spaces,
 and particularly
 the spaces $W^{0,p}(\G)$ are nothing but the Lebesgue spaces $\Lp$.
 
@@ -2151,7 +2152,7 @@ The space $\banX$ is denoted the \textit{domain space} of $\linA$,
 whereas $\banY$ is said to be the \textit{range space} of $\linA$.
 
 \subparagraph{} %- choices of the domain space
-The domain of definition $\domain{\linA}$ may of course
+The domain of definition $\domain{\linA}$ may
 coincide with the whole space $\banX$,
 but it is often sufficient to require that 
 $\domain{\linA}$ lies dense in $\banX$,
@@ -3015,7 +3016,7 @@ forms a $\F$-linear space,
 too,
 called the \textit{adjoint space} or the \textit{dual space} of $\banX$.
 If the topology on $\banX$ is locally convex,
-then a specific version of the celebrated \textit{Hahn-Banach} \textit{theorem}
+then a specific version of the well-known \textit{Hahn-Banach} \textit{theorem}
 ensures that
 there are nontrivial continuous linear mappings on $\banX$,
 thus we may assume $\banX^* \neq \{\0\}$.
@@ -3253,14 +3254,14 @@ on the interval $[a,b]$,
 hence the norm-isomorphism is an immediate consequence
 of theorem \ref{III_RIESZ-MARKOV_THEOREM_1}.
 
-\item[4.] \textit{The adjoint space of $L^p(X)$.}\\
-If $1 < p <\infty$ and $(X,\salgB,\mu)$ is an ordinary measure space,
-we have $L^p(X)^* \cong L^q(X)$,
+\item[4.] \textit{The adjoint space of $L^p(\X)$.}\\
+If $1 < p <\infty$ and $(\X,\salgB,\mu)$ is an ordinary measure space,
+we have $L^p(\X)^* \cong L^q(\X)$,
 where $q$ is conjugated to $p$:
 $p^{-1} + q^{-1} \eq 1$.
-For $p \eq 1$ and $(X,\salgB,\mu)$ being a $\sigma$-finite measure space,
+For $p \eq 1$ and $(\X,\salgB,\mu)$ being a $\sigma$-finite measure space,
 however,
-$L^1(X)^* \cong L^{\infty}(X)$ holds.
+$L^1(X)^* \cong L^{\infty}(\X)$ holds.
 
 \item[5.] \textit{The adjoint space of $L^p(a,b;\banX)$.}\\
 If $1 < p <\infty$ and the Banach space $\banX$ is reflexive and separable,
@@ -3414,7 +3415,7 @@ by decreasing the underlying base space,
 there is a continuous inclusion $\E'(\G) \, \hookrightarrow \, \D'(\G)$,
 which is dual to embedding
 $\D(\G) \, \hookrightarrow \, \E(\G)$.
-So we basically may regard
+So we may basically regard
 each compactly supported distribution as a Schwartz distribution.
 
 \item[3.] \textit{The adjoint space of $\SRd$.}
@@ -3464,7 +3465,7 @@ is similarly defined:
 \]
 
 \subparagraph{}
-More general,
+More generally,
 the convolution $\disF \ast \disG$ $\disF, \disG \xeof \D'(\Rd)$ exists,
 if the \textit{support condition} is fulfilled,
 meaning that for each compact subset $K \xsubset \Rd$ the set
@@ -4091,7 +4092,7 @@ which makes $\BO{\hilH}$ into a unital \textit{C*-\,algebra}
 %\footnote{
 %\,The C*-\,property of the Banach algebra $\BO{\hilH}$
 %is one of the reasons to investigate so-called abstract C*-\,algebras,
-%that leads to a multiplicity of useful results.}
+%that leads to a multitude of useful results.}
 %.
 \end{itemize}
 
@@ -4103,7 +4104,7 @@ if
 \[
 \linA \circ \linA^* \= \linA^* \circ \linA.
 \]
-This definition of course implies the identity
+This definition implies the equality
 of the sets $\domain{\linA}$ and $\domain{\linA^*}$.
 Note that a normal operator is closed (since $\linA^*$ is so),
 the normed space $(\domain{\linA^*},\norm{\,\cdot\,}_{\linA^*})$
@@ -4957,7 +4958,6 @@ $\sigma_r(\linA) \eq \sigma_p(\linA^*)$ (see \cite{VI_EN}, p.\,161).
 
 \section{Riesz-Schauder Spectral Theory}
 %------------------------------------------------------------------------------%
-
 \subparagraph{} %- geometric and algebraic multiplicity
 In finite-dimensional linear algebra,
 the spectral theory begins with the study of eigenvalues and eigenvectors
@@ -5439,7 +5439,7 @@ Springer, Grund\-lehren der mathematischen Wissenschaften, Band 123, 1965.
 %------------------------------------------------------------------------------%
 The aim in this part is to review commutative Banach algebras and
 their applications to other topics in functional analysis and operator theory.
-They are of own interest due to the celebrated \textit{Gelfand transformation}.
+They are of own interest due to the well-known \textit{Gelfand transformation}.
 This presence of this fundamental mapping lead us
 on the one hand
   to the \textit{Fourier transformation} in certain Lebesgue spaces and
@@ -5576,9 +5576,9 @@ Important examples for $\topG$ are the classical groups $\Rn$, $\Z$
 and $\mathbb{T} \eq \{z \xeof \C: \norm{z} \eq 1\}$.
 
 \item[4.]
-The Banach algebra $L^{\infty}(X)$ of essentially bounded functions
-$f \: X \xto \R$, 
-where $(X,\Borel{X},\mu)$ may be any measure space.
+The Banach algebra $L^{\infty}(\X)$ of essentially bounded functions
+$f \: \X \xto \R$, 
+where $(\X,\Borel{\X},\mu)$ may be any measure space.
 Addition and multiplication in this algebra are defined pointwise.
 
 \item[5.]
@@ -5831,7 +5831,7 @@ which is defined to be an
 \subparagraph{} %- examples of C*-algebras
 Examples of C*-algebras are the function algebras
 $C_b(\topX)$ and $C_0(\topX)$, where $\topX$ is an ordinary topological space,
-and the algebra $L^{\infty}(X)$ for a measure space $(X,\salgA,\mu)$.
+and the algebra $L^{\infty}(\X)$ for a measure space $(\X,\salgA,\mu)$.
 In all three cases the involution is given by conjugation
 $f \mapsto \overline{f}$ of functions.
 But for the convolution algebra $L^1(\R,+,*)$ 
@@ -5981,7 +5981,7 @@ Thus,
 if $\banC'$ is the C*-algebra generated
 by a normal element $x$ and the identity,
 that is, $\banC' := [\{x,\1\}]$,
-which is of course commutative,
+which is commutative,
 then $\banC'$ is *-isomorphic to the commutative C*-algebra $C(\sigma(x))$.
 In this case any isomorphism maps $\1$ to $\chi_{\sigma(x)}$
 and $x$ to the identity function $id \: z \mapsto z$.
@@ -6058,7 +6058,7 @@ forms a C*-algebra, where the involution mapping is given by
 \paragraph{}
 If $\hilH$ is a Hilbert space and $\linA \xeof \BO{\hilH}$ normal,
 then for each continuous function $f \: \sigma(\linA) \xto \C$
-the operator $f(\linA) \xeof \BO{\hilH}$ is well defined.
+the operator $f(\linA) \xeof \BO{\hilH}$ is well-defined.
 This is particularly true for the operators 
 $\abs{\linS} $ and $\sqrt{\abs{\linS} }$.
 
@@ -6759,7 +6759,7 @@ then the numerical range is either a strip or a ray,
 otherwise it is a half-strip or a half-ray.
 
 \subparagraph{} %- field of regularity
-For $\zeta \xeof \Delta(\linA)$ we of course have
+For $\zeta \xeof \Delta(\linA)$ we have
 $\scalar{\linA x}{x} \neq \zeta$
 for $x \xeof \domain{\linA}$ and $\norm{x} \eq 1$
 and can derive the following chain of inequalities
@@ -6908,7 +6908,7 @@ $d_+ \,{\neq}\, 0$ and $d_- \,{\neq}\, 0$.
 The operators $\linA {+} i$ and $\linA {-} i$ are not surjective,
 hence the upper and lower complex half-plane
 belong to the spectrum $\sigma(\linA)$.
-Since spectra of operators are basically closed,
+Since spectra of operators are closed,
 the real line also belongs to $\sigma(\linA)$,
 and in conclusion we have $\sigma(\linA) \eq \C$.
 In addition,
@@ -7035,7 +7035,7 @@ iff there is $\zeta \xeof \C$ such that
 \subparagraph{}
 If it is even possible to find $\zeta \xeof \R$
 fulfilling the range condition $\range{\linA {+} \zeta} \eq \hilH$,
-then of course $\linA$ also is self-adjoint.
+then $\linA$ is also self-adjoint.
 
 \section{Essentially Self-Adjointness}
 %------------------------------------------------------------------------------%
@@ -7064,20 +7064,20 @@ the adjoint $\linA^*$ is symmetric, too.
 \paragraph{} %- multiplication operators
 We want to mention an important class of self-adjoint operators.
 Recall from \textsc{Lebesgue}'s integration theory
-that for a given measure space $(X,\salgB,\mu)$
-the linear space $L^2(X)$ of measurable and square-integrable functions
-$f\:X \xto \C$ forms a Hilbert space with inner product
+that for a given measure space $(\X,\salgB,\mu)$
+the linear space $L^2(\X)$ of measurable and square-integrable functions
+$f \: \X \xto \C$ forms a Hilbert space with inner product
 \[
 \scalar{f}{g} \eqdef \int_X f \, \overline{g} \, d\mu.
 \]
-If $m \: X \xto \C$ is measurable,
+If $m \:  X \xto \C$ is measurable,
 then the linear mapping $\linM_m$ defined by
 \[
 \linM_m:\;
 \begin{cases}[1.2]
-\quad \domain{\linM_m} & := \{f \xeof L^2(X) \: \; m \, f \in L^2(X)\}, \\
+\quad \domain{\linM_m} & := \{f \xeof L^2( X) \: \; m \, f \in L^2( X)\}, \\
 \quad (\linM_m f)(x)   & := m(x) \cdot f(x)   \;
-                            \for x \xeof X \and f \xeof \domain{\linM_m} \\
+                            \for x \xeof  X \and f \xeof \domain{\linM_m} \\
 \end{cases}
 \]
 is called a \textit{multiplication operator} with \textit{generator} $m$.
@@ -7506,7 +7506,7 @@ the \textit{purely continuous spectrum} is defined to be the set
 We alternatively introduce the \textit{continuous spectrum}
 according to
 $\sigma_c(\linA) := \sigma_{pec}(\linA) \, {\sqcup} \, \sigma_{pc}(\linA)$,
-which of course is precisely
+which is precisely
 \[
 \{ \lambda \in \C:
 \range{\linA - \lambda} \, \neq \, \overline{\range{\linA - \lambda} } \}.
@@ -7641,8 +7641,7 @@ $\{\zeta + {\xi_n}^{-1}: n \in \N \}$.
 As the projection theorem in Hilbert space shows,
 projection mappings
 are in one-to-one relationship to closed linear subspaces in $\hilH$.
-So it is considerable
-to call two projections $\pi_1,\pi_2$ \textit{orthogonal},
+So it is reasonable to call two projections $\pi_1,\pi_2$ \textit{orthogonal},
 if the associated closed subspaces are orthogonal,
 and in this case the identity
 $\pi_1 \circ \pi_2 \eq \pi_2 \circ \pi_1 \eq \0$ holds,
@@ -7890,32 +7889,6 @@ substituting hermitean matrices by densely defined self-adjoint operators
 acting in abstract Hilbert space,
 leads to the so-called \textit{spectral theorem}.
 
-\paragraph{} %- multiplication operators
-Recall from integration theory
-that for a given measure space $(X,\salgB,\mu)$
-the linear space $L^2(X)$ of measurable and square-integrable functions
-$f\:X \xto \C$ forms a Hilbert space with inner product
-\[
-\scalar{f}{g} \eqdef \int_X f \, \overline{g} \, d\mu.
-\]
-If $m\:X \xto \C$ is a measurable function,
-then the linear mapping $\linM_m$ defined by
-\[
-\begin{cases}[1.2]
-\quad \domain{\linM_m} & := \,
-\{\, f \in L^2(X): m \cdot f \in L^2(X)\,\}, \\
-\quad (\linM_m f)(x) & := \, m(x) \cdot f(x) \;
-\mbox{ for } x \in X \mbox{ and } f \in \domain{\linM_m} \\
-\end{cases}
-\]
-is called a \textit{multiplication operator} with \textit{generator} $m$.
-It turns out that the mapping $\linM_m$ is symmetric
-iff
-$m$ is real-valued,
-and since the domains of definition
-of the operators $\linM_m$ and $\linM_m^*$ coincide,
-each multiplication operator with real-valued generator is self-adjoint.
-
 \paragraph{}
 The \textit{spectral theorem} states that the converse assertion is also true:
 
@@ -7951,8 +7924,8 @@ theorem \ref{SPECTRAL_THEOREM_VERSION_1} implies
 that an operator $\linA$ is self-adjoint in Hilbert space $\hilH$
 iff
 it is unitary equivalent to a real-valued multiplication operator $\linM_m$
-on $L^2(X)$,
-where $X$ is the base set of a suitable chosen measure space $(X,\salgB,\mu)$.
+on $L^2(\X)$,
+where $\X$ is the base set of a suitable chosen measure space $(\X,\salgB,\mu)$.
 
 \paragraph{} %- projection measure variant of the spectral theorem
 Using the notion of projection-valued measure,
@@ -8377,7 +8350,7 @@ was published in the pioneering monograph \cite{X_HP}
 by \textsc{E.\,Hille} and \textsc{R.\,Phillips}.
 Nowadays,
 semigroup theory forms a powerful method to solve linear evolution problems
-with a multiplicity of applications to partial differential equations
+with a multitude of applications to partial differential equations
 governed by linear-elliptic operators.
 
 \section{Strongly Continuous Semigroups}
@@ -8621,8 +8594,7 @@ The following statements are equivalent:
 \paragraph{} %-- Lumer-Phillips theorem
 The use of m-accretivity is illustrated by the next theorem.
 By means of this concept,
-the celebrated \textit{Lumer-Phillips} \textit{theorem}
-classifies those linear operators,
+the \textit{Lumer-Phillips} \textit{theorem} classifies those linear operators,
 which are infinitesimal generators of contractive C$_0$-semigroups:
 
 \begin{theorem}\label{LUMER-PHILLIPS_THEOREM}
@@ -9481,7 +9453,7 @@ In the contex of a Hilbert pair $(\vecV,\hilH)$,
 however,
 we try to make a form $\sql$ coercive
 by adding an additional term,
-which is just a multiplicity of the inner product in $\hilH$.
+which is just a multiple of the inner product in $\hilH$.
 
 \subparagraph{}
 Indeed,
@@ -10706,7 +10678,7 @@ $\phi \: \G \xto \C$ having \textit{compact} support
 \]
 usually denoted the \textit{space of test functions}.
 This space plays an outstanding role in analysis,
-since it lies dense in a multiplicity of other functional spaces.}
+since it lies dense in a multitude of other functional spaces.}
 should be densely contained in $\domain{\linA}$.
 But $\TF$ should also be dense in the whole domain space $\mathbb{E}(\G)$
 to make $\linA$ into a densely defined operator.
@@ -11378,7 +11350,7 @@ these values are well-defined using so-called \textit{trace operators}.
 We first consider the case $k \eq 0$,
 that is, the function values in the boundary points.
 For a function $u \xeof C(\clG)$
-there is of course no difficulty to define functions values $u(x)$
+there is no difficulty to define functions values $u(x)$
 in $x \xeof \bndG$,
 usually denoted the \textit{trace values} of $u$ in $\bndG$.
 If $u \xeof \Lp$ is a Lebesgue function,
@@ -11608,7 +11580,7 @@ governed by the operator $\linA_D$ itself.
 \paragraph{} %- Gauss-Weierstrass semigroup
 Let us finally consider the heat equation
 governed by the negative Laplacian $-\Delta_D$ in the whole space $\Rd$,
-which of course is a free space problem.
+which then becomes a free space problem.
 Theorem \ref{SEMIGROUP_CREATED_BY_SECTORIAL_OPERATOR_IS_ANALYTIC} ensures
 that the realization $-\Delta_D$ in Hilbert space $L^2(\Rd)$
 with domain of definition
@@ -11726,7 +11698,7 @@ and will start with the simplest case $\J \eq \R$.
 \subparagraph{}
 If $\linA$ is a realization of $\A_1$ in Hilbert space $L^2(\R)$
 with domain of definition $\domain{\linA} \eq C_c^{\infty}(\R)$,
-then $\linA$ is of course densely defined. 
+then $\linA$ is densely defined. 
 For $\phi,\psi \xeof \domain{\linA}$ we compute
 \[
 \scalar{\linA \phi}{\psi} \eq
@@ -12333,8 +12305,8 @@ we conclude that the action of a linear partial differential operator
 \[
 \DO(x,u) \eqdef \sum_{\abs{\alpha} \leq 2m} c_{\alpha}(x) \; \PA u(x)
 \]
-having smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
-which of course holds for $\G \eq \Rd$.
+with smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
+which holds for $\G \eq \Rd$.
 
 \paragraph{} %-- definition of fundamental solution
 In the following we introduce the concept of \textit{fundamental solution}
@@ -12403,7 +12375,7 @@ the \textit{wave operator}.
 The fundamental solution $\Phi_{\Delta}^d$ of the Laplacian $\Delta$
 depends on the number of spatial coordinates.
 Since $\Delta$ is invariant {\wrt} translations and rotations,
-it is considerable to conjecture $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
+it is reasonable to conject $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
 Indeed,
 the functions 
 \[
@@ -12521,7 +12493,7 @@ that the hyperbolic wave operator $\Box \eq \partial_{tt}-\Delta$
 is not hypoelliptic.
 
 \paragraph{} free space problems
-To show the benefit of knowing the fundamental solution
+To show the advantage of knowing the fundamental solution
 of a linear partial differential operator with constant coefficients,
 we consider free space problems ($\G \eq \Rd$)
 related to the Laplacian, the heat and the wave operator.

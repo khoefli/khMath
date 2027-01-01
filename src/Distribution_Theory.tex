@@ -75,64 +75,64 @@ Basically,
 a \textit{distribution} can be seen as a generalization of a function.
 The corresponding subject in functional analysis,
 called the \textit{theory of distributions},
-was developed by \textsc{L.\,Schwartz} in the midth of the 20th century
+was developed by \textsc{L.\,Schwartz} in the middle of the 20th century
 to describe ideas and concepts of theoretical physics
 by an exact mathematical formalism.
 From the functional analysis point of view,
-distribution theory relies mainly on the concepts
-of locally convex topological linear space,
-continuous linear functional and adjoint linear operator.
+distribution theory mainly relies on the concepts of
+{locally convex topological linear space},
+{continuous linear functional} and
+{adjoint operator}.
 
-\section{Locally Convex Topological Linear Spaces}
+\section{Functional Analysis}
 %------------------------------------------------------------------------------%
-Basically,
-the scalar field $\F$ of the linear spaces under consideration
-will either be the field $\R$ of real numbers
-or the field $\C$ of complex numbers.
+Throughout this text,
+the scalar field $\F$ of the linear spaces under consideration is either
+the field $\R$ of real numbers or
+the field $\C$ of complex numbers.
 Note that these fields are endowed with the so-called {standard topology},
-whose subbase is given by the totality of open intervals in the real line
-and by the totality of open disks in the complex plane,
+whose subbase is
+the collection of open intervals in the real line and
+the collection of open disks     in the complex plane,
 respectively.
 In general,
-if results on topological or normed linear spaces
-prove to be independent of the choice of the scalar field,
+if results on topological linear spaces
+are independent of the choice of the scalar field,
 we shall use the symbol $\F$ instead of $\R$ or $\C$. 
 
 \subparagraph{}
-By a \textit{topological linear space} is meant an ordinary vector space $\vecV$
+By a \textit{topological linear space} is meant an ordinary vector space $\topX$
 over a topological field $\F$ (usually that of real or complex numbers),
-together with a topology $\topT_{\,\vecV}$ 
+together with a topology $\topT_{\,\topX}$ 
 such that addition $(x,y) \mapsto x\,{+}\,y$
-and outer multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
-Hence a multiplicity of concepts,
+and scalar multiplication $(\lambda,x) \mapsto \lambda x$ are continuous.
+Hence in the setting of topological linear spaces
+a variety of concepts,
 like
 the \textit{closure} of a set,
 the \textit{neighbourhood} of a point,
 the \textit{convergence} of a sequence,
 the \textit{continuity} of a mapping and others
-are meaningful in the context of topological linear spaces.
+are well-defined.
 
-\paragraph{} %- Hausdorff's separation axiom
-Let us continue with a basic property
-that our topological linear spaces under consideration satisfy:
-all singletons $\{x\}$ with $x \in \vecV$ are closed sets,
+\subparagraph{} %- Hausdorff's separation axiom
+We also assume
+that for a topological linear space $\topX$ under consideration
+all singletons $\{x\}$ with $x \xeof \topX$ are closed,
 or equivalently,
-the topology $\topT_{\,\vecV}$ satisfies \textsc{Hausdorff}'s separation axiom.
+the space $\topX$ satisfies \textsc{Hausdorff}'s separation axiom.
 This means
-that each pair of points $x,y \in \banX$
-can be separated by open sets $\openO_x, \openO_y$,
+that each pair of points $x,y \xeof \topX$
+can be separated by open non-void sets $\openO_x, \openO_y$,
 that is,
-there are $\openO_x \subset \vecV$ and $\openO_y \subset \vecV$ with
-$x \in \openO_x$,
-$y \in \openO_y$
+there are $\openO_x \xsubset \topX$ and $\openO_y \xsubset \topX$ with
+$x \xeof \openO_x$,
+$y \xeof \openO_y$
 and $\openO_x \cap \openO_y \eq \emptyset$.
 In fact,
-the validity of the separation axiom,
-also denoted the \textit{T2-separation axiom},
-implies not only
-that every singleton $\{x\}$ is closed,
-but also
-that the limits of convergent sequences in $\vecV$ are unique.
+the validity of the separation axiom implies not only
+that every singleton $\{x\}$ is closed, but also
+that the limit of a convergent sequence in $\topX$ is unique.
 
 \paragraph{}
 Among a lot of properties,
@@ -140,16 +140,16 @@ a topological linear space may have,
 there are two special ones
 that are of importance for our purposes:
 
-\begin{itemize}[leftmargin=15pt,itemsep=3pt]
+\begin{itemize}[leftmargin=15pt,itemsep=2pt]
 \item[1.]
-A topological linear space $\vecV$ is said to be \textit{metrizable},
+A topological linear space $\topX$ is said to be \textit{metrizable},
 if there exists a function
-$\d\:\vecV \times \vecV \xto [0,\infty)$
+$\d\:\topX \times \topX \xto [0,\infty)$
 satisfying the properties of a \textit{metric}\footnote{
 \,Given a non-empty set $\metrS$,
 a mapping $\d\:\cross{\metrS}{\metrS} \xto \R$ is called a \textit{metric}
 on $\metrS$
-iff the following four conditions hold for all $x,y,z \in \metrS$:
+iff the following four conditions hold for all $x,y,z \xeof \metrS$:
 \begin{itemize}[leftmargin=40pt,itemsep=0pt]
 \item[(M-1)]
 $d(x,y) \geq 0$,
@@ -163,29 +163,29 @@ $d(x,z) \leq d(x,y) + d(y,z)$ \hspace{3mm}(\textit{triangle inequality}).
 Such a function $\d$ gives rise to a topology in $\metrS$,
 called the \textit{metric topology} associated with $\d$,
 and a subbase is given by all open balls
-$B_r(x) \eqdef \{y \in \metrS: \d(x,y) < r\}$
-with center $x \in \metrS$ and radius $r > 0$.
+$B_r(x) \eqdef \{y \xeof \metrS: \d(x,y) < r\}$
+with center $x \xeof \metrS$ and radius $r > 0$.
 }
 such that the metric topology associated with $\d$
-coincides with the given topology $\topT_{\,\vecV}$.
+coincides with the given topology $\topT_{\,\topX}$.
 
 \item[2.]
 A sequence $\{x_n\}_{n \in \N}$ with values
-in a topological linear space $\vecV$ is said to be Cauchy
-if for each neighbourhood $\U$ of $\0 \in \vecV$
+in a topological linear space $\topX$ is said to be Cauchy
+if for each neighbourhood $\U$ of $\0 \xeof \topX$
 there is an integer $N_{\U}$
 such that $x_n - x_m \in \U$ for all $m,n > N_{\U}$.
-Then $\vecV$ is called \textit{sequentially complete},
-if every Cauchy sequence converges to a unique element $x \in \vecV$.
+Then $\topX$ is called \textit{sequentially complete},
+if every Cauchy sequence converges to a unique element $x \xeof \topX$.
 In the context of metric spaces,
 however,
 the definition of Cauchy sequence may be simplified using the metric:
 $\{x_n\}_{n \in \N}$ is Cauchy,
 if for each $\epsilon > 0$ there is an integer $N_{\epsilon}$ 
 such that
-$x_m - x_n \in B_{\epsilon}(\0)$ for all $m,n > N_{\epsilon}$,
-where $B_{\epsilon}(\0) \eqdef \{x \in \vecV: \d(x,0) < \epsilon\}$
-is the open ball with radius $\epsilon$ and center $\0 \in \vecV$.
+$x_m - x_n \xeof B_{\epsilon}(\0)$ for all $m,n > N_{\epsilon}$,
+where $B_{\epsilon}(\0) \eqdef \{x \xeof \topX \: \d(x,0) < \epsilon\}$
+is the open ball with radius $\epsilon$ and center $\0 \xeof \topX$.
 \end{itemize}
 
 \subparagraph{}
@@ -201,64 +201,65 @@ that a metric space satisfies the \textit{first countability axiom}.
 
 \subparagraph{} %- continuous embeddings
 In the sequel we also use the notion of \textit{continuous embedding}
-of a topological linear space $\banX$ into a topological linear space $\banY$,
+of a topological linear space $\topX$ into a topological linear space $\topY$,
 which is simply a continuous and \textit{injective} linear mapping
-$\iota\:\banX \xto \banY$.
-The linearity of $\iota$ means that 
-$\iota(\alpha x + \beta y) \eq \alpha \iota(x) + \beta \iota(y)$ holds
-for all $\alpha, \beta \in \F$ and $x,y \in \banX$.
+$\iota \: \topX \xto \topY$.
+Linearity of $\iota$ means that 
+$\iota(\alpha x + \beta y) \eq \alpha \iota(x) + \beta \iota(y)$
+holds for all $\alpha, \beta \xeof \F$ and $x,y \xeof \topX$.
 
 \subparagraph{} %- linear homeomorphisms
 In addition,
 if $\iota$ is surjective and $\iota^{-1}$ is continuous as well,
 then both mappings are called \textit{linear homeomorphisms}
-between $\banX$ and $\banY$.
-By $\banX \cong \banY$ we mean
-that $\banX$ and $\banY$ are linear-homeomorphic to one another.
+between $\topX$ and $\topY$.
+By $\topX \cong \topY$ we mean
+that $\topX$ and $\topY$ are linear-homeomorphic to one another.
 
 \paragraph{} %-- locally convex spaces
 The class of \textit{locally convex spaces} can be seen as the most important
 one within all kinds of topological linear spaces.
-The topology $\topT_{\,\vecV}$ of a locally convex topological linear space
+The topology $\topT_{\,\topX}$ of a locally convex topological linear space
 distinguishes by the fact
-that the origin $\0$ in $\vecV$
+that the origin $\0$ in $\topX$
 (and thus any other element) owns a neighbourhood base
 consisting of \textit{convex}, \textit{balanced} and \textit{absorbing} sets.
 
 \subparagraph{} %- seminorms
 It turns out
-that each such pair $(\vecV,\topT_{\,\vecV})$ defines
-a family of \textit{seminorms} on the space $\vecV$.
+that each such pair $(\topX,\topT_{\,\topX})$ defines
+a family of \textit{seminorms} on the space $\topX$.
 By the concept of seminorm
-we mean a mapping $\abs{\,\cdot\,} \:\vecV \xto \R$ having the properties
+we mean a mapping $\abs{\,\cdot\,} \:\topX \xto [0,\infty)$
+having the properties
 \begin{itemize}[leftmargin=55pt,itemsep=2pt]
 \item[(SN-1)] \quad
 $\abs{\lambda x} \= \abs{\lambda} \cdot \abs{x} \for \lambda \in \F$
 \textit{(homogeneity)},
 \item[(SN-2)] \quad
-$\abs{x+y} \, \leq \, \abs{x} + \abs{x} \for x,y \in \vecV$
+$\abs{x+y} \, \leq \, \abs{x} + \abs{y} \for x,y \in \topX$
 \textit{(subadditivity)},
 \end{itemize}
-which in particular implies $\abs{x} \leq 0$ for $x \in \vecV$
+which in particular implies $\abs{x} \geq 0$ for $x \xeof \topX$
 and $\abs{\0} \eq 0$.
 
 \subparagraph{} %- Minkowski functional
 Moreover,
-if $\U \subset \vecV$ forms a convex, balanced and absorbing neighbourhood
+if $\U \subset \topX$ forms a convex, balanced and absorbing neighbourhood
 of the origin $\0$,
 then the \textit{Minkowski functional}
 \[
 \begin{cases}[1.3]
-\quad \abs{\,\cdot\,} _{\,\U}\:\vecV \xto \R_0^+,\\
+\quad \abs{\,\cdot\,} _{\,\U}\:\topX \xto \R_0^+,\\
 \quad x \mapsto \abs{x} _{\,\U} \, \eqdef \,
 \mbox{inf} \, \set{\lambda \geq 0}{ x \in \lambda \, \U} \\
 \end{cases}
 \]
 satisfies all the properties of a seminorm.
 On the other hand,
-a family $\famF$ of seminorms defined on a linear space $\vecV$
-leads in a natural way to a locally convex topology $\topT_{\,\vecV}$:
-it is the coarsest topology on $\vecV$
+a family $\famF$ of seminorms defined on a linear space $\topX$
+leads in a natural way to a locally convex topology $\topT_{\,\topX}$:
+it is the coarsest topology on $\topX$
 such that all seminorms in $\famF$ remain continuous.
 
 \subparagraph{}
@@ -274,32 +275,32 @@ there is at least one seminorm $\abs{\,\cdot\,} _{\alpha}$
 such that $\abs{x} _{\alpha} \neq 0$.
 
 \paragraph{} %- F-spaces and Frechet spaces
-There are a two subclasses of locally convex spaces,
+There are two subclasses of locally convex spaces,
 which in the following we want to review:
 
 \begin{itemize}[leftmargin=15pt]
 \item[1.]
-A topological linear space $\vecV$ is called \textit{F-space},
+A topological linear space $\topX$ is called \textit{F-space},
 if it is also a \textit{complete} metric space with translation-invariant
 metric $\d$,
 {\ie}
 \[
-\d(x,y) \= \d(x+z,y+z) \; \fa x,y,z \in \vecV,
+\d(x,y) \= \d(x+z,y+z) \; \fa x,y,z \in \topX,
 \]
-and the metric topology coincides with the given topology on $\vecV$.
+and the metric topology coincides with the given topology on $\topX$.
 
 %\subparagraph{} %- Frechet space
 \item[2.]
-If the topology of the F-space $\vecV$ is locally convex,
-then $\vecV$ is said to be a \textit{{\FRECHET} space}\footnote{
+If the topology of the F-space $\topX$ is locally convex,
+then $\topX$ is said to be a \textit{{\FRECHET} space}\footnote{
 A metrizable locally convex space that is not necessarily complete,
 is called a \textit{pre-{\FRECHET} space}.}.
 Alternatively,
 a locally convex space is {\FRECHET}
 \iff
-it is complete and its family of seminorms is at most countable.
+it is complete and its family of seminorms is separating and at most countable.
 In this case
-we may define a translation-invariant metric on a {\FRECHET} space $\vecV$
+we may define a translation-invariant metric on a {\FRECHET} space $\topX$
 according to
 \[
 \d(x,y) \, \eqdef \,
@@ -311,153 +312,163 @@ whose infinite sum converges.
 \end{itemize}
 
 \paragraph{} %- continuous linear functionals and adjoint spaces
-Given a topological $\F$-linear space $\banX$,
-let $\banX^*$ be the linear space of all continuous linear mappings
-$\phi\:\banX \xto \F$,
-called the \textit{adjoint space} $\banX^*$ of $\banX$.
-If the topology of $\banX$ is at least locally convex,
-then a specific version of the celebrated \textsc{Hahn-Banach} \textit{theorem}
-ensures that
-there are non-trivial continuous linear mappings on $\banX$,
-thus we may assume $\banX^* \neq \{\0\}$.
-We denote the elements of the adjoint space $\banX^*$ as
-\textit{continuous linear functionals}.
+Given a topological $\F$-linear space $\topX$,
+let $\topX^*$ be the linear space of continuous linear mappings
+$\phi \: \topX \xto \F$,
+called the \textit{adjoint space} $\topX^*$ of $\topX$.
+Each element of the adjoint space $\topX^*$ is called a
+\textit{continuous linear functional}.
+If the topology of $\topX$ is locally convex,
+then a specific version of the well-known \textit{Hahn-Banach theorem}
+states that
+there are non-trivial continuous linear functionals on $\topX$,
+hence we may assume $\topX^* \neq \{\0\}$
+for any locally convex space $\topX$.
 
-\subparagraph{} %- bi-adjoint spaces and weak*-topologies
+\subparagraph{} %- biadjoint spaces and weak*-topologies
 It is known from linear algebra
-that an ordinary $\F$-linear space $\vecV$ may be regarded
-as a linear subspace of its (algebraic) bi-adjoint space
-$\vecV^{\#\#} \eqdef (\vecV^{\#})^{\#}$,
-where $\vecV^{\#}$ is the space of linear functionals $\phi\:\vecV \xto \F$.
+that an ordinary $\F$-linear space $\topX$ may be regarded
+as a linear subspace of its (algebraic) \textit{biadjoint space}
+$\topX^{\#\#} \eqdef (\topX^{\#})^{\#}$,
+where $\topX^{\#}$ is the space of linear functionals $\phi \: \topX \xto \F$.
 More precisely,
-every element $x \in \vecV$ defines a linear functional
-$F_x\:\vecV^{\#} \xto \F$ according to
-$F_x(\phi) \eqdef \phi(x)$ for all $\phi \in \vecV^{\#}$.
-The natural mapping $\iota\:\vecV \xto \vecV^{\#\#}$,
-defined by $\iota(x) \eqdef F_x$ for $x \in \vecV$,
-is linear and injective but in general not surjective.
+every element $x \xeof \topX$ defines a linear functional
+$F_x \: \topX^{\#} \xto \F$ according to
+$F_x(\phi) \eqdef \phi(x)$ for all $\phi \xeof \topX^{\#}$.
+The mapping $\iota \: \topX \xto \topX^{\#\#}$,
+defined by $\iota(x) := F_x$ for $x \xeof \topX$,
+is linear and injective
+but in general not surjective.
 
 \subparagraph{} %- weak*-topologies
-Having these facts in mind,
-we introduce the \textit{weak*}-topology on the adjoint $\banX^*$
-of a locally convex topological linear space $\banX$:
-it is the smallest topology in $\banX^*$
+Having this fact in mind,
+we introduce the \textit{weak*}-topology on the adjoint $\topX^*$
+of a locally convex topological linear space $\topX$:
+it is the coarsest topology in $\topX^*$
 such that
-for each $x \in \banX$ the linear functional $F_x$ remains continuous.
+for every $x \xeof \topX$ the linear functional $F_x$ remains continuous.
 
-\paragraph{} %-- continuous linear operators
+\paragraph{} %-- continuous linear transformations
 The notion of \textit{continuity} is of fundamental interest
 for linear operators acting between topological linear spaces.
-In the following let $\vecV$ and $\vecW$ be topological linear spaces
+In the following let $\topX$ and $\topY$ be topological linear spaces
 with underlying field $\R$ or $\C$.
-Then a linear operator $\linA \: \vecV \xto \vecW$ is continuous
+Then a linear operator $\linA \: \topX \xto \topY$ is continuous
 \iff
-it is continuous in $\0 \xeof \vecV$ or in any other point $x \neq \0$.
+it is continuous in $\0 \xeof \topX$ or in any other point $x \neq \0$.
 
-\paragraph{} %-- continuous linear maps between topological linear spaces
-The space $\vecV$ is called \textit{continuously embedded}
-into the space $\vecW$
-(notation: $\vecV {\hookrightarrow} \vecW$),
-if there is an injective and continuous linear operator
-$\iota \: \vecV \xto \vecW$.
-In addition,
-if this mapping is surjective and both spaces are {\FRECHET},
-then the \textit{open mapping theorem} states that $\iota^{-1}$ is continuous,
-too,
-hence both mappings $\iota$ and $\iota^{-1}$ are \textit{linear homeomorphisms}
-between these spaces (notation: $\vecV \cong \vecW$).
-
-\paragraph{} %-- adjoint operators in topological linear spaces
-The concept of \textit{adjoint operator} is useful to generalize the domains
-of linear partial differential operators and Fourier transformation
+\paragraph{} %-- adjoint transformations in topological linear spaces
+The concept of \textit{adjoint operator} is useful
+to generalize the domains of linear partial differential operators
+and the Fourier transform
 to the very extensive spaces of distributions.
-Let $\vecV$ and $\vecW$ be locally convex and $\vecV^*, \vecW^*$
-be the dual spaces of them.
-Given a continuous linear operator $\linA \: \vecV \xto \vecW$,
-each linear functional $f \xeof \vecW^*$ defines
-a linear functional $g \xeof \vecV^*$ by the composition $g := f \circ \linA$.
+Let $\topX$ and $\topY$ be locally convex and $\topX^*, \topY^*$
+be their adjoint spaces.
+Given a continuous linear operator $\linA \: \topX \xto \topY$,
+each linear functional $f \xeof \topY^*$ defines
+a linear functional $g \xeof \topX^*$ by $g := f \circ \linA$.
 The assignment $f \mapsto g$ induces a continuous mapping
-$\linA^* \, \: \vecW^* \xto \vecV^*$,
-called the \textit{trans\-posed operator} of $\linA$.
-One says that
-the continuous linear functional $g$ is the \textit{pullback} of $f$
-along the operator $\linA$.
+$\linA^* \, \: \topY^* \xto \topX^*$,
+called the \textit{adjoint operator} of $\linA$.
+One also says that
+the continuous linear functional $g$ is
+the \textit{pullback} of $f$ along $\linA$.
 
 \subparagraph{}
 The adjoint operator $\linA^*$ is also linear.
-If $\vecV, \vecW$ are locally convex linear spaces
-and $\linA \: \vecV \xto \vecW$ is continuous,
+If $\topX,\,\topY$ are locally convex linear spaces
+and $\linA \: \topX \xto \topY$ is continuous,
 then $\linA^*$ is injective
-if and only if $\range{\linA} $ is dense in $\vecW$.
-If $\linA$ is bijective,
+\iff
+$\range{\linA} $ is dense in $\topY$.
+Moreover,
+if $\linA$ is bijective,
 then $\linA^*$ is bijective, too,
-and its inverse ${\linA^*}^{-1}$ is the adjoint of $\linA^{-1}$.
+and the inverse ${\linA^*}^{-1}$ is the adjoint of $\linA^{-1}$.
 
 \subparagraph{}
 Finally,
-if $\vecV$ and $\vecW$ are {\FRECHET} spaces,
+if $\topX$ and $\topY$ are {\FRECHET} spaces,
 then the solvability of the linear equation $\linA x \eq y$ 
-is related to certain properties of the operator $\linA^*$:
+is related to certain properties of the adjoint $\linA^*$:
 in fact,
-the operator $\linA \: \vecV \xto \vecW$ is surjective
-iff
-$\linA^*$ is injective and $\range{\linA^*} $ is closed in $\vecV^*$.
+$\linA \: \topX \xto \topY$ is surjective
+\iff
+$\linA^*$ is injective and $\range{\linA^*} $ is closed in $\topX^*$.
 
-\section{Spaces of Distributions}
+\section{Spaces of Test Functions and Distributions}
 %------------------------------------------------------------------------------%
-In the following we want to call a function $f$ \textit{smooth}
-if $f$ is infinitely differentiable.
+In this section we introduce the base spaces used in distribution theory
+and consider their  continuous linear functionals.
+Let us throughout call a function $f$ \textit{smooth}
+if it is infinitely differentiable.
 
 \subparagraph{} %- space of test functions
-The space $\TF$ of \textit{test functions} is of fundamental meaning
-in distribution theory.
-Recall that this space,
-consisting of smooth complex-valued functions with \textit{compact} support
+The space $\TF$ of \textit{test functions} is of fundamental importance
+in the setup of distribution theory.
+This space consists of smooth complex-valued functions
+with \textit{compact} support
 \[
-\supp{\,\phi} \eqdef \overline{\{x \xeof \G: \phi(x) \neq 0\,\} }.
+\supp{\,\phi} \eqdef \overline{\{x \xeof \G: \phi(x) \neq 0\,\} }
 \]
-forms a linear subspace of $\SF$, the space of smooth functions
-$f :\ \G \xto \C$.
+and is a linear subspace of the space $\SF$ smooth functions $f :\ \G \xto \C$.
 
 \subparagraph{}
 But there is
-neither a countable family of seminorms making $\TF$ into a {\FRECHET} space
-nor there is a metric making $\TF$ into a F-space.
+neither a countable family of seminorms making $\TF$ a {\FRECHET} space
+nor a metric making $\TF$ a F-space.
 Nevertheless,
 it is still possible to define a locally convex topology $\topT$ on $\TF$
 such that this space is complete in the sense of a topological linear space.
-Instead of saying how the open sets of this topology $\topT$ look like,
-we define $\topT$ using a suitable concept of convergence,
-known as $\D$-convergence in $\TF$.
+However,
+instead of saying how the open sets of this topology $\topT$ look like,
+we introduce this topology by use of a suitable concept of convergence,
+known as \textit{$\D$-convergence} in $\TF$.
 
 \subparagraph{}
-A sequence $(\phi_n)$ in $\TF$ is said to be convergent to $\phi \xeof \TF$,
-if there is a compact set $K \xsubset \G$
-such that
+First recall the notion of \textit{multi-index},
+which is nothing but a $d$-tuple $\alpha \eq (\alpha_1,\ldots,\alpha_d)$
+with values $\alpha_i \xeof \N_0$
+and modulus
+\[
+\abs{\alpha} \eqdef \alpha_1 + \ldots + \alpha_d.
+\]
+Multi-indices are used to shorten multiple partial derivatives
+\[
+\PA f \eqdef \partial_1^{\alpha_1}
+             \partial_2^{\alpha_2} \ldots
+             \partial_d^{\alpha_d} f
+\]
+of a sufficiently differentiable scalar-valued function $f$.
+
+\subparagraph{}
+Using multi-indices,
+a sequence $(\phi_n)$ in $\TF$ is said to be convergent to $\phi \xeof \TF$,
+if there exists a compact set $K \xsubset \G$ such that
 
 \begin{itemize}[leftmargin=40pt,itemsep=1pt]
 \item[(D-1)]
 $\supp{\phi_n} \xsubset K$ for all $n \xeof \N$,
 
 \item[(D-2)]
-for each multi-index $\alpha$ the sequence $(\PA \phi_k)$
-converges to the function $\PA \phi$ \textit{uniformly} in $K$,
+for each multi-index $\alpha$ the sequence $(\PA \phi_n)$
+converges to the function $\PA \phi$ \textit{uniformly} in $K$.
 \end{itemize}
-the linear space $\TF$ equipped with the topology
+
+\subparagraph{}
+Using multi-indices,
+The space $\TF$ endowed with the topology
 induced by $\D$-convergence is usually denoted $\D(\G)$.
-We have $\D(\G) \hookrightarrow \E(\G)$,
-that is,
-the space $\D(\G)$ is continuously embedded into the space $\E(\G)$
-{\wrt} their locally convex topologies.
+It forms a complete non-metrizable locally convex space.
 
 \paragraph{} %-- linear functionals on the space of test functions
-The benefit of the function space $\TF$ relies on the fact that,
+The advantage of the function space $\TF$ relies on the fact that,
 due to the smoothness and compact support property of its elements,
 the integral
 \begin{equation}\label{REGULAR_DISTRIBUTION}
 \disF_f(\phi) \eqdef \int_{\,\G} f \, \phi \, dx, \quad \quad \phi \xeof \TF
 \end{equation}
-is well defined for a multiplicity of real or complex-valued functions $f$.
+is well-defined for a multiplicity of real or complex-valued functions $f$.
 The largest class of functions
 for which this integral has a reasonable meaning,
 is the class $\Lc$ of \textit{locally integrable functions},
@@ -481,15 +492,17 @@ act linearly on $\TF$ and hence give rise to linear functionals.
 But both of them are also continuous on the topological linear space $\D(\G)$.
 
 \paragraph{} %-- Schwartz distributions
-Let us denote each continuous linear functional $\disF \: \D(\G) \xto \C$ 
-a \textit{Schwartz distribution}.
-We call $\D'(\G)$ the dual space of $\D(\G)$,
-so $\D'(\G)$ is the linear space of Schwartz distributions on the domain $\G$.
-One may also define Schwartz distributions by the use of $\D$-convergence:
-a linear functional $\disF$ on the space $\TF$
-is called a Schwartz distribution,
-if $\disF(\phi_n) \xto 0$
-for any $\D$-convergent sequence $(\phi_n) \xto 0$ of test functions.
+Each continuous linear functional $\disF \: \D(\G) \xto \C$ 
+is called a \textit{Schwartz distribution}.
+We denote $\D'(\G)$ the adjoint space of $\D(\G)$,
+that is,
+the linear space of Schwartz distributions on the domain $\G$.
+Note
+that one may define Schwartz distributions also by the use of $\D$-convergence:
+a linear functional $\disF \: \TF \xto \C$ is called a Schwartz distribution,
+if $\disF(\phi_k) \xto 0$
+for any $\D$-convergent sequence $(\phi_k)$ of test functions
+with $\phi_k \xto 0$.
 
 \subparagraph{}
 As already mentioned,
@@ -514,10 +527,10 @@ the \textit{Dirac distributions}
 \quad \quad  (a \xeof \G).
 \]
 
-\paragraph{} %-- space of distributions with compact support
-Regarding the space $\E(\G)$,
-which is the space $\SF$ in the locally convex topology
-induced by the family of seminorms
+\paragraph{} %-- the space of distributions with compact support
+The space $\E(\G)$ is the space $\SF$ of complex-valued smooth functions.
+We endow this space with the locally convex topology
+generated by the family of seminorms
 \[
 \abs{\phi} _{N,n}
 \eqdef
@@ -525,193 +538,58 @@ induced by the family of seminorms
 \{ \, \abs{\, (\PA \phi)(x) \,} : \abs{\alpha} \leq N \}
 \quad \quad (N,n \xeof \N)
 \]
-for each $\phi \xeof \SF$,
+for $\phi \xeof \SF$,
 where $(K_n)$ is a sequence of compact subsets of $\G$ with
 \[
 K_1 \xsubset K_2 \ldots \xsubset \G,
-\quad \quad
-\bigcup_{n \xeof \N} \, K_n \= \G
+\; \and \;
+\bigcup_{n \xeof \N} \, K_n \= \G.
 \]
-each element $\disF \xeof \E'(\G)$ is called
-a \textit{distribution with compact support}.
-This notion is based on the fact
-that for such $\disF$ there is a compact set $K_F \xsubset \G$,
-called the \textit{support} of $\disF$
-such that
-$\disF \phi \eq 0$ for all smooth functions $\phi$
-having support in $\G \setminus K_F$.
+In fact, whith this topology $\E(G)$ is a {\FRECHET} space.
+We indeed have $\D(\G) \hookrightarrow \E(\G)$,
+that is,
+the space $\D(\G)$ is continuously embedded into the space $\E(\G)$
+{\wrt} their locally convex topologies.
+
+\subparagraph{} %- compactly supported distribution
+Besides for an arbitrary function,
+the notion of support makes also sense
+for a distribution $\disF \xeof \D'(\G')$:
+it is the largest set $S_{\disF} \xsubset \G$,
+for which $\disF \phi \eq 0$ for all smooth functions $\phi$
+having support in $\G \setminus S_{\disF}$.
+We denote this set as $\supp{\disF}$.
+A distribution $\disF \xeof \D'(\G)$ is called
+a \textit{distribution with compact support},
+if $\supp{\disF}$ is a compact subset in $\G$.
 
 \subparagraph{}
-The denotation for this class of distributions is motivated as follows:
+The distributional space $\E'(\G)$ is called
+the \textit{space of compactly supported distributions}.
+This terminology relies on the fact
+that every distribution in $\E'(\G)$ is compactly support. 
+Moreover,
 if $\disF_f \xeof \E'(\G)$ is regular,
-then the function $f \xeof \Lc$ associated with $\disF_f$
-has compact support, too.
+the corresponding function $f \xeof \Lc$ has compact support.
 On the other hand,
-each measurable function $f$ with compact support of course
+each compactly supported and measurable function $f$
 defines a compactly supported distribution $\disF_f \xeof \E'(\G)$.
-Since it is always possible to increase a dual space
-by decreasing the underlying linear space,
-there is a continuous inclusion $\E'(\G) \, \hookrightarrow \, \D'(\G)$,
-which is dual to the mentioned embedding
+
+\subparagraph{}
+Since it is always possible to enlarge the adjoint space
+by shrinking the base space,
+we have a continuous inclusion $\E'(\G) \, \hookrightarrow \, \D'(\G)$,
+which is dual to the embedding
 $\D(\G) \, \hookrightarrow \, \E(\G)$.
-So we basically may regard
-each compactly supported distribution as a Schwartz distribution.
+Thus every compactly supported distribution may be regarded
+as a Schwartz distribution.
 
-\section{Convolution and Tensor Products}
-%------------------------------------------------------------------------------%
-The use of distributions for the solution theory of linear partial
-differential equations can only be exhausted in full strength
-if the notion of \textit{convolution} between elements
-of the spaces $\D'(\Rd)$ and $\E'(\Rd)$ has been introduced
-as far as possible.
+\paragraph{} %- Schwartz space
+We finally introduce the \textit{Schwartz space} and the space of
+\textit{tempered distributions} as its adjoint space.
 
-\subparagraph{}
-The convolution $\phi \ast \psi$ of functions $\phi, \psi \xeof \SRd$
-is defined by
-\[
-(\phi \ast \psi) (x) \eqdef \int_{\,\Rd} \phi(y) \, \psi(x-y) \, dy
-\]
-and always exists,
-hence the space of Schwartz functions forms an algebra,
-when using convolution as the multiplicative operation.
-Furthermore,
-convolution between a regular distribution
-$\disF_f \xeof \D'(\Rd)$ and a test function $\phi \xeof \D(\Rd)$
-is similarly defined:
-\[
-(\disF_f \ast \phi) (x) \eqdef \int_{\,\Rd} f(y) \, \phi(x-y) \, dy.
-\]
-
-\subparagraph{}
-More general,
-the convolution $\disF * \disG$ of distributions
-$\disF, \disG \xeof \D'(\Rd)$ exists,
-if the \textit{support condition} is satisfied,
-meaning that for each compact subset $K \xsubset \Rd$ the set
-\[
-K_{\disF,\disG} :=
-\{(x,y): x \xeof \supp{F}, y \xeof \supp{G}, x+y \xeof K \}
-\xsubset \Rd \xtimes \Rd
-\]
-is compact, too.
-In this case we may define the convolution $\disF \ast \disG$ according to
-\[
-(\disF \ast \disG) \, \phi \eqdef
-\iint \limits_{\compK_{\disF,\disG}}
-\disF(x)\,\disG(y)\,\phi(x+y) \, dx \, dy, \quad \phi \xeof C_c^{\infty}(\Rd).
-\]
-The support condition is sufficient
-but not necessary for the existence of the convolutional distribution
-$\disF \ast \disG$.
-Nevertheless,
-the condition always holds
-if at least one of the distributions $\disF, \disG$
-is compactly supported.
-Note also that
-convolution on the space $\D'(\Rd)$ is commutative.
-
-\subparagraph{}
-Especially the convolution between $\disF \xeof \D'(\G)$
-and the special distribution $\delta_0$ always exists and
-satisfies the equation $\disF \ast \delta_0 \eq \disF$,
-thus $\delta_0$ serves as identity element of this operation.
-But convolution is also associative,
-hence for distributions $\disF, \disG, \disH \xeof \D'(\Rd)$ the equality
-\[
-(\disF \ast \disG) \ast \disH \= \disF \ast (\disG \ast \disH)
-\]
-holds provided that
-the involved convolutions involved exist.
-
-\subparagraph{}
-Besides the notion of convolution one also requires
-that of \textit{tensor product} between distributions.
-Tensor products are useful to transform an inital value
-of a distributional differential equation
-into an inhomogeneous part of this equation.
-Based on the fact
-that for $\phi \xeof \D(\R^{d_1})$ and $\psi \xeof \D(\R^{d_2})$ 
-the tensor product $\phi \otimes \psi$ defined by
-\[
-(\phi \otimes \psi)(x,y) \= \phi(x) \cdot \psi(y)\,,
-\quad (x,y) \xeof \R^{d_1+d_2}
-\]
-belongs to the space $\D(\R^{d_1+d_2})$,
-there is
-a uniquely defined distribution
-$
-\disF \otimes \disG \xeof \D'(\R^{d_1+d_2})
-$
-for $\disF \xeof \D'(\R^{d_1})$ and $\disG \xeof \D'(\R^{d_2})$,
-which for all test functions
-$\phi \xeof \D(\R^{d_1})$ and $\psi \xeof \D(\R^{d_2})$
-satisfies the property
-\[
-\disF \otimes \disG \, (\phi \otimes \psi)
-\= \disF(\phi) \cdot \disG(\psi)\,,
-\]
-also denoted the \textit{tensor product} of $\disF$ and $\disG$.
-Performing the tensor product is a commutative and associative operation,
-that is
-\[
-\disF \otimes \disG = \disG \otimes \disF,
-\quad \quad
-(\disF \otimes \disG) \otimes \disH \=
- \disF \otimes (\disG \otimes \disH).
-\]
-
-\section{Distributional Derivatives}
-%------------------------------------------------------------------------------%
-Let $\PA$ be the elementary differential expression
-given by the multi-index $\alpha$.
-Then $\PA$ is a continuous linear operator $\PA \:\D(\G) \xto \D(\G)$,
-due to the fact
-that the space $\D(\G)$ is endowed with a very fine topology.
-
-\subparagraph{}
-The action $\PA_{\D}$ of the expression $\PA$
-on the distributional space $\D'(\G)$
-is defined by transposition of the \textit{formally adjoint} expression
-$(\PA)^* := (-1)^{\alpha} \PA$,
-or equivalently
-\begin{equation}\label{DISTRIBUTIONAL_DERIVATIVE}
-(\PA_{\D} \disF) \, \phi \eqdef \disF((\PA)^* \phi)
-\= (-1)^{\abs{\alpha} } \, \disF(\PA \phi)
-\end{equation}
-for all $\disF \xeof \D'(\G)$ and $\phi \xeof \D(\G)$.
-
-\subparagraph{}
-Note
-that this definition is chosen
-to obtain compatibility with possible classical derivatives
-of \textit{regular} distributions.
-In fact,
-if $F_f \xeof \D'(\G)$ is the distribution generated
-by a differentiable function $f \:\G \xto \C$
-as defined in \eqref{REGULAR_DISTRIBUTION},
-then $\PA_{\D} F_f \eq F_{\PA f}$ holds.
-
-\subparagraph{}
-The mapping $\disF \mapsto \PA_{\D} \disF$ is continuous
-on the space $\D'(\G)$.
-We also have the following compatibility rules
-between convolutions and tensor products:
-\[
-\PA_{\D} (\disF \ast \disG) \=
-(\PA_{\D} \disF) \ast \disG \=
-\disF \ast (\PA_{\D} \disG) \,,
-\]
-\[
- \PA_{\D} (\disF \otimes \disG) =
-(\PA_{\D} \disF) \otimes \disG  =
- \disF \otimes (\PA_{\D} \disG).
-\]
-
-\section{The Space of Tempered Distributions}
-%------------------------------------------------------------------------------%
-We continue with the introduction of the \textit{Schwartz space} $\SRd$,
-the linear space of all smooth functions $\phi \xeof C^{\infty}(\Rd)$
-having the additional property
+The Schwartz space $\SRd$ is the linear space
+of smooth functions $\phi \xeof C^{\infty}(\Rd)$ having the additional property
 \[
 \abs{ \PA \phi(x) \cdot x^{\beta}} \to 0 \,
 \for \abs{x} \to \infty
@@ -721,23 +599,21 @@ where $\abs{x} $ denotes the Euclidean norm of $x \xeof \Rd$.
 Then a function $\phi \xeof \SRd$ is called \textit{rapidly decreasing}
 or briefly a \textit{Schwartz function}.
 Hence Schwartz functions and all their derivatives vanish at infinity
-faster then the reciprocal of any polynomial.
+faster than the reciprocal of any polynomial.
 The most famous example of a Schwartz function is the Hermite function
 \[
 \cal{H}_0(x) \eqdef e^{- \frac{\abs{x} ^2}{2}}, \quad x \xeof \Rd.
 \]
 
-\subparagraph{}
+\subparagraph{} %- locally convex topology in the Schwartz space
 Rather similar to the space $\SF$,
 one can find for the Schwartz space $\SRd$
 a family of seminorms as follows:
 define for $\phi \xeof C^{\infty}(\Rd)$ and multi-indices $\alpha, \beta$
 \begin{equation}\label{SRN_FAMILY_OF_SEMINORMS}
 p_{\alpha,\beta}(\phi) \eqdef
-\sup_{x \xeof \Rd} \abs{ \, x^{\alpha} \partial^{\beta} \phi(x) \, } .
+\sup_{x \xeof \Rd} \abs{ \, \partial^{\alpha} \phi(x) x^{\beta} \, } .
 \end{equation}
-
-\subparagraph{}
 Then $\phi$ is a Schwartz function
 iff $p_{\alpha,\beta}(\phi) < \infty$
 holds for all multi-indices $\alpha, \beta$.
@@ -751,126 +627,234 @@ it is a \textit{{\FRECHET} space}.
 \subparagraph{}
 Comparing the Schwartz space $\SRd$ with the function spaces
 $\D(\Rd)$ and $\E(\Rd)$,
-it is easy to see that there is the chain of inclusions
+it is easy to see that we have the chain of inclusions
 \[
 \D(\Rd) \, \hookrightarrow \, \SRd \, \hookrightarrow \, \cal{E}(\Rd).
 \]
 Moreover,
-by comparing the locally convex topologies of these spaces,
-it turns out that these inclusions are even continuous.
+one can show by comparing the locally convex topologies of these spaces
+that these inclusions are continuous.
 
 \paragraph{} %-- tempered distributions
 Similar to the spaces $\D(\G)$,
 we introduce the concept of \textit{tempered distribution}
-as a continuous linear functional $T \:\SRd \xto \C$.
+to be a continuous linear functional $T \: \SRd \xto \C$.
 The space of tempered distributions is usually denoted $\TD$.
-A tempered distribution generalizes the class of bounded and slow-growing
-locally integrable functions.
+A tempered distribution generalizes a bounded slow-growing
+locally integrable function.
 
 \subparagraph{}
 The following criterion determines
 under which conditions a linear functional $f \: \SRd \xto \C$
 is a tempered distribution:
 this is the case 
-iff
-there is $C > 0$ and integers $m,l \xeof \N$ such that
+iff there is $C > 0$ and integers $m,l \xeof \N$ such that
 \[
 \abs{ f(\phi) } \, \leq \,
-C \cdot \sum_{\abs{\alpha} \leq l, \abs{\beta} \leq m} \, p_{\alpha,\beta}(\phi)
-\qfa \phi \xeof \SRd\,,
+C \cdot \sum_{\abs{\alpha}
+\leq l, \abs{\beta} \leq m} \, p_{\alpha,\beta}(\phi)
+\qfa \phi \xeof \SRd,
 \]
 where the functions $p_{\alpha,\beta}$ are the seminorms
 defined by \eqref{SRN_FAMILY_OF_SEMINORMS}.
 
 \paragraph{} %-- comparison of distributional spaces
-Comparing the known kinds of distributional spaces,
-we obtain a chain of inclusions,
-which is dual to that of the base spaces:
+Comparing the all distributional spaces in Euclidean space $\Rd$,
+we obtain the chain of inclusions
 \[
-\cal{E}'(\Rd) \, \xsubset \, \TD \, \xsubset \, \D'(\Rd).
+\cal{E}'(\Rd) \, \xsubset \, \TD \, \xsubset \, \D'(\Rd),
 \]
-Endowing each of these spaces with the so-called \textit{weak*-topology},
-these embeddings are continuous.
-Hence a compactly supported distribution can be regarded
+which is dual to that of their underying spaces of test functions.
+Endowing each of the distributional spaces with the \textit{weak*-topology},
+the embeddings become continuous.
+Note 
+that by this chain 
+each compactly supported distribution can be regarded
 as a tempered distribution.
 
-\section{Fourier Transformation in Distributional Spaces}
+\section{Operations in Distributional Spaces}
 %------------------------------------------------------------------------------%
-In this section we shall elaborate that Fourier transformation can be
-extended to the space $\TD$ of tempered distributions.
+The use of distributions for the solution theory of linear partial
+differential equations can only be exhausted in full strength
+if the concepts of \textit{tensor product} and \textit{convolution}
+between elements of the spaces $\D'(\Rd)$ and $\E'(\Rd)$
+and the concept of \textit{distributional derivative}
+for an element of the space $\D'(\G)$ has been introduced as far as possible.
 
-\subparagraph{}
-First notice 
-that the Fourier transform $\hat{\phi}$
-of a Schwartz function $\phi \xeof \SRd$ is well defined,
-since $\SRd$ is a linear subspace of the convolution algebra $L^1(\Rd,+,\ast)$.
-Moreover, 
-Fourier transformation restricted to the Schwartz space $\SRd$
-forms a linear mapping $\FT \:\SRd \xto \SRd$,
-which sends each function $\phi \xeof \SRd$ to a further function
-$\hat{\phi} \xeof \SRd$ according to the well-known formula
-\begin{equation}\label{FOURIER_TRANSFORM_OF_SCHWARTZ_FUNCTION}
-\hat{\phi}(x) \= \FT(\phi)(x) :=
-\frac{1}{(2\pi)^{d/2}}
-\int_{\,\Rd} e^{-i <\xi,x>} \phi(\xi) \, d \xi
-\quad (x \xeof \Rd).
-\end{equation}
-
-\subparagraph{}
-The extraordinary meaning of Schwartz functions is based on the fact that
-the Fourier transformation has excellent properties on the space $\SRd$.
-More precisely,
-besides the well-known features of Fourier transformation in $L^1(\Rd,+,\ast)$,
-the mapping $\FT$ is \textit{bijective} on the space $\SRd$.
-Hence the \textit{inverse Fourier transform} exists for all $\phi \xeof \SRd$
-and is described by the \textit{Fourier inversion formula}
+\paragraph{} %- tensor product
+Tensor products are,
+for example,
+useful to transform an initial value of a distributional differential equation
+into an inhomogeneous part of this equation.
+Based on the fact
+that for $\phi \xeof \D(\R^{d_1})$ and $\psi \xeof \D(\R^{d_2})$ 
+the tensor product $\phi \otimes \psi$ defined by
 \[
-\check{\phi}(\xi) \= 
-\FT^{-1}(\phi)(\xi) \eqdef
-\frac{1}{(2\pi)^{d/2}}
-\int_{\,\Rd} e^{i \scalar{x}{\xi}} \, \phi(x) \, dx
-\quad \quad (\xi \xeof \Rd).
+(\phi \otimes \psi)(x,y) \= \phi(x) \cdot \psi(y),
+\quad (x,y) \xeof \R^{d_1+d_2}
 \]
-
-\subparagraph{}
-We next extend Fourier transformation in $\SRd$ to the space $\TD$
-of tempered distributions by transposition,
+belongs to $\D(\R^{d_1+d_2})$,
+there exists
+for $\disF \xeof \D'(\R^{d_1})$ and $\disG \xeof \D'(\R^{d_2})$
+a uniquely defined distribution
+$\disF \otimes \disG \xeof \D'(\R^{d_1+d_2})$,
+which for all 
+$\phi \xeof \D(\R^{d_1})$ and $\psi \xeof \D(\R^{d_2})$
+satisfies the property
+\[
+\disF \otimes \disG \, (\phi \otimes \psi) \= \disF(\phi) \cdot \disG(\psi).
+\]
+The distribution $\disF \otimes \disG$ is called
+the \textit{tensor product} of $\disF$ and $\disG$.
+Performing the tensor product is a commutative and associative operation,
 that is
 \[
-(\FT \disT) \, \phi \eqdef \disT(\FT \phi),
-\quad \quad \; \phi \xeof \SRd, \; \disT \xeof \TD.
+\disF \otimes \disG = \disG \otimes \disF,
+\quad \quad
+(\disF \otimes \disG) \otimes \disH \=
+ \disF \otimes (\disG \otimes \disH).
 \]
-This mapping is bijective in the space $\TD$
-and even continuous {\wrt} the weak*-topology on $\TD$.
-The inverse Fourier transform of a tempered distribution $\disT$
-is represented by the formula
+
+\paragraph{} %- convolution
+Let us turn to the concept of \textit{convolution}
+in the setting of Schwartz functions and distributions.
+The convolution $\phi \ast \psi$ of functions $\phi, \psi \xeof \SRd$
+is defined by
 \[
-\FT^{-1}(\disT)(\phi) \eqdef \disT(\FT^{-1} \phi)
-\quad \quad (\phi \xeof \Rd).
+(\phi \ast \psi) (x) \eqdef \int_{\,\Rd} \phi(y) \, \psi(x-y) \, dy
 \]
-For example,
-the Fourier transform $\FT(\delta_0)$ of the Dirac distribution
-$\delta_0 \xeof \cal{S}'(\R)$ is the continuous linear functional
+and always exists,
+hence the space $\SRd$ forms an algebra
+when using convolution as the multiplicative operation.
+
+\subparagraph{}
+Moreover,
+convolution between a regular distribution
+$\disF_f \xeof \D'(\Rd)$ and a test function $\phi \xeof \D(\Rd)$
+is similarly defined by
 \[
-\FT(\delta_0)(\phi) \eqdef
-\delta_0(\FT(\phi)) \= \hat{\phi}(0) \=
-\frac{1}{\sqrt{2\pi}} \, \int_{\,\R} \phi(x) \, dx
+(\disF_f \ast \phi) (x) \eqdef \int_{\,\Rd} f(y) \, \phi(x-y) \, dy.
 \]
-with $\phi \xeof \SR1$,
-so $\FT(\delta_0)$ is precisely the distribution induced by
-the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
+
+\subparagraph{}
+However,
+the convolution $\disF * \disG$ of distributions
+$\disF, \disG \xeof \D'(\Rd)$ does not always exist.
+But if the so-called \textit{support condition} is satisfied,
+stating that
+for each compact subset $K \xsubset \Rd$ the set
+\[
+K_{\disF,\disG} \eqdef
+\{
+(x,y) \xeof \Rd \xtimes \Rd \: x \xeof \supp{F}, y \xeof \supp{G}, x{+}y \xeof K
+\}
+\]
+is also compact,
+then we may define $\disF \ast \disG$ according to
+%\[
+%(\disF \ast \disG) \, \phi \eqdef
+%\iint \limits_{\compK_{\disF,\disG}}
+%\disF(x)\,\disG(y)\,\phi(x+y) \, dx \, dy,
+%\]
+\[
+(\disF \ast \disG) (\phi) \eqdef (\disF(x) \otimes \disG(y)) \, \phi(x+y),
+\quad \phi \xeof C_c^{\infty}(\Rd).
+\]
+
+\subparagraph{}
+The support condition is sufficient
+but not necessary for the existence of $\disF \ast \disG$.
+Nevertheless,
+this condition always holds
+if at least one of the both distributions $\disF, \disG$
+is compactly supported.
+In particular,
+the convolution $\disF \ast \delta_0$
+between $\disF \xeof \D'(\G)$ and the Dirac distribution $\delta_0$
+always exists
+and satisfies $\disF \ast \delta_0 \eq \disF$,
+thus $\delta_0$ is the identity element of this operation.
+
+\subparagraph{}
+Note that
+convolution is a commutative operation on the space $\D'(\Rd)$.
+But convolution is also associative,
+hence for distributions $\disF, \disG, \disH \xeof \D'(\Rd)$ the equality
+\[
+(\disF \ast \disG) \ast \disH \= \disF \ast (\disG \ast \disH)
+\]
+holds provided that the convolutions involved exist.
+
+\paragraph{} %- distributional derivatives
+A further operation in the space of Schwartz distributions
+is to take the \textit{distributional derivate}.
+Let $\PA$ be the elementary differential expression
+given by a multi-index $\alpha$.
+Then $\PA$ forms a continuous linear operator $\PA \: \D(\G) \xto \D(\G)$,
+due to the fact
+that the space $\D(\G)$ is endowed with a very fine topology.
+Now the action $\PA_{\D}$ of the expression $\PA$
+on the distributional space $\D'(\G)$
+is defined by transposition of the \textit{formally adjoint} expression
+$(\PA)^* := (-1)^{\alpha} \PA$,
+that is
+\begin{equation}\label{DISTRIBUTIONAL_DERIVATIVE}
+(\PA_{\D} \disF) \, \phi \eqdef \disF((\PA)^* \phi)
+\= (-1)^{\abs{\alpha} } \, \disF(\PA \phi)
+\end{equation}
+for all $\disF \xeof \D'(\G)$ and $\phi \xeof \D(\G)$.
+
+\subparagraph{}
+Note
+that the definition for the concept of distributional derivative
+is chosen to obtain compatibility
+with possible classical derivatives of \textit{regular} distributions.
+In fact,
+if $F_f \xeof \D'(\G)$ is the distribution generated
+by a differentiable function $f \:\G \xto \C$
+as defined in \eqref{REGULAR_DISTRIBUTION},
+then $\PA_{\D} F_f \eq F_{\PA f}$ holds.
+
+\subparagraph{}
+The mapping
+$\disF \xeof \D'(\G) \mapsto \PA_{\D} \disF \xeof \D'(\G) $
+is continuous on the space $\D'(\G)$.
+We also have the following computation rules
+between distributional derivatives and tensor products
+respectively convolutions:
+\[
+ \PA_{\D} (\disF \otimes \disG) \=
+(\PA_{\D} \disF) \otimes \disG  \=
+ \disF           \otimes (\PA_{\D} \disG),
+\]
+\[
+\PA_{\D} (\disF  \ast \disG) \=
+(\PA_{\D} \disF) \ast \disG  \=
+\disF            \ast (\PA_{\D} \disG).
+\]
+
+\paragraph{} %- product of a distribution and a smooth function
+Finally,
+if $\disF$ is a Schwartz distribution and $\psi \: \G \xto \C$ is smooth,
+that is,
+$\psi \xeof \SF$,
+then it is possible to define $\psi \disF$ according to
+\[
+(\psi \disF) \phi \eqdef \disF (\psi \phi), \quad \quad \phi \xeof \TF.
+\]
+It can be shown that $\psi \disF$ also belongs $\D'(\G)$. 
 
 \section{Fundamental Solutions}
 %------------------------------------------------------------------------------%
 We now study the action of linear partial differential operators 
-in distributional spaces.
+in distributional spaces,
+which is one of the main applications of distribution theory
+to other subjects in mathematics.
+
+\subparagraph{}
 First recall
 that if $\psi \xeof \SF$ and $\disF \xeof \D'(\G)$,
-then $\psi \disF$ defined by
-\[
-(\psi \disF) \phi \eqdef \disF (\psi \phi), \quad \quad \phi \xeof \TF
-\]
-also belongs to $\D'(\G)$. 
+then $\psi \disF$ is well defined.
 This implies that the linear differential operators $c_{\alpha} \, \PA$ 
 with $c_{\alpha} \xeof \SF$ are acting on the space $\D'(\G)$,
 since for $\disF \xeof \D'(\G)$
@@ -881,8 +865,8 @@ of a linear partial differential operator
 \[
 \DO(x,u) \eqdef \sum_{\abs{\alpha} \leq 2m} c_{\alpha}(x) \; \PA u(x)
 \]
-having smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
-which of course holds for $\G \eq \Rd$.
+with smooth coefficients and acting on the space $\D'(\G)$ is well-defined,
+which in particular holds for $\G \eq \Rd$.
 
 \paragraph{} %-- definition of fundamental solution
 In the following we introduce the concept of \textit{fundamental solution}
@@ -915,15 +899,15 @@ in particular for all compactly supported distributions $\disF$.
 \subparagraph{}
 The fundamental solution of a linear differential operator
 need not be unique,
-which can be showed by the following example:
+as the following example shows:
 let $\disU \xeof \D'(\Rd)$ be a solution of the homogeneous equation
 $\DO \, \disU \eq 0$,
 then the distribution $\Phi_{\DO} + \disU\,$
 is a fundamental solution of $\DO$, too.
 
 \paragraph{} %-- Malgrange-Ehrenpreis theorem
-Regarding the existence of fundamental solutions for linear 
-differential operators,
+Regarding the existence of fundamental solutions
+for linear differential operators,
 the \textsc{Malgrange-Ehrenpreis} \textit{theorem}
 has been shown to be a milestone in PDE theory:
 
@@ -953,15 +937,15 @@ the \textit{wave operator}.
 The fundamental solution $\Phi_{\Delta}^d$ of the Laplacian $\Delta$
 depends on the number of spatial coordinates.
 Since $\Delta$ is invariant {\wrt} translations and rotations,
-it is considerable to assume $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
+it is reasonable to assume $\Phi_{\Delta}^d(x) \eq \phi_d(\abs{x} )$.
 Indeed,
 the functions 
 \[
 \Phi_{\Delta}(x) \=
 \begin{cases}[1.5]
 \quad \frac{1}{2} \abs{x}                         & (d=1)      \\
-\quad - \frac{1}{2 \pi} \ln \abs{x}               & (d=2)      \\
-\quad \frac{1}{(d-2) \, \omega_d } \abs{x} ^{2-d} & (d \geq 3) \\
+\quad \frac{1}{2 \pi} \ln \abs{x}                 & (d=2)      \\
+\quad \frac{1}{(2-d) \, \omega_d } \abs{x} ^{2-d} & (d \geq 3) \\
 \end{cases}
 \]
 are solutions of the differential equations
@@ -985,9 +969,8 @@ by the so-called \textit{heat kernel} function
 \end{cases}
 \]
 Each other fundamental solution of the heat operator
-takes the form $\Phi_d + c$ ($c \xeof \C$),
-so the kernel of the heat operator 
-purely consists of constant distributions.
+is of the form $\Phi_d + \phi$,
+where $\phi$ is the solution of the homogeneous heat equation.
 
 \item[3.]
 When investigating the fundamental solutions
@@ -1027,8 +1010,8 @@ and obtain the support of the fundamental solution according to
 \[
 \supp{\Phi_{\Box}^d} \=
 \begin{cases}[1.5]
-\quad \partial C^+(0),   \quad     d \mbox{ odd  or } d \geq 3,\\
-\quad \overline{C^+(0)}, \quad\;\; d \mbox{ even or } d =    1.\\
+\quad \partial C^+(0),   \quad     d \mbox{ odd  and } d \geq 3,\\
+\quad \overline{C^+(0)}, \quad\;\; d \mbox{ even or  } d =    1.\\
 \end{cases}
 \]
 \end{itemize}
@@ -1052,7 +1035,7 @@ for $\disF \xeof \D'(\Rd)$:
 it is the smallest subset $S \xeof \Rd$
 such that $\disF$ remains regular on $\Rd \setminus S$.
 Then hypoellipticity of linear differential operators
-with constant coefficients are characterized as follows:
+with constant coefficients is characterized as follows:
 
 \begin{theorem}\label{THEOREM_ON_HYPOELLIPTIC_OPERATORS}
 A linear partial differential operator $\DO_c$ with constant coefficients
@@ -1071,7 +1054,7 @@ is not hypoelliptic.
 
 \section{Free Space Problems}
 %------------------------------------------------------------------------------%
-To show the benefit of knowing the fundamental solution
+To show the advantage of knowing the fundamental solution
 of a linear partial differential operator with constant coefficients,
 we consider free space problems ($\G \eq \Rd$)
 associated with the Laplacian, the heat and the wave operator.
@@ -1117,8 +1100,8 @@ u_f(x) \=
 \]
 
 \item[2.]
-By the \textit{heat equation} equation in $\Rd$ is meant
-the inital value problem
+By the \textit{heat equation} in $\Rd$ is meant
+the initial-value problem
 \begin{equation}\label{CLASSICAL_HEAT_EQUATION}
 \begin{cases}[1.2]
 \quad u_t(t,x) - \Delta u(t,x) = f(t,x) & (x \xeof \Rd, \, t > 0) \\
@@ -1145,7 +1128,7 @@ into an inhomogeneous part of the differential equation.
 The existence of a solution for \eqref{DISTRIBUTIONAL_HEAT_EQUATION}
 is ensured,
 if $\disU_0 \xeof \E'(\Rd)$ and $\disF \xeof \E'(\R^{d+1})$.
-In this case the solution $\disU \xeof \D'(\Rd)$ is given by
+In this case the solution $\disU \xeof \D'(\R^{d+1})$ is given by
 convolution of the fundamental equation $\Phi_d$ 
 with the inhomogeneous parts of \eqref{DISTRIBUTIONAL_HEAT_EQUATION},
 \[
@@ -1156,7 +1139,7 @@ with the inhomogeneous parts of \eqref{DISTRIBUTIONAL_HEAT_EQUATION},
 
 \subparagraph{}
 Given a classical solution $u$ of \eqref{CLASSICAL_HEAT_EQUATION},
-the associated Schwartz distribution $\disF_u$ is a solution
+the corresponding Schwartz distribution $\disF_u$ is a solution
 in the distributional sense.
 Conversely,
 let $\disF_u$ be regular and solve \eqref{DISTRIBUTIONAL_HEAT_EQUATION},
@@ -1166,7 +1149,7 @@ if some regularity conditions are valid:
 \begin{itemize}[leftmargin=10mm]
 \item[a.]
 $\disU, \disU_0$ and $\disF$ are regular distributions
-with associated functions $u, u_0, f \xeof \Lc$,
+with corresponding functions $u, u_0, f \xeof \Lc$,
 
 \item[b.]
 $u_0$ is continuous on $\Rd$ and
@@ -1203,7 +1186,7 @@ of \eqref{CLASSICAL_WAVE_EQUATION},
 if
 \begin{equation}\label{DISTRIBUTIONAL_WAVE_EQUATION}
 \disU_{tt} - \Delta \disU \=
-\disF + \disU_0 \otimes \delta_0' \, + \, \disU_1 \otimes \delta_0 \,,
+\disF + \disU_0 \otimes \delta_0' \, + \, \disU_1 \otimes \delta_0,
 \end{equation}
 where $\delta_0$ is the Dirac distribution for $t \eq 0$ 
 and $\delta_0'$ is the distributional derivative of $\delta_0$
@@ -1211,19 +1194,18 @@ and $\delta_0'$ is the distributional derivative of $\delta_0$
 
 \subparagraph{}
 Since the support of the function
-$\disU_0 \, \otimes \, \delta_0' \, + \, \disU_1 \, \otimes \, \delta_0$
-belongs to the set $\R^{d+1}$,
-there is to each distribution $\disF \xeof \D'(\R^{d+1})$ with support
+$\disU_0 \otimes \delta_0' + \disU_1 \otimes \delta_0$
+is contained in the hyperplane $t \eq 0$,
+there exists to each distribution $\disF \xeof \D'(\R^{d+1})$ with support
 \[
 \supp{\disF} \= \{\, (x,t) \xeof \Rd \xtimes \R: t \geq 0 \,\}
 \]
 a further distribution
-$
-\disU_F :=
-\Phi_{\Box}^d \ast (\disF + \disU_0 \otimes \delta'_0
-+ \disU_1 \otimes \delta_0)
-\in \D'(\R^{d+1}),
-$
+\[
+\disU_F \eqdef \Phi_{\Box}^d \ast
+(\disF + \disU_0 \otimes \delta'_0 \+ \disU_1 \otimes \delta_0)
+\xeof \D'(\R^{d+1}),
+\]
 which in fact solves the distributional differential equation
 \eqref{DISTRIBUTIONAL_WAVE_EQUATION}.
 
@@ -1251,19 +1233,91 @@ $u \xeof C^2((0,\infty) \xtimes \Rd) \cap C([0,\infty) \xtimes \Rd)$.
 
 \section{Applications of the Fourier Transform}
 %------------------------------------------------------------------------------%
-The usability of Fourier transformation mainly relies on the fact
+In this section we outline that Fourier transformation,
+initially defined in the Schwartz space $\SRd$,
+can be extended to the space $\TD$ of tempered distributions,
+which has useful applications to free space problems
+for linear partial differential operators with constant coefficients.
+
+\paragraph{} % the Fourier transform in the Schwartz space
+First notice 
+that the Fourier transform $\hat{\phi}$ of a Schwartz function $\phi \xeof \SRd$
+is well-defined,
+since $\SRd$ is a linear subspace of the convolution algebra $L^1(\Rd,+,\ast)$,
+which can be seen as \textit{the} space to introduce Fourier transformation.
+In fact, 
+Fourier transformation restricted to the Schwartz space $\SRd$
+is a linear mapping $\FT \:\SRd \xto \SRd$,
+which sends a function $\phi \xeof \SRd$ to a further function
+$\hat{\phi} \xeof \SRd$ according to the well-known formula
+\[
+\hat{\phi}(x) \= \FT(\phi)(x) :=
+\frac{1}{(2\pi)^{d/2}}
+\int_{\,\Rd} e^{-i <\xi,x>} \phi(\xi) \, d \xi
+\quad (x \xeof \Rd).
+\]
+
+\subparagraph{}
+The extraordinary meaning of Schwartz functions is based on the fact that
+the Fourier transformation in the space $\SRd$ has excellent properties.
+More precisely,
+besides the well-known properties of Fourier transformation in $L^1(\Rd,+,\ast)$,
+the mapping $\FT$ is even \textit{bijective} on the space $\SRd$.
+Hence the \textit{inverse Fourier transform} exists
+for every $\phi \xeof \SRd$
+and is given by the \textit{Fourier inversion formula}
+\[
+\check{\phi}(\xi) \= 
+\FT^{-1}(\phi)(\xi) \eqdef
+\frac{1}{(2\pi)^{d/2}}
+\int_{\,\Rd} e^{i \scalar{x}{\xi}} \, \phi(x) \, dx
+\quad \quad (\xi \xeof \Rd).
+\]
+
+\paragraph{} %- the Fourier transform in the space of tempered distributions
+We next extend Fourier transformation in $\SRd$ to the space $\TD$
+of tempered distributions by transposition,
+that is
+\[
+(\FT \disT) \, \phi \eqdef \disT(\FT \phi),
+\quad \quad \; \phi \xeof \SRd, \; \disT \xeof \TD.
+\]
+This mapping is bijective as well
+and even continuous {\wrt} the weak*-topology on $\TD$.
+
+\subparagraph{}
+The inverse Fourier transform of a tempered distribution $\disT$
+is given by the formula
+\[
+\FT^{-1}(\disT)(\phi) \eqdef \disT(\FT^{-1} \phi)
+\quad \quad (\phi \xeof \SRd).
+\]
+For example,
+the Fourier transform $\FT(\delta_0)$ of the Dirac distribution
+$\delta_0 \xeof \Tone$ is the continuous linear functional
+\[
+\FT(\delta_0)(\phi) \eqdef
+\delta_0(\FT(\phi)) \= \hat{\phi}(0) \=
+\frac{1}{\sqrt{2\pi}} \, \int_{\,\R} \phi(x) \, dx
+\]
+with $\phi \xeof \SR1$,
+so $\FT(\delta_0)$ is precisely the distribution induced by
+the constant function $x \mapsto \frac{1}{\sqrt{2\pi}}$.
+
+\paragraph{} %- applications of the Fourier transform
+The usability of the Fourier transform mainly relies on the fact
 that elementary differential operators $\partial_k$,
 applied to Schwartz functions $\phi$,
 appear as multiplication operators to the Fourier transform $\FT(\phi)$
-and via verce,
+and vice versa,
 that is, 
 we always have
 \[
 \partial_k \, \phi(x) \, \overset{\FT}{\longmapsto}
-\, i \, \xi_k \cdot \hat{\phi}(\xi)\,,
+\, i \, \xi_k \cdot \hat{\phi}(\xi),
 \quad \quad
 i \, x_k \phi(x) \, \overset{\FT}{\longmapsto}
-\, \partial_k \, \hat{\phi}(\xi)\,,
+\, \partial_k \, \hat{\phi}(\xi),
 \]
 for $k \eq 1,\ldots,d$,
 as one can verify by partial integration.
@@ -1276,8 +1330,8 @@ S_{\DO_c}(i \xi) \cdot \hat{\phi}(\xi).
 \]
 This is simply the fact
 that all the differential operators $\DO_c$ are Fourier multipliers.
-They operate on functions $\phi \xeof \SRd$ like multi\-plications
-with the symbols $S_{\DO_c}$ on the Fourier trans\-form $\FT \phi$.
+They operate on functions $\phi \xeof \SRd$ as multi\-plications
+by the symbols $S_{\DO_c}$ on the Fourier trans\-form $\FT \phi$.
 Hence a linear differential operator $\DO_c$ with constant coefficients
 is conjugated to its symbol function $S_{\DO_c}$ in the sense of
 \[
@@ -1311,7 +1365,7 @@ to find fundamental solutions of the underlying differential operators.
 \begin{itemize}
 \item[1.]
 The equation $\DO_c \, u \eq f$ with $f \xeof \SRd$
-and governed by a differential operator $\DO_c$ having constant coefficents
+and governed by a differential operator $\DO_c$ having constant coefficients
 can be converted by applying Fourier transformation
 into the algebraic equation
 \begin{equation}\label{ALGEBRAIC_EQUATION_OF_LDE}
@@ -1322,15 +1376,16 @@ Now,
 if the symbol function $S_{\DO_c}$ of $\DO_c$ owns the property
 \begin{equation}\label{SYMBOL_CONDITION}
 S_{\DO_c}(i \xi) \neq 0
-\qfa \xi = (\xi_1,\ldots,\xi_d) \xeof \Rd,
+\qfa \xi = (\xi_1,\ldots,\xi_d) \xeof \Rd
 \end{equation}
+and $S_{\DO_c}(i \xi)^{-1}$ and all derivatives have at most polynomial growth,
 equation \eqref{ALGEBRAIC_EQUATION_OF_LDE} can be resolved for $\hat{u}(\xi)$,
 and the solution $u$ of $\DO_c \,u \eq f$
 is obtained by applying inverse Fourier transformation:
 \[
 \hat{u}(\xi) = \hat{f}(\xi) \, / \, S_{\DO_c}(i \xi)
 \]
-and
+respectively
 \[
 u(x) \= \frac{1}{(2 \pi)^{d/2}} \,
 \int_{\,\Rd}
@@ -1350,7 +1405,7 @@ P_{\DO_c}(i \xi) \= P_{\DO_c^*}(-\xi)
 holds,
 the formally adjoint operator $\DO_c^*$
 is bijective on $\SRd$ and so its adjoint operator
-$\DO_c \eq (\DO_c^*)^*$ is bijective on the dual space $\TD$.
+$\DO_c \eq (\DO_c^*)^*$ is bijective on the adjoint space $\TD$.
 Thus,
 if \eqref{SYMBOL_CONDITION} is valid,
 the equation $\DO_c \, \disU \eq \disF$
@@ -1383,16 +1438,16 @@ leads to the solution of the original problem.
 \subparagraph{} %-- examples of partial Fourier tranformation
 In the following we outline 
 how {partial Fourier transformation} can be used
-to solve the initial-value problem of the heat and wave equation
+to solve the initial-value problem for the heat and wave equation
 in the whole space $\Rd$.
 
 \begin{itemize}
 \item[1.]
-The initial-value problem of the heat equation is given by
+The initial-value problem for the heat equation is given by
 \[
 \begin{cases}[1.2]
-\quad u_t - \Delta u = 0   & (t > 0)     \\
-\quad u(0,x) \= f(x)       & (x \xeof \R). \\
+\quad u_t - \Delta u = 0   & (t > 0)        \\
+\quad u(0,x) \= f(x)       & (x \xeof \Rd). \\
 \end{cases}
 \]
 Applying Fourier transformation to both sides of the differential equation
@@ -1480,7 +1535,7 @@ in phase space is
 \=
 \hat{f}(\xi) \, \cos( t \abs{\xi} )
 \+
-\hat{g}(\xi) \: \frac{\sin(t \abs{\xi} )}{\abs{\xi} }.
+\hat{g}(\xi) \, \frac{\sin(t \abs{\xi} )}{\abs{\xi} }.
 \]
 
 \subparagraph{}
@@ -1490,14 +1545,14 @@ for any $d >1$ is not an easy task.
 But for $d \eq 1$ we obtain
 \[
 u_1(x,t) \=
-\FT^{-1}\left(\hat{f}(\xi) \cdot \cos(\abs{\xi} ) \right)
+\FT^{-1}\left(\hat{f}(\xi) \cdot \cos(t \abs{\xi} ) \right)
 \=
 \frac{1}{2}\,[f(x+t) \, + \, f(x-t)],
 \]
 \[
 u_2(x,t) \=
 \FT^{-1}\left(\hat{g}(\xi) \cdot
-\frac{\sin(\abs{\xi} )}{\abs{\xi} } \right)
+\frac{\sin(t \abs{\xi} )}{\abs{\xi} } \right)
 \=
 \frac{1}{2}\, \int_{-t}^{+t} g(x+s) \, ds,
 \]
@@ -1539,12 +1594,9 @@ Elsevier, 1967.
 
    DISTRIBUTION_THEORY
    -------------------
-1. Locally Convex Topological Linear Spaces
-2. Spaces of Distributions
-3. Convolution and Tensor Products
-4. Distributional Derivatives
-5. The Space of Tempered Distributions
-6. Fourier Transformation in Distributional Spaces
-7. Fundamental Solutions
-8. Free Space Problems
-9. Applications of the Fourier Transform
+1. Functional Analysis
+2. Spaces of Test Functions and Distributions
+3. Operations in Distributional Spaces
+4. Fundamental Solutions
+5. Free Space Problems
+6. Applications of the Fourier Transform
