@@ -109,7 +109,7 @@ We suppose that
 the reader is familiar with elementary concepts in linear algebra,
 general topology, measure theory and some facts coming from complex analysis.
 In fact,
-functional analysis can be seen as the synthesis of the both first subjects,
+functional analysis can be viewed as the synthesis of the both first subjects,
 in particular when studying infinite-dimensional linear spaces.
 Further preliminaries
 will be introduced as soon as there is the need to take use of them.
@@ -431,7 +431,7 @@ prove to be independent of the choice of the scalar field,
 we shall use the symbol $\F$ instead of $\R$ or $\C$. 
 
 \subparagraph{} %- topological linear spaces
-By a \textit{topological linear space} is meant an ordinary vector space $\vecV$
+A \textit{topological linear space} is an ordinary vector space $\vecV$
 over a topological field $\F$ (usually that of real or complex numbers),
 together with a topology $\topT_{\,\vecV}$ 
 such that addition $(x,y) \mapsto x\,{+}\,y$
@@ -550,7 +550,7 @@ $\banX$ and $\banY$ to be linear-homeomorphic to each other.
 
 \section{Seminorms and Locally Convex Spaces}
 %------------------------------------------------------------------------------%
-The class of \textit{locally convex spaces} can be seen as
+The class of \textit{locally convex spaces} can be viewed as
 the most important one of all kinds of topological linear spaces.
 The topology $\topT_{\,\vecV}$ of a locally convex space $\vecV$ distinguishes
 by the fact
@@ -894,7 +894,7 @@ An inner product space $\hilH$ is called a \textit{Hilbert space}
 or briefly \textit{Hilbertian}
 if it is complete {\wrt} the norm defined by \eqref{DERIVED_NORM}.
 
-\subparagraph{} %- parallelogram equation and polarization formula
+\subparagraph{} %- parallelogram equation and polarization identities
 The useful geometric properties of inner product spaces
 can be attributed to the validity of the \textit{parallelogram equation}
 \begin{equation}\label{PARALLELOGRAM_EQUATION}
@@ -907,7 +907,7 @@ can be induced by an inner product
 \iff \eqref{PARALLELOGRAM_EQUATION} holds.
 In this case and if $\banX$ is a complex linear space,
 the inner product can be recovered from the norm
-by the \textit{polarization formula}
+by means of the so-called \textit{polarization identities}
 \[
 \scalar{x}{y}
 \=
@@ -918,7 +918,7 @@ by the \textit{polarization formula}
 \]
 If $\banX$ is a real space,
 however,
-the polarization formula simplifies to
+the polarization identities simplify to
 \[
 \scalar{x}{y} \=
 \frac{1}{4} \, (\, \norm{x + y}^2 - \norm{x-y}^2 \,).
@@ -2137,8 +2137,7 @@ between these notions and to establish some equivalences.
 %------------------------------------------------------------------------------%
 In this section we want to sketch the fundamentals of operator theory.
 If we assume $\banX,\,\banY$ to be normed linear spaces,
-then by a \textit{linear operator} between $\banX$ and $\banY$
-is meant a mapping
+then a \textit{linear operator} between $\banX$ and $\banY$ is a mapping
 $\linA \: \domain{\linA} \xsubset \banX \xto \banY$,
 where the \textit{domain of definition} $\domain{\linA}$
 forms a linear subspace of $\banX$ and
@@ -2477,7 +2476,7 @@ that a subset of a normed linear space is closed
 \iff it is sequentially closed.
 Checking sequential closedness is the usual method
 to verify that a given linear operator is graph-closed.
-But notice that the equivalence of these both notations is in general not valid,
+But note that the equivalence of these both concepts does in general not hold,
 if $\banX$ and $\banY$ are non-metrizable topological linear spaces.
 
 \subparagraph{} %- graph norm
@@ -3024,14 +3023,14 @@ thus we may assume $\banX^* \neq \{\0\}$.
 \subparagraph{} %- conjugate linear functionals
 In case of $\F \eq \C$ there are often reasons
 to consider continuous mappings $\phi\:\banX \xto \F$,
-which are \textit{antilinear} in the sense that 
+which are \textit{conjugate-linear} in the sense that 
 \[
 \phi(\alpha x + \beta y) \=
 \overline{\alpha} \, \phi(x) + \overline{\beta} \, \phi(y)
 \]
 for all $\alpha,\beta \xeof \C$ and $x,y \xeof \banX$.
-Let us denote $\banX_a^*$ the linear space of continuous antilinear functionals 
-on $\banX$,
+Let us denote $\banX_a^*$
+the linear space of continuous conjugate-linear functionals on $\banX$,
 usually called the \textit{conjugate linear space}
 (or the \textit{antidual space}) of $\banX$.
 
@@ -3092,7 +3091,7 @@ The mapping $\iota$ is linear, continuous and injective.
 In other words,
 each element $x \xeof \banX$ gives rise to a mapping $\phi_x \xeof \banX^{**}$,
 where $\norm{x} \eq \norm{\iota_x}$ holds,
-so $\banX$ can be seen as a linear subspace of $\banX^{**}$.
+so $\banX$ can be viewed as a linear subspace of $\banX^{**}$.
 
 \subparagraph{} %- reflexive spaces
 It can in general nothing be said whether the mapping $\iota$ is onto.
@@ -3333,12 +3332,12 @@ The notion of \textit{distribution} forms a generalization
 of an ordinary function $f\:\G \xto \F$.
 The corresponding subject in functional analysis,
 called the \textit{theory of distributions},
-was developed by \textsc{L.\,Schwartz} in the midth of the 20th century
+was developed by \textsc{L.\,Schwartz} in the middle of the 20th century
 to describe ideas and concepts of theoretical physics
 by an exact mathematical formalism.
 
 \subparagraph{}
-Distribution theory can be seen as a direct application
+Distribution theory can be viewed as a direct application
 of the abstract theory of locally convex linear spaces and their dual spaces.
 In the following let us enumerate the most important spaces of distributions:
 
@@ -3791,7 +3790,7 @@ Recall that
 the \textsc{Riesz} $\tilde{\Phi}$ map
 is a norm-isomorphism between a complex Hilbert space $\hilH$
 and its conjugated space $\hilH^{\times}$ consisting of continuous and
-antilinear functionals $\phi \:\hilH \xto \C$.
+conjugate-linear functionals $\phi \:\hilH \xto \C$.
 Then,
 given a linear operator $\linA$ with dense domain $\domain{\linA}$ in $\hilH$,
 the operator $\linA_H^*$,
@@ -4069,7 +4068,7 @@ has some more salient properties:
 
 \begin{itemize}[leftmargin=17pt]
 \item[(a)]
-    $\linA \mapsto \linA^*$ is antilinear,
+    $\linA \mapsto \linA^*$ is conjugate-linear,
     that is,
     $(\alpha \linA_1 + \beta \linA_2)^* \=
     \overline{\alpha} \, \linA_1^* + \overline{\beta} \, \linA_2^*$.
@@ -4142,8 +4141,8 @@ a \textit{symmetric operator} $\linA$ is defined by the property
 $\linA \prec \linA^*$,
 and
 \item[3.] 
-by a \textit{projection} $P$ is meant a linear operator,
-which is symmetric and fulfills $P \circ P \eq P$.
+a \textit{projection} $P$ is a linear operator,
+which is symmetric and satisfies $P \circ P \eq P$.
 \end{itemize}
 
 % BIBLIOGRAPHY
@@ -4712,7 +4711,7 @@ where by definition $\zeta \xeof \rho(\linA)$ \iff
 \begin{itemize}[leftmargin=12mm]
 \item[(R-1)]
 $\linA {-} \zeta := \linA {-} \zeta \, \1_{\banX} \: \domain{\linA} \xto \banX$
-is bjective,
+is bijective,
 
 \item[(R-2)]
 the inverse map $(\linA {-} \zeta)^{-1} \: \banX \xto \domain{\linA}$
@@ -4944,7 +4943,7 @@ where $\sigma(\linA) \eq \emptyset$ or $\sigma(\linA) \eq \C$.
 Up to now we did not assume that
 the linear operators under consideration are densely defined.
 But if this holds for a linear operator $\linA$,
-then the adjoint $\linA^*$ is uniquely defined,
+then the adjoint $\linA^*$ is clearly defined,
 and one may ask for relations between the spectra of $\linA$ and $\linA^*$.
 In fact,
 it turns out that
@@ -5449,8 +5448,8 @@ on the other hand
 
 \section{Normed Algebras}
 %------------------------------------------------------------------------------%
-By a \textit{normed algebra} (rsp. \textit{Banach algebra}) is meant
-a normed linear space (rsp. Banach space)
+A \textit{normed algebra} (\textit{Banach algebra}) is 
+a normed linear space (Banach space)
 together with a multiplicative operation,
 which is compliant with the norm in some sense.
 
@@ -5513,7 +5512,7 @@ in which each element $x \neq 0$ is invertible.
 
 \paragraph{} %- Neumann series
 Let $\banB$ be a complex and unital Banach algebra.
-By the \textit{Neumann series} of $x \xeof \banB$ is meant the infinite sum
+The \textit{Neumann series} of $x \xeof \banB$ is the infinite sum
 $
 s_x := \sum_{n=0}^{\infty} \, x^n.
 $
@@ -6400,7 +6399,7 @@ $\R$, $\R^n$, $\Z$ and $\mathbb{T}$:
 \item[1.]
 If $\topG \eq \R$,
 then the character group of $(\R,+)$ is the group $(\R,+)$ itself.
-Hence a function $f \xeof L^1(\R)$ owns the Fourier transform
+Hence a function $f \xeof L^1(\R)$ has the Fourier transform
 $\hat{f} \:\R \xto \C$,
 whose function values are defined as follows:
 \[
@@ -6454,7 +6453,7 @@ from the function values of its Fourier transforms.
 \paragraph{}
 Since the adjoint group $\topG^*$ of a LCA group $\topG$
 with Haar measure $\mu$ is LCA again,
-it owns a Haar measure as well,
+it has a Haar measure as well,
 hence the convolution algebra $L^1(\topG^*)$ is well-defined.
 Let $f$ be an element of $L^1(\topG)$
 satisfying the additional condition $\hat{f} \xeof L^1(\topG^*)$.
@@ -6531,7 +6530,7 @@ of two measures $\mu_1$ und $\mu_2$ is defined to be the measure
 (\mu_1 * \mu_2)(B) \eqdef (\mu_1 \times \mu_2)(B')
 \quad (B \in \Borel{\topG}),
 \]
-which owns the following properties:
+which has the following properties:
 
 \begin{itemize}[leftmargin=12pt]
 \item[1.]
@@ -6852,7 +6851,7 @@ in this case, $\linA$ is called \textit{symmetric},
 if $\Theta(\linA) \xsubset \R$.
 It can be shown
 that if $\linA$ is densely defined,
-then the both mentioned concepts of symmetry are equivalent. 
+then the aforementioned concepts of symmetry are equivalent. 
 Moreover,
 the \textit{Hellinger-Toeplitz theorem} states
 that if the domain of definition $\domain{\linA}$
@@ -6981,7 +6980,7 @@ $\linS_{sa}$ of $\linA$ such that
 holds,
 and in this case
 the operator $\linS_{sa}$ cannot be extended to a larger symmetric operator.
-This expectation suggests to introduce the notion of \textit{self-adjointness}:
+This expectation motivates the definition of \textit{self-adjointness}:
 a symmetric operator $\linA$ is called \textit{self-adjoint},
 if $\linA^* \prec \linA$,
 or equivalently,
@@ -7511,7 +7510,7 @@ which is precisely
 \{ \lambda \in \C:
 \range{\linA - \lambda} \, \neq \, \overline{\range{\linA - \lambda} } \}.
 \]
-In opposite to the originally given definition of $\sigma_c(\linA)$
+In contrast to the originally given definition of $\sigma_c(\linA)$
 (see paragraph VI.2),
 the set $\sigma_c(\linA)$ may also contain those elements $\lambda \xeof \C$,
 for which $\linA-\lambda$ is not injective.
@@ -7608,7 +7607,7 @@ the following representation holds:
 \end{theorem1}
 
 \subparagraph{}
-This suggests to order the set of eigenvalues of $\linA$ by their moduli.
+This motivates to order the set of eigenvalues of $\linA$ by their moduli.
 Hence we obtain a sequence $\{\lambda_n\}_{n \in \N}$
 of eigenvalues $\lambda_n$
 such that
@@ -7934,7 +7933,7 @@ the \textit{spectral theorem for self-adjoint operators}:
 
 \begin{theorem1}\label{SPECTRAL_THEOREM_VERSION_2}
 Given a self-adjoint linear operator $\linA$,
-there is a uniquely defined projection-valued measure $P$
+there is a unique projection-valued measure $P$
 such that $\linA$ is the spectral operator related to $\linP$:
 \[
 \linA \= \int_{\,\R} \1 \, d\linP.
@@ -8008,7 +8007,7 @@ Now,
 using spectral resolutions instead of projection-valued measures,
 the spectral theorem states
 that each self-adjoint operator $\linA$
-owns a spectral resolution $\{\linP_{\lambda}\}_{\lambda \in \R}$
+has a spectral resolution $\{\linP_{\lambda}\}_{\lambda \in \R}$
 such that
 \[
 \domain{\linA} \=
@@ -8259,7 +8258,7 @@ of problem \eqref{HOMOGENEOUS_CAUCHY_PROBLEM_II}.
 \end{theorem}
 
 \item[3.]
-By the \textit{abstract {\SCHROEDINGER} equation} is meant
+The \textit{abstract {\SCHROEDINGER} equation} is
 the linear initial value problem
 \begin{equation}\label{ABSTRACT_SCHROEDINGER_EQUATION}
 \begin{cases}[1.2]
@@ -9071,8 +9070,8 @@ are often denoted as \textit{form methods} or as \textit{Hilbert space methods}.
 
 \section{Generalities on Sesquilinear Forms}
 %------------------------------------------------------------------------------%
-By a \textit{sesquilinear form} defined in complex linear space $\vecV$
-is meant a mapping $\sql \: \vecV \xtimes \vecV \xto \C$,
+A \textit{sesquilinear form} defined in complex linear space $\vecV$
+is a mapping $\sql \: \vecV \xtimes \vecV \xto \C$,
 which is linear in the first and conjugate linear in the second argument,
 that is,
 for all $x,y,z \xeof \vecV$ and $\lambda,\mu \xeof \C$ the computation rules
@@ -9094,7 +9093,7 @@ The mapping $x \xeof \vecV \mapsto \sql[x] := \sql(x,x) \xeof \C$ is called
 the \textit{quadratic form} of $\sql$.
 Note that all values $\sql(x,y)$ can be recovered
 from the values $\sql[x]$ and $\sql[y]$
-by so-called \textit{polarization formulas}.
+by means of the \textit{polarization identities}.
 
 \paragraph{} %- representation operators
 A sesquilinear form $\sql$ may also be regarded
@@ -9175,7 +9174,7 @@ It is well-known that $\banX^*$ is a Banach space with operator norm
 \paragraph{} %- Riesz's representation theorem
 Let $\vecV$ be a complex Hilbert space.
 By the properties of the inner product,
-each $x \xeof \vecV$ gives rise to a continuous antilinear functional
+each $x \xeof \vecV$ defines a continuous conjugate-linear functional
 $f_x \xeof \vecV_a^*$ according to
 \[
 f_x(y) := \scalar{x}{y} \quad (y \xeof \vecV).
@@ -9276,11 +9275,12 @@ which is a representation for the form $\sql$.
 In fact,
 if $x \xeof \vecV$ is fixed,
 then the mapping $\sql(x,\cdot) \: \vecV \xto \C$
-causes a continuous antilinear functional $f_x \xeof \vecV_a^*$,
+defines a continuous conjugate-linear functional $f_x \xeof \vecV_a^*$,
 and by \textsc{Riesz}'s representation theorem
 there is $\tilde{x} \xeof \vecV$ such that
 $f_x(y) \eq \scalar{\tilde{x}}{y}$ for all $y \xeof \vecV$.
-This suggests to define $\linB_{\sql} x := \tilde{x}$ for every $x \xeof \vecV$.
+This motivates the definition $\linB_{\sql} x := \tilde{x}$
+for every $x \xeof \vecV$.
 Moreover,
 if \eqref{FORM_REPRESENTATION} holds for some operator $\linB \xeof \BO{\vecV}$,
 then $\sql$ is said to be represented by $\linB$.
@@ -9337,7 +9337,7 @@ $\norm{x_f} \leq \theta^{-1} \norm{f}$ holds.
 \subparagraph{}
 In other words,
 if $\sql$ is bounded and coercive,
-then the form operator $\repA \: \vecV \xto \vecV_a^*$ is bjective.
+then the form operator $\repA \: \vecV \xto \vecV_a^*$ is bijective.
 The bounded inverse theorem implies
 that the inverse operator $\repA^{-1}$ is bounded,
 too,
@@ -9415,7 +9415,7 @@ one can also think of $\vecV$ as a dense linear subspace in the space $\hilH$.
 Each Hilbert pair $(\vecV,\hilH)$ with embedding $\iota \: \vecV \xto \hilH$
 gives rise to introduce the \textit{transposed pair} $(\hilH_a^*,\vecV_a^*)$,
 where the conjugate space $\hilH_a^*$
-can be seen as continuously and densely embedded
+can be viewed as continuously and densely embedded
 into the conjugate space $\vecV_a^*$
 by a further embedding $\iota_2 \: \hilH_a^* \xto \vecV_a^*$.
 Then,
@@ -9436,7 +9436,7 @@ Let $(\,\cdot\,,\,\cdot\,)$ and $\scalar{\,\cdot\,}{\,\cdot\,}$
 be the inner products in $\vecV$ and $\hilH$,
 respectively,
 then for fixed chosen $x \xeof \hilH$
-the action of the antilinear linear functional
+the action of the conjugate-linear linear functional
 $f_x := \iota_2 \, x \xeof \vecV_a^*$ to any element $v \xeof \vecV$
 is represented by the inner product of $x$ and $v$ in $\hilH$,
 {\ie} $f_x(v) \eq \scalar{x}{\iota_1 \, v}$ holds for all $v \xeof \vecV$.
@@ -9444,7 +9444,7 @@ is represented by the inner product of $x$ and $v$ in $\hilH$,
 \section{Operators Associated with H-Elliptic Forms}                           %
 %------------------------------------------------------------------------------%
 The presented theory of coercive sesquilinear forms in a Hilbert space $\vecV$
-is often insufficent for applications.
+is often insufficient for applications.
 Hence it is quite natural to examine sesquilinear forms
 also {\wrt} pairs $(\vecV,\hilH)$ of Hilbert spaces.
 In applications it is often the case
@@ -9610,7 +9610,7 @@ Especially for $x \eq x_0$ the last equation leads to
 \theta \norm{x_0}^2
 \]
 for some $\theta > 0$,
-due to to quasi-coercivity of $\sql$,
+due to quasi-coercivity of $\sql$,
 hence $x_0 \eq \0$ and finally $y \eq \0$.
 
 \subparagraph{}
@@ -9697,7 +9697,7 @@ These properties imply the existence of the inverse operator
 \linB^{-1} \: \domain{\linB^{-1} } \= \range{\linB} \xsubset \vecV \xto \hilH,
 \]
 which indeed is not necessarily bounded,
-but uniquely defined by the pair $(\vecV,\hilH)$.
+but clearly defined by the pair $(\vecV,\hilH)$.
 
 \subparagraph{}
 The operator $\linB^{-1}$ is symmetric and strictly positive,
@@ -9719,9 +9719,9 @@ Especially for $y \eq x$ in \eqref{GENERATING_OPERATOR} we obtain the equality
 \section{Sectorial Forms and m-Sectorial Operators}
 %------------------------------------------------------------------------------%
 In this section we introduce
-the notations of \textit{closed sectorial form} and
+the concepts of \textit{closed sectorial form} and
 \textit{m-sectorial operator}
-and show the relationships between them.
+and show the correspondence between them.
 
 \subparagraph{} %- sectorial forms
 Let $\hilH$ be a complex Hilbert space
@@ -9887,7 +9887,7 @@ $\linA + \omega$ is m-accretive for some $\omega \xeof \R$.
 We finally want to elaborate the correspondence
 between closed sectorial forms and m-sectorial operators.
 It should be clear
-that if $\linA$ is a m-sectorial operator in $\hilH$
+that if $\linA$ is an m-sectorial operator in $\hilH$
 with domain of definition $\domain{\linA}$,
 then the sesquilinear form
 \[
@@ -9914,19 +9914,19 @@ if $\sql$ is the closure of the restriction of $\sql$ to $D$.
 \subparagraph{}
 \textsc{Kato}\textit{'s first representation theorem} states that
 a densely defined and closed sectorial form gives rise
-to a m-sectorial linear operator:
+to an m-sectorial linear operator:
 
 \begin{theorem}\label{FIRST_REPRESENTATION_THEOREM}
 Let $\sql$ be a densely defined and closed sectorial form in $\hilH$
 with vertex $\omega$, semi-angle $\psi$ and domain of definition $\hilH_{\sql}$,
 and let $\iota$ be the continuous embedding from $\hilH_{\sql}$ into $\hilH$.
-Then there is a m-sectorial operator $\linA_{\sql}$ in $\hilH$,
+Then there is an m-sectorial operator $\linA_{\sql}$ in $\hilH$,
 whose domain of definition $\domain{\linA_{\sql}}$ is defined as follows:
 an element $x \xeof \hilH$ belongs to $\domain{\linA_{\sql}}$,
 if $x \eq \iota x_0$ for some $x_0 \xeof \hilH_{\sql}$ and
 $\sql(x_0,z) \eq \scalar{y}{\iota z}$
 for some $y \xeof \hilH$ and all $z \xeof \hilH_{\sql}$,
-which suggests to define $\linA_{\sql} \, x := y$.
+which motivates the definition $\linA_{\sql} \, x := y$.
 \end{theorem}
 
 \paragraph{} %- properties of the operator
@@ -9997,7 +9997,7 @@ so we may switch to the sesquilinear form $\overline{\sql}$ defined on the
 Hilbert space $\hilH_{\sql}$,
 called the \textit{energetic space} of the operator $\linA$.
 Then by theorem \ref{FIRST_REPRESENTATION_THEOREM}
-there is a m-sectorial and even self-adjoint linear operator $\linA_{\sql}$,
+there is an m-sectorial and even self-adjoint linear operator $\linA_{\sql}$,
 that forms an extension of the half-bounded operator $\linA$,
 called the \textit{Friedrichs extension} of $\linA$.
 
@@ -10191,7 +10191,7 @@ we want to review the variational approach
 to first and second-order evolution equations,
 which has been developed mainly by \textsc{J.-L.\,Lions}
 in the midth of the last century.
-It can be seen as the straightforward extension of
+It can be viewed as the straightforward extension of
 the \textsc{Lax-Milgram} theory to evolutional equations.
 
 \paragraph{}
@@ -10656,9 +10656,9 @@ and given by
 \sum_{\abs{\alpha} \leq k} c_{\alpha}(x) \, \PA u
 \end{equation}
 in a domain $\G \xsubset \Rd$.
-Then by a \textit{realization} of $\A$ in Banach spaces
+Then a \textit{realization} of $\A$ in Banach spaces
 $\mathbb{E}(\G)$ and $\mathbb{F}(\G)$ of functions $u \: \G \xto \C$
-is meant any linear operator
+is any linear operator
 \[
 \linA: \domain{\linA} \subset \mathbb{E}(\G) \xto \mathbb{F}(\G)
 \]
@@ -10985,8 +10985,8 @@ $\abs{\alpha} , \abs{\beta} \leq m$ and $\A$ can be written according to
 \PA(\,a_{\alpha \beta}(x) \, D^{\beta}).
 \end{equation}
 
-In opposite to this concept,
-we denote an arbitary differential expression
+In contrast to this concept,
+we denote an arbitrary differential expression
 \eqref{ANY_ORDER_LPDO} to be \textit{in non-divergence form}.
 
 \subparagraph{} %- relationship between divergence and non-divergence forms
@@ -11037,10 +11037,10 @@ $\HN{m}{\G} \xtimes \HN{m}{\G}$.
 \paragraph{} %- Garding's inequality
 We are mainly interested in a $2m$-order linear differential operator $\A$
 given in divergence form,
-which together with the underlying domain $\G$ fulfills the already 
-mentioned conditions (I), (I'), (II), (III) and (III').
+which together with the underlying domain $\G$ fulfills
+the aforementioned conditions (I), (I'), (II), (III) and (III').
 Then \textsc{{\GARDING}}\textit{'s inequality} as presented
-in the following theorem can be seen as a bridge
+in the following theorem can be viewed as a bridge
 from the theory of linear-elliptic differential operators
 to abstract functional analysis:
 
@@ -11140,7 +11140,7 @@ Our theorem \ref{GARDING_INEQUALITY_THEOREM} asserts that
 if $\A$ is a strongly elliptic differential operator of order $2m$,
 then the Dirichlet form $\DF_{\A + \zeta}$ of the perturbed operator
 $\A + \zeta$ is coercive for all $\re \zeta \geq \lambda_0$.
-Recall that this form can be seen as a mapping
+Recall that this form can be viewed as a mapping
 \[
 \DF_{\A + \zeta} \: \HN{m}{\G} \to \HN{m}{\G}^* =: H^{-m}(\G).
 \]
@@ -11189,7 +11189,7 @@ For $\re \zeta \geq \lambda_0$, the variational equation
 \DF_{\A}(u,v) \+ \zeta \scalar{u}{v} \= f(v)
 \quad (v \xeof \HN{m}{\G})
 \]
-owns for each $f \xeof H^{-m}(\G) := \HN{m}{\G}^*$
+has for each $f \xeof H^{-m}(\G) := \HN{m}{\G}^*$
 a unique solution $u \xeof \HN{m}{\G}$,
 which depends continuously on $f$.
 It is called the \textit{weak solution} of the Dirichlet problem.
@@ -11247,7 +11247,7 @@ the \textit{parabolic} initial-value problem
 \quad u(0) = u_0.\\
 \end{cases}
 \]
-This problem has a uniquely defined weak solution
+This problem has a unique weak solution
 in the space $H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 which fulfills the variational equation $\lambda$-nearly everywhere in $[0,\T)$.
 Note that this assertion particularly holds for $\A \eq -\Delta$.
@@ -11284,7 +11284,7 @@ and $u(t) \xeof \HN{1}{\G}$ for $t \xeof [0,\T)$ $\lambda$-nearly everywhere.
 Since the Dirichlet form of $-\Delta$ is symmetric,
 the variational initial-value problem for the classical wave equation
 $u'' - \Delta u \eq f$
-owns a uniquely defined weak solution
+has a unique weak solution
 $u \xeof H^1(0,\T; \HN{1}{\G}, H^{-1}(\G))$,
 if the functions $f, u_0, u_1$ fulfills the mentioned prerequisites.
 
@@ -11590,7 +11590,7 @@ $
 is the infinitesimal generator
 of a sectorially contractive analytic semigroup $\{W(t)\}_{t \geq 0}$,
 denoted the \textit{Gauss-Weierstrass} \textit{semigroup}.
-Hence there is a uniquely defined solution $u \xeof C^1(\J \times \Rd,\R)$
+Hence there is a unique solution $u \xeof C^1(\J \times \Rd,\R)$
 for the homogeneous Cauchy problem
 \[
 \begin{cases}[1.2]
@@ -12033,11 +12033,11 @@ M_q:\;
 \quad M_q u        \eqdef q {\cdot} u \; \for u \in \domain{M_q}   ,\\
 \end{cases}
 \]
-so the operator $\HAM_q$ can be seen as the perturbation
+so the operator $\HAM_q$ can be viewed as the perturbation
 of the negative Laplacian by the operator $M_q$.
 
 \paragraph{} %- Schroedinger equation
-By the time-dependent \textit{{\SCHROEDINGER} equation} is meant
+The time-dependent \textit{{\SCHROEDINGER} equation} is
 the initial value problem
 \[
 i \, \dot{u} \= -\Delta u \+ M_q u
@@ -12539,8 +12539,7 @@ u_f(x) \=
 \]
 
 \item[2.]
-By the \textit{heat equation} equation in $\Rd$ is meant
-the inital value problem
+The \textit{heat equation} equation in $\Rd$ is the inital value problem
 \begin{equation}\label{CLASSICAL_HEAT_EQUATION}
 \begin{cases}[1.2]
 \quad u_t(t,x) - \Delta u(t,x) = f(t,x) & (x \xeof \Rd, \, t > 0) \\

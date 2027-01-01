@@ -321,7 +321,7 @@ In contrast to positive and signed measures,
 a \textit{complex measure} on the measurable space $(\X,\salgB)$
 is a $\sigma$-additive set function $\mu \: \salgB \xto \C$.
 The condition $\mu(\emptyset) \eq 0$ is satisfied by itself,
-so it need not be part of the definition of this notation.
+so it need not be part of the definition of this concept.
 
 \subparagraph{} %- total variation
 When dealing with complex measures,
@@ -780,14 +780,13 @@ such that
 \nu(A) \= \int_{\,A} f_{\nu}\, d \, \mu
 \]
 for every $A \in \salgB$.
-The function $f_{\nu}$ is uniquely determined
-up to equality $\mu$-almost everywhere.
+The function $f_{\nu}$ is determined up to equality $\mu$-almost everywhere.
 \end{theorem}
 
 \subparagraph{}
 The condition of $\mu$ being $\sigma$-finite is essential.
 The function $f_{\nu}$ is called the \textit{Radon-Nikodym derivate}
-of $\nu$ {\wrt} $\mu$ and is uniquely defined $\mu$-almost everywhere.
+of $\nu$ {\wrt} $\mu$ and is clearly defined $\mu$-almost everywhere.
 
 \subparagraph{}
 The {Radon-Nikodym theorem} can also be stated
@@ -797,7 +796,7 @@ which is known to be a positive finite measure.
 A complex measure $\nu$ is called \textit{absolutely continuous}
 {\wrt} the positive measure $\mu$,
 if $\abs{\nu} \ll \mu$.
-With these notations
+With these notions
 a second variant of the {Radon-Nikodym theorem} reads as follows:
 
 \begin{theorem}\label{RADON_NIKODYM_THEOREM_B}
@@ -821,7 +820,7 @@ both {\wrt} $\mu$:
 \begin{theorem}\label{LEBESGUE_DECOMPOSITION_THEOREM}
 Let $\mu$ be a positive $\sigma$-finite measure
 and $\nu$ a complex (positive) measure on the measurable space $(\X,\salgB)$.
-Then there is a uniquely defined pair $(\nu_c,\nu_s)$
+Then there is a unique pair $(\nu_c,\nu_s)$
 of complex (positive) measures
 such that
 $\nu \eq \nu_c + \nu_s$,
